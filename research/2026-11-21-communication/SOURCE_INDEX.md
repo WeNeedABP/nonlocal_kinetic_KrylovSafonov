@@ -158,10 +158,118 @@ Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
 
 Review: [root_audit_predictable_receiving_mean_sublevels.md](audits/root_audit_predictable_receiving_mean_sublevels.md), Git blob `3f32fd740c7f03085774b0eb3ec41757ff035e13`.
 
+### CHQ36 — Exact centered height quotient with signed selection and original mixed jumps
+
+Source: [current_centered_height_brier_quotient_and_selection.md](notes/current_centered_height_brier_quotient_and_selection.md), Git blob `25986189973e82d5045cd0e5f2feaf2037587c69`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [particle_audit_centered_height_brier_quotient.md](audits/particle_audit_centered_height_brier_quotient.md), Git blob `c1a49cc23bc455da7209f0a6352556120a8c02d2`.
+
+### BST36 — Native barrier flattening retains a logarithmic entrance debit
+
+Source: [particle_native_barrier_flattening_source_entrance_tradeoff.md](notes/particle_native_barrier_flattening_source_entrance_tradeoff.md), Git blob `12c27ff337d148f419a16a584e12ff0fe668a13b`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [root_audit_native_barrier_source_entrance_tradeoff.md](audits/root_audit_native_barrier_source_entrance_tradeoff.md), Git blob `fc6eab5181bdb1892155803549b3f1548d12f815`.
+
+### HCA36 — Actual square-root reserve pays the bounded live cross on its stated age-average scope
+
+Source: [current_exponential_hellinger_cross_absorption.md](notes/current_exponential_hellinger_cross_absorption.md), Git blob `884b35e112e123bba6aae47ea8edf5cbb479d22c`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [particle_audit_exponential_hellinger_cross_absorption.md](audits/particle_audit_exponential_hellinger_cross_absorption.md), Git blob `8737ab4152727601312a69dc9cdba5eaeb7fa4f1`.
+
+### FCH36 — Full phase conditional height moments for d=1 and sigma>1 at the natural scale
+
+Source: [root_full_phase_student_conditional_height.md](notes/root_full_phase_student_conditional_height.md), Git blob `af581e08058c63b7f2dfa62c56d43c74fca6cd21`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [particle_audit_full_phase_student_conditional_height.md](audits/particle_audit_full_phase_student_conditional_height.md), Git blob `2448e394a754097d01d31718f72f305e835a28e1`.
+
+### TVA36 — Scalar stable-copy derivative tail and full vertical activity
+
+Source: [current_scalar_copy_tail_vertical_activity.md](notes/current_scalar_copy_tail_vertical_activity.md), Git blob `5c4dc1e16ef7637de015b1e1b27b95c7dd547bc1`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [particle_audit_scalar_copy_tail_vertical_activity.md](audits/particle_audit_scalar_copy_tail_vertical_activity.md), Git blob `d11deed3889cb4203e57a81c759ffe5cfe0ca617`.
+
+### SCC36 — Finite normalized current for fixed compact scalar spatially separated priors
+
+Source: [current_scalar_separated_copy_curvature_budget.md](notes/current_scalar_separated_copy_curvature_budget.md), Git blob `7ae7b968e6fe297b517454f86018798810b34f10`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [root_audit_scalar_separated_copy_curvature.md](audits/root_audit_scalar_separated_copy_curvature.md), Git blob `abc6e123103f1dfeea7d14beb4f405eaff07c7b9`.
+
+### QHR36 — Quadratic height weights retain a small actual reserve and their negative conjugate defect
+
+Source: [particle_quadratic_height_weight_small_actual_reserve.md](notes/particle_quadratic_height_weight_small_actual_reserve.md), Git blob `330de3c09a48bbb0174555c257082fe85b960786`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+### WTA36 — Tail-integral height weight and positive affine cost for every original even row
+
+Source: [particle_weibull_tail_height_affine_coercivity.md](notes/particle_weibull_tail_height_affine_coercivity.md), Git blob `b2871c04fcbef90f07a5fa9b5b36f5c694d55e43`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [current_audit_weibull_tail_height_affine_coercivity.md](audits/current_audit_weibull_tail_height_affine_coercivity.md), Git blob `a4f6b398bdf8a49065617f3e20dfb8a0f5a1cf98`.
+
+### WNC36 — Full original receiving bound with explicit nonaffine score and curvature powers
+
+Source: [particle_weibull_nonaffine_original_row_cost.md](notes/particle_weibull_nonaffine_original_row_cost.md), Git blob `6a6f7d885c48c8fb4185272a5f4b9380f4d5afb9`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [root_audit_weibull_nonaffine_original_row.md](audits/root_audit_weibull_nonaffine_original_row.md), Git blob `851316265b851b6e48be7cebeb1fcd66e9f07286`.
+
+### HHD36 — Decay of the causal bounded-jump logarithmic Hessian and Holder scores
+
+Source: [particle_hardcap_hessian_decay_and_holder_score.md](notes/particle_hardcap_hessian_decay_and_holder_score.md), Git blob `6c2c71442085f65e08840812a61c60ee935cc464`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [direct_audit_hardcap_hessian_decay.md](audits/direct_audit_hardcap_hessian_decay.md), Git blob `3f0015fa819dc5cfb58f058dd3e896d74970be8d`.
+
+### DHC36 — Exact logarithmic receiving conjugate and the observation-noise cap
+
+Source: [particle_double_exponential_height_conjugate_and_noise_cap.md](notes/particle_double_exponential_height_conjugate_and_noise_cap.md), Git blob `a2bf61c777c231a1b5c5f92b8d54f568c185e086`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+### HCC36 — Complete self-information copy clock and its sharp passive noise-exponent obstruction
+
+Source: [direct_hardcap_copy_clock_and_native_noise_ceiling.md](notes/direct_hardcap_copy_clock_and_native_noise_ceiling.md), Git blob `4e832df0e8d5ec180915bb537d52f5bf02af307f`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+### TPT36 — Terminal Pucci norm obstruction with explicit native-trace limitation
+
+Source: [direct_terminal_pucci_trace_obstruction_from_invariant_concentration.md](notes/direct_terminal_pucci_trace_obstruction_from_invariant_concentration.md), Git blob `66717cfdedf0e4598f15ee87ee31fd3b5c0481a8`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+### UPO36 — High-contrast obstruction to homogeneous difference-only coupling costs at sigma>1
+
+Source: [direct_supercritical_order_universal_pair_cost_obstruction.md](notes/direct_supercritical_order_universal_pair_cost_obstruction.md), Git blob `fade0675b9315a5b52613d4d788becdfcf5ab6c7`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+## Recovered positive theorem and exact older observer inputs
+
+ASH29 source [root_all_dimension_small_order_original_holder.md](../2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md), blob `4cb588b3b00b872aac4c22cea02941683ebfabaa`, proves the exact target for all d when sigma<=c_d(lambda/Lambda)^2. Its three matching reviews are `80966dfc690c4407777ee4ef92d834b16dd43209`, `9944aad3c34ab6fcdb9ee5343219789e03ce6b14`, and `97020c9945ed9b098b8fb2488cfc2ca93c847d0e`. Root read all four complete texts. The earlier concise overview omitted this theorem; its restoration is not new mathematics. LSH/RSO give a stronger linear-ratio sector in d=1. SPK29 `f8a562a19145681079b7d8df9257dab9020c3e22`, with review `ae8ec6ff9cd21f9e70b749517f82224164862494`, is an actual-law spatial occupation and overlap theorem at small contrast.
+
+The exact causal bounded-jump copy is inherited CBF32 `5a96f340370216b76984fd1ae61193d06bb373ba`; its factor and regularity inputs are NQF32 `25eef00f7e38a093d58ed686a7d24bec6afdd986`, HLS32 `45888cc3a772c172f21c440acb256128158c01d1`, and HLC32 `1ebd563ca1b228bb7b1c50e4796836dd92aada3a`. HCE32 `d81fc9f8e3fec2a53b71ff7ac65a43e5fb45d28b` gives its complete passive Bayes current. The new HHD source and review above explicitly strengthen the older Hessian estimate; they do not claim the copy construction is new.
+
 ## Preserved sources and publication
 
-Superseded candidates are retained under `versions/`. Exact prior navigation is preserved under `provenance/start/` and the registered `docs/research/archive/` destinations. The first publication is commit `92b36d81e56bbe55c4770adac8e190c6ca14a58e`, with complete inventory and ancestry verification recorded in `outputs/publication_01_receipt.json`.
+Earlier versions remain under `versions/`. Exact prior navigation is preserved under the registered `docs/research/archive/` destinations. Published milestone 1 is `92b36d81e56bbe55c4770adac8e190c6ca14a58e`; milestone 2 is `f1cf9ed5d328473aa637b132a89e0dbddef32a62`. Their complete inventory and ancestry receipts are in `outputs/`. The present additions are pending milestone 3 until its ref update and verification.
 
 ## Current gate
 
-BHR controls genuine receiving height under its source-position observation. CLC pays the full unnormalized SFC current; CBO pays spatial Brier Dini overlap. NRL lifts the exact positive current to actual receivers, retaining the moving ambiguity weight `gamma_h/D(h)` and both copy-noise costs. Neither earlier estimate pays that weight. HFC independently excludes transferring HNU all-atom compactness to the complete physical current. The live next calculation is a chronological, centered height-weighted risk identity, alongside the original native barrier/source audit.
+The exact copied-height residue remains after a residual-row split. HCA pays an independent age average only below exponent one, while the passive HCE coefficient need not be below one. Applying the full original receiving conjugate and subtracting the copy directly gives a valid alternative ledger, but the reference self-information clock and the hard-cap noise fine face have a matching leading exponent obstruction. A faster height weight alone cannot beat that noise cap. The next test retains a positive original-row contribution or proves a source-dependent discount of the complete copy current. True receiver heights, all births/exits, the original carrier and every time face must remain on the same law.

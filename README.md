@@ -1,66 +1,74 @@
 # Nonlocal kinetic Krylov–Safonov research
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** The complete unchanged problem is
-[TARGET.md](docs/research/TARGET.md): uniform Euclidean interior Hölder
+[TARGET.md](docs/research/TARGET.md): uniform interior Euclidean Hölder
 regularity for bounded classical solutions with merely measurable,
-increment-even, stable-comparable velocity kernels. No unrestricted proof,
-universal exponent, or target counterexample has been obtained.
+increment-even, stable-comparable velocity kernels. The unrestricted
+problem has neither a complete proof nor a target counterexample.
 
 Fixed active window: **21 November 2026, 07:31:32–17:31:32 UTC**
 (08:31:32–18:31:32 Europe/Zurich). Branch:
-`research/2026-11-21-communication`. The first verified publication is
-`92b36d81e56bbe55c4770adac8e190c6ca14a58e`. See the [checkpoint](checkpoint.md)
-and [exact current source/review index](research/2026-11-21-communication/SOURCE_INDEX.md).
+`research/2026-11-21-communication`. Latest verified publication:
+`f1cf9ed5d328473aa637b132a89e0dbddef32a62`. Read the
+[checkpoint](checkpoint.md) and [exact source/review index](research/2026-11-21-communication/SOURCE_INDEX.md).
 
-## Recovered foundation
+## Established partial target results and inherited foundation
 
-The run resumes previous branch tip `a2746f4`, including its recovered
-20 November interruption work. FMC35 v3 gives a complete physical current
-for its actual compatible experiments. HSP35 v2 gives an actual augmented
-particle and optional native own-height trace under its stated hypotheses.
-Neither result asserts spatial communication. Historical proofs and prior
-navigation remain preserved.
+**ASH29 proves the exact target in every dimension for sufficiently small
+order:** `0<sigma=2s<=c_d(lambda/Lambda)^2`, with Euclidean exponent
+`c'_d(lambda/Lambda)^2 sigma/(1+sigma)`.
+[Complete proof](research/2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md);
+[matching review](research/2026-11-18-morning-continuation/audits/audit_all_dimension_small_order_original_holder.md).
+Root has now checked this source and all three matching reviews. In d=1,
+LSH/RSO give the stronger range linear in lambda/Lambda. SPK29 separately
+proves actual spatial occupation bounds and overlap at small contrast;
+[proof and precise scope](research/2026-11-18-morning-continuation/notes/geometry_small_contrast_actual_spatial_krylov.md).
+These inherited results were missing from the preceding concise overview.
 
-## Strongest established progress in this window
+FMC35 supplies a complete current for its actual compatible experiments.
+HSP35 supplies an original-law augmented particle with optional height
+budgets and native own-point trace under its stated premises. The exact
+causal bounded-jump observer, its light tails, logarithmic scores and
+complete passive entropy current are also inherited results, CBF/NQF/HLS/HCE32.
+None alone gives unrestricted spatial communication.
 
-* **GRC36 / BRR36:** bounded concave reservoirs select actual jumps with a
-  fixed, unweighted receiving velocity distribution, pay their first height
-  moment, and retain a positive birth rate from finite almost-sure entrance
-  height. Descendants keep their original physical law.
-* **BHR36:** a bounded reservoir and an exact Hellinger commutator estimate
-  control genuine receiving first heights after conditioning on the natural
-  source-position observation. Its denominator is the same actual birth
-  source; no positive-power restriction or entrance moment is needed.
-  [Proof](research/2026-11-21-communication/notes/current_bounded_reservoir_hellinger_receiver_bound.md);
-  [review](research/2026-11-21-communication/audits/root_audit_bounded_hellinger_receiver_reservoir.md).
-* **CLC36 / CBO36:** exact first-height tails pay logarithmic-scale Bayes
-  error and the full unnormalized source-age copy current. Common genuine
-  receivers also pay a spatial Brier-overlap Dini integral. These statements
-  are independently reviewed; they do not pay a normalized current.
-* **NRL36:** the exact positive binary current has a nonnegative lift to
-  genuine receiving points and opposite source posteriors. Native separation
-  then charges actual postjump heights and both copy-noise logarithms.
-  [Proof](research/2026-11-21-communication/notes/current_native_receiver_pair_lift_and_ambiguity_tilt.md);
-  [review](research/2026-11-21-communication/audits/root_audit_native_receiver_pair_lift.md).
-* **PGS36 / HFC36:** predictable receiving-mean cutoffs give separated closed
-  good-source supports. Independently, a positive exterior receiving test
-  proves that HNU's uniform all-atom compactness cannot survive unchanged
-  in the complete physical current. This closes a proposed shortcut.
+## Strongest supported work in this window
 
-The source index gives exact hashes, reviews, and the remaining candidates.
-OSD, PXT, BSG, and the frozen-current tests isolate failures of auxiliary
-shortcuts; they are not counterexamples to the target.
+* **GRC/BRR/BHR36:** genuine common-density receivers have paid original
+  first heights and positive source rates. BHR gives a natural-scale
+  output-conditional version. **FCH36** now gives a joint position/velocity
+  conditional height moment when d=1 and sigma>1.
+* **CLC/CBO/NRL36:** first-height tails pay unnormalized copy currents and
+  spatial Brier Dini overlap. The exact positive-current lift retains the
+  unpaid moving ambiguity factor `gamma_h/D(h)`.
+* **WTA/WNC36:** a tail-integral stretched-exponential height weight has a
+  small actual Hellinger reserve, an exact all-receiver conjugate, and
+  positive affine cost for every original even row. Its nonaffine cost
+  retains explicit score, curvature and height powers.
+  [WTA](research/2026-11-21-communication/notes/particle_weibull_tail_height_affine_coercivity.md);
+  [WNC and review](research/2026-11-21-communication/notes/particle_weibull_nonaffine_original_row_cost.md).
+* **SCC36:** a compact scalar prior with a fixed spatial colour gap has an
+  integrable normalized positive-current budget. It is a frozen-prior
+  theorem. **HHD36** gives a stronger decay estimate for the bounded-jump
+  observer's logarithmic Hessian and now has a matching independent review.
 
-## Bottleneck and next concrete action
+The exact index distinguishes reviewed results from candidates. HFC36
+excludes transferring HNU's uniform all-atom compactness to the complete
+physical current. BST36 shows that the proposed barrier dilation pays its
+smaller source through logarithmically larger entrance height. The generic
+crossing and frozen-prior counter-tests have their stated auxiliary scope.
 
-Same-time spatial communication of the two native populations remains
-unproved. In NRL36 the unpaid term is a genuine receiver debit weighted by
-`gamma_h/D(h)`, with a shifted full-phase posterior. BHR controls a different
-source observer and CLC controls an unnormalized current. Ordinary receiving
-mean bounds also do not supply a trace at a selected spatial crossing.
+## Current bottleneck and next concrete calculation
 
-The next calculation centers a height-weighted Bayes risk along the actual
-source-age evolution, keeping its signed selection and mixed jump terms.
-In parallel, inspect whether the original native barrier can reduce its
-source constant without losing its entrance bounds or separation gap.
-Do not transfer conclusions between observers, laws, or contact constructions.
+The leading route combines the actual HSP particle, WTA's fast native
+fine face, and the inherited causal bounded-jump copy. Its passive current
+has a structural loss `C_0 D/h`. HCA pays the live height cross in age
+averages only for weights `h^(-beta)` with beta<1; C_0 need not be below one.
+Direct receiving minimization also leaves the exact copied height cross.
+The next action is to estimate that term with its actual posterior factors
+and retained receiving reserve. HHD/WNC's improved nonaffine estimate is
+being tested in the same complete ledger. Direct full-row minimization gives
+another valid clock, but its noise fine face prevents a claimed closure
+without a positive original-row gain. All births, exits and time faces
+remain explicit. ASH's actual preparation-energy extension is a parallel
+positive route, not an already proved general-order result.

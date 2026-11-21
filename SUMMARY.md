@@ -3,10 +3,11 @@
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed 21 November 2026 window
 07:31:32–17:31:32 UTC. Read [README.md](README.md), [checkpoint.md](checkpoint.md)
 and the [current source/review index](research/2026-11-21-communication/SOURCE_INDEX.md).
-Actual sender-weighted receiver reservoirs and conditional noisy-height
-estimates are established in their stated scopes. Logarithmic scale overlap
-and source-age current consequences are being audited. Original spatial
-communication and the unrestricted target remain open. Publication receipts
+Actual receiving reservoirs, conditional height bounds, unnormalized currents,
+and new exact tail-weight conjugates are established in their stated scopes.
+The inherited all-dimensional small-order target theorem is explicitly restored
+in the overview. The current leading gate is a positive original-row gain
+against the causal copy current; the unrestricted target remains open. Publication receipts
 certify repository preservation only.
 
 FILE: docs/research/TARGET.md
@@ -20,12 +21,12 @@ SUMMARY: Persistent Mathematical Research Goal
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
 FILE: checkpoint.md
-SOURCE_HASH: f0ab739178897dc3f7fbc6fc161bd8f0f658f69c
-SUMMARY: Research checkpoint — 20 November 2026, duality-contact continuation
+SOURCE_HASH: 32725989073fbafe038df4aadd4ba5370b4424f3
+SUMMARY: Research checkpoint — 21 November 2026, active communication continuation
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
 FILE: README.md
-SOURCE_HASH: d69e461cb84905e9185fcc2a8a05e4fc22e18d45
+SOURCE_HASH: cc62f119a59f7945cb12da45d7cc8b6b47664fd5
 SUMMARY: Nonlocal kinetic Krylov–Safonov research
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
@@ -1043,12 +1044,12 @@ REVIEW: research/2026-11-21-communication/audits/root_audit_optional_first_recei
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/README.md
-SOURCE_HASH: 3c512c96a86aa9ca1415d92a8f29c8cd8cd70219
+SOURCE_HASH: e11547ebb36227333204124e97814e4cf2d10b64
 SUMMARY: Genuine receiver cohorts and the native communication gate
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current navigation and exact claim scopes; target open.
 
 FILE: research/2026-11-21-communication/SOURCE_INDEX.md
-SOURCE_HASH: 762b80d81767cca304ac27147ae3b1646a5f87b9
+SOURCE_HASH: 62e6d12d7fa17cbeb8ee0615b0937e072e86d484
 SUMMARY: Exact source and review index — 21 November communication window
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current navigation and exact claim scopes; target open.
 
@@ -1129,3 +1130,96 @@ SUMMARY: PGS36 — Predictable good receivers and separated spatial source suble
 REVIEW: research/2026-11-21-communication/audits/root_audit_predictable_receiving_mean_sublevels.md (3f32fd740c7f03085774b0eb3ec41757ff035e13)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
+
+FILE: research/2026-11-21-communication/notes/current_centered_height_brier_quotient_and_selection.md
+SOURCE_HASH: 25986189973e82d5045cd0e5f2feaf2037587c69
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: CHQ36 — Exact centered height quotient with signed selection and original mixed jumps
+REVIEW: research/2026-11-21-communication/audits/particle_audit_centered_height_brier_quotient.md (c1a49cc23bc455da7209f0a6352556120a8c02d2)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_native_barrier_flattening_source_entrance_tradeoff.md
+SOURCE_HASH: 12c27ff337d148f419a16a584e12ff0fe668a13b
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: BST36 — Native barrier flattening retains a logarithmic entrance debit
+REVIEW: research/2026-11-21-communication/audits/root_audit_native_barrier_source_entrance_tradeoff.md (fc6eab5181bdb1892155803549b3f1548d12f815)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/current_exponential_hellinger_cross_absorption.md
+SOURCE_HASH: 884b35e112e123bba6aae47ea8edf5cbb479d22c
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: HCA36 — Actual square-root reserve pays the bounded live cross on its stated age-average scope
+REVIEW: research/2026-11-21-communication/audits/particle_audit_exponential_hellinger_cross_absorption.md (8737ab4152727601312a69dc9cdba5eaeb7fa4f1)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/root_full_phase_student_conditional_height.md
+SOURCE_HASH: af581e08058c63b7f2dfa62c56d43c74fca6cd21
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: FCH36 — Full phase conditional height moments for d=1 and sigma>1 at the natural scale
+REVIEW: research/2026-11-21-communication/audits/particle_audit_full_phase_student_conditional_height.md (2448e394a754097d01d31718f72f305e835a28e1)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/current_scalar_copy_tail_vertical_activity.md
+SOURCE_HASH: 5c4dc1e16ef7637de015b1e1b27b95c7dd547bc1
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: TVA36 — Scalar stable-copy derivative tail and full vertical activity
+REVIEW: research/2026-11-21-communication/audits/particle_audit_scalar_copy_tail_vertical_activity.md (d11deed3889cb4203e57a81c759ffe5cfe0ca617)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/current_scalar_separated_copy_curvature_budget.md
+SOURCE_HASH: 7ae7b968e6fe297b517454f86018798810b34f10
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: SCC36 — Finite normalized current for fixed compact scalar spatially separated priors
+REVIEW: research/2026-11-21-communication/audits/root_audit_scalar_separated_copy_curvature.md (abc6e123103f1dfeea7d14beb4f405eaff07c7b9)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_quadratic_height_weight_small_actual_reserve.md
+SOURCE_HASH: 330de3c09a48bbb0174555c257082fe85b960786
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: QHR36 — Quadratic height weights retain a small actual reserve and their negative conjugate defect
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_weibull_tail_height_affine_coercivity.md
+SOURCE_HASH: b2871c04fcbef90f07a5fa9b5b36f5c694d55e43
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: WTA36 — Tail-integral height weight and positive affine cost for every original even row
+REVIEW: research/2026-11-21-communication/audits/current_audit_weibull_tail_height_affine_coercivity.md (a4f6b398bdf8a49065617f3e20dfb8a0f5a1cf98)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_weibull_nonaffine_original_row_cost.md
+SOURCE_HASH: 6a6f7d885c48c8fb4185272a5f4b9380f4d5afb9
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: WNC36 — Full original receiving bound with explicit nonaffine score and curvature powers
+REVIEW: research/2026-11-21-communication/audits/root_audit_weibull_nonaffine_original_row.md (851316265b851b6e48be7cebeb1fcd66e9f07286)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_hardcap_hessian_decay_and_holder_score.md
+SOURCE_HASH: 6c2c71442085f65e08840812a61c60ee935cc464
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: HHD36 — Decay of the causal bounded-jump logarithmic Hessian and Holder scores
+REVIEW: research/2026-11-21-communication/audits/direct_audit_hardcap_hessian_decay.md (3f0015fa819dc5cfb58f058dd3e896d74970be8d)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_double_exponential_height_conjugate_and_noise_cap.md
+SOURCE_HASH: a2bf61c777c231a1b5c5f92b8d54f568c185e086
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: DHC36 — Exact logarithmic receiving conjugate and the observation-noise cap
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_hardcap_copy_clock_and_native_noise_ceiling.md
+SOURCE_HASH: 4e832df0e8d5ec180915bb537d52f5bf02af307f
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: HCC36 — Complete self-information copy clock and its sharp passive noise-exponent obstruction
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_terminal_pucci_trace_obstruction_from_invariant_concentration.md
+SOURCE_HASH: 66717cfdedf0e4598f15ee87ee31fd3b5c0481a8
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: TPT36 — Terminal Pucci norm obstruction with explicit native-trace limitation
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_supercritical_order_universal_pair_cost_obstruction.md
+SOURCE_HASH: fade0675b9315a5b52613d4d788becdfcf5ab6c7
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: UPO36 — High-contrast obstruction to homogeneous difference-only coupling costs at sigma>1
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.

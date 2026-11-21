@@ -101,6 +101,66 @@
       "object_type": "blob",
       "size_bytes": 2019,
       "reason": "Exact published milestone 1 navigation/provenance before advancing the live investigation."
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-02/README.md",
+      "source_commit": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+      "git_blob_sha": "d69e461cb84905e9185fcc2a8a05e4fc22e18d45",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4010,
+      "reason": "Exact published milestone 2 navigation/provenance before the next substantive update."
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-02/SUMMARY.md",
+      "source_commit": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+      "git_blob_sha": "60e3f3338289d22d1dcef0c2c105ae51dec623f2",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 92246,
+      "reason": "Exact published milestone 2 navigation/provenance before the next substantive update."
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-02/checkpoint.md",
+      "source_commit": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+      "git_blob_sha": "f0ab739178897dc3f7fbc6fc161bd8f0f658f69c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11731,
+      "reason": "Exact published milestone 2 navigation/provenance before the next substantive update."
+    },
+    {
+      "original_path": "research/2026-11-21-communication/README.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-02/research/2026-11-21-communication/README.md",
+      "source_commit": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+      "git_blob_sha": "3c512c96a86aa9ca1415d92a8f29c8cd8cd70219",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3550,
+      "reason": "Exact published milestone 2 navigation/provenance before the next substantive update."
+    },
+    {
+      "original_path": "research/2026-11-21-communication/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-02/research/2026-11-21-communication/SOURCE_INDEX.md",
+      "source_commit": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+      "git_blob_sha": "762b80d81767cca304ac27147ae3b1646a5f87b9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10647,
+      "reason": "Exact published milestone 2 navigation/provenance before the next substantive update."
+    },
+    {
+      "original_path": "research/2026-11-21-communication/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-02/research/2026-11-21-communication/provenance/preservation.json",
+      "source_commit": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+      "git_blob_sha": "425550423ba3dbfedb3840b305841260f90f19af",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5087,
+      "reason": "Exact published milestone 2 navigation/provenance before the next substantive update."
     }
   ]
 }
