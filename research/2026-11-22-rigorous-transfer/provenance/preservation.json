@@ -141,6 +141,96 @@
       "object_type": "blob",
       "size_bytes": 3465,
       "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/README.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "dd5e7b1ab7487bd0b5b80d8195a09e7e3ac4ba16",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4750,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/SUMMARY.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "837bb36d1b829edda9267b4870d0203578046901",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 18666,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/checkpoint.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "cbaeaa2d6ce7682ffaeb184458fb49237b3e890d",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8327,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/docs/research/CURRENT_STATE.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "d98fcf18aab1a4cd6d6487044a473a755e5d8fd8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 177698,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "b40b310c5b4a7b76f0e64bf797eb845b602df046",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 95885,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/docs/research/APPROACHES.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "0ddb564bfcb26e388a6e4af10d2f5006da03a773",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 95980,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "4804ba40458f8738bc6f40ff87d2af934710cdd4",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 2298,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "dc0a2a78c2952c3b66290ab7ba62fec4f9986368",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 16209,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "672501c457cbc931c625ba304e471717bf21eda9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7148,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
     }
   ]
 }

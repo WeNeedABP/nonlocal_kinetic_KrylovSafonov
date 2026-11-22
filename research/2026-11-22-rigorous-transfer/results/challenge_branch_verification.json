@@ -1,0 +1,91 @@
+{
+  "fixed_objective": 0.10632358165250902,
+  "metrics": {
+    "minimum_fT": 0.19524564344593753,
+    "maximum_fT": 0.808852185271877,
+    "initial_covector_mass": 1.1102230246251565e-16,
+    "dual_agreement_error": 3.608224830031759e-16,
+    "free_initial_objective": 0.4445078225818127
+  },
+  "directional_checks": [
+    {
+      "epsilon": 0.001,
+      "predicted": -0.003461071497044766,
+      "observed": -0.0034610714988864144,
+      "absolute_error": 1.8416483615890655e-12
+    },
+    {
+      "epsilon": 0.0001,
+      "predicted": -0.003461071497044766,
+      "observed": -0.0034610714983590585,
+      "absolute_error": 1.3142924248921162e-12
+    },
+    {
+      "epsilon": 1e-05,
+      "predicted": -0.003461071497044766,
+      "observed": -0.0034610714932936655,
+      "absolute_error": 3.7511005586410295e-12
+    }
+  ],
+  "free_release_comparison": {
+    "value_error": 0.0,
+    "gradient_error": 0.0
+  },
+  "code_sha256": "a46ce629754db0f0fa630979c995bb918138427f23461f62d9b1387aa895deb8",
+  "base_code_sha256": "4fab68db73170e806a4f3dfb7148493c49c2bf3bb06ed5b957d5a20f0bdb1caa",
+  "metadata": {
+    "nx": 12,
+    "nv": 16,
+    "control_x": 12,
+    "control_v": 16,
+    "xperiod": 2.0,
+    "velocity_radius": 2.0,
+    "dx": 0.16666666666666666,
+    "hv": 0.25,
+    "separation": 0.16666666666666666,
+    "separation_cells": 1,
+    "horizon": 0.3,
+    "steps": 12,
+    "blocks": 3,
+    "dt": 0.024999999999999998,
+    "collision_substeps": 3,
+    "collision_dt": 0.008333333333333333,
+    "largest_outgoing_euler_mass": 0.4987140687544674,
+    "sigma": 1.0,
+    "kernel_lambda": 1.0,
+    "kernel_Lambda": 3.0,
+    "mark_mode": "paired",
+    "paired_engine": "native",
+    "native_source_sha256": "460931a1fecf84a5cdac80a92daa897e24de28d52c6e856bf2105476e58014bb",
+    "native_wrapper_sha256": "bebb2ea5dc6f4588f1ab4197c9fe576fef8f4b9c1370f8eaa272ba4575101aaa",
+    "number_mark_controls": 8,
+    "mark_bands": "one per paired receiving cell; coefficient repeated on all physical aliases",
+    "small_cell_correction": true,
+    "small_cell_correction_rates": [
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "band_rates": [
+      14.770341224512821,
+      2.239468296510502,
+      1.0247323669751498,
+      0.6249016320680878,
+      0.4495111011296654,
+      0.36311227262664436,
+      0.3217859217415186,
+      0.15470993461430832
+    ],
+    "minimum_mark_over_kinetic_separation": 0.6123724356957945,
+    "upwind_transport_max_diffusion_coefficient": 0.10416666666666666,
+    "upwind_transport_sd_bound": 0.25,
+    "transport": "exact positive upwind semigroup; Strang half steps",
+    "collision": "source-row explicit Euler; exact cell-integrated Cauchy marks and central second-moment correction",
+    "scope": "periodic finite grid; optimized achieved value only; no continuum or classical certificate"
+  }
+}

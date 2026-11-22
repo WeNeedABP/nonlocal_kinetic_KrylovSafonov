@@ -1,0 +1,88 @@
+{
+  "source": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_spatial_checker_released.npz",
+  "source_npz_sha256": "825a3a11211f7b560a67a454e69773441491ab204758ac01ddf9b5f163646fa1",
+  "source_q_sha256": "379f515587445a7604806d7cdc16ac0d986dfe224a976e0c7f0921674c77596c",
+  "code_sha256": "26ab8863cd5d850ced855983a43d81bc5d17a8e8bca59088534f0137c7f2dbeb",
+  "cases": [
+    {
+      "nx_per_coordinate": 16,
+      "nv_per_coordinate": 8,
+      "mark_controls": 34,
+      "steps": 512,
+      "collision_dt": 0.001953125,
+      "separation": 0.125,
+      "frozen_initial_gap": 0.6982429681145949,
+      "free_initial_gap": 0.6982429777791022,
+      "dual_error": 1.1102230246251565e-15,
+      "minimum_fT": 0.0017870035800950923,
+      "maximum_fT": 0.9973296937155224,
+      "covector_mass": 1.2212453270876722e-15,
+      "elapsed_seconds": 1.969495723998989,
+      "geometry": {
+        "free_objective": 0.6982429777791022,
+        "best_x2_v2_independent_initial": 0.6731657472791897,
+        "best_velocity_independent_initial": 0.698128370688498,
+        "best_x1_only_initial": 0.6731657472791897,
+        "transverse_pair_gain": 0.025077230499912506,
+        "transverse_pair_dependence_fraction": 0.12408447265625,
+        "full_velocity_gain": 0.00011460709060417962
+      }
+    },
+    {
+      "nx_per_coordinate": 16,
+      "nv_per_coordinate": 12,
+      "mark_controls": 74,
+      "steps": 512,
+      "collision_dt": 0.001953125,
+      "separation": 0.125,
+      "frozen_initial_gap": 0.6417068379140513,
+      "free_initial_gap": 0.6417662969368989,
+      "dual_error": 2.7755575615628914e-15,
+      "minimum_fT": 0.003419256609355825,
+      "maximum_fT": 0.9951667459038995,
+      "covector_mass": -7.771561172376096e-16,
+      "elapsed_seconds": 5.991250654005853,
+      "geometry": {
+        "free_objective": 0.6417662969368989,
+        "best_x2_v2_independent_initial": 0.6231879029424275,
+        "best_velocity_independent_initial": 0.6416694677847018,
+        "best_x1_only_initial": 0.6231879029424274,
+        "transverse_pair_gain": 0.018578393994471365,
+        "transverse_pair_dependence_fraction": 0.11851671006944445,
+        "full_velocity_gain": 9.682915219710875e-05
+      }
+    },
+    {
+      "nx_per_coordinate": 16,
+      "nv_per_coordinate": 16,
+      "mark_controls": 130,
+      "steps": 512,
+      "collision_dt": 0.001953125,
+      "separation": 0.125,
+      "frozen_initial_gap": 0.6413019731097576,
+      "free_initial_gap": 0.641383137036484,
+      "dual_error": 1.7763568394002505e-15,
+      "minimum_fT": 0.0036131949673777197,
+      "maximum_fT": 0.9948679675771641,
+      "covector_mass": -1.5543122344752192e-15,
+      "elapsed_seconds": 17.44196493399795,
+      "geometry": {
+        "free_objective": 0.641383137036484,
+        "best_x2_v2_independent_initial": 0.6243495305530449,
+        "best_velocity_independent_initial": 0.6412897684987949,
+        "best_x1_only_initial": 0.6243495305530449,
+        "transverse_pair_gain": 0.0170336064834391,
+        "transverse_pair_dependence_fraction": 0.116790771484375,
+        "full_velocity_gain": 9.336853768904252e-05
+      }
+    }
+  ],
+  "interpolation": "periodic multilinear source-velocity and receiving-mark interpolant sampled at new nodes",
+  "initial_field": "periodic bilinear source-velocity interpolation of the same frozen field; free-initial gap also reported",
+  "mark_evenness": "inversion symmetry of the coarse mark grid and periodic linear interpolation",
+  "limitation": "exact cell masses times node value; no claim of exact variable-coefficient cell integration or continuum convergence",
+  "target_separation": 0.125,
+  "continuum_certificate": false,
+  "elapsed_seconds": 25.405216364000808,
+  "final": true
+}

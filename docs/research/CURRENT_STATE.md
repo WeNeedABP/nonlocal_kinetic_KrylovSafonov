@@ -1,5 +1,11 @@
 # Current integrated state — 19 November 2026
 
+## Active 22 November frontier update
+
+The exact unrestricted target remains open. The current strongest chain is IPB35/COL35/HOC35 actual balanced physical law, SCP35 exact live classifier and common projected row, GSV35/GCS35/GLM35 all-scale original-velocity information, and NBI35/NBS35/NBM35 paid original fields on actual filled jump interiors. The remaining obligation is a same-population macroscopic spatial communication or a valid horizontal/clock entropy identity. Kinetic observation ages tied to an implementation mesh do not supply a fixed macroscopic age. The alternative SGC35 closure retains its SMALL-CONTRAST premise, already established historically. Contact decoder countertests lack the full original source or unit sharp modulus; numerical multidimensional branches remain finite-resolution diagnostics.
+
+Read the maintained [overview](../../README.md), [checkpoint](../../checkpoint.md), and [current exact source/review index](../../research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md) before using the earlier dated entries below. The current window is active, fixed at 08:09:04–18:09:04 UTC; this update is not an end-of-window statement. Every preceding published navigation version is preserved in the dated archive.
+
 ## Active continuation — 22 November 2026
 
 The exact unrestricted target remains OPEN. The new fixed window is 08:09:04–18:09:04 UTC; do not reset it. Current authoritative navigation: [root overview](../../README.md), [checkpoint](../../checkpoint.md), and [22 November exact source/review index](../../research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md). First verified research publication: `df0e57db25945aa9832dd4103df438bfca3e8c33` on `research/2026-11-22-rigorous-transfer`.

@@ -1,15 +1,27 @@
-# Rigorous transfer continuation — 22 November 2026
+# 22 November 2026 — rigorous transfer continuation
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed ten-hour window 08:09:04–18:09:04 UTC (09:09:04–19:09:04 CET). Exact target: [TARGET](../../docs/research/TARGET.md). Starting main commit: `0a04d2e31ea495a6d9a360483f42154d694d959e`; new research branch: `research/2026-11-22-rigorous-transfer`.
+**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed start 08:09:04 UTC, deadline 18:09:04 UTC; do not reset it. The exact target and fixed-tuple quantifiers are in [TARGET](../../docs/research/TARGET.md) and the verbatim [checkpoint](../../checkpoint.md). Current navigation is [README](../../README.md); all source versions are indexed in [SOURCE_INDEX](SOURCE_INDEX.md).
 
-## Results and scope
+## Current proof chain and interfaces
 
-An alternative proof of the already established stationary d=1, arbitrary-row Hölder theorem is written and separately audited; it credits prior ST1, PSH1 and APH results. For the unrestricted route, finite-stage phase-envelope regularity and a.e. transport are supplied, its collision price is deficit-sensitive, and true-exit reference propagation pays native-scale contact resources. A growing quadratic gives an inverse-logarithmic contact-displacement estimate with weighted full receiving and birth terms. Read exact statements and audits in [SOURCE_INDEX](SOURCE_INDEX.md).
+1. **Actual native law:** IPB35 independent Poisson physical/residual balancing; COL35 exact residual collapse; HOC35 full own-height occupation. These retain the literal source law, full terminal receivers and a bounded operational clock.
+2. **Exact live classifier:** SCP35, with ASR35, turns the native separated height bands into a common smooth bit which is exactly the entrance label at every live source. Its absolute full-mark action is small at every order. The two populations have one common collapsed row on their live supports.
+3. **Information on the same prior:** MVC35/GSV35 pay all-scale velocity uncertainty and Shannon/Fisher information; GCS35 pays signed full currents and original coefficient/density scores; GLM35 pays every fixed finite log-loss/noise moment. SCP35 pays both vertical and oblique dissipation at the actual implementation scale. Spatial blur is still an additional operation.
+4. **Continuous filling:** NBI35 evaluates the original fields on true filled jump interiors. NBS35 pays unrevealed bridge entropy. NBM35 preserves mass and first flux but keeps the pressure divergence. Physical and diffusion clocks remain distinct.
+5. **Restricted closure:** SGF35/SGC35 provide an alternative small-contrast proof, including the actual same-law terminal-time average and fixed-stage fine face. This coefficient class was already established. The unrestricted contrast weight remains unresolved.
 
-The common original feature now proves purity of actual-calendar-time spatial marginals after velocity/restart erasure. Fixed finite scheduled resets retain an unscaled fractional height moment. These results preserve source-law, count, compactness and limiting-order premises.
+The files' hypotheses and version-specific reviews govern these labels. All displayed small parameters refer to the native sharp-failure reduction, not a newly asserted uniform rate in the target.
 
-Velocity-only contact resets now retain the actual original feature on an exactly coupled constant-reference hybrid with continuous position. The full-source/genuine-contact comparison remains open. The independently audited forecast-lattice countertest and its variance refinement rule out generic spatial overlap from small added velocity variance alone for every fixed 0<sigma<3/2; their extra resets/native-source exclusions are essential. The periodic stripe diagnostic separately isolates off-contact field loss. Numerical common-row experiments are active, with no continuum conclusion.
+## Essential negative tests
 
-## Preservation
+FLR/FLV and FMT distinguish vanishing variance, ordinary spatial overlap and maximal field retention. The two-dimensional single-jump decoder SJD, smooth contact embedding SCE and strict noncontact extension SNC refute stronger generic contact-resource shortcuts. DSC/SCF and SCM identify their missing global source and sharp-modulus premises. STR and UBM show why distinct-row terminal overlap and a universal balanced mesh cannot be presumed. None is a target counterexample.
 
-All new sources, failed probes, source checks and version-specific written reviews are retained in notes/, audits/, sources/ (when present), and versions/. Initial root navigation and the retrieval tool are preserved byte-for-byte under docs/research/archive/2026-11-22-rigorous-transfer/initial-navigation, with a registered exact-version overlay. Root owns checkpoint/publication. Full target and fixed deadline are in [checkpoint](../../checkpoint.md).
+## Numerical work
+
+`scripts/` contains executed optimizers, frozen-row replay, continuous-position Monte Carlo, refinement checks and lossless data encoding. `results/` records the one-dimensional paired-mark screen and patterned starts. `numerics/two_velocity/` keeps the one-position/two-velocity experiment. `numerics/full_two_dimensional/` keeps the two-position/two-velocity runs and matched invariant comparisons. Read the result notes and manifests before comparing values; macrostep, velocity/mark and spatial upwind errors are material. Optimization gives attained finite-grid values, not global optima or continuum exponents.
+
+## Preservation and immediate continuation
+
+Latest verified publication before this update: `a9d86f3da90652319f4ff17a6c27f0ff2d6941a3`, tree `4cfbda1637b8c4e60d91fa36371d123064dc97fd`. Its remote verification and ancestry receipts are in `provenance/`. Later research is being prepared for an ordinary non-force commit on the existing research branch. The root agent alone publishes. Exact earlier navigation is under `docs/research/archive/2026-11-22-rigorous-transfer/` and registered in the preservation overlay.
+
+Next: test a genuine horizontal current/clock closure using the paid original-fiber information; separately test exponential unscaled-height weighting without inventing a lower bound for its generally non-even Doob row. Continue substantive research until the fixed deadline or an actual platform boundary.
