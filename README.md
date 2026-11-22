@@ -1,76 +1,85 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**OPEN TARGET — active continuation.** The [complete target](docs/research/TARGET.md),
-also retained verbatim in [checkpoint.md](checkpoint.md), asks for uniform
-Euclidean interior Hölder estimates for bounded classical solutions with
-arbitrary measurable, increment-even, stable-comparable kernels. It remains
-neither proved nor refuted. Increment evenness is not receiver symmetry.
+**OPEN TARGET — research checkpoint.** The [complete authoritative problem](docs/research/TARGET.md)
+asks for a uniform Euclidean interior Holder estimate for bounded classical
+solutions with arbitrary measurable, increment-even, stable-comparable
+kernels. It remains neither proved nor refuted. Its complete literal text
+is retained in [checkpoint.md](checkpoint.md).
 
 Fixed window: **22 November 2026, 08:09:04–18:09:04 UTC**
 (09:09:04–19:09:04 CET). Branch:
 `research/2026-11-22-rigorous-transfer`.
-The latest verified publication before this update is
-`e3ec2fb081174c39870447eab5579f89a019f683`.
-The execution environment became unavailable during the final hour;
-research and preservation continued through the GitHub connection.
+The fixed deadline was reached during the observed closing check at 2026-11-22 18:09:10 UTC (36006 seconds, 10.001667 hours, after the recorded start). The boundary reason is exhaustion of the authorized ten-hour research window. The mathematical target remains open. Only final preservation and publication verification follow this boundary.
 
-## Strongest supported results
+## Strongest established results
 
-Inherited small-order, near-order-two, small-contrast, stationary
-one-dimensional, planar and affine theorems retain their original hypotheses;
-see [RESULTS](docs/research/RESULTS.md). This run's alternative stationary and
-small-contrast proofs do not enlarge those classes.
+Inherited restricted theorems retain their original hypotheses; see
+[RESULTS](docs/research/RESULTS.md). This run does not enlarge those classes.
 
-[Global caps](research/2026-11-22-rigorous-transfer/notes/communication_global_capped_native_pair_and_soft_killing.md)
-and the [direct common calendar law](research/2026-11-22-rigorous-transfer/notes/communication_direct_capped_common_calendar_law.md)
-give one genuine conservative process paying both native height sources,
-with full stable tails. The [pooled height identity](research/2026-11-22-rigorous-transfer/notes/contact_pooled_cap_gray_height_and_all_exponential_sources.md)
-pays its unscaled action and convex source terms.
+The [direct common calendar law](research/2026-11-22-rigorous-transfer/notes/communication_direct_capped_common_calendar_law.md)
+pays both globally capped native height sources, full paired curvature
+and all stable tails. The [pooled height identity](research/2026-11-22-rigorous-transfer/notes/contact_pooled_cap_gray_height_and_all_exponential_sources.md)
+pays the actual unscaled material action. The
+[native all-scale fine face](research/2026-11-22-rigorous-transfer/notes/challenge_native_cap_uniform_gaussian_fine_face.md)
+and [physical-current bound](research/2026-11-22-rigorous-transfer/notes/contact_entropy_floor_sublinear_power_current.md)
+supply two parts of the stopped power-entropy route. Its covariance-copy
+bound remains insufficient.
 
-The [native fine face](research/2026-11-22-rigorous-transfer/notes/challenge_native_cap_uniform_gaussian_fine_face.md)
-holds at every Gaussian scale. The [stopped criterion](research/2026-11-22-rigorous-transfer/notes/root_stopped_native_entropy_floor_closing_criterion.md)
-would close if the COMPLETE current plus covariance copy had loss
-gamma(k) log(k)/k ->0 on E>=exp(-L0 k).
-The [physical current](research/2026-11-22-rigorous-transfer/notes/contact_entropy_floor_sublinear_power_current.md)
-already has the sufficient order k^(1-sigma/2); the available copy bound is
-still linear in k.
+The [bounded-posterior comparison](research/2026-11-22-rigorous-transfer/notes/root_bounded_posterior_joint_sum_field_passive_comparison.md)
+transfers the complete exponential field current to a passive current
+on the same weighted priors. Its clock controls the unsubtracted entropy;
+a relative clock for the true Jensen gap is still missing.
 
-The new [bounded-posterior comparison](research/2026-11-22-rigorous-transfer/notes/root_bounded_posterior_joint_sum_field_passive_comparison.md)
-rigorously transfers the COMPLETE exponential joint-sum field current to a
-passive current on the same weighted priors. It gives deterministic and
-revealed Gaussian clocks for the UNSUBTRACTED entropy.
-The [true baseline](research/2026-11-22-rigorous-transfer/notes/contact_joint_sum_exponential_euler_reserve_and_paid_baseline.md)
-has paid variation, but a clock relative to its Jensen gap is still missing.
-[Terminal averaging](research/2026-11-22-rigorous-transfer/notes/root_terminal_averaging_for_paid_jensen_gap_sources.md)
-would pay that baseline once such a clock has exponent below one.
+An [actual self-consistent law](research/2026-11-22-rigorous-transfer/notes/communication_self_consistent_height_constrained_annular_law.md)
+now realizes the source-constrained finite-annular optimizer.
+The [future height buffer](research/2026-11-22-rigorous-transfer/notes/communication_future_height_buffer_strict_negative_face.md)
+removes adverse scalar source and gives a strictly negative signed fine
+face. The [extreme native decision estimate](research/2026-11-22-rigorous-transfer/notes/communication_extreme_native_decision_signed_fine_face.md)
+makes that face uniform without classical derivative constants.
+One actual law can therefore optimize a terminal objective with any fixed
+finite exponent and any finite terminal measure.
 
 ## Exact bottleneck and next action
 
-Control the actual covariance copy using native height history, or obtain a
-relative clock for the corrected gap. The [jointly convex gray loss and
-constrained selector](research/2026-11-22-rigorous-transfer/notes/contact_joint_convex_gray_loss_and_height_constrained_selector.md)
-give a concrete new variational interface. An [actual self-consistent law](research/2026-11-22-rigorous-transfer/notes/communication_self_consistent_height_constrained_annular_law.md)
-now realizes its finite-annular constrained optimizer. The weighted current
-is unproved. A [future-history closing criterion](research/2026-11-22-rigorous-transfer/notes/root_terminal_averaging_future_height_history.md)
-allows a precise paid time-history defect once that estimate is found.
+Estimate the **selected source-constraint repair** in
+[the alignment/knapsack identity](research/2026-11-22-rigorous-transfer/notes/communication_negative_height_mark_alignment_and_selector_repair.md)
+using the same actual native history. The
+[slack localization](research/2026-11-22-rigorous-transfer/notes/contact_slack_localized_negative_height_repair.md)
+is rigorous but remains critical in the late layer.
+The [quantitative joint convexity reserve](research/2026-11-22-rigorous-transfer/notes/root_quantitative_joint_gray_schur_reserve.md)
+supplies a constant-floor decision term and a finite passive-copy comparison.
+The [near-full finite reserve](research/2026-11-22-rigorous-transfer/notes/challenge_near_full_constant_floor_decision_reserve.md)
+retains a fraction tending to one and pays its corresponding revealed copy.
+The [actual revealed-observer construction](research/2026-11-22-rigorous-transfer/notes/contact_revealed_capped_observer_actual_history.md)
+puts that comparison on one genuine optimized history.
+A closing proof must absorb the selected repair into that reserve plus
+a genuinely paid history term, retaining the original material current
+and the full observer chronology. The
+[low-height classifier](research/2026-11-22-rigorous-transfer/notes/communication_low_height_decision_improved_native_scale.md)
+and [explicit revealed fine strip](research/2026-11-22-rigorous-transfer/notes/contact_revealed_clock_explicit_native_fine_strip.md)
+improve the logarithmic scale to H/R. The
+[growing-penalty criterion](research/2026-11-22-rigorous-transfer/notes/root_growing_gray_penalty_conditional_closing_criterion.md)
+would close from an R-independent H^(-1) paid-history error with finite
+uniform clock exponents. That error estimate remains unproved.
 
-The [instantaneous tilted calibration](research/2026-11-22-rigorous-transfer/notes/challenge_tilted_spatial_observer_zero_instantaneous_birth.md),
-[canonical-selector extension](research/2026-11-22-rigorous-transfer/notes/challenge_canonical_selector_tilted_gap_calibration.md),
-and [rare-contamination calculation](research/2026-11-22-rigorous-transfer/notes/root_rare_contamination_large_exponential_gap.md)
-rule out specific shortcuts. They do not meet the target's classical
-counterexample requirements or the complete native history.
+The [zero-face calibration](research/2026-11-22-rigorous-transfer/notes/challenge_joint_gray_zero_face_free_row_obstruction.md)
+and [selected-decision test](research/2026-11-22-rigorous-transfer/notes/contact_selected_leading_decision_current_obstruction.md)
+exclude specific instantaneous cancellations. Their initial gray reservoir
+and missing native history are explicit; they are not target counterexamples.
+The [transported-history bound](research/2026-11-22-rigorous-transfer/notes/communication_transported_caps_full_history_source_obstruction.md)
+quantifies another missing future-source premise.
 
-## Navigation and preserved evidence
+## Evidence and continuation
 
 [Window guide](research/2026-11-22-rigorous-transfer/README.md),
-[exact source/review index](research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md),
+[exact source and written-review index](research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md),
 [checkpoint](checkpoint.md), and [SUMMARY](SUMMARY.md).
-Read the exact proof and version-matched audit before reuse; written review
-is not formal verification.
+Read the exact statement and version-matched audit before reuse.
+Written review is not formal verification.
 
-All 58 material native binary artifacts are already published byte-exactly,
-including three reconstructed from 22 raw parts. Numerical screens show
-material discretization error and provide no continuum exponent or
-counterexample. Exact earlier navigation and historical research remain
-preserved. The outage recovery record distinguishes exact recovered files,
-new replacement reviews, and unavailable old local audit bytes.
+All 58 material numerical originals remain byte-exact; the numerical screens
+have material discretization error and prove no continuum exponent.
+Exact preceding navigation and source versions are preserved. Research
+continued through the GitHub connection after the workspace became
+unavailable. The checkpoint distinguishes exact recovered files from two
+unrecoverable old audit versions replaced by explicitly new full reviews.

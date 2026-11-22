@@ -1,0 +1,19 @@
+{
+  "window_start_utc": "2026-11-22 08:09:04 UTC",
+  "fixed_deadline_utc": "2026-11-22 18:09:04 UTC",
+  "observed_boundary_utc": "2026-11-22 18:09:10 UTC",
+  "elapsed_seconds": 36006,
+  "boundary_reason": "Authorized ten-hour research window reached; target remains unresolved",
+  "status": "OPEN_TARGET; RESEARCH_CHECKPOINT",
+  "client_timezone": "Europe/Zurich",
+  "window_local": "2026-11-22 09:09:04–19:09:04 CET",
+  "execution_environment_unavailable_by_utc": "2026-11-22 17:13:00 UTC",
+  "continuation_after_environment_outage": "Actual mathematical derivation, independent written reviews and GitHub-connector preservation continued. No local execution success is claimed.",
+  "final_following_actions": "Only final repository preservation, commit/ref publication and verification",
+  "authoritative_problem_path": "docs/research/TARGET.md",
+  "authoritative_problem_git_blob": "7cec0ec9965a2ec783f4c80b2af915ee29632f24",
+  "base_commit": "d60b6202787e0c20a30337a5993844c4f8dbeabc",
+  "base_tree": "2deae471dd710974b25350a579839f6025c54336",
+  "new_source_and_review_versions": 43,
+  "archive_records": 69
+}

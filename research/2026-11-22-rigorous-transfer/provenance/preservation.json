@@ -601,6 +601,96 @@
       "object_type": "blob",
       "size_bytes": 9799,
       "reason": "Exact prior source before the explicit long-horizon ancestry correction"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone7/README.md",
+      "source_commit": "d60b6202787e0c20a30337a5993844c4f8dbeabc",
+      "git_blob_sha": "942941ec46085e7ab20c4a2f722ad6a29c68ed92",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5091,
+      "reason": "Exact seventh publication before closing the fixed ten-hour window and preserving the optimized-law/native-face/selected-repair results"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone7/checkpoint.md",
+      "source_commit": "d60b6202787e0c20a30337a5993844c4f8dbeabc",
+      "git_blob_sha": "b379cb68e94bd140228353f0288a07b866740cca",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 22983,
+      "reason": "Exact seventh publication before closing the fixed ten-hour window and preserving the optimized-law/native-face/selected-repair results"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone7/docs/research/APPROACHES.md",
+      "source_commit": "d60b6202787e0c20a30337a5993844c4f8dbeabc",
+      "git_blob_sha": "2f1d27dd6b6a90bf4cd3283d6f298b04df36e220",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 102785,
+      "reason": "Exact seventh publication before closing the fixed ten-hour window and preserving the optimized-law/native-face/selected-repair results"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone7/docs/research/CURRENT_STATE.md",
+      "source_commit": "d60b6202787e0c20a30337a5993844c4f8dbeabc",
+      "git_blob_sha": "099f9e30680d85f7f202af8feed2e1b9682ae646",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 184503,
+      "reason": "Exact seventh publication before closing the fixed ten-hour window and preserving the optimized-law/native-face/selected-repair results"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone7/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "d60b6202787e0c20a30337a5993844c4f8dbeabc",
+      "git_blob_sha": "c95547dd5f5a41c36a8a537be9cf75af94cc8f5f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 103548,
+      "reason": "Exact seventh publication before closing the fixed ten-hour window and preserving the optimized-law/native-face/selected-repair results"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone7/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "d60b6202787e0c20a30337a5993844c4f8dbeabc",
+      "git_blob_sha": "13b53555a6545757f880b15a4961aaba3b2721f9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 12475,
+      "reason": "Exact seventh publication before closing the fixed ten-hour window and preserving the optimized-law/native-face/selected-repair results"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone7/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "d60b6202787e0c20a30337a5993844c4f8dbeabc",
+      "git_blob_sha": "b2caaa269f1102e8d10945471f4f54d56019d42c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 32385,
+      "reason": "Exact seventh publication before closing the fixed ten-hour window and preserving the optimized-law/native-face/selected-repair results"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone7/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "d60b6202787e0c20a30337a5993844c4f8dbeabc",
+      "git_blob_sha": "d77fa31a6bdafa1a63a2eb68635c04008d7d7f9f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 141680,
+      "reason": "Exact seventh publication before closing the fixed ten-hour window and preserving the optimized-law/native-face/selected-repair results"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone7/SUMMARY.md",
+      "source_commit": "d60b6202787e0c20a30337a5993844c4f8dbeabc",
+      "git_blob_sha": "77f4e1e658f30ffabccf8bc91b7ee58113280f7b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 145414,
+      "reason": "Exact seventh publication before closing the fixed ten-hour window and preserving the optimized-law/native-face/selected-repair results"
     }
   ]
 }

@@ -1,82 +1,178 @@
-# Current integrated state — 19 November 2026
+# Current integrated state — 22 November 2026
 
-## Current continuation: bounded-posterior transfer and the remaining history gate
+## Closing research state: actual optimized law, native fine face and the selected repair gate
 
-The unrestricted target remains OPEN. The fixed window is 22 November 2026,
-08:09:04--18:09:04 UTC (09:09:04--19:09:04 CET). Research continued after the
-execution environment became unavailable by the observed 17:13:00 UTC check:
-the GitHub connector, clock and independent workers remained available.
+**OPEN_TARGET; RESEARCH_CHECKPOINT.** The ten-hour window is fixed at
+22 November 2026, 08:09:04--18:09:04 UTC (09:09:04--19:09:04 CET).
+The fixed deadline was reached during the observed closing check at 2026-11-22 18:09:10 UTC (36006 seconds, 10.001667 hours, after the recorded start). The boundary reason is exhaustion of the authorized ten-hour research window. The mathematical target remains open. Only final preservation and publication verification follow this boundary.
 
-**BPA35 closes a real field-current gate.** For the actual exponential caps
-g_i=exp(-B f_i/H), fixed B, their joint-sum entropy has posterior
-epsilon<=r<=1-epsilon, epsilon=exp(-B)/(1+exp(-B)). For
-p<=a epsilon^4/(32 e b), the COMPLETE exponential field current dominates the
-passive current of the same weighted priors with row q-a/2, minus its exact
-scalar source. This is a finite-mark statement with every receiver and the
-literal observed rows retained. IBC and RFC/CFC then give complete
-UNSUBTRACTED entropy clocks, deterministic or revealed. Source
-05210137c2f9d40ce8b03f68f74c8b021bdbf86c; scoped audit
-0cf9ca994b93b8bb0e7cedcc873976789eff9a28.
+The unrestricted Euclidean Holder estimate has neither been proved nor
+refuted. All earlier restricted results retain their exact hypotheses;
+this run's alternative stationary and small-contrast arguments do not
+enlarge the target coefficient class.
 
-**The baseline is still load-bearing.** JSC's actual Jensen baseline has paid
-calendar variation, but subtracting it from an N-relative clock leaves
-p Gamma U/(T-t). That singular term has not been paid. TAC35 proves that
-a genuine relative-gap clock with exponent below one WOULD close by
-terminal averaging on one fixed history, including the true baseline
-measure; it does not establish that clock.
+**Established foundations.** GCP/DCC construct globally capped native
+heights and one actual conservative common calendar law paying both
+full sources, paired curvature and every receiving tail. PGC pays the
+unscaled pooled height, absolute material action and exponential
+remainders. NCF gives a native fine face at EVERY Gaussian scale.
+GNP/EFS bound the full physical power current on E>=exp(-L0 k) by
+C k^(1-sigma/2) E/(T-t). The combined covariance-copy estimate needed
+by the stopped SNC criterion remains unproved.
 
-**Sharper negative tests.** TSL35 gives an instantaneous full-source,
-zero-velocity-birth calibration with a negative relative JSC-gap current
-which does not become small with p. TCS35 realizes the adverse arrays
-even with the canonical a/b selector and tiny positive velocity curvature.
-Both lack the actual fixed-horizon native sharp history. RCB35 proves
-that rare ordinary contamination can retain essentially the whole
-large-B order-pB gap, so discarding a small unweighted gray mass does not
-repair the baseline route. None refutes the target.
+**A complete field-to-passive comparison is proved (BPA).** With
+g_i=exp(-B f_i/H), epsilon=exp(-B)/(1+exp(-B)) and
+p<=a epsilon^4/(32 e b), the complete exponential joint-sum field
+current dominates the passive current on the SAME weighted priors
+with row q-a/2, minus the exact scalar source. Its clocks control
+the UNSUBTRACTED entropy N. JSC pays the true baseline's variation,
+but an N-relative clock leaves the unpaid singular baseline term
+after subtraction. TAC/HAC are conditional terminal-averaging
+closing criteria, not proofs of the missing relative-gap clock.
 
-**Exact further interfaces.** The square-root gray-corrected loss JCL35 is
-jointly convex in the original heights and its decision, has a paid
-O(1/H) source and a nonpositive fine face, and reduces the actual row
-choice to one constrained linear program at each active phase. Its
-weighted q A-k d current and covariance copy remain to be controlled.
-MNN35 pays colorwise minimum-height normalization while leaving actual
-posteriors and scores unchanged. RBF35 permits choosing a classical
-stage before a large power after retaining the rooted entrance.
-The intermediate power base IPF35 keeps the shared finite receiver
-and scalar source but has no uniform rare-posterior reserve.
-The thin-width stopped criterion retains its unpaid bad-headroom square.
+**The constrained optimizer is an actual law (SLO/TIO).** At every
+fixed classical stage, finite controlled annulus and positive source
+slack, one conservative Markov law realizes the literal
+population-dependent raw-current optimizer subject to BOTH native
+height constraints. The complete stable background is retained.
+TIO supplies one law for a terminal-integrated objective, rather than
+selecting a different history for each terminal time.
 
-**An actual optimized law now exists (SLO35).** At every fixed classical
-stage, finite controlled annulus and positive source slack, a fixed positive
-Gaussian band or finite bundle admits an actual conservative Markov law
-whose row maximizes the literal raw entropy current subject to BOTH height
-constraints. The proof uses lagged actual laws, a regularized selector,
-Slater continuity, occupation limits and fixed-row forward uniqueness.
-It keeps the full stable background. Source 4ffe43a1adbaaf37816e643bd8aa0240c35c258b;
-audit 21e5fcde59d9c83bca164248e8b13dd51f7f8cb8.
-The optimized complete current/copy estimate is still unproved.
+**A strict source-free signed fine face is available (ZBF/JFD).**
+The common future buffer b(t)=int_t^S(C+2eta) shifts both heights.
+The original feasible constraints then give shifted source <=-eta.
+For the fixed gray constant, the exact signed functional is
 
-**A weaker history-closing criterion is proved (HAC35).** The missing
-current may include (b/H) nu((t,T))/(T-t), where nu is one actual paid
-calendar measure independent of T. A two-dimensional Tonelli estimate
-pays this future-history defect after terminal averaging whenever gamma<1.
-The positive part of the signed JCL functional is allowed. Source
-b741aea3bfc75136751afb155084fad8094ce21b; audit
-64dd262f9e47d9d1101c799974057d788ae94b8e.
-No estimate of the actual current by that history kernel is asserted.
+    Fhat_R=s[F_R+R(1+ell)M]-R(1+ell)M,
+    s=exp(-B b/H), ell=exp(-B).
 
-**Next executable task.** Prove the complete stopped native current/copy
-inequality in SNC35 with gamma(k) log(k)/k ->0, or prove a relative
-corrected-gap clock using the genuine native height history. On the
-new constrained-selection branch, use the now-realized population-dependent
-finite-annular maximizer and estimate its literal optimized current; the source constraints, original k, and terminal
-observer's law must remain the same.
+Its raw mark objective is s times the original objective. The initial
+positive coarse value survives for large H. Extreme output decisions
+give, for EVERY prior,
 
-All exact versions and matching written audits are in the window source
-index. A written audit is not formal verification. The pre-outage sixth
-milestone passed all six repository preservation gates; connector-only
-continuation uses exact full-tree, archive, target and index checks and
-does not claim an unavailable fresh Python run.
+    F_R <=-(R-sqrt(ell)) int(1-exp(-B D/H))dmu
+                         +C_B M GaussianTail(d_*/2).
+
+The native active-set separation is d_*>=c exp(-C H).
+Thus the shifted gauge is uniformly strictly negative on a native
+diagonal strip, without classical derivative constants. A smooth
+positive-part objective is exactly zero there. SLO then realizes
+ONE actual law for any fixed finite terminal weight exponent and
+any finite positive terminal measure, including atoms.
+This does NOT transfer an old relative clock: the fixed shifted
+baseline generates an additional debit that must be kept.
+
+**The selected repair is explicit (NCA/NLR).** At a negative active
+height mark, the raw current has a favorable aligned height term,
+a quadratic feature reserve, and the decision term D_R. Fractional
+knapsack gives the exact loss needed to impose the source constraint.
+Positive slack localizes the bad negative-height repair to
+|w|<=C(D/eta)^(1/sigma), with the displayed NLR current bound.
+That bound plus only the pooled height first moment still saturates
+at C/(T-t) in the late layer; it does not close the native argument.
+
+**A quantitative positive reserve is proved (QSR).** The joint
+gray loss has an explicit height/decision Hessian lower bound and a
+complete finite receiving Bregman inequality. Constant-floor
+averaging cancels its linear decision term by the old observed
+Euler equation. Under the original cap range it retains a fixed
+fraction of the passive entropy gain in the SUPPLIED translation
+directions. Full tails follow from bounded Gaussian
+backprojections and positive-reserve exhaustion.
+NFR strengthens this to the full finite-mark factor
+1-exp(5B/2)/(R-cosh(B/2)), which tends to one as R grows.
+It pays the matching passive covariance-addition current, and hence
+the corresponding independent revealed future-copy term, on its
+explicit positive-band and integrability hypotheses. The actual
+variable-row repair is not included.
+**The revealed observer is now attached to one actual history (RTO).**
+Average the signed entropy over an independent capped future covariance
+BEFORE applying its positive-part smoothing. The bounded actual first
+variation is continuous, its all-prior fine strip is negative, and SLO
+constructs one actual optimizer for the entire fixed terminal family.
+NFR pays the matching capped future-removal copy with the completed
+physical constant floor. The excess-row current remains unestimated.
+
+**Low-height classification improves the native scale (JLD/RCT).**
+Choosing a low-height level L comparable to H/R retains half of the
+negative gray reserve and gives source separation c exp(-C H/R).
+For the actual revealed observer, its normalized covariance has
+uniform exponential moments; hence the averaged Gaussian mixture has
+an exponential intrinsic-distance tail. The certified negative age is
+
+    c exp(-C H/R)/[1+log(H/R)]^sigma.
+
+The deterministic Gaussian has denominator power sigma/2 instead.
+These statements are uniform in the classical stage and allow R->infinity
+with R/H->0; the scaled initial/source buffer penalty still vanishes.
+
+**A sharper sufficient criterion is proved, conditionally (GRC36).**
+On the actual averaged shifted gauge F, suppose one could prove
+
+    dF >=-gamma F/(T-t) dt -(C/H)(T-t)^(-q) nu(dt)
+
+on F>0, with gamma,q finite, C and the total mass of nu uniformly
+bounded INDEPENDENT of R,H and the stage. Choosing
+R=H/(k log H), with k sufficiently small, makes the first-zero
+integrating-factor error tend to zero using the certified native
+fine strip. This would contradict the positive coarse entrance.
+There is no gamma<1 restriction in this conditional implication.
+Here R is the gray penalty, not the separately chosen exterior cap radius.
+For this criterion one can choose one fixed terminal with an atomic
+terminal measure; optimization of a bundled objective does not imply
+optimality for each separate terminal. The H^(-1) prefactor and uniformity in R are UNPROVED and essential;
+an R/H error or a coefficient growing with R cannot be substituted.
+
+**The negative tests have exact limited scope.** JZF constructs
+smooth complementary caps, a legal time jet and a common full-tail
+feasible row with F_R=0 and negative COMPLETE current for EVERY
+free row. Its initial own gray height is order H/R and it lacks the
+native low-height entrance/history. NDS proves that the selected
+negative leading decision current can stay order one as R grows,
+despite the explicit O(1/R) square penalty. It explicitly retains
+the aligned b_i d cancellation and original material subtraction;
+it does NOT lower-bound NCA's whole repair defect. BHF quantifies
+why transported zero-birth caps fail the structural future-source
+budget. None is a classical counterexample to the target.
+
+**Next executable mathematical action.** On the ONE ZBF/TIO
+optimized native law, estimate the actual constrained repair
+
+    (b-a) int mu int_(d_i<0)
+      [-D_R-|b_i||d_i|-(R-1)S_i/2]_+ nu(dw)/2
+
+by a strictly absorbable fraction of the SAME-prior constant-floor
+decision reserve plus a term paid by the actual unscaled native
+action, with terminal weights that are proved integrable. Retain the
+ORIGINAL material subtraction, all receiving tails and the complete
+observer-copy chronology. QSR/NFR supply a precise available reserve and RTO pays the matching
+copy on the same actual law; NCA identifies the selected defect.
+The sharper GRC36 target is an R-independent H^(-1) paid-history
+remainder with finite uniform inverse-age exponents.
+For a concrete next calculation, fix one terminal T using an atomic
+terminal measure and choose chi_delta(r)=exp(-delta/r) for r>0, zero
+otherwise. It is smooth, bounded, and strictly positive on F>0.
+The actual optimizer then maximizes the covariance-AVERAGED raw
+objective on that positive set. Apply the constrained linear program
+to this averaged objective; averaging the separately optimized
+covariance-realization values would change the problem. Alternatively prove
+SNC's full current/copy loss gamma(k) log(k)/k ->0 on its entropy
+floor. Either route still requires a genuine new estimate.
+
+
+**Last parked compensation check.** On a fixed actual history, subtracting
+epsilon times the remaining paid measure, G(t)=F(t)-epsilon nu((t,S)),
+does cancel an ordinary adverse epsilon nu(dt) term algebraically.
+But an old relative loss -gamma F/(T-t) then creates the additional
+debit -gamma epsilon nu((t,S))/(T-t). It is not a source-free clock
+for G. HAC's existing future-history criterion retains precisely such
+a debit under its stated weight restrictions. No additional closing
+estimate follows from this compensation alone.
+
+Exact proofs, versions and scoped audits are recorded in the window
+SOURCE_INDEX. Written reviews are independent reconstructions of
+specified arguments, not formal verification. No unproved candidate
+has been promoted to an unrestricted theorem.
 
 
 

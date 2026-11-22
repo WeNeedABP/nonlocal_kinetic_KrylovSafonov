@@ -1,0 +1,25 @@
+{
+  "scope": "Exact complete Git tree identity, old-leaf preservation, archive overlay, new blobs, current index identities and verbatim target; not mathematical proof verification",
+  "base_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+  "base_tree": "567082e63f7cdf62a1f3c0e53f438e39813709eb",
+  "candidate_tree": "2deae471dd710974b25350a579839f6025c54336",
+  "base_files": 10768,
+  "candidate_files": 10821,
+  "unchanged_base_files": 10758,
+  "archived_changed_base_files": 10,
+  "archive_records": 60,
+  "source_index_citations": 737,
+  "expected_entries": 65,
+  "failures": [],
+  "complete_delta_verification": true,
+  "candidate_commit": "d60b6202787e0c20a30337a5993844c4f8dbeabc",
+  "ancestry_checked": 7,
+  "remote_ref_checked": true,
+  "maintained_links": {
+    "checked": 366,
+    "failures": []
+  },
+  "verification_clock": {
+    "current_time": "2026-11-22 17:43:40 UTC"
+  }
+}
