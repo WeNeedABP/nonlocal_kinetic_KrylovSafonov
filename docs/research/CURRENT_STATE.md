@@ -1,5 +1,11 @@
 # Current integrated state — 19 November 2026
 
+## Active continuation — 22 November 2026
+
+The exact unrestricted target remains OPEN. The new fixed window is 08:09:04–18:09:04 UTC; do not reset it. Current authoritative navigation: [root overview](../../README.md), [checkpoint](../../checkpoint.md), and [22 November exact source/review index](../../research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md). First verified research publication: `df0e57db25945aa9832dd4103df438bfca3e8c33` on `research/2026-11-22-rigorous-transfer`.
+
+Velocity-only contact resets now retain the original field on a constant-reference hybrid with continuous position, full birth/energy and a vanishing reset-variance budget. The full-source/genuine-contact communication step remains open. A separately audited forecast-lattice countermodel disproves generic time-retaining spatial comparison from those variance/path conditions alone for `0<sigma<3/2`; it does not satisfy the original row or native-source hypotheses. Earlier stationary/planar/affine theorems are credited as prior results; the new stationary note is an alternative proof. The following dated entries retain their earlier scopes.
+
 **OPEN_TARGET.** The [integrated frontier](integration-2026-11-19/RESEARCH_FRONTIER.md) reconciles the independent afternoon main, late continuation and morning continuation, with exact proof/audit versions. This dated section is current; older sections below retain their historical clocks and descriptions.
 
 Main's afternoon occupation and restricted Hölder results, corrected SFI30/VHC30 exact selector, and CFR30 Shannon color-to-field replacement remain part of the frontier. Late compatible-source laws and original-curvature capping give conditional retention but leave actual exits, common receiving mass, receipt-time transfer and PES15/CRV11 explicit. Morning scalar affine forecast classes and their quantitative good-interval/full relative-square extensions are proper-class results. None resolves the unrestricted intermediate-order question.

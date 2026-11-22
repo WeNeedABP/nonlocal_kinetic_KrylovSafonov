@@ -4,11 +4,11 @@
 
 ## Results and scope
 
-The stationary d=1, arbitrary-row Hölder theorem is written and separately audited. For the unrestricted route, finite-stage phase-envelope regularity and a.e. transport are supplied, its collision price is deficit-sensitive, and true-exit reference propagation pays native-scale contact resources. A growing quadratic gives an inverse-logarithmic contact-displacement estimate with weighted full receiving and birth terms. Read exact statements and audits in [SOURCE_INDEX](SOURCE_INDEX.md).
+An alternative proof of the already established stationary d=1, arbitrary-row Hölder theorem is written and separately audited; it credits prior ST1, PSH1 and APH results. For the unrestricted route, finite-stage phase-envelope regularity and a.e. transport are supplied, its collision price is deficit-sensitive, and true-exit reference propagation pays native-scale contact resources. A growing quadratic gives an inverse-logarithmic contact-displacement estimate with weighted full receiving and birth terms. Read exact statements and audits in [SOURCE_INDEX](SOURCE_INDEX.md).
 
 The common original feature now proves purity of actual-calendar-time spatial marginals after velocity/restart erasure. Fixed finite scheduled resets retain an unscaled fractional height moment. These results preserve source-law, count, compactness and limiting-order premises.
 
-The periodic stripe diagnostic shows why contact-only source/gap data do not close the proof. Same-time spatial overlap or a paid genuine-contact transport current remains missing; neither nearby-phase evaluation nor a terminal Gaussian reference is silently substituted.
+Velocity-only contact resets now retain the actual original feature on an exactly coupled constant-reference hybrid with continuous position. The full-source/genuine-contact comparison remains open. The independently audited forecast-lattice countertest and its variance refinement rule out generic spatial overlap from small added velocity variance alone for every fixed 0<sigma<3/2; their extra resets/native-source exclusions are essential. The periodic stripe diagnostic separately isolates off-contact field loss. Numerical common-row experiments are active, with no continuum conclusion.
 
 ## Preservation
 

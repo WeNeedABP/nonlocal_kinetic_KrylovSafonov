@@ -2,11 +2,48 @@
 
 Date: 22 November 2026. Author: `/root/proof_challenge`.
 
-**Status:** complete written candidate for a restricted solution class;
-independent audit requested. This is NOT the unrestricted target theorem.
+**Status:** independently reviewed alternative proof for an already
+established restricted solution class. This is NOT a new theorem scope and
+is NOT the unrestricted target theorem.
 The additional premise is stationarity of the solution and one spatial
 dimension. The coefficient row may depend measurably on BOTH position and
 velocity, at every mark, with arbitrary fixed ellipticity contrast.
+
+## 0. Reconciled prior results and contribution of this proof
+
+The same stationary one-dimensional estimate was already proved in ST1--6,
+`research/legacy-root/notes/undated/stationary_holder.md`, exact blob
+`6284deb73f74ef832b40ac7e9d3773ce692776c7`, with independent audit
+`research/legacy-root/notes/undated/stationary_holder_audit.md`, exact
+`e296abd175f1835afc2514ec329a5ff978d87899`. Both were read completely
+when this prior result was recovered during the current run.
+
+The earlier planar extension already treats all velocity dimensions:
+`research/2026-10-28-window/planar_stationary_holder_all_velocity_dimensions.md`,
+exact `ca515cb48068f2035f7e33d02cae35c98bcd2384`, with matching audit
+`label_rigidity_planar_stationary_audit.md`, exact
+`1d95f524b204ffd8f0df0ad9ea10e59989e52dc0` in that same directory.
+The earlier affine-phase theorem also already gives constants uniform in
+(a,b) for `f(t,x,v)=F(a t+b dot x,v)` in every dimension:
+`research/2026-10-28-window/label_rigidity_affine_phase_holder.md`, exact
+`f742c497161cc621635c0ddb6ffbe7a2e159e534`, with matching audit
+`counterexample_probe_affine_phase_holder_audit.md`, exact
+`066c7901744b7f1accfe6b65f0a36b3583236266`. The planar and affine-phase
+proofs were read completely; the proposed current-run profile extension
+was therefore parked as already covered.
+
+The proof below uses a different fixed-scale input: ordinary parabolic
+regularity creates one open anchor patch, which an actual original-row
+velocity tube reaches. The earlier ST/PSH proof instead uses a scalar
+crossing/coarea argument to hit an arbitrary fixed positive-measure phase
+set. Both retain all receiving tails and the fixed-test small-mark limit.
+The present argument is useful as an alternative proof mechanism, not as
+an extension of those earlier conclusions. Its complete mathematical
+review is `../audits/contact_audit_stationary_one_dimensional_holder.md`
+(exact `6b3cc4335f153ac23861af0cc9c426b4d9ec9689`), followed by the
+exposition delta audit `../audits/contact_delta_audit_stationary_clarifications.md`
+(exact `d1b43c93df92321de6766b156084e450cd10045d`). Those audits concern
+the unchanged proof bytes preceding this provenance-only addition.
 
 ## 1. Statement and exact additional premise
 

@@ -1,5 +1,11 @@
 # Current approach ledger — 19 November 2026
 
+## Active continuation — 22 November 2026
+
+The exact unrestricted target remains OPEN. The new fixed window is 08:09:04–18:09:04 UTC; do not reset it. Current authoritative navigation: [root overview](../../README.md), [checkpoint](../../checkpoint.md), and [22 November exact source/review index](../../research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md). First verified research publication: `df0e57db25945aa9832dd4103df438bfca3e8c33` on `research/2026-11-22-rigorous-transfer`.
+
+Velocity-only contact resets now retain the original field on a constant-reference hybrid with continuous position, full birth/energy and a vanishing reset-variance budget. The full-source/genuine-contact communication step remains open. A separately audited forecast-lattice countermodel disproves generic time-retaining spatial comparison from those variance/path conditions alone for `0<sigma<3/2`; it does not satisfy the original row or native-source hypotheses. Earlier stationary/planar/affine theorems are credited as prior results; the new stationary note is an alternative proof. The following dated entries retain their earlier scopes.
+
 This update records three distinct research histories. Use the [integrated frontier](integration-2026-11-19/RESEARCH_FRONTIER.md) for exact statements, source/audit hashes and reopening conditions; earlier detailed attempt records are retained below.
 
 | Approach | Surviving advance | Boundary and next test |

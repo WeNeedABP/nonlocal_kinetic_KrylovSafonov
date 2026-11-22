@@ -71,6 +71,76 @@
       "object_type": "blob",
       "size_bytes": 25825,
       "reason": "Exact starting version before authorized 22 November research window"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/README.md",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "93a1f68b8cbdca416f29513a9e4fe680d257b262",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4465,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/SUMMARY.md",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "b3f0d4a19a4731206ddcb0d34c30d9abcb47d402",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11127,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/checkpoint.md",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "b03fa7b136db4d1d6f77b927943bc3404a0e837c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6767,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "f4cdb1078f840069e55a914aa7b87347aadcef72",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 1888,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "1d17e73b74a6e29291ac501916391b324a07f81a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8670,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/notes/challenge_stationary_one_dimensional_nonlocal_holder.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/research/2026-11-22-rigorous-transfer/notes/challenge_stationary_one_dimensional_nonlocal_holder.md",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "83773246e0a52dbd3f62e4df3f890e8774adc8ad",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 16174,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "0c94c0d6c726e7e3a49079e3543137d8c86e61ff",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3465,
+      "reason": "Exact first publication version before continued research and provenance updates"
     }
   ]
 }
