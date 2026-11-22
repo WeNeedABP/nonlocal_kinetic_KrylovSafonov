@@ -2,7 +2,7 @@
 
 Date: 22 November 2026. Author: `/root/original_communication`.
 Identifier: **LHB35**.
-Status: proved auxiliary alternative to the short-horizon ZBU barriers. Its own unscaled entrance heights are bounded, rather than exactly zero. No phase communication theorem is claimed.
+Status: proved direct capped-law implementation of an established decaying-source barrier principle. Its own unscaled entrance heights are bounded, rather than exactly zero. No phase communication theorem is claimed.
 
 ## 1. Exact horizon and source ancestry
 
@@ -14,7 +14,9 @@ The following complete sources were read for this continuation:
 * MAP29, `../../2026-11-18-morning-continuation/notes/native_marginal_anchor_barriers_asynchronous_path_ranges.md`, **e9f02d2a93d73c5b5c2eb4af031deccbac603d63**, gives exact zero births on horizons at most one. Its uniform deterministic comparison uses predicted mark maps ((t-s)w,w) with |t-s|<=1. Merely observing that its own physical barrier drift is uniform does not extend that particular nonnegativity constant to arbitrary horizons.
 * AHB, `../../2026-10-30-window/current_ancient_horizon_curvature_budget.md`, **1f03dfed40ed048469ae409ca9921d6bc36be82c**, already proves the all-horizon order alpha[1+log(2+T)](2+T)^(alpha/sigma), including one original/sign-control law on all finite horizons. The logarithmic horizon order below is not claimed as new.
 
-The additional interface here is a complete nonnegative HEIGHT with a pointwise decaying source, followed by the direct conservative capped common-law construction DCC35, **5cf0aecc91c7266e5a5dd228a410b92bfa9ee9b6**.
+A subsequent targeted ledger search recovered MTP, `../../2026-11-05-native-overlap/notes/native_overlap_merged_time_phase_barrier.md`, **b44b21627a56a54f3dcba9c6a8ce1b21124ad63b**, which was then read in full. MTP ALREADY proves complete positive native heights with pointwise source C(2+t)^(2alpha/sigma-1), and its companion GMT, `native_overlap_global_minimum_time_budget.md`, **a06780d2e1010f836d7fdf24fc3ac23a3c4d737e**, retains the full minimum-defect measures and simultaneous receiving fibers. Thus neither the decaying-source principle nor its logarithmic minimum budget is new here.
+
+The additional interface retained below is its explicit eighth-power opposite-anchor implementation followed by the direct conservative bounded-cap common-law construction DCC35, **5cf0aecc91c7266e5a5dd228a410b92bfa9ee9b6**, with the stated prescribed growing-horizon order. The independently audited predecessor **33ed9a2adbde6bad60d535d31fe2e0a6360b8164** is preserved byte-exactly in `communication_long_horizon_source_version_33ed9a2a.md`; this revision adds the recovered provenance and narrows the contribution claim without changing any formula or proof.
 
 Use the reflected convention Y=partial_t+v.grad_x on t>=0. Fix normalized anchors U(0,z_i)=i, d_0(z_0,z_1)=1. A common translation and Galilean transformation place these anchors in a fixed compact phase set. Write p_kin=1+sigma and restrict alpha to a fixed sufficiently small ceiling below sigma and the inherited moment ceilings.
 
@@ -126,4 +128,4 @@ One first selects the desired finite T_alpha, then the cap collar, approximation
 
 A long fixed horizon is available; it is not an authorization to replace an actual marginal by a wide reference Gaussian. Forecast velocity infima still give only one-sided nonkinetic source inequalities. A time-integrated low forecast cohort does not automatically give a terminal trace or a same-calendar common spatial component. In particular, the shrinking late layer remains measured with its actual time-change Jacobian.
 
-This note gives the pointwise decaying source and a direct common-law height implementation. Its logarithmic horizon order agrees with AHB. It does not remove the logarithmic normalization debit under dilation, nor prove a new communication, current, or unrestricted Holder theorem.
+This note gives a direct bounded-cap common-law implementation of the already established decaying-source principle. Its logarithmic horizon order agrees with MTP/AHB. It does not remove the logarithmic normalization debit under dilation, nor prove a new communication, current, or unrestricted Holder theorem.

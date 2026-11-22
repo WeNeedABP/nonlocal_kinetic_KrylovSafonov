@@ -501,6 +501,106 @@
       "object_type": "blob",
       "size_bytes": 22066,
       "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/README.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "fa04b3ea138e3510f8b2f8fbb250360d34c675dc",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5771,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/SUMMARY.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "6878cc3599e1b77c0ebefe6d770cbe137d5f1bbf",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 126178,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/checkpoint.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "fca6df8613732592818deb725dfa2484bc9f22ad",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 16403,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/docs/research/APPROACHES.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "6cf863db97b180a6924ddb337defaeccfe37f15e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 98102,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/docs/research/CURRENT_STATE.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "a60b5a7202aeacffe7e262ffdf03402ff4e13e8f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 179820,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "edfabc0effd2835562e0a3ca419d7cfbbd038c0c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 98865,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "b223f33b9ad5e3d6b92652cc7d8294dbaf73844f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7882,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "240ba1f8690c7436bc4e4e9dedf7399133e064e7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 123721,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "c202163889ee3429248cf6d91916c9f41f230ab4",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 27119,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/notes/communication_long_horizon_decaying_native_height_source.md",
+      "preserved_path": "research/2026-11-22-rigorous-transfer/versions/communication_long_horizon_source_version_33ed9a2a.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "33ed9a2adbde6bad60d535d31fe2e0a6360b8164",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9799,
+      "reason": "Exact prior source before the explicit long-horizon ancestry correction"
     }
   ]
 }

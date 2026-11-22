@@ -1,5 +1,85 @@
 # Current open obligations — 19 November 2026
 
+## Current continuation: bounded-posterior transfer and the remaining history gate
+
+The unrestricted target remains OPEN. The fixed window is 22 November 2026,
+08:09:04--18:09:04 UTC (09:09:04--19:09:04 CET). Research continued after the
+execution environment became unavailable by the observed 17:13:00 UTC check:
+the GitHub connector, clock and independent workers remained available.
+
+**BPA35 closes a real field-current gate.** For the actual exponential caps
+g_i=exp(-B f_i/H), fixed B, their joint-sum entropy has posterior
+epsilon<=r<=1-epsilon, epsilon=exp(-B)/(1+exp(-B)). For
+p<=a epsilon^4/(32 e b), the COMPLETE exponential field current dominates the
+passive current of the same weighted priors with row q-a/2, minus its exact
+scalar source. This is a finite-mark statement with every receiver and the
+literal observed rows retained. IBC and RFC/CFC then give complete
+UNSUBTRACTED entropy clocks, deterministic or revealed. Source
+05210137c2f9d40ce8b03f68f74c8b021bdbf86c; scoped audit
+0cf9ca994b93b8bb0e7cedcc873976789eff9a28.
+
+**The baseline is still load-bearing.** JSC's actual Jensen baseline has paid
+calendar variation, but subtracting it from an N-relative clock leaves
+p Gamma U/(T-t). That singular term has not been paid. TAC35 proves that
+a genuine relative-gap clock with exponent below one WOULD close by
+terminal averaging on one fixed history, including the true baseline
+measure; it does not establish that clock.
+
+**Sharper negative tests.** TSL35 gives an instantaneous full-source,
+zero-velocity-birth calibration with a negative relative JSC-gap current
+which does not become small with p. TCS35 realizes the adverse arrays
+even with the canonical a/b selector and tiny positive velocity curvature.
+Both lack the actual fixed-horizon native sharp history. RCB35 proves
+that rare ordinary contamination can retain essentially the whole
+large-B order-pB gap, so discarding a small unweighted gray mass does not
+repair the baseline route. None refutes the target.
+
+**Exact further interfaces.** The square-root gray-corrected loss JCL35 is
+jointly convex in the original heights and its decision, has a paid
+O(1/H) source and a nonpositive fine face, and reduces the actual row
+choice to one constrained linear program at each active phase. Its
+weighted q A-k d current and covariance copy remain to be controlled.
+MNN35 pays colorwise minimum-height normalization while leaving actual
+posteriors and scores unchanged. RBF35 permits choosing a classical
+stage before a large power after retaining the rooted entrance.
+The intermediate power base IPF35 keeps the shared finite receiver
+and scalar source but has no uniform rare-posterior reserve.
+The thin-width stopped criterion retains its unpaid bad-headroom square.
+
+**An actual optimized law now exists (SLO35).** At every fixed classical
+stage, finite controlled annulus and positive source slack, a fixed positive
+Gaussian band or finite bundle admits an actual conservative Markov law
+whose row maximizes the literal raw entropy current subject to BOTH height
+constraints. The proof uses lagged actual laws, a regularized selector,
+Slater continuity, occupation limits and fixed-row forward uniqueness.
+It keeps the full stable background. Source 4ffe43a1adbaaf37816e643bd8aa0240c35c258b;
+audit 21e5fcde59d9c83bca164248e8b13dd51f7f8cb8.
+The optimized complete current/copy estimate is still unproved.
+
+**A weaker history-closing criterion is proved (HAC35).** The missing
+current may include (b/H) nu((t,T))/(T-t), where nu is one actual paid
+calendar measure independent of T. A two-dimensional Tonelli estimate
+pays this future-history defect after terminal averaging whenever gamma<1.
+The positive part of the signed JCL functional is allowed. Source
+b741aea3bfc75136751afb155084fad8094ce21b; audit
+64dd262f9e47d9d1101c799974057d788ae94b8e.
+No estimate of the actual current by that history kernel is asserted.
+
+**Next executable task.** Prove the complete stopped native current/copy
+inequality in SNC35 with gamma(k) log(k)/k ->0, or prove a relative
+corrected-gap clock using the genuine native height history. On the
+new constrained-selection branch, use the now-realized population-dependent
+finite-annular maximizer and estimate its literal optimized current; the source constraints, original k, and terminal
+observer's law must remain the same.
+
+All exact versions and matching written audits are in the window source
+index. A written audit is not formal verification. The pre-outage sixth
+milestone passed all six repository preservation gates; connector-only
+continuation uses exact full-tree, archive, target and index checks and
+does not claim an unavailable fresh Python run.
+
+
+
 ## Active 22 November frontier update
 
 The unrestricted target remains OPEN. The direct DCC law and pooled PGC gray budget retain one conservative physical-calendar law, both native cap sources, their unscaled actions and the actual vanishing initial height. FPC keeps the exact receiving field product and scalar Euler source; VPC's parameter variation is favorable, but it is not a current theorem.

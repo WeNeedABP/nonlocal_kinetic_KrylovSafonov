@@ -1,0 +1,172 @@
+{
+  "candidate_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+  "scope": "Actual pre-outage execution receipts, not a rerun",
+  "gates": [
+    {
+      "name": "migration",
+      "exit_code": 0,
+      "output": {
+        "baseline_commit": "8a4de38661f3fbb25ac5ae613f63a1bc90751685",
+        "baseline_tree": "09727a198c0d232c3584ea1e38d64c674f5f6241",
+        "baseline_files": 5267,
+        "baseline_tree_reconstructed": true,
+        "independent_baseline_inventory_checked": false,
+        "candidate_files": 10768,
+        "candidate_tree": "567082e63f7cdf62a1f3c0e53f438e39813709eb",
+        "preserved_files": 5267,
+        "preserved_by_action": {
+          "archived-before-edit": 13,
+          "moved": 2109,
+          "unchanged": 3145
+        },
+        "preservation_overlay_records": 161,
+        "preserved_overlay_versions": 160,
+        "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+        "failures": []
+      }
+    },
+    {
+      "name": "catalog_original",
+      "exit_code": 0,
+      "output": {
+        "snapshot_files": 5229,
+        "preserved_at_original_path": 3117,
+        "relocated_sources": 2109,
+        "replaced_navigation_preserved_in_archive": 3,
+        "migration_overlay": true,
+        "preservation_overlay": true,
+        "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+        "failures": []
+      }
+    },
+    {
+      "name": "catalog_recovered",
+      "exit_code": 0,
+      "output": {
+        "snapshot_files": 5458,
+        "preserved_at_original_path": 5444,
+        "relocated_sources": 14,
+        "replaced_navigation_preserved_in_archive": 0,
+        "migration_overlay": true,
+        "preservation_overlay": true,
+        "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+        "failures": []
+      }
+    },
+    {
+      "name": "catalog_integrated",
+      "exit_code": 0,
+      "output": {
+        "snapshot_files": 9291,
+        "preserved_at_original_path": 9284,
+        "relocated_sources": 7,
+        "replaced_navigation_preserved_in_archive": 0,
+        "migration_overlay": true,
+        "preservation_overlay": true,
+        "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+        "failures": []
+      }
+    },
+    {
+      "name": "recovery",
+      "exit_code": 0,
+      "output": {
+        "scope": "Exact Git identities, documented versions, current navigation and ancestry; not mathematical proof verification",
+        "organized_main_files": 5300,
+        "organized_main_preserved": 5300,
+        "recovered_tip_files": 5388,
+        "recovered_tip_preserved": 5388,
+        "recovered_additions_preserved_at_original_paths": 121,
+        "preserved_navigation_versions": 160,
+        "ancestry": "NOT CHECKED in tree-JSON mode; verify separately against GitHub",
+        "curated_claim_records": 54,
+        "current_summary_hash_entries": 333,
+        "target_blocks_equal": true,
+        "failures": []
+      }
+    },
+    {
+      "name": "integration",
+      "exit_code": 0,
+      "output": {
+        "schema_version": 1,
+        "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "scope": "Complete source-tree identities, exact preservation, imported indexes, target and maintained links; not mathematical proof verification",
+        "mode": "complete-tree-json",
+        "candidate_ref": "HEAD",
+        "candidate_tree": "567082e63f7cdf62a1f3c0e53f438e39813709eb",
+        "candidate_files": 10768,
+        "expected_candidate_tree_checked": false,
+        "input_branches": [
+          {
+            "branch": "main",
+            "commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+            "source_files": 8655,
+            "preserved_files": 8655
+          },
+          {
+            "branch": "recovery/integrate-native-overlap-2026-11-06",
+            "commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+            "source_files": 5484,
+            "preserved_files": 5484
+          },
+          {
+            "branch": "recovery/native-overlap-2026-11-06",
+            "commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+            "source_files": 5388,
+            "preserved_files": 5388
+          },
+          {
+            "branch": "research/2026-11-18-late-continuation",
+            "commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+            "source_files": 8671,
+            "preserved_files": 8671
+          },
+          {
+            "branch": "research/2026-11-19-morning-continuation",
+            "commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+            "source_files": 8961,
+            "preserved_files": 8961
+          }
+        ],
+        "historical_provenance_source_trees": 0,
+        "integration_archive_records": 29,
+        "verified_integration_archive_records": 29,
+        "additions": [
+          {
+            "prefix": "research/2026-11-18-late-continuation/",
+            "files": 312
+          },
+          {
+            "prefix": "research/2026-11-19-morning-continuation/",
+            "files": 290
+          }
+        ],
+        "added_research_files": 602,
+        "existing_research_files_unchanged": 7771,
+        "main_only_research_files_retained": 296,
+        "target_blocks_checked": [
+          "launch_message.txt",
+          "checkpoint.md",
+          "docs/research/TARGET.md"
+        ],
+        "source_index_citations": [
+          {
+            "index": "research/2026-11-18-late-continuation/SOURCE_INDEX.md",
+            "exact_blob_citations": 307
+          },
+          {
+            "index": "research/2026-11-19-morning-continuation/SOURCE_INDEX.md",
+            "exact_blob_citations": 245
+          }
+        ],
+        "maintained_documents_checked": 15,
+        "maintained_local_links_checked": 677,
+        "ancestry": "NOT CHECKED in tree-JSON mode; verify every source tip separately against the published commit",
+        "ancestry_checked": false,
+        "complete_verification": false,
+        "failures": []
+      }
+    }
+  ]
+}

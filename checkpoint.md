@@ -2,11 +2,90 @@
 
 ## Active run, exact contract and timing
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** The authorized ten-hour window began at the observed clock **2026-11-22 08:09:04 UTC** (09:09:04 CET). Its fixed deadline is **2026-11-22 18:09:04 UTC** (19:09:04 CET). The explicit PROJECT_WINDOW_BUDGET replaces inherited four-hour prose. Never reset this deadline. At **16:57:09 UTC**, **8h48m05s** had elapsed; research was active and no execution boundary had been reached.
+**OPEN_TARGET; ACTIVE_RESEARCH.** The authorized ten-hour window began at the observed clock **2026-11-22 08:09:04 UTC** (09:09:04 CET). Its fixed deadline is **2026-11-22 18:09:04 UTC** (19:09:04 CET). The explicit PROJECT_WINDOW_BUDGET replaces inherited four-hour prose. Never reset this deadline. At **2026-11-22 17:34:27 UTC**, research remained active within the same fixed window. The execution environment was unavailable, but connector-based mathematical work and preservation continued; this was not a new window or a claimed final boundary.
 
 Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`; starting main `0a04d2e31ea495a6d9a360483f42154d694d959e`; branch `research/2026-11-22-rigorous-transfer`. Selective materialization: `/workspace/scratch/dd58e7bf0bfb/nonlocal_kinetic_KrylovSafonov`. CLI clone lacks authentication; the GitHub connector supports read/tree/commit/ref operations. There is no authenticated local checkout. Ordinary task-owned commits and pushes are authorized. Root alone publishes with non-force leased ref updates and the complete remote base tree.
 
 The complete authoritative target is `docs/research/TARGET.md`, blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`, copied from `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`. Its complete marked text is retained verbatim below. No receiver symmetry, regularity, small contrast, density or factorization premise may be added. Refutation must defeat every positive target exponent at one fixed parameter tuple.
+
+## Current continuation: bounded-posterior transfer and the remaining history gate
+
+The unrestricted target remains OPEN. The fixed window is 22 November 2026,
+08:09:04--18:09:04 UTC (09:09:04--19:09:04 CET). Research continued after the
+execution environment became unavailable by the observed 17:13:00 UTC check:
+the GitHub connector, clock and independent workers remained available.
+
+**BPA35 closes a real field-current gate.** For the actual exponential caps
+g_i=exp(-B f_i/H), fixed B, their joint-sum entropy has posterior
+epsilon<=r<=1-epsilon, epsilon=exp(-B)/(1+exp(-B)). For
+p<=a epsilon^4/(32 e b), the COMPLETE exponential field current dominates the
+passive current of the same weighted priors with row q-a/2, minus its exact
+scalar source. This is a finite-mark statement with every receiver and the
+literal observed rows retained. IBC and RFC/CFC then give complete
+UNSUBTRACTED entropy clocks, deterministic or revealed. Source
+05210137c2f9d40ce8b03f68f74c8b021bdbf86c; scoped audit
+0cf9ca994b93b8bb0e7cedcc873976789eff9a28.
+
+**The baseline is still load-bearing.** JSC's actual Jensen baseline has paid
+calendar variation, but subtracting it from an N-relative clock leaves
+p Gamma U/(T-t). That singular term has not been paid. TAC35 proves that
+a genuine relative-gap clock with exponent below one WOULD close by
+terminal averaging on one fixed history, including the true baseline
+measure; it does not establish that clock.
+
+**Sharper negative tests.** TSL35 gives an instantaneous full-source,
+zero-velocity-birth calibration with a negative relative JSC-gap current
+which does not become small with p. TCS35 realizes the adverse arrays
+even with the canonical a/b selector and tiny positive velocity curvature.
+Both lack the actual fixed-horizon native sharp history. RCB35 proves
+that rare ordinary contamination can retain essentially the whole
+large-B order-pB gap, so discarding a small unweighted gray mass does not
+repair the baseline route. None refutes the target.
+
+**Exact further interfaces.** The square-root gray-corrected loss JCL35 is
+jointly convex in the original heights and its decision, has a paid
+O(1/H) source and a nonpositive fine face, and reduces the actual row
+choice to one constrained linear program at each active phase. Its
+weighted q A-k d current and covariance copy remain to be controlled.
+MNN35 pays colorwise minimum-height normalization while leaving actual
+posteriors and scores unchanged. RBF35 permits choosing a classical
+stage before a large power after retaining the rooted entrance.
+The intermediate power base IPF35 keeps the shared finite receiver
+and scalar source but has no uniform rare-posterior reserve.
+The thin-width stopped criterion retains its unpaid bad-headroom square.
+
+**An actual optimized law now exists (SLO35).** At every fixed classical
+stage, finite controlled annulus and positive source slack, a fixed positive
+Gaussian band or finite bundle admits an actual conservative Markov law
+whose row maximizes the literal raw entropy current subject to BOTH height
+constraints. The proof uses lagged actual laws, a regularized selector,
+Slater continuity, occupation limits and fixed-row forward uniqueness.
+It keeps the full stable background. Source 4ffe43a1adbaaf37816e643bd8aa0240c35c258b;
+audit 21e5fcde59d9c83bca164248e8b13dd51f7f8cb8.
+The optimized complete current/copy estimate is still unproved.
+
+**A weaker history-closing criterion is proved (HAC35).** The missing
+current may include (b/H) nu((t,T))/(T-t), where nu is one actual paid
+calendar measure independent of T. A two-dimensional Tonelli estimate
+pays this future-history defect after terminal averaging whenever gamma<1.
+The positive part of the signed JCL functional is allowed. Source
+b741aea3bfc75136751afb155084fad8094ce21b; audit
+64dd262f9e47d9d1101c799974057d788ae94b8e.
+No estimate of the actual current by that history kernel is asserted.
+
+**Next executable task.** Prove the complete stopped native current/copy
+inequality in SNC35 with gamma(k) log(k)/k ->0, or prove a relative
+corrected-gap clock using the genuine native height history. On the
+new constrained-selection branch, use the now-realized population-dependent
+finite-annular maximizer and estimate its literal optimized current; the source constraints, original k, and terminal
+observer's law must remain the same.
+
+All exact versions and matching written audits are in the window source
+index. A written audit is not formal verification. The pre-outage sixth
+milestone passed all six repository preservation gates; connector-only
+continuation uses exact full-tree, archive, target and index checks and
+does not claim an unavailable fresh Python run.
+
 
 ## Strongest supported state
 
@@ -51,9 +130,9 @@ The original spatial-crossing and long-horizon source-law interfaces remain alte
 
 ## Publication and resumption
 
-Five milestones have been committed and pushed: `df0e57db25945aa9832dd4103df438bfca3e8c33`, `a9d86f3da90652319f4ff17a6c27f0ff2d6941a3`, `ea6958150d3a07c27a62de0ac80846e8a334fe56`, `0ad167103582a473aa9035d10aa435f2b5b3ce86`, and latest `8143ed2739d7bf05fcd4291eced16b6e4e66c373`, tree `811f100cbeb203df4c9efacd7cdf21ae3e40a58d`. All six preservation gates, exact complete remote tree matching and all seven source-ancestry checks passed. Milestone5 has 11,038 entries and 10,727 leaves; receipts are `provenance/milestone5_ancestry.json` and `provenance/milestone5_verified_remote.json`. All 58 original numerical artifacts are byte-exactly published, including the 22 raw reconstruction parts.
+Six milestones have been committed and pushed: df0e57db25945aa9832dd4103df438bfca3e8c33, a9d86f3da90652319f4ff17a6c27f0ff2d6941a3, ea6958150d3a07c27a62de0ac80846e8a334fe56, 0ad167103582a473aa9035d10aa435f2b5b3ce86, 8143ed2739d7bf05fcd4291eced16b6e4e66c373, and latest e3ec2fb081174c39870447eab5579f89a019f683, tree 567082e63f7cdf62a1f3c0e53f438e39813709eb. The sixth milestone has 11,085 complete tree entries and 10,768 leaves. All six preservation gates, exact remote-tree matching and seven ancestry comparisons passed before the outage. Its receipts are retained with this continuation. All 58 original numerical artifacts remain byte-exact, including the 22 raw reconstruction parts.
 
-Later mathematical notes and this navigation update are pending the next ordinary publication, based on the complete fifth remote tree. Exact prior navigation is archived under `docs/research/archive/2026-11-22-rigorous-transfer/initial-navigation` and `milestone1` through `milestone5`, registered in the overlay. Frozen historical notes and catalogs remain unchanged.
+Later mathematical notes and this navigation update are being published from the complete sixth remote tree through the GitHub connector. Exact prior navigation is archived under docs/research/archive/2026-11-22-rigorous-transfer/initial-navigation and milestone1 through milestone6, registered in the overlay. Frozen historical notes and catalogs remain unchanged. The connector verification distinguishes a full exact continuation check from unavailable fresh Python execution.
 
 At the actual end, record measured timing, the real boundary, the strongest supported conclusion and exact remaining mathematical obligation, then verify and report commit/push status. Continue until the fixed deadline unless a complete audited solution or an actual platform limit is reached.
 
@@ -109,3 +188,31 @@ the stated hypotheses.
 ```
 
 <TARGET_PROBLEM_END>
+
+## Connector-only preservation during the environment outage
+
+The sixth verified milestone is e3ec2fb081174c39870447eab5579f89a019f683,
+tree 567082e63f7cdf62a1f3c0e53f438e39813709eb. It retains all 58 native
+binary originals and passed all six Python preservation gates, exact
+remote-tree comparison, and seven ancestry comparisons before the outage.
+
+Post-milestone proof and audit text was recovered through GitHub blob
+creation and exact returned-hash comparison wherever the original hash
+was known. New remote-frozen versions identify themselves. The original
+local audit bytes 55bf666904c8f70cd5298785ed912a0645ae1b95 (LHB) and
+c72fc9f584159af0629c5934de8974aa0a8eed64 (RBF) were not recoverable after
+the workspace outage; complete new reviews are preserved as eabfb2e28e0b8a418abd289ee6f82edf36756caa
+and 39ddb6838cd0ceb9c4901f76b6685edf314d3ac3. These are replacement reviews,
+not byte-exact copies of those two older local audits. The pending local
+BPA and delta-audit writes actually failed; the minimum-normalization
+write returned environment_offline. Their remote versions are authoritative. If the workspace returns,
+inspect it before reconciling any delayed old version with the remote
+authoritative versions.
+
+A continuation commit is built from the ENTIRE verified remote base tree.
+Every edited navigation version is archived by exact SHA and entered in
+the preservation overlay. Connector-side checks compare all old leaves,
+all archive references, every new blob, current source-index hashes and
+the verbatim target. No fresh Python verifier run is claimed during the
+environment outage. The fixed deadline is still 18:09:04 UTC.
+
