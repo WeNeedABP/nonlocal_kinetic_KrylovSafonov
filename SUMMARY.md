@@ -13,22 +13,22 @@ SUMMARY: Persistent Mathematical Research Goal
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: README.md
-SOURCE_HASH: be089585dfce4c69e0aa91f2aeb19671c4e92631
+SOURCE_HASH: fa04b3ea138e3510f8b2f8fbb250360d34c675dc
 SUMMARY: Nonlocal kinetic Krylov–Safonov research
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: checkpoint.md
-SOURCE_HASH: 7e0b06627b22b0e7142c106a73f51a5814dbe478
+SOURCE_HASH: fca6df8613732592818deb725dfa2484bc9f22ad
 SUMMARY: Research checkpoint — 22 November 2026
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/README.md
-SOURCE_HASH: cc2e941ffe6d3d83d424067f6c24f714ec236d66
+SOURCE_HASH: b223f33b9ad5e3d6b92652cc7d8294dbaf73844f
 SUMMARY: 22 November 2026 — rigorous transfer continuation
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md
-SOURCE_HASH: 4ca8ad8f9ac66de4d70aa53e29f35d6d39eb6414
+SOURCE_HASH: 240ba1f8690c7436bc4e4e9dedf7399133e064e7
 SUMMARY: Source and written-review index — 22 November 2026
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
@@ -70,6 +70,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and
 FILE: research/2026-11-22-rigorous-transfer/notes/challenge_canonical_semiconcave_selector_factor_bound_test.md
 SOURCE_HASH: 333288295067d1f4ba54b7f14f2634139589ec0c
 SUMMARY: Canonical semiconcave selectors do not inherit a uniform Hilbert factor bound
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/notes/challenge_capped_future_covariance_superpolynomial_passive_face.md
+SOURCE_HASH: 9b4d41fb047eb8281481c3d0de39505b6f4ad87a
+SUMMARY: Capping future variance marks preserves passive cancellation and improves the face
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/notes/challenge_collapsed_physical_carrier_and_common_native_feature.md
@@ -127,6 +132,11 @@ SOURCE_HASH: ead4a038a004af0d431dc3bf3bbd784ee19cbd1a
 SUMMARY: A kinetic-action height obstacle has pointwise controlled original contacts
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/notes/challenge_native_cap_uniform_gaussian_fine_face.md
+SOURCE_HASH: 6e9d78fadc0ca0422e358a267e57f2a5f27a593c
+SUMMARY: Native cap geometry gives a uniform algebraic Gaussian fine face
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/notes/challenge_no_uniform_balanced_mesh_from_height_source_bounds.md
 SOURCE_HASH: 217e6327303cdd328836f703beb5e1cd83690dcd
 SUMMARY: A prescribed balanced mesh cannot be justified by source and height bounds alone
@@ -135,6 +145,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and
 FILE: research/2026-11-22-rigorous-transfer/notes/challenge_operational_clock_terminal_halfspace_spreading.md
 SOURCE_HASH: a64ea57212d09783c5fa0f01cfb97ae128b88042
 SUMMARY: Finite expected stable clock forces terminal spatial half-space spreading
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/notes/challenge_paid_moving_power_baseline_and_jensen_fine_face.md
+SOURCE_HASH: 4e437d99318afbef62b53d73116b5ac553331a01
+SUMMARY: A paid moving power baseline and its zero Jensen fine face
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/notes/challenge_patterned_initial_fields_branch_search.md
@@ -150,6 +165,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and
 FILE: research/2026-11-22-rigorous-transfer/notes/challenge_residual_stable_obstacle_contact_and_clock.md
 SOURCE_HASH: c24f9d92cdc55c8d19b2bd5baf468d1240afd47f
 SUMMARY: Residual-stable obstacle contacts and an honest auxiliary-clock ledger
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/notes/challenge_revealed_future_covariance_passive_entropy_clock.md
+SOURCE_HASH: 524d3a50674e1c80bc045485cf6184657991ed2b
+SUMMARY: A revealed future stable covariance cancels the passive constant floor
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/notes/challenge_same_prior_joint_headroom_gaussian_exponential_moment.md
@@ -247,6 +267,11 @@ SOURCE_HASH: 59afd1736d5d1ac45d281174741e4848bbe422e7
 SUMMARY: Independent audit: binary Bessel carrier versus logarithmic base risk
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/notes/communication_audit_capped_future_passive_covariance.md
+SOURCE_HASH: bab3fdbc01cd2fff6aec1afaa0cbe7361d289b5b
+SUMMARY: Independent audit of the capped future passive covariance
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/notes/communication_audit_collapsed_physical_carrier.md
 SOURCE_HASH: 07a8f1523e9e55e565e4f871706a201cfc99f42e
 SUMMARY: Independent audit of the collapsed physical carrier and common feature
@@ -302,6 +327,11 @@ SOURCE_HASH: f3498b5d73e256b9e2c7ed2227a7eb341af971d0
 SUMMARY: Independent audit of JBE35
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/notes/communication_audit_native_uniform_gaussian_fine_face.md
+SOURCE_HASH: e86f8b7ccf840c61fc87d7c53d02d7b594bcae86
+SUMMARY: Independent audit of NCF35
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/notes/communication_audit_no_uniform_balanced_mesh.md
 SOURCE_HASH: 8e30ddf43c323c9658d47045d21434a741b9e927
 SUMMARY: Independent audit: no uniform balanced mesh from one height and source
@@ -335,6 +365,16 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and
 FILE: research/2026-11-22-rigorous-transfer/notes/communication_audit_rational_height_finite_mark_dual.md
 SOURCE_HASH: 347e8ddce7b65d207bc8e05e3beaa9352a1dd59c
 SUMMARY: Independent audit of RPD35
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/notes/communication_audit_revealed_future_passive_entropy_clock.md
+SOURCE_HASH: 1e01d38a0dbc72c775dad1bc0f573cc31b89bdc7
+SUMMARY: Independent audit of RFC35
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/notes/communication_audit_same_prior_joint_exponential_moment.md
+SOURCE_HASH: d59c419f35e9e033b8c2c81dfd1e460cda3097b7
+SUMMARY: Independent audit of JEM35
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/notes/communication_audit_saturated_power_headroom_window.md
@@ -492,6 +532,11 @@ SOURCE_HASH: 37236ccd745edc8334a58a80269949704ba4821a
 SUMMARY: A global capped native pair, one conservative control law, and bounded killing
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/notes/communication_growing_headroom_joint_reserve_and_native_tail.md
+SOURCE_HASH: 7c13bcfc0ea53c9362eee7832fddcbc2f8e6d17f
+SUMMARY: A growing-headroom joint reserve and an exponential native tail debit
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/notes/communication_guarded_receivers_and_operational_annular_energy.md
 SOURCE_HASH: 9cc05e52dab05fc2e7878228b802602371b9fb48
 SUMMARY: Guarded receivers and original energy on the full operational clock
@@ -527,9 +572,24 @@ SOURCE_HASH: 0dc57df9b639a63e1b9262652718cfc353c6ec74
 SUMMARY: Exact jump-Palm entropy and its entrance Hardy budget
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/notes/communication_long_horizon_decaying_native_height_source.md
+SOURCE_HASH: 33ed9a2adbde6bad60d535d31fe2e0a6360b8164
+SUMMARY: Global native heights with a decaying calendar source
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/notes/communication_long_horizon_source_version_0640ecff.md
+SOURCE_HASH: 0640ecff245993749a5ba31b2cc951dcf67b91fd
+SUMMARY: Global native heights with a decaying calendar source
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/notes/communication_multiscale_velocity_label_uncertainty.md
 SOURCE_HASH: d773f6fffdada4b9e295079f132b2c989c328c51
 SUMMARY: All velocity scales of the exact native label are paid
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/notes/communication_native_fine_face_with_variable_power_and_width.md
+SOURCE_HASH: e10271fcfcaa0bfb7b1282d87ec46fb4a300d7b5
+SUMMARY: Native fine faces with a variable power and separate physical widths
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/notes/communication_native_height_and_label_on_filled_jump_bridges.md
@@ -697,6 +757,16 @@ SOURCE_HASH: 07a01989fa2b64b228a860aaf9eac0c109190f45
 SUMMARY: One common state reset kernel and its information identities
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/notes/contact_disjoint_sum_nonnegative_entropy_fisher_kl_countertest.md
+SOURCE_HASH: ce16c94c24a63ed21241574b25c77dabbfa3e26e
+SUMMARY: A positive sum-entropy face does not by itself pay the Gaussian copy
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/notes/contact_entropy_floor_sublinear_power_current.md
+SOURCE_HASH: f2666506fbfa5da5452349a1b9bd1f551245c013
+SUMMARY: A same-prior entropy floor makes the adverse physical power current sublinear
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/notes/contact_exponential_completion_with_paired_curvature_reserve.md
 SOURCE_HASH: 62b0f49a7d621f6c74ed8ab27e0ccf72f307689a
 SUMMARY: Exact exponential completion with a paired-curvature reserve
@@ -777,6 +847,11 @@ SOURCE_HASH: 5713382591b65edf6e2d4091c7da4d3577ad027c
 SUMMARY: Porous forecast receivers require an unbounded natural stable clock
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/notes/contact_nonbinary_sum_fisher_native_kl_countertest.md
+SOURCE_HASH: e41102aea0e5afa3ab342e180449f5b55e4b3ff4
+SUMMARY: Nonbinary power fields need a gray term in a sum-Fisher/native-KL bound
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/notes/contact_one_dimensional_vertical_sharp_anchor_exclusion.md
 SOURCE_HASH: e8ec5a6bf8b30259afc07101e3f5500627e0dee1
 SUMMARY: Same-position sharp anchors in one velocity dimension at every stable order
@@ -837,6 +912,16 @@ SOURCE_HASH: b5c0031a012264a08b63ebb68981af038d1dc6cc
 SUMMARY: Exact live labels and two-direction posterior dissipation
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/notes/contact_signed_sum_of_power_norms_and_gray_boundary.md
+SOURCE_HASH: 4ecf79fe9a8d8b3228c8e5a10491035b24c0ef3a
+SUMMARY: A signed sum of conditional power norms retains the gray boundary
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/notes/contact_single_binary_sum_fisher_rare_prior_countertest.md
+SOURCE_HASH: 74d4d6b8a949b80941385d76acf87d30c29bc394
+SUMMARY: A rare prior defeats an individual binary sum-Fisher/KL comparison
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/notes/contact_smooth_sender_full_curvature_and_transport.md
 SOURCE_HASH: 6e69d1a3d21569575f51f48cbbe9d3b5acf35bf3
 SUMMARY: Smooth sender weights pay full contact curvature and material derivative
@@ -877,6 +962,11 @@ SOURCE_HASH: e326bd2fcc586280832b0e76adc77fe2ed87ba92
 SUMMARY: Forecast-lattice resets: small velocity variance can separate same-time spatial occupations
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/notes/root_global_saturated_power_negative_part_and_mixed_height_cost.md
+SOURCE_HASH: 36e1b38c4c07c122aae7b820390862c1c18649ce
+SUMMARY: Global negative part of the constrained power current
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/notes/root_positive_gray_reservoir_clock_countertest.md
 SOURCE_HASH: 7abbf7586522f9c0f9b2cbf8a0b65e1390ce664a
 SUMMARY: A positive gray reservoir defeats a source-only field entropy clock
@@ -887,6 +977,11 @@ SOURCE_HASH: 1b815b16f48777651a9a0071bc06e16008e15cb1
 SUMMARY: Reference propagation and genuine contacts at the native height scale
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/notes/root_stopped_native_entropy_floor_closing_criterion.md
+SOURCE_HASH: fb5d5674a96b778e0dcd54c32e63c3d73dc2d692
+SUMMARY: A stopped native entropy-floor criterion
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_all_gaussian_logloss_and_noise_moments.md
 SOURCE_HASH: 110ac0b9219b696a88719fe806dae6983095df83
 SUMMARY: Independent reconstruction of GLM35
@@ -895,6 +990,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and
 FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_ballistic_full_curvature_and_maximal_tag.md
 SOURCE_HASH: e52642a9e7b5bc4eb0f92d032e6d34b8465e7b82
 SUMMARY: Independent audit of ballistic contact curvature and maximal tag retention
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_binary_individual_rare_prior.md
+SOURCE_HASH: d4c47234ffefcd1d67d715ec410aca773d77153f
+SUMMARY: Audit of the individual binary rare-prior Fisher/KL diagnostic
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_bridge_log_moments_actual_matrix.md
@@ -932,9 +1032,19 @@ SOURCE_HASH: e7837d2c635dfb26553686cafda6ec37c223ed35
 SUMMARY: Scoped audit of the contact mollification stripe obstruction
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_disjoint_nonnegative_sum_fisher_kl.md
+SOURCE_HASH: 983a9b7cc0ed667d82aede85e3d7552076a9d16b
+SUMMARY: Audit of the disjoint nonnegative-sum Fisher/KL countertest
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_disjoint_power_field_current.md
 SOURCE_HASH: 90e0ff1e614c94ca4f88e0f084f8cdc50243571c
 SUMMARY: Independent audit of the disjoint power field-color current
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_entropy_floor_sublinear_physical_current.md
+SOURCE_HASH: 5d82b07fca7a939065f5ade320ab3c9e2649c60f
+SUMMARY: Audit of the entropy-floor sublinear physical-current bound
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_exponential_height_student_obstruction.md
@@ -1007,6 +1117,11 @@ SOURCE_HASH: ac33f13e35275f9292157babf78de6651e5710b7
 SUMMARY: Independent audit: global envelope regularisation and deficit price
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_global_saturated_negative_part.md
+SOURCE_HASH: 752f861a981900d018282aad810efc334a01c0fb
+SUMMARY: Audit of the global constrained-power negative part and mixed height cost
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_growing_quadratic_logarithmic_displacement.md
 SOURCE_HASH: 52fa21e9fef5ef4b3902afeba75d0b15c3696edf
 SUMMARY: Independent audit of the growing quadratic displacement estimate
@@ -1042,9 +1157,19 @@ SOURCE_HASH: a4d8346b2ad180e4696317a6d70abfc4f9d7125a
 SUMMARY: Audit of the native full-height operational laws
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_native_variable_power_width_fine_face.md
+SOURCE_HASH: 33894d1aaaa0fa49cb7a2c102a30005bc60d2913
+SUMMARY: Audit of the native variable-power and separate-width fine face
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_native_velocity_observers_and_matrix_source.md
 SOURCE_HASH: 4f8ef1e22d02e17812499337e773a1117ddccb6b
 SUMMARY: Independent audit of NVO35 native velocity observers
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_nonbinary_fisher_native_kl.md
+SOURCE_HASH: 202998ea0ea6a3e6c8b943450e81ee97bd71516f
+SUMMARY: Audit of the nonbinary sum-Fisher/native-KL diagnostic
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_one_sided_power_forecast_spreading.md
@@ -1087,6 +1212,11 @@ SOURCE_HASH: 0e44cf6d3d957e174705eb826e3dc5e178808239
 SUMMARY: Independent audit of the signed Gaussian Fisher reserve and contrast clock
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_signed_sum_power_norms.md
+SOURCE_HASH: fefb68e166b5bd20fa7b92e42898cf4baeaf80f9
+SUMMARY: Audit of the signed sum of conditional power norms
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_small_contrast_separated_killing.md
 SOURCE_HASH: b66164f8548c050b95d368ae73533b3a8551dc11
 SUMMARY: Audit of the separated-support killing lemma at small contrast
@@ -1100,6 +1230,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and
 FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_stable_obstacle_subcritical_gradient_countertest.md
 SOURCE_HASH: 0fa5b82108ce0199d02c8b46de41cde72ce56062
 SUMMARY: Audit of the subcritical stable-obstacle gradient countertest
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_stopped_native_entropy_floor.md
+SOURCE_HASH: 97788b3082f92d8b09229d5fe6e38b9da243b263
+SUMMARY: Audit of the stopped native entropy-floor criterion
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/audits/challenge_audit_two_clock_kinetic_observer_and_phase_energy.md
@@ -1227,6 +1362,11 @@ SOURCE_HASH: 7f2c85f2c6e5a2a4d5561832c7fa272e5306d111
 SUMMARY: Independent audit of the Gaussian Brier Fisher reserve and log clock
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
+FILE: research/2026-11-22-rigorous-transfer/audits/contact_audit_growing_headroom_joint_reserve.md
+SOURCE_HASH: 8bb71631371047e1cb55aee00e42ccd2677926e4
+SUMMARY: Scoped audit of FHR35
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
 FILE: research/2026-11-22-rigorous-transfer/audits/contact_audit_independent_base_three_slot_gaussian_clock.md
 SOURCE_HASH: 7f277de28fcf5e9bfcdd634a94c2cdc1057502e6
 SUMMARY: Independent audit of IBC35
@@ -1250,6 +1390,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and
 FILE: research/2026-11-22-rigorous-transfer/audits/contact_audit_operational_logscale_classifier.md
 SOURCE_HASH: 0d23ee97dc7135c01b21d6346d684c105874f3ab
 SUMMARY: Independent audit of the operational logarithmic classifier budget
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/audits/contact_audit_paid_moving_power_baseline.md
+SOURCE_HASH: 315027eb8efdbea2a1eb079d0ad3d2d2c5fbf326
+SUMMARY: Scoped audit of the moving power baseline and Jensen fine face
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/audits/contact_audit_periodic_stripe_source_diagnostic.md
@@ -1405,6 +1550,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and
 FILE: research/2026-11-22-rigorous-transfer/versions/challenge_full_tail_obstacle_bff0e223.md
 SOURCE_HASH: bff0e2239311e3730ae01118ea9ec2f91235397e
 SUMMARY: A full-tail stable-obstacle law with finite observation intervals
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
+
+FILE: research/2026-11-22-rigorous-transfer/versions/challenge_native_cap_fine_face_fc33c16e.md
+SOURCE_HASH: fc33c16e6332094891a95494e05bad16e3361725
+SUMMARY: Native cap geometry gives a uniform algebraic Gaussian fine face
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, law, constants, stage order and version-specific written review govern; unrestricted target open.
 
 FILE: research/2026-11-22-rigorous-transfer/versions/challenge_residual_stable_obstacle_9d37fae6.md

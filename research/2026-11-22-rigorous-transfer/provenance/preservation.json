@@ -411,6 +411,96 @@
       "object_type": "blob",
       "size_bytes": 17158,
       "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/README.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "be089585dfce4c69e0aa91f2aeb19671c4e92631",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6599,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/SUMMARY.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "b5cedfcc0c81296ccead718641eeed35ca0db046",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 114934,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/checkpoint.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "7e0b06627b22b0e7142c106a73f51a5814dbe478",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 14443,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/docs/research/CURRENT_STATE.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "d7be2c5b82ef59fa365884d08487db028ac5421d",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 179706,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "ad3ff6e896eba58209bff4a9293a038e78bba82c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 98701,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/docs/research/APPROACHES.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "b57dca448275fc900a5e1d0c119c80aee6fa08d5",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 97988,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "cc2e941ffe6d3d83d424067f6c24f714ec236d66",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6773,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "4ca8ad8f9ac66de4d70aa53e29f35d6d39eb6414",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 112477,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "8f109646fab5b561eac600b988ac2de124ae6381",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 22066,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
     }
   ]
 }

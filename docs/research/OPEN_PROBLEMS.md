@@ -2,20 +2,20 @@
 
 ## Active 22 November frontier update
 
-The unrestricted target remains OPEN. GCP35/DCC35 gives one actual conservative physical-calendar law with full stable background and finite annular control, paying both global cap sources. PGC35 now pays BOTH unscaled cap actions and exponential sources on the WHOLE pooled base through D=min(f0,f1), with no cap-sized wrong-color entrance.
+The unrestricted target remains OPEN. The direct DCC law and pooled PGC gray budget retain one conservative physical-calendar law, both native cap sources, their unscaled actions and the actual vanishing initial height. FPC keeps the exact receiving field product and scalar Euler source; VPC's parameter variation is favorable, but it is not a current theorem.
 
-FPC35 defines exactly disjoint current field colors and pays their singular scalar Euler source uniformly in observation width. Its fixed-stage Gaussian fine face is zero. VPC35 adds a favorable conditional-KL term when the entropy power decreases and field power increases; its current/copy estimate is a CONDITIONAL premise. SCW/SFG/JNR retain the upper receiving cap and, near saturation, a full joint Gaussian-noise fractional reserve. JNR retains variance lost by a gradient-only transfer. The complementary source region and the complete covariance-copy comparison remain unpaid.
+NCF35 proves a uniform ALL-SCALE native algebraic Gaussian fine face. GNP35 proves the full constrained scalar negative part and its mixed Euler-height bound. EFS35 integrates it on the SAME prior to give a full physical adverse current `C k^(1-sigma/2) E/(T-t)` on the entropy floor `E>=exp(-L0 k)`. SNC35 gives the precise CONDITIONAL stopping payoff: a COMPLETE current/copy loss satisfying `gamma log(k)/k -> 0` on that floor would close the native contradiction; the first floor endpoint is not discarded. The quadratic covariance-copy estimate still costs order k. No target conclusion is drawn.
 
-GRC35 is an audited countertest to a UNRESTRICTED source-only field clock: smooth complementary caps with a positive initial gray reservoir, a genuine common law and scalar source tending to zero still have positive coarse overlap and exact fine separation. It does not satisfy native zero birth or the authoritative sharp-profile normalization. It therefore requires a native history/gray correction in a closure, not a target refutation. Initial receiving BSS35 already excludes same-position sharp zero-birth anchors in every dimension/order; the later VAE argument remains an alternative proof only.
+JNR/FHR retain full joint Gaussian noise, now through headroom of order sqrt(k), and an explicit absolute exponentially small high-height current. HHD supplies the actual cap-level derivative. MPB35 subtracts the actual power baseline: its total variation is paid by native zero birth and the source, and the resulting Jensen gap has a quadratic fine face. Its relative current is open. RFC/CFC establish independent revealed-future covariance cancellation and a superpolynomial fine face for PASSIVE laws only; field reactions and true killing remain separate.
 
-All inherited proper-class results, guarded IPB/COL/SCP information, original-fiber GRE bounds and filled-bridge identities retain their separate hypotheses. No new unrestricted target class is claimed. Current proofs and version-specific reviews are in the [source index](../../research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md). The fixed window remains 08:09:04–18:09:04 UTC; this update is active research, not a closeout.
+GRC35 refutes a source-only clock for arbitrary caps with a positive initial gray reservoir. NFK/BIF/DSK identify failures of proposed static Fisher/native-KL controls, including disjoint weights with nonnegative power-sum face; they are not native-history or target counterexamples. All inherited proper-class, guarded-law and bridge results retain their own hypotheses. The fixed window remains 08:09:04–18:09:04 UTC. See the [source index](../../research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md) for exact proofs and version-specific reviews.
 
-| Current route | Exact remaining obligation |
+| Route | Exact remaining mathematical obligation |
 |---|---|
-| DCC/PGC/FPC native field current | Use zero birth and the pooled gray-height history in an integrated correction; abstract pointwise cap sources alone are insufficient by GRC35. |
-| SCW/JNR complete receiving reserve | Pay high-headroom sources and compare the retained joint-noise fractional moment with the actual Gaussian covariance copy, on the same prior. |
-| VPC variable powers and cap levels | Keep every p/k/level derivative; prove uniform current constants and a legal terminal limit. The conditional clock theorem does not supply its premise. |
-| Original spatial communication | Establish a same-law common phase/position comparison or a genuine positive-height crossing trace; BSS only pays the initial zero-birth receiving tangent. |
+| SNC/NCF entropy-floor route | Add the actual covariance-copy decrease to EFS's physical current and retain a combined loss with gamma log(k)/k tending to zero. Use native history; static cap conditions are insufficient. |
+| FHR/HHD receiving reserve | Pay all complementary headrooms and source-weighted copy using the full joint noise and actual level derivative; absolute errors cannot be integrated through a singular terminal weight for free. |
+| MPB paid Jensen gap | Derive a current relative to the Jensen gap itself, including the paid signed baseline derivative; a clock relative to the positive sum cannot be relabeled. |
+| RFC/CFC passive future observer | Control the exact field-reaction difference from passive constant-floor production, or the true small-power killing trace. |
 
 ## Active continuation — 22 November 2026
 
