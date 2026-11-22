@@ -321,6 +321,96 @@
       "object_type": "blob",
       "size_bytes": 11972,
       "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/README.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "2c578484393dfd1b8c3772599bf98d364b791168",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5169,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/SUMMARY.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "48793c68b2270f90b5006906a54add3b4182b3ae",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 101729,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/checkpoint.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "6ec01bb8ba156c67837f49686fbdbb72b4abc2d9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11471,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/docs/research/CURRENT_STATE.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "3b8ff97da4ff6e94139e07e4157425dfb0277ded",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 179685,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "bec40dfd0451009b2747be8553632dd8004c3bd1",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 97872,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/docs/research/APPROACHES.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "a2ef97c479f6905b657b4683b186ad7387cafae3",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 97967,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "2ff3bbae448193f12331f2ea068bf39fa6f0de78",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5478,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "3d6cf37de8c1b7f97bd32944f3e92d5c20ed0408",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 99272,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "5a9cda7e1adc2bdd6c351b3db1107b10eb052549",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 17158,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
     }
   ]
 }
