@@ -1,0 +1,475 @@
+{
+  "status": "ALL_NATIVE_BINARY_BYTES_VERIFIED",
+  "native_artifacts": 58,
+  "direct_native_blobs": 55,
+  "multipart_native_artifacts": 3,
+  "raw_parts": 22,
+  "native_bytes": 289999143,
+  "missing_file_reconstruction_exercised": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_paired32_c10_random42.npz",
+  "artifacts": [
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_refined_n16v12b8.byte_shuffled.zip",
+      "bytes": 76209823,
+      "git_blob": "27ca78c7fc04f3bad784c818ac3c951b9aa92584",
+      "sha256": "751a2124a0fc09a2c93b3e06633cfbfb78a0b8ff92f5802a9ac53b0e0ee3d5c8",
+      "delivery": "exact_raw_parts",
+      "parts": 10
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_refined_n16v12b8.npz",
+      "bytes": 78802522,
+      "git_blob": "752dfe05bc6f87b17f7a28f508fa22b6e18cd8bb",
+      "sha256": "d0f0c14afff72621cc4283cfdedae7c15ec138672be3a2691a5dd03cfe1f8086",
+      "delivery": "exact_raw_parts",
+      "parts": 10
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v12b8_vertical_fixed.npz",
+      "bytes": 457528,
+      "git_blob": "d56a15ae1720c5ff0a5b06a546f685e80f99892b",
+      "sha256": "dcb85cae7bb479b23dbf7a7946ae2433acada977bf380c35f35dcdeca4efacb1",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v12b8_vertical_released.npz",
+      "bytes": 753294,
+      "git_blob": "828792f83187f912be2a6fc29d7a38b114887c08",
+      "sha256": "c989fd0e1c9c0183a967cc7bd7e1eed70ca460761f60ef2bbd50beb0d7b181b7",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v8b8_vertical_fixed.npz",
+      "bytes": 166230,
+      "git_blob": "04cea4bd31a0d4fd824d43cbfe6edd94ea8434eb",
+      "sha256": "a3673037206eb345c0ad86c478fb498735dba8ecc93198fc812106a663c8e3d6",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v8b8_vertical_released.npz",
+      "bytes": 235577,
+      "git_blob": "fa3a3f14661782c4ac3fff973acb5239e39dfdae",
+      "sha256": "1f1ebed694dee31e21c87dcfa782967511f24a5b1aabb3409267f269f81ef956",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_crossed_forecast_fixed.npz",
+      "bytes": 5057264,
+      "git_blob": "b1b9fba660d4793335dcb8ed5e31bdeb079b9bb7",
+      "sha256": "9895f36e9536c14880975dda7454f606b3840c272ddd0cfe8d79403eb1b75bda",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_crossed_forecast_released.npz",
+      "bytes": 7410794,
+      "git_blob": "fe8af7e0a9843c1072b5256aa8dd79765094beaa",
+      "sha256": "64a334ea6f4098e42290296c72c25e381074b3d59831629e3dd38295b80900b3",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_phase_checker_fixed.npz",
+      "bytes": 4225115,
+      "git_blob": "5d94addbb746409c50804696ee6289b3ff995f57",
+      "sha256": "a75bc5c5dc461dc8d4c2644f27f8194cc855e3d96c28875e9913d867b58574b2",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_phase_checker_released.npz",
+      "bytes": 6463371,
+      "git_blob": "cde861985c49b475032e12beb704f2ff1b09dda9",
+      "sha256": "edbf61d794fb661d0fb34058ca3197368e53d0fd3bdf886313965393b75c6040",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_spatial_checker_fixed.npz",
+      "bytes": 3919704,
+      "git_blob": "605141584bf2528660861bfdab3e38dc970c4795",
+      "sha256": "12e5accfc07fa71c638459b3b63fd6b1f49c68b7626df634945227d1e456f8f8",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_spatial_checker_released.npz",
+      "bytes": 6299754,
+      "git_blob": "d194ad2880f224a3475888246e1d4d734ef45e1d",
+      "sha256": "825a3a11211f7b560a67a454e69773441491ab204758ac01ddf9b5f163646fa1",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_fixed.npz",
+      "bytes": 3353333,
+      "git_blob": "528078fd87c02874d1a916e9a9b61ed7b05f03df",
+      "sha256": "23fe3ea5e99fc868fafda5af8c6e30f32d5db434c405c49762bb3ff22c250bb2",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_released.npz",
+      "bytes": 5194868,
+      "git_blob": "43eb96669ea96b294465257b01c34b1d895e813d",
+      "sha256": "2643da79a0b9e51fa13108755ad6b3a74969f55a44dc62ee67c0f38f992177c2",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_released_geometry.png",
+      "bytes": 46624,
+      "git_blob": "e58789987c1c6de02a5b7a9613a62c273b013209",
+      "sha256": "b10af70fe83683f666e3122621fd98f24ee5c8c2513f35a52851d1b185302bde",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_forecast_code_fixed.npz",
+      "bytes": 3232760,
+      "git_blob": "6f5b6981a5b1e78f9e4684838036e72b2fccc6db",
+      "sha256": "e01ee1cfe950afa7681e8ba36584e65449c204b1cb7d53f7a6fb1ff7bfc8bb78",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_forecast_code_released.npz",
+      "bytes": 5780554,
+      "git_blob": "73f5421e24440c717cb4b435df30a0e5f0128d63",
+      "sha256": "613b3a97567e223f8cad6e7fcf754c6cbec171496cc4ae7d6a2ca5b97de4c5f5",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_multiscale_transverse_fixed.npz",
+      "bytes": 3062714,
+      "git_blob": "5769750b61c718d5824b8b5124ea9f009d55ccfe",
+      "sha256": "055103cdde48f14a8b48d80128b2bbaf9f8ac7419c4f08474734861ceeea1fcd",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_multiscale_transverse_released.npz",
+      "bytes": 5529749,
+      "git_blob": "689bb290ac36c054153effd772fc3d329e7f36d4",
+      "sha256": "d4a6fd5dda13c6a11cc37104d955a5b831e84f88c25a0e452bcc261bc42e3f27",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_transverse_checker_fixed.npz",
+      "bytes": 3670985,
+      "git_blob": "327f7af40b4dbd306183f19c393f5219fc89e322",
+      "sha256": "8db0d7a94282db35de317b2223152ab21017ff99bdb17802894bc9cdb08b96a2",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_transverse_checker_released.npz",
+      "bytes": 6271476,
+      "git_blob": "3cf60af0b91c80af815554926719d6380ed11aaa",
+      "sha256": "eee103d93eb43c257918b01fd63fba89baa4d47aed59441b29b4e49c37d2a843",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_vertical_fixed.npz",
+      "bytes": 2148813,
+      "git_blob": "82db5ddf4c14f5efa0abe639be604a53b22a2fce",
+      "sha256": "83a0b83f554fe170681524e54561a27f6ce987efaa5cccf1370a0d56cab82b03",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_vertical_released.npz",
+      "bytes": 4376580,
+      "git_blob": "8a325b11b689240f6a4faba8003fff48cca076dc",
+      "sha256": "6163ed478f0ef3bd15009613d878e998433f11b85c047645695e84f053faa66b",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_frozen32_c10_n128.npz",
+      "bytes": 473252,
+      "git_blob": "cbf8f8582c777ad3edf12a2beae0cefb66ecf0d5",
+      "sha256": "79603d02c86131bcb21c08d9671dc04b750e69b059a5b61f7d8dbd0f9cac5bee",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_frozen32_c10_n64.npz",
+      "bytes": 132853,
+      "git_blob": "08e895bc5964c6805b4c568580b3f90fe125f0f7",
+      "sha256": "ceb4bf61cdeb6e470b15ae51058e161437da793a4d81316c8b868edc6e43c506",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_n128_c10.npz",
+      "bytes": 642469,
+      "git_blob": "f0074f8d469d5d2a62d8c50609e6aecab3d7d4ba",
+      "sha256": "917dd63d21753ee722c8c6de64b23c755726ef85cc2d258f31116601920ec3f2",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_n32_c10.npz",
+      "bytes": 48177,
+      "git_blob": "1962194e2a0ac3241eae382000c2e3e3842c3c13",
+      "sha256": "d7f3fded46a7520e7b3964ba73fa75f4670c018922665db8a2821a2621303235",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_n32_c10_geometry.png",
+      "bytes": 112493,
+      "git_blob": "d5549c6d20494b755c984fc85300d1efadb2ea97",
+      "sha256": "655d74b7292eed87fb9b2ef72e40b3399796e9d1e9e909f04705aff61cf81f20",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_n32_c2.npz",
+      "bytes": 42995,
+      "git_blob": "d667009c08ec3082dc5e2eaf351eed40ce8e7901",
+      "sha256": "ab897319ec2bdb73f20f8813e6be90b2b50269d865372134ff72e844ee1d5b18",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_n32_c4.npz",
+      "bytes": 45541,
+      "git_blob": "f9127eee2cdd63c9c936581f21f43e9600fcf433",
+      "sha256": "2173c7d5c5160589cc973bb48180d29a82492c7b8623ba5048559ab5c1b60e73",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_n64_c10.npz",
+      "bytes": 181099,
+      "git_blob": "9ad38a2b462aa063320a56af0d38ea46dc681127",
+      "sha256": "e4c4f2e49a90049d292badacef0899afee1502bd4d45966f6af0018d70c265cc",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_n64_c2.npz",
+      "bytes": 174617,
+      "git_blob": "78ed5b19371147705192fc79b921c0e993f21d28",
+      "sha256": "354b398aa7a36ea3f41d86c12889dc2c2b20f26becd35713d7f3275b5ab97fd9",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_n64_c4.npz",
+      "bytes": 175033,
+      "git_blob": "76f3f22c1421bb446bfa17d981dd3905bf58f289",
+      "sha256": "bf127a5a2ae5c3b7b97b9f9a703129f955d0d7302bef51dacd26932c1ca0388b",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_paired32_c10_b32.npz",
+      "bytes": 943244,
+      "git_blob": "b11edc67bd471d1d134a90d00309eba5654afb3f",
+      "sha256": "786277e319bc20d23a74a4aa300559bc6029969dae323920ce33ebb8a4430de9",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_paired32_c10_b8.npz",
+      "bytes": 247734,
+      "git_blob": "f11cb7a381af3f8e81158a224dc9362258d40037",
+      "sha256": "55791f875dfc299247ac938c62ed8a07a8b0b0af31fc23c551acc9c4a4c6c011",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_paired32_c10_random42.npz",
+      "bytes": 14195997,
+      "git_blob": "1d0a3baa92703709f26b7b58cb179555add761c5",
+      "sha256": "7e199269dda3c863b4884051ca5e9c487fdfb8133e11b65cb104c09ed4819f76",
+      "delivery": "exact_raw_parts",
+      "parts": 2
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_paired64_c10_b32.npz",
+      "bytes": 8139595,
+      "git_blob": "6260e37529fc5f25dea817035d1486d8d58eaeb3",
+      "sha256": "257559fa8ce8ab754e3db40c75771b7add25ce78f9960a78020b57905b44b71c",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_paired64_c10_b8.npz",
+      "bytes": 1792053,
+      "git_blob": "13a0922f53894fd634befb60d2024488d420dcfd",
+      "sha256": "6141775bb970a85047589988579a56dc00913d90d038cb800cb20276f86b7fdf",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_paired64_c10_b8_refined.npz",
+      "bytes": 1766142,
+      "git_blob": "0b3ce6e7678d01b1f47e255018463f87470ab313",
+      "sha256": "6ea45757550d058e8742c5dcec2297a2c7376667128a233f0d608b4e6125a648",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_paired64_time256.npz",
+      "bytes": 1792352,
+      "git_blob": "7243e1d0233b0de26fa72db70ffce2953b7188f3",
+      "sha256": "72b437d208f29ab3bf5b42b674e60017d8258dfa344b69668be8cd8ca0503f12",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_adversarial_paired64_warm32.npz",
+      "bytes": 6716994,
+      "git_blob": "3dacc457c99944f9fb6b8ec66a90b3779a1e0577",
+      "sha256": "3fece1dc91ddeb05001e013d3f28b84388e89d5e14dd25097284ad46652504f3",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_checker_2x2_fixed.npz",
+      "bytes": 1286645,
+      "git_blob": "540b72da9fb105ada54c8d9fa475a5c9fee89643",
+      "sha256": "5fa45ec985a5bb912d25eee017ad4bbbf7a04de8773938168977a3cdb52a074a",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_checker_2x2_released.npz",
+      "bytes": 1960807,
+      "git_blob": "ea9a68053ba23ec01cd595d241228167da1a3021",
+      "sha256": "e60cda6020a0e535a3ab1bb48c0f1b136f8b5ff702b329dabcca6610e43cbf16",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_checker_4x3_fixed.npz",
+      "bytes": 1822622,
+      "git_blob": "66ae2b7667384ff2af9e04ed378f288c6d42d07a",
+      "sha256": "1c159240d94af1a7af9b7ced3b6235ff88041a305f5aa1ffe53f8f11722d7b58",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_checker_4x3_released.npz",
+      "bytes": 2165449,
+      "git_blob": "00824e6c438ea00f5199a1f9acaedaed666384c0",
+      "sha256": "556391850ead7ade469026f774b8fd0e1c3cece801c457abcfec6ec3386a34a0",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_diagonal_1x2v_fixed.npz",
+      "bytes": 1355164,
+      "git_blob": "535b4e888037b15cd0c84fd1bbbe0e78523a5894",
+      "sha256": "d6f2460e9ca4d4e5f479de16abbefdcfe2d3f01958186d92200436dd95148305",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_diagonal_1x2v_released.npz",
+      "bytes": 1501416,
+      "git_blob": "10bacdc074f375883e985764a662c8698b4064ef",
+      "sha256": "f3adc76f3a08364bda3fe16ce179d43ce2b4c9c12f18a4dfcd542214949be97f",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_multiscale_fixed.npz",
+      "bytes": 795915,
+      "git_blob": "febc5a8ae9bfd18c42c70713cb4c336c97dd673a",
+      "sha256": "daef56da774d0b920bb93cd2a0563211e05a07eecf978ab181911dbc6085feed",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_multiscale_released.npz",
+      "bytes": 1317849,
+      "git_blob": "4f12136a8375e0e0dc4dddcc2890c0e86083a7ce",
+      "sha256": "33ba33b5812e64fe36c3c40bc52cfebf8d6c286a59a797305551cf5b76aec32c",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_random_spectral_fixed.npz",
+      "bytes": 1146461,
+      "git_blob": "76325e90467eb1512bc79088219f896039421ad6",
+      "sha256": "2227044621686b65c48ade1ef2d512608ae8182e95194bb5bb7058eae68d7dee",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_random_spectral_released.npz",
+      "bytes": 2007021,
+      "git_blob": "236dfb3b2124e324286b762309d1707b1d4fd25d",
+      "sha256": "6f778dfff600b6461bc7aea084eff3861c2b8cb883b00c5970f5070162466cff",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_sheared_2x1v_fixed.npz",
+      "bytes": 805736,
+      "git_blob": "1782b69c18a609179f643a78748fcf46b71c53ee",
+      "sha256": "685b80f0aa44f1edc18f141810e99737bd1c837ae2d040b64e5372e299312673",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_sheared_2x1v_released.npz",
+      "bytes": 1151405,
+      "git_blob": "c0b1e7d0f2565e04b337937ee08ab04a212c1232",
+      "sha256": "332da8bea3881ec5d1a7596d9028c1ebf1d3da93b44fb429165f6e9e024b9679",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_branch_front_baseline128.npz",
+      "bytes": 905556,
+      "git_blob": "08ceae288c23de5bb87f1f5a05898ef8b30fcc1d",
+      "sha256": "875bd67ad337c0e69b782299fb7a18c4f77388d8583343ef4e2f8542cec3f278",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_frozen_paired32_on128.npz",
+      "bytes": 454074,
+      "git_blob": "08bc50bc24c8067a2b65699979475bbce7ec21dd",
+      "sha256": "6f6c6e57eed2d217389d1361938de021d50e4e6e89e44727586d7754c90609b4",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_frozen_paired32_on64.npz",
+      "bytes": 113703,
+      "git_blob": "e7222b2217563e80be5c7c0f6c34fc108f0a8adc",
+      "sha256": "c2dc2399cfb0cceba54f98b29968eb92c8d5e9310bd0c40878fff87d3a913f57",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_frozen_paired64_on128.npz",
+      "bytes": 454284,
+      "git_blob": "a7aa93fb4b4ee1900a678f85513c26a6cf07a7f3",
+      "sha256": "bddbe2bac477feab5d1187717d511d41189a4a095c80a9c21bcb0de5ff04b8cf",
+      "delivery": "native_blob",
+      "parts": 0
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/results/challenge_n128_saved_row_verification.npz",
+      "bytes": 462964,
+      "git_blob": "8d1e2ef48386d8a242e766942d5c86faf1fef9e0",
+      "sha256": "d1270b92f9205a3fbffbea92193375e924ea292f2d41d9e68ac6e1b76289c523",
+      "delivery": "native_blob",
+      "parts": 0
+    }
+  ]
+}

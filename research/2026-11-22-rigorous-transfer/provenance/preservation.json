@@ -231,6 +231,96 @@
       "object_type": "blob",
       "size_bytes": 7148,
       "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/README.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "56cac0ceca84ed67691ddf7d30711d6bc1843984",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5259,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/SUMMARY.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "3618c48f7e121fc9d79e156f357835e31fefdfaf",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 86928,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/checkpoint.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "3322109789dd363a22aa448213f3e078161602c1",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11327,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/docs/research/CURRENT_STATE.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "98860ce2ca370878f147600be8273709c7e4cb3c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 178950,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "214d8b00e4c1efd9f2beb4aabe553d3c7f0aa52e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 97137,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/docs/research/APPROACHES.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "e1ee6ea6cc6ed9117557bcab07f4bf349f2672b8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 97232,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "e5cea21fc5ffaa243c5451bf991a980d0ddb85fb",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4055,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "f3062620dd1397f6b7e1450d75ca6f8e4c73618b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 84471,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "a08adf1ad35ef0ddbb82bdbf7682534e44908554",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11972,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
     }
   ]
 }

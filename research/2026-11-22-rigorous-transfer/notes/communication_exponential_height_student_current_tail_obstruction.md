@@ -203,8 +203,11 @@ Any coordinatewise increasing degree-one overlap of two source measures
 therefore obeys the same minorant. In particular a nonzero coarse
 overlap produces an observation-tail floor of order tau^C. If the
 source measures vary but retain positive mass in one common compact
-set, a strictly positive coarse kernel gives a uniform version of this
-floor by the same compact minorization argument as SGC35.
+set, assume additionally a UNIFORM positive coarse-kernel minorant on
+the relevant source/output compact sets (for example, continuity plus
+strict positivity there). This gives a uniform version of the floor
+by the same compact minorization argument as SGC35. Pointwise
+positivity alone for an arbitrary kernel would not suffice.
 
 Thus a proof based only on a pointwise relative-copy bound cannot also
 claim an observation-tail estimate o(tau^C) for two nonvanishing
@@ -219,3 +222,9 @@ positive derivative reserve, or a correlated observation may do better
 than E4 plus E15. This note rules out only the proposed closure that
 discards all such structure and tries to beat polynomial tails by
 increasing beta.
+
+Scope clarification after independent review: predecessor
+**09109b92a78b3531658cddeabf4fef1b1a4cef4e** is preserved at
+`communication_est_predecessor_09109b92.md`. Section 5 now explicitly
+requires a uniform coarse compact minorant for its varying-source
+corollary. The fixed-source identity and all Student formulas are unchanged.
