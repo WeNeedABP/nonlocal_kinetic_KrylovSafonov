@@ -1,0 +1,97 @@
+{
+  "metadata": {
+    "nx": 128,
+    "nv": 256,
+    "control_x": 32,
+    "control_v": 64,
+    "xperiod": 2.0,
+    "velocity_radius": 2.0,
+    "dx": 0.015625,
+    "hv": 0.015625,
+    "separation": 0.0625,
+    "separation_cells": 4,
+    "horizon": 1.0,
+    "steps": 256,
+    "blocks": 8,
+    "dt": 0.00390625,
+    "collision_substeps": 18,
+    "collision_dt": 0.00021701388888888888,
+    "largest_outgoing_euler_mass": 0.6944374722875,
+    "sigma": 1.0,
+    "kernel_lambda": 1.0,
+    "kernel_Lambda": 10.0,
+    "mark_bands": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      "infinity"
+    ],
+    "small_cell_correction": true,
+    "small_cell_correction_rates": [
+      32.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "band_rates": [
+      312.0,
+      4.0,
+      2.0,
+      1.0,
+      0.9967872300799491
+    ],
+    "minimum_mark_over_kinetic_separation": 0.0625,
+    "upwind_transport_max_diffusion_coefficient": 0.010687589438990414,
+    "upwind_transport_sd_bound": 0.14620252692064126,
+    "transport": "exact positive upwind semigroup; Strang half steps",
+    "collision": "source-row explicit Euler; exact cell-integrated Cauchy marks and central second-moment correction",
+    "scope": "periodic finite grid; optimized achieved value only; no continuum or classical certificate"
+  },
+  "seed": 0,
+  "start": "lower",
+  "baselines": {
+    "constant_lower": 0.05865383761209066,
+    "constant_upper": 0.1361602966220797
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "objective": 0.5859732318082524,
+      "frank_wolfe_gap": 0.010506410038526903,
+      "elapsed_seconds": 22.45677601600073,
+      "minimum_fT": 1.7193737587795077e-05,
+      "maximum_fT": 0.9999827516652509,
+      "initial_covector_mass": -5.551115123125783e-16,
+      "dual_agreement_error": 8.881784197001252e-16,
+      "initial_positive_mass": 0.5859732318082524,
+      "initial_negative_mass": 0.5859732318082531,
+      "stop_reason": "iterations"
+    }
+  ],
+  "elapsed_seconds": 22.487002491001476,
+  "forward_adjoint_calls": 4,
+  "optimization": "exact free-u0 sign selection; nonconvex Frank-Wolfe row ascent with Armijo",
+  "code_sha256": "683e966af7600cf2588a7e8fbd23d26d474c1c4dce2e4f4a8146f959d0d64bd2",
+  "numpy_version": "2.3.5",
+  "precision": "float64",
+  "final": true,
+  "control_sha256": "fd02284921451cc91c15cde645cc6825c02136a2f9690e0673a40d1e0e54fd52",
+  "control_statistics": {
+    "minimum": 1.0,
+    "maximum": 9.985483870967741,
+    "mean": 4.852227546938003,
+    "std": 4.430687264724156,
+    "near_lower_fraction": 0.465185546875,
+    "near_upper_fraction": 0.0,
+    "band_means": [
+      5.353669197328629,
+      4.65498302828881,
+      4.505142507245464,
+      4.886831763482862,
+      4.8605112383442535
+    ]
+  }
+}

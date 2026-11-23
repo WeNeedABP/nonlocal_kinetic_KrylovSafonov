@@ -1,0 +1,85 @@
+{
+  "runs": [
+    {
+      "pattern": "vertical",
+      "fixed": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_fixed.json",
+      "released": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_released.json",
+      "fixed_value": 0.6752578173802326,
+      "released_value": 0.6847891965354654,
+      "released_geometry": {
+        "free_objective": 0.6847891965354654,
+        "best_x2_v2_independent_initial": 0.6744295317678486,
+        "best_velocity_independent_initial": 0.6846320526277205,
+        "best_x1_only_initial": 0.6731009939064176,
+        "transverse_pair_gain": 0.01035966476761685,
+        "transverse_pair_dependence_fraction": 0.08172607421875,
+        "full_velocity_gain": 0.0001571439077449055
+      }
+    },
+    {
+      "pattern": "spatial_checker",
+      "fixed": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_spatial_checker_fixed.json",
+      "released": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_spatial_checker_released.json",
+      "fixed_value": 0.5667819673651588,
+      "released_value": 0.698444344889991,
+      "released_geometry": {
+        "free_objective": 0.698444344889991,
+        "best_x2_v2_independent_initial": 0.6734344638501955,
+        "best_velocity_independent_initial": 0.6983357745833322,
+        "best_x1_only_initial": 0.6734344638501956,
+        "transverse_pair_gain": 0.025009881039795512,
+        "transverse_pair_dependence_fraction": 0.12396240234375,
+        "full_velocity_gain": 0.00010857030665878398
+      }
+    },
+    {
+      "pattern": "crossed_forecast",
+      "fixed": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_crossed_forecast_fixed.json",
+      "released": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_crossed_forecast_released.json",
+      "fixed_value": 0.5598102011394864,
+      "released_value": 0.6901672727681265,
+      "released_geometry": {
+        "free_objective": 0.6901672727681265,
+        "best_x2_v2_independent_initial": 0.672538414663409,
+        "best_velocity_independent_initial": 0.6900330229388514,
+        "best_x1_only_initial": 0.6725384146634089,
+        "transverse_pair_gain": 0.017628858104717482,
+        "transverse_pair_dependence_fraction": 0.11376953125,
+        "full_velocity_gain": 0.00013424982927512374
+      }
+    },
+    {
+      "pattern": "phase_checker",
+      "fixed": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_phase_checker_fixed.json",
+      "released": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_phase_checker_released.json",
+      "fixed_value": 0.5593110726555435,
+      "released_value": 0.6877606475420474,
+      "released_geometry": {
+        "free_objective": 0.6877606475420474,
+        "best_x2_v2_independent_initial": 0.674880026302966,
+        "best_velocity_independent_initial": 0.6871872511901324,
+        "best_x1_only_initial": 0.6742804748481068,
+        "transverse_pair_gain": 0.012880621239081402,
+        "transverse_pair_dependence_fraction": 0.1014404296875,
+        "full_velocity_gain": 0.0005733963519150009
+      }
+    }
+  ],
+  "arguments": {
+    "verify": false,
+    "nx": 16,
+    "nv": 8,
+    "steps": 128,
+    "blocks": 8,
+    "contrast": 10.0,
+    "aliases": 32,
+    "pattern": "all",
+    "seed": 91300,
+    "phase_seconds": 240.0,
+    "iterations": 120,
+    "output": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8"
+  },
+  "elapsed_seconds": 1724.233003467998,
+  "code_sha256": "e1ae0ee8ebe9170029c522ac3aabd5b0f3f29d62a7782abfa03e19c953689b6d",
+  "final": true
+}

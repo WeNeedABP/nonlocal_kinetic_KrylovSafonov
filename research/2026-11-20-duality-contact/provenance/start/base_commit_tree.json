@@ -1,0 +1,21 @@
+{
+  "commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+  "tree": "209c2d04f890b4857533c63340e6bfc2950658ae",
+  "branch": "main",
+  "entries": 10413,
+  "truncated": false,
+  "source_hashes": {
+    "README.md": "2e4199fdb1a488592b74a4c3cf09d6010ba8b49b",
+    "SUMMARY.md": "c08471c47b3a89ad398a309f776aefff959350cb",
+    "checkpoint.md": "a2d8597d1094cf59529d6f47643878d706dd4d86",
+    "AGENTS.md": "6176a3d2691c3d5d554ec415f1d891f356ce16a8",
+    "mathematical_research_goal.md": "64805277286a091ae28f0cbea6b485e5fb8ce8d3",
+    "docs/research/TARGET.md": "7cec0ec9965a2ec783f4c80b2af915ee29632f24",
+    "docs/research/CURRENT_STATE.md": "4bea42a72af2d92fb983be57de4ce0609c625367",
+    "docs/research/OPEN_PROBLEMS.md": "42cb72740955228c7c8636055bb8f1680d04dc96",
+    "docs/research/APPROACHES.md": "c83988bbf45814454f1f3a4fdb13d11cc553d7d0",
+    "docs/research/ORGANIZATION.md": "6e88b82e674ef294ac4367ee32deccf6dc568fdd",
+    "docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md": "ff378f686d6d92d127d1f4e4937060af40b2bb4f",
+    "research/2026-11-20-duality-regularisation/SOURCE_INDEX.md": "4c6bb16c4f0d1b26b6a22aae78ee054c309e5340"
+  }
+}

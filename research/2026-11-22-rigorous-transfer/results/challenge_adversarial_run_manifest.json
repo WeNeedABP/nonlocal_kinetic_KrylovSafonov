@@ -1,0 +1,517 @@
+{
+  "status": "NUMERICAL_DIAGNOSTIC; no continuum or target resolution",
+  "observed_utc": "2026-11-22 09:09:47 UTC",
+  "fixed_project_start_utc": "2026-11-22 08:09:04 UTC",
+  "fixed_project_deadline_utc": "2026-11-22 18:09:04 UTC",
+  "antecedent": {
+    "path": "research/2026-11-15-continuation/code/common_row_resolved_kinetic_probe.py",
+    "git_blob": "869a022794e8329b1eb04f55a09c0b41d340af5e"
+  },
+  "warm_start_dependencies": {
+    "challenge_adversarial_frozen32_c10_n64": "challenge_adversarial_n32_c10; bilinear source-control interpolation; fixed physical separation .0625",
+    "challenge_adversarial_frozen32_c10_n128": "challenge_adversarial_n32_c10; bilinear source-control interpolation; fixed physical separation .0625",
+    "challenge_adversarial_paired32_c10_b8": "exact fixed-band-to-paired lift of challenge_adversarial_n32_c10",
+    "challenge_adversarial_paired32_c10_b32": "same lift; repeat each of8timeblocks four times",
+    "challenge_adversarial_paired64_c10_b8": "exact fixed-band-to-paired lift of challenge_adversarial_n64_c10",
+    "challenge_adversarial_paired64_c10_b8_refined": "continue challenge_adversarial_paired64_c10_b8",
+    "challenge_adversarial_paired64_warm32": "q-only archive; exact fourfold time-block repetition of challenge_adversarial_paired64_c10_b8; reproducibly redundant",
+    "challenge_adversarial_paired64_c10_b32": "challenge_adversarial_paired64_warm32",
+    "challenge_adversarial_paired64_time256": "frozen challenge_adversarial_paired64_c10_b8,256macrosteps,cfl.35",
+    "challenge_adversarial_paired32_c10_random42": "independent uniform interior start,seed42",
+    "challenge_frozen_paired32_on64": "frozen physical mark cells and bilinear source interpolation from challenge_adversarial_paired32_c10_b32",
+    "challenge_frozen_paired32_on128": "same source and physical row as challenge_frozen_paired32_on64",
+    "challenge_frozen_paired64_on128": "frozen physical mark cells and bilinear source interpolation from challenge_adversarial_paired64_c10_b8",
+    "challenge_n128_saved_row_verification": "unchanged grid and saved q from challenge_adversarial_n128_c10; verifies saved field under current fixed-band code"
+  },
+  "provenance_corrections": [
+    {
+      "result": "results/challenge_adversarial_n128_c10.json",
+      "recorded_code_sha256": "36d7116f31554f3c6cd15909cd4ba3ae97361c8479389be441b0bf69b841892b",
+      "executed_code_sha256": "683e966af7600cf2588a7e8fbd23d26d474c1c4dce2e4f4a8146f959d0d64bd2",
+      "executed_source": "versions/challenge_adversarial_kinetic_oscillation_683e966a.py",
+      "reason": "Old save() hashed the file at save time while a later version was written. The running interpreter retained the original code. Current version captures its hash on import. Saved-row replay is separately recorded."
+    }
+  ],
+  "version_recovery": {
+    "path": "versions/challenge_adversarial_kinetic_oscillation_5cfa2fa8.py",
+    "method": "Exact one-line reversal of cfl=.3*8/nt to cfl=.3 in preserved683e version; SHA256 matches the original verification JSON exactly.",
+    "sha256": "5cfa2fa8caa2df0b45b941d55533fc0c5a14d5fe39460938ebcf11ebf3c519cb"
+  },
+  "execution_notes": [
+    "Runtime budgets are checked between optimisation iterations, so actual elapsed time can exceed the budget by one iteration.",
+    "Job elapsed times are monotonic process measurements and cannot be added to infer wall-clock project elapsed time because jobs ran concurrently.",
+    "Rows in the NPZ results are shared by both point evaluations.",
+    "The warm32 NPZ is exactly reproducible by numpy.repeat(q,4,axis=0) and contains no independent result.",
+    "Compiled shared libraries are reproducible build products outside the repository and are not included."
+  ],
+  "files": [
+    {
+      "path": "scripts/challenge_adversarial_kinetic_oscillation.py",
+      "bytes": 27495,
+      "sha256": "4fab68db73170e806a4f3dfb7148493c49c2bf3bb06ed5b957d5a20f0bdb1caa",
+      "git_blob": "667b6015b04af02fae65aa44de357446631a1539"
+    },
+    {
+      "path": "scripts/challenge_continuous_x_uniformization.cpp",
+      "bytes": 3628,
+      "sha256": "acc6b713f91f039072ed6b84821caba4e33f7548ba9df1f5fcdbee28b4205065",
+      "git_blob": "a893d6818e8b7dae82733f6f5ef1b598ad37f26a"
+    },
+    {
+      "path": "scripts/challenge_continuous_x_uniformization.py",
+      "bytes": 8186,
+      "sha256": "ee3f6a180021ec701684d61839d270be2e50b342361eb30ba42d89f066b4beeb",
+      "git_blob": "d2975d37f93d8822a3aa83c46c8f14e4f3fcbd7a"
+    },
+    {
+      "path": "scripts/challenge_frozen_row_replay.py",
+      "bytes": 5501,
+      "sha256": "b1d669ba79e0c3064d261241b5f06f3143554781c221bc255e0e02443a689275",
+      "git_blob": "1eaaff1f7479c1e3d224082d8bc75800d4536d0b"
+    },
+    {
+      "path": "scripts/challenge_paired_accel.cpp",
+      "bytes": 2448,
+      "sha256": "460931a1fecf84a5cdac80a92daa897e24de28d52c6e856bf2105476e58014bb",
+      "git_blob": "f3a70730a766ad1f02961f908820ca62cb5e331c"
+    },
+    {
+      "path": "scripts/challenge_paired_accel.py",
+      "bytes": 2309,
+      "sha256": "bebb2ea5dc6f4588f1ab4197c9fe576fef8f4b9c1370f8eaa272ba4575101aaa",
+      "git_blob": "327691f96cdb3438a876e0e4ec16083eafbd215b"
+    },
+    {
+      "path": "versions/challenge_adversarial_kinetic_oscillation_36d7116f.py",
+      "bytes": 25866,
+      "sha256": "36d7116f31554f3c6cd15909cd4ba3ae97361c8479389be441b0bf69b841892b",
+      "git_blob": "dc7904bc7bcbe87e17134e1bbf37ffc0628039da"
+    },
+    {
+      "path": "versions/challenge_adversarial_kinetic_oscillation_5cfa2fa8.py",
+      "bytes": 21445,
+      "sha256": "5cfa2fa8caa2df0b45b941d55533fc0c5a14d5fe39460938ebcf11ebf3c519cb",
+      "git_blob": "b7bad36b9c0278cf6aa61db6bfc4e65993f404fb"
+    },
+    {
+      "path": "versions/challenge_adversarial_kinetic_oscillation_683e966a.py",
+      "bytes": 21450,
+      "sha256": "683e966af7600cf2588a7e8fbd23d26d474c1c4dce2e4f4a8146f959d0d64bd2",
+      "git_blob": "39eb83e96916856109180cdd5cb72e1412290182"
+    },
+    {
+      "path": "versions/challenge_continuous_x_uniformization_70c59545.py",
+      "bytes": 7422,
+      "sha256": "70c59545caf217659f1bb364fd67ab85941e7e62338ddaa71418146e8d3b4640",
+      "git_blob": "0561c0ade595a4f8c721a4c1e23c2f43199ee463"
+    },
+    {
+      "path": "results/challenge_adversarial_frozen32_c10_n128.json",
+      "bytes": 2750,
+      "sha256": "8760483c7f3e7c1a235238749a9c026cee61989d016cd230ec551da0f307de62",
+      "git_blob": "8f7ee4ab8aecc1d823fdef536d37e875e519c4ac"
+    },
+    {
+      "path": "results/challenge_adversarial_frozen32_c10_n128.jsonl",
+      "bytes": 387,
+      "sha256": "198c97d0e6638f5825fe480069630befee6f239059b2334de43c45a2dc4e30f9",
+      "git_blob": "c66dd0de6116dac224ecca61e2bae49c5803c7b1"
+    },
+    {
+      "path": "results/challenge_adversarial_frozen32_c10_n128.npz",
+      "bytes": 473252,
+      "sha256": "79603d02c86131bcb21c08d9671dc04b750e69b059a5b61f7d8dbd0f9cac5bee",
+      "git_blob": "cbf8f8582c777ad3edf12a2beae0cefb66ecf0d5"
+    },
+    {
+      "path": "results/challenge_adversarial_frozen32_c10_n64.json",
+      "bytes": 2729,
+      "sha256": "cee5fa1c82502ea219fbe0085329afa46ce91be0495f1d7399e36f88f5f0bf4f",
+      "git_blob": "ee92ace65df694247db28d809a55dc8fdfeeaa2c"
+    },
+    {
+      "path": "results/challenge_adversarial_frozen32_c10_n64.jsonl",
+      "bytes": 368,
+      "sha256": "f6ad4f14c524c503a0ceedf13d61f265ce56d4d85811cff625418ad328bc61b1",
+      "git_blob": "1db5f2adf364826b35715cdf6f3cffcb41af8787"
+    },
+    {
+      "path": "results/challenge_adversarial_frozen32_c10_n64.npz",
+      "bytes": 132853,
+      "sha256": "ceb4bf61cdeb6e470b15ae51058e161437da793a4d81316c8b868edc6e43c506",
+      "git_blob": "08e895bc5964c6805b4c568580b3f90fe125f0f7"
+    },
+    {
+      "path": "results/challenge_adversarial_geometry_statistics.json",
+      "bytes": 658,
+      "sha256": "3c9978cc76299816ef814afe6f2487e2878f50e01d47c9b026b036043d8c60ec",
+      "git_blob": "9fdca437862765a99a232a4c34c56fde4649b5b3"
+    },
+    {
+      "path": "results/challenge_adversarial_n128_c10.json",
+      "bytes": 8562,
+      "sha256": "f7e69d1af8bd84d6e07f581f135f5e9efe2f2ca7b5d9dd509b2232eed5cf450e",
+      "git_blob": "8ca70e586a24fd122136b8c2188ba2aecbd4e1db"
+    },
+    {
+      "path": "results/challenge_adversarial_n128_c10.jsonl",
+      "bytes": 4656,
+      "sha256": "0d343ab27d5a5148eb55d7081fcb0005d76a6923221e97250d69f9ed8b626e0a",
+      "git_blob": "11c5a12f77a9bc13cb529ed835fbce2607fea5a1"
+    },
+    {
+      "path": "results/challenge_adversarial_n128_c10.npz",
+      "bytes": 642469,
+      "sha256": "917dd63d21753ee722c8c6de64b23c755726ef85cc2d258f31116601920ec3f2",
+      "git_blob": "f0074f8d469d5d2a62d8c50609e6aecab3d7d4ba"
+    },
+    {
+      "path": "results/challenge_adversarial_n32_c10.json",
+      "bytes": 18509,
+      "sha256": "419df8dfcb6e069092acccece7bb3eba7be8a1f2056afc47d49ed0a5a3e8132b",
+      "git_blob": "0109dda439a8feaf826a2bb8c38e1d25e72b502a"
+    },
+    {
+      "path": "results/challenge_adversarial_n32_c10.jsonl",
+      "bytes": 11861,
+      "sha256": "1bcb51c1bddac3a7c5f473b94a20eacc430efede618b8ca664febb4af89475b1",
+      "git_blob": "8de2b348e04a0e9ca2f7cc8cbbf8400559a201cc"
+    },
+    {
+      "path": "results/challenge_adversarial_n32_c10.npz",
+      "bytes": 48177,
+      "sha256": "d7f3fded46a7520e7b3964ba73fa75f4670c018922665db8a2821a2621303235",
+      "git_blob": "1962194e2a0ac3241eae382000c2e3e3842c3c13"
+    },
+    {
+      "path": "results/challenge_adversarial_n32_c10_geometry.png",
+      "bytes": 112493,
+      "sha256": "655d74b7292eed87fb9b2ef72e40b3399796e9d1e9e909f04705aff61cf81f20",
+      "git_blob": "d5549c6d20494b755c984fc85300d1efadb2ea97"
+    },
+    {
+      "path": "results/challenge_adversarial_n32_c2.json",
+      "bytes": 9018,
+      "sha256": "d075b15cc3bb0e013a8cb3757dd2dbfc54d98e9cfe87527221ff5ede3b668431",
+      "git_blob": "bd7609e004c92c3e536be3f5cdf7b930d07e468f"
+    },
+    {
+      "path": "results/challenge_adversarial_n32_c2.jsonl",
+      "bytes": 4996,
+      "sha256": "dc879e95e530e04958778be1f8ffc0338bf03f76c087009594efe0c601b79ebc",
+      "git_blob": "cac3ddf1e9171e08ac32cf29697e587b4b947bc5"
+    },
+    {
+      "path": "results/challenge_adversarial_n32_c2.npz",
+      "bytes": 42995,
+      "sha256": "ab897319ec2bdb73f20f8813e6be90b2b50269d865372134ff72e844ee1d5b18",
+      "git_blob": "d667009c08ec3082dc5e2eaf351eed40ce8e7901"
+    },
+    {
+      "path": "results/challenge_adversarial_n32_c4.json",
+      "bytes": 18559,
+      "sha256": "e10b2f5795e4d37ea4d3ef0769d374003fb6988e3f59492e4873000adb66781a",
+      "git_blob": "f6ff80c4d1bd386290b798964ebfc33a3da4a8f6"
+    },
+    {
+      "path": "results/challenge_adversarial_n32_c4.jsonl",
+      "bytes": 11921,
+      "sha256": "6c1df890205b6cd9be69c1e3b257d0a6f93e0ae7aec87dac1f61b49eda73d224",
+      "git_blob": "29ee577fe4401f60293a427949ebe09776593522"
+    },
+    {
+      "path": "results/challenge_adversarial_n32_c4.npz",
+      "bytes": 45541,
+      "sha256": "2173c7d5c5160589cc973bb48180d29a82492c7b8623ba5048559ab5c1b60e73",
+      "git_blob": "f9127eee2cdd63c9c936581f21f43e9600fcf433"
+    },
+    {
+      "path": "results/challenge_adversarial_n64_c10.json",
+      "bytes": 18608,
+      "sha256": "4f640086760de5e5c652ed1ac598504bdb75041b4bf4af6a4651041426a6642a",
+      "git_blob": "b19ab4741a21c488b3a5c5267bb46897a12cd5c1"
+    },
+    {
+      "path": "results/challenge_adversarial_n64_c10.jsonl",
+      "bytes": 11930,
+      "sha256": "3a58f4923d76ca4044e617844a04fe31f3bd321d635b1bd14307ba8c28921b8c",
+      "git_blob": "79a254a0b3aa8627edd165b60161d975f8bcf976"
+    },
+    {
+      "path": "results/challenge_adversarial_n64_c10.npz",
+      "bytes": 181099,
+      "sha256": "e4c4f2e49a90049d292badacef0899afee1502bd4d45966f6af0018d70c265cc",
+      "git_blob": "9ad38a2b462aa063320a56af0d38ea46dc681127"
+    },
+    {
+      "path": "results/challenge_adversarial_n64_c2.json",
+      "bytes": 18705,
+      "sha256": "8ecd41d5fdaa616ffc2a57a9592aac1289e5bffdf1faf089cf7b9b6ed314f57d",
+      "git_blob": "b354fbe195e7a7860c7dbce5d5afd8b310ba033b"
+    },
+    {
+      "path": "results/challenge_adversarial_n64_c2.jsonl",
+      "bytes": 12035,
+      "sha256": "3d7a339d9830da33cc5fff0b172935d0be721dd17a25bbc5148d2366becbd5e3",
+      "git_blob": "14bd3eef66f3132392c15df4ea3da1d27050ad05"
+    },
+    {
+      "path": "results/challenge_adversarial_n64_c2.npz",
+      "bytes": 174617,
+      "sha256": "354b398aa7a36ea3f41d86c12889dc2c2b20f26becd35713d7f3275b5ab97fd9",
+      "git_blob": "78ed5b19371147705192fc79b921c0e993f21d28"
+    },
+    {
+      "path": "results/challenge_adversarial_n64_c4.json",
+      "bytes": 18651,
+      "sha256": "c0d18c5ae2f8d8e9a036e251faaf1dc55e8a7bcbdb7d7d2889d72e387f14b2f1",
+      "git_blob": "506d8c4c664dbf2e9a90cc2f9020df3f4ff6b1a9"
+    },
+    {
+      "path": "results/challenge_adversarial_n64_c4.jsonl",
+      "bytes": 11983,
+      "sha256": "85ccbec1535fb9b780660cd6bb1aeee86f89c37930dc84e15f0408bce8649f87",
+      "git_blob": "bf8054ef155d6a61e5723e3fdb4547b8d932d7d6"
+    },
+    {
+      "path": "results/challenge_adversarial_n64_c4.npz",
+      "bytes": 175033,
+      "sha256": "bf127a5a2ae5c3b7b97b9f9a703129f955d0d7302bef51dacd26932c1ca0388b",
+      "git_blob": "76f3f22c1421bb446bfa17d981dd3905bf58f289"
+    },
+    {
+      "path": "results/challenge_adversarial_paired32_c10_b32.json",
+      "bytes": 20394,
+      "sha256": "6a992cece3802bd0754219d293758ee6e9dfe82112a7220405fb9f4acbbdd060",
+      "git_blob": "b3fe9b295380e089ea4393f030748e20e512fed0"
+    },
+    {
+      "path": "results/challenge_adversarial_paired32_c10_b32.jsonl",
+      "bytes": 11920,
+      "sha256": "1ef53fb38b5446f8b2fd94060b326788da6f2446f3b6b16475ea4d086ff8c59b",
+      "git_blob": "1452f261e0ea958348ac8fb737659d78b0880387"
+    },
+    {
+      "path": "results/challenge_adversarial_paired32_c10_b32.npz",
+      "bytes": 943244,
+      "sha256": "786277e319bc20d23a74a4aa300559bc6029969dae323920ce33ebb8a4430de9",
+      "git_blob": "b11edc67bd471d1d134a90d00309eba5654afb3f"
+    },
+    {
+      "path": "results/challenge_adversarial_paired32_c10_b8.json",
+      "bytes": 20350,
+      "sha256": "2e12e79b63af6bb8fd50b71d91496de4eb75d0ea56e3c618bb2157c438a9181f",
+      "git_blob": "5f7145f1d23b63f39e45e864e15119b28a183ea2"
+    },
+    {
+      "path": "results/challenge_adversarial_paired32_c10_b8.jsonl",
+      "bytes": 11874,
+      "sha256": "f5676abfb8d7698cb79df495cabaa055d4413bcaa580693eb1bfca9049caea16",
+      "git_blob": "af5a024f87794239b385206b8c05c161a4a1cdf7"
+    },
+    {
+      "path": "results/challenge_adversarial_paired32_c10_b8.npz",
+      "bytes": 247734,
+      "sha256": "55791f875dfc299247ac938c62ed8a07a8b0b0af31fc23c551acc9c4a4c6c011",
+      "git_blob": "f11cb7a381af3f8e81158a224dc9362258d40037"
+    },
+    {
+      "path": "results/challenge_adversarial_paired32_c10_random42.json",
+      "bytes": 25952,
+      "sha256": "219c82633d128112aff2b7562c362797852ba477a9b116818024b72c99521a1f",
+      "git_blob": "29020f43844bcc78d036194b7ed19f3ae30be1d8"
+    },
+    {
+      "path": "results/challenge_adversarial_paired32_c10_random42.jsonl",
+      "bytes": 15784,
+      "sha256": "eda1c32e5a02167cf24e819112d6726b00ea009be5dc68f002d66d7ea22d7c14",
+      "git_blob": "c8f84a878013dbae1ea30ef098b58d2ecbe2ba3b"
+    },
+    {
+      "path": "results/challenge_adversarial_paired32_c10_random42.npz",
+      "bytes": 14195997,
+      "sha256": "7e199269dda3c863b4884051ca5e9c487fdfb8133e11b65cb104c09ed4819f76",
+      "git_blob": "1d0a3baa92703709f26b7b58cb179555add761c5"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_c10_b32.json",
+      "bytes": 16884,
+      "sha256": "40a5a3895e1ecb705cfa05c8986edfbb2e996f442c39470acbbe50f62c6fb13b",
+      "git_blob": "b1b926bcd5dfe2eedd4a14c5ab1384cb26ff6990"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_c10_b32.jsonl",
+      "bytes": 7749,
+      "sha256": "72aa64515098f67626f3690a65f24b9b58e7b77eeb98a9ed195907a074297820",
+      "git_blob": "64ce35b130fcebcc3de78dc6e385a3e7b7fbe366"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_c10_b32.npz",
+      "bytes": 8139595,
+      "sha256": "257559fa8ce8ab754e3db40c75771b7add25ce78f9960a78020b57905b44b71c",
+      "git_blob": "6260e37529fc5f25dea817035d1486d8d58eaeb3"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_c10_b8.json",
+      "bytes": 8173,
+      "sha256": "d3c7d2872759dcb1de24738b039f969a808bfb4f5b97e6bb34d422301cef5b4a",
+      "git_blob": "98d29edf837d9a3114ab3ad0cd63112f03172e7f"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_c10_b8.jsonl",
+      "bytes": 1557,
+      "sha256": "e36e572489a1c1565fe0277cfd3f8e0afb2ba0c676ed7a3513251d200d7d76da",
+      "git_blob": "890b94164f9033e8451c210579725cc1954eef23"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_c10_b8.npz",
+      "bytes": 1792053,
+      "sha256": "6141775bb970a85047589988579a56dc00913d90d038cb800cb20276f86b7fdf",
+      "git_blob": "13a0922f53894fd634befb60d2024488d420dcfd"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_c10_b8_refined.json",
+      "bytes": 17417,
+      "sha256": "f9b4b51cf3c15e6f4a3fe6e060918cbcb2cba5117124f8ff39c163f039c74d9e",
+      "git_blob": "269d54cefbb3b8fc29895be9bb50ad313bb79af2"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_c10_b8_refined.jsonl",
+      "bytes": 8135,
+      "sha256": "2024247a959e31cc69824c9b5087e4600173718de46ea67820e756cc4b9a63ca",
+      "git_blob": "7600a8fcda2b0dc6c0d9d2deba1cad6f49c2a621"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_c10_b8_refined.npz",
+      "bytes": 1766142,
+      "sha256": "6ea45757550d058e8742c5dcec2297a2c7376667128a233f0d608b4e6125a648",
+      "git_blob": "0b3ce6e7678d01b1f47e255018463f87470ab313"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_time256.json",
+      "bytes": 6837,
+      "sha256": "f566965e1ed09a8f2fc2742d59ceae202b45d80f106f423d9c7a7bbfd23d59ed",
+      "git_blob": "445020132d409f483d679ec319ce4c58ea9a04c4"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_time256.jsonl",
+      "bytes": 390,
+      "sha256": "566a8560f6a0924ed17c449d16a4fee3adb00f6f166efcf896b76e3188d0b74b",
+      "git_blob": "3110baa3d4535f96f2052367e8a21fff4d21bdf7"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_time256.npz",
+      "bytes": 1792352,
+      "sha256": "72b437d208f29ab3bf5b42b674e60017d8258dfa344b69668be8cd8ca0503f12",
+      "git_blob": "7243e1d0233b0de26fa72db70ffce2953b7188f3"
+    },
+    {
+      "path": "results/challenge_adversarial_paired64_warm32.npz",
+      "bytes": 6716994,
+      "sha256": "3fece1dc91ddeb05001e013d3f28b84388e89d5e14dd25097284ad46652504f3",
+      "git_blob": "3dacc457c99944f9fb6b8ec66a90b3779a1e0577"
+    },
+    {
+      "path": "results/challenge_adversarial_verification.json",
+      "bytes": 8119,
+      "sha256": "a734ab327bb58621aee02f82691209bf0d55dd1d361a0b3b97a3220632c9d799",
+      "git_blob": "b3a6f6ab0eb436d1ce5385744da7aca3620a57be"
+    },
+    {
+      "path": "results/challenge_adversarial_verification_fixed_cfl.json",
+      "bytes": 8161,
+      "sha256": "6894df98fd8098ca956e2270c4c6fdb00dae611e44eaa9d5014f333097ad7aa6",
+      "git_blob": "04f1a1d787b1c511101cba8e46e85ad5f5238af7"
+    },
+    {
+      "path": "results/challenge_adversarial_verification_native.json",
+      "bytes": 9651,
+      "sha256": "a20020329a2e089142aaf867dd49f80eac5958f61189aae8265bf33dcf9a430c",
+      "git_blob": "90973b7c2a7ba1b609cefe08fa663d48476e70b0"
+    },
+    {
+      "path": "results/challenge_adversarial_verification_paired.json",
+      "bytes": 8911,
+      "sha256": "4c3ee234fd617505ffb8c7fd594064a6b2201b0a857f73d918b61f915561498d",
+      "git_blob": "33297428736871335c7a04bb5f25279bc577365c"
+    },
+    {
+      "path": "results/challenge_continuous_x_fixed128_c10.json",
+      "bytes": 12265,
+      "sha256": "118eca254c0622bc40ac945849cdfd63489420308bd5825cf678349c79b81d4b",
+      "git_blob": "4df65728dad9a19d38b12c74e84e485d0bf32631"
+    },
+    {
+      "path": "results/challenge_continuous_x_paired32_c10.json",
+      "bytes": 8619,
+      "sha256": "7c658e6fed870eaa5b17ec764c3b62c81b050e55969ae42299908ef4a1116331",
+      "git_blob": "07a43435beb2cef78e717b9182f274dc177ce823"
+    },
+    {
+      "path": "results/challenge_continuous_x_paired64_c10.json",
+      "bytes": 9847,
+      "sha256": "fee16398404bb7e5354c3d5ccbab9fd5bbd08f49d0e9817609217706b0403bf7",
+      "git_blob": "a7c51396158818becdfc2bd9c7d6d9b8310fe18a"
+    },
+    {
+      "path": "results/challenge_continuous_x_verification.json",
+      "bytes": 2918,
+      "sha256": "c6d6b676a9b4a50dc04c0388bb80e68203f72a7005b3a11fe88eda38f78fd2ff",
+      "git_blob": "8c7b927e9aef782b537104e45dd849d0b2036af5"
+    },
+    {
+      "path": "results/challenge_continuous_x_verification_source_time.json",
+      "bytes": 3776,
+      "sha256": "66dc2e738e3cf5958a31d37f0eb07055dfa2d44c15777ef80c81fac0b3851e8a",
+      "git_blob": "ab000a58ed643940baa3f56bc740a8bfc71958d6"
+    },
+    {
+      "path": "results/challenge_frozen_paired32_on128.json",
+      "bytes": 7341,
+      "sha256": "f48d153fba5717ec08f9908eda575caeb4871346867325ea092fc44ce7043dd7",
+      "git_blob": "222bc2847170554738cd0adc9c2619b9909c87ed"
+    },
+    {
+      "path": "results/challenge_frozen_paired32_on128.npz",
+      "bytes": 454074,
+      "sha256": "6f6c6e57eed2d217389d1361938de021d50e4e6e89e44727586d7754c90609b4",
+      "git_blob": "08bc50bc24c8067a2b65699979475bbce7ec21dd"
+    },
+    {
+      "path": "results/challenge_frozen_paired32_on64.json",
+      "bytes": 4884,
+      "sha256": "ac77d9faf03003051a37e4880296579bc6e4a13b0253eb10d212beae4d927f2b",
+      "git_blob": "3c12be3bc9e7529299043541ed8d6d9b4d5713f0"
+    },
+    {
+      "path": "results/challenge_frozen_paired32_on64.npz",
+      "bytes": 113703,
+      "sha256": "c2dc2399cfb0cceba54f98b29968eb92c8d5e9310bd0c40878fff87d3a913f57",
+      "git_blob": "e7222b2217563e80be5c7c0f6c34fc108f0a8adc"
+    },
+    {
+      "path": "results/challenge_frozen_paired64_on128.json",
+      "bytes": 7352,
+      "sha256": "1270437d02a21aaf899df8038f99622b7558f77bf0e09ccb3fd63bdc0180c5f8",
+      "git_blob": "b07c8a9e82ecf339ac77240316e1c01963211716"
+    },
+    {
+      "path": "results/challenge_frozen_paired64_on128.npz",
+      "bytes": 454284,
+      "sha256": "bddbe2bac477feab5d1187717d511d41189a4a095c80a9c21bcb0de5ff04b8cf",
+      "git_blob": "a7aa93fb4b4ee1900a678f85513c26a6cf07a7f3"
+    },
+    {
+      "path": "results/challenge_n128_saved_row_verification.json",
+      "bytes": 2450,
+      "sha256": "44ff6fdb90f29f66598e6b67f08c3d3fafa8ae524b887802abe16fdeaeb9c1a0",
+      "git_blob": "103e75785d2cfe7313c9018213cbad29b66b7b98"
+    },
+    {
+      "path": "results/challenge_n128_saved_row_verification.npz",
+      "bytes": 462964,
+      "sha256": "d1270b92f9205a3fbffbea92193375e924ea292f2d41d9e68ac6e1b76289c523",
+      "git_blob": "8d1e2ef48386d8a242e766942d5c86faf1fef9e0"
+    }
+  ]
+}

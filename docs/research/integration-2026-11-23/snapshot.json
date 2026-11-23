@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "date": "2026-11-23",
+  "main_before": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+  "sources": [
+    {
+      "branch": "main",
+      "commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "tree": "209c2d04f890b4857533c63340e6bfc2950658ae",
+      "files": 10145
+    },
+    {
+      "branch": "research/2026-11-20-duality-contact",
+      "commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "tree": "0fe8b12e777bf9399758edd1bb5303d0ace82f64",
+      "files": 10428
+    },
+    {
+      "branch": "research/2026-11-21-communication",
+      "commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "tree": "45524506c614fef07b4117bf9dedbdce644b7bdc",
+      "files": 10640
+    },
+    {
+      "branch": "research/2026-11-22-native-repair",
+      "commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "tree": "b57b3005cbea2b5f98658bf9d2ddc29d47047b6c",
+      "files": 10876
+    },
+    {
+      "branch": "research/2026-11-22-rigorous-transfer",
+      "commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "tree": "b57b3005cbea2b5f98658bf9d2ddc29d47047b6c",
+      "files": 10876
+    }
+  ],
+  "additions": [
+    {
+      "prefix": "research/2026-11-20-duality-contact/",
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "files": 259
+    },
+    {
+      "prefix": "research/2026-11-21-communication/",
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "files": 178
+    },
+    {
+      "prefix": "research/2026-11-22-rigorous-transfer/",
+      "source_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "files": 663
+    }
+  ],
+  "target": {
+    "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+    "path": "launch_message.txt",
+    "git_blob_sha": "524f80602f92cc3a7529e4dff5a6d3a849de0c50",
+    "matching_paths": [
+      "docs/research/TARGET.md",
+      "checkpoint.md"
+    ]
+  },
+  "preservation_manifest": "docs/research/integration-2026-11-23/preservation.json",
+  "maintained_link_paths": [
+    "AGENTS.md",
+    "README.md",
+    "SUMMARY.md",
+    "checkpoint.md",
+    "docs/research/README.md",
+    "docs/research/CURRENT_STATE.md",
+    "docs/research/OPEN_PROBLEMS.md",
+    "docs/research/APPROACHES.md",
+    "research/README.md",
+    "docs/research/integration-2026-11-23/README.md",
+    "docs/research/integration-2026-11-23/RESEARCH_FRONTIER.md"
+  ],
+  "source_inventory_scope": "All five branch refs visible at the initial inspection, four distinct complete source trees; no source paths excluded.",
+  "union_source_paths": 11371,
+  "conflicting_source_paths": [
+    "README.md",
+    "SUMMARY.md",
+    "checkpoint.md",
+    "docs/research/APPROACHES.md",
+    "docs/research/CURRENT_STATE.md",
+    "docs/research/OPEN_PROBLEMS.md",
+    "tools/repository_layout.py"
+  ],
+  "mathematical_status": "OPEN_TARGET",
+  "mathematical_change": "None; dated research sources, audits, indexes and experiment data retain their exact objects.",
+  "integration_method": "Real merge commit with original main and both distinct continuation tips as parents; normal review-branch merge into main. The contact tip is an ancestor of communication.",
+  "branch_deletion": "No branch deletion; all original research refs are retained.",
+  "catalog_scope": "Inherited catalogs remain frozen. Later window SOURCE_INDEX files and this dated snapshot cover subsequent research."
+}

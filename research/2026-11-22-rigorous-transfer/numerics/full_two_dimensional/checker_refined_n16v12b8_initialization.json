@@ -1,0 +1,11 @@
+{
+  "source": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_spatial_checker_released.npz",
+  "source_npz_sha256": "825a3a11211f7b560a67a454e69773441491ab204758ac01ddf9b5f163646fa1",
+  "source_q_sha256": "379f515587445a7604806d7cdc16ac0d986dfe224a976e0c7f0921674c77596c",
+  "initial_q_sha256": "7bd670b3a5866c25d149fa82826ff2605361eb943b1a259ab77b4872964c0eaa",
+  "initial_free_value": 0.6421149696605006,
+  "wrapper_code_sha256": "0be98c74f82ad5a53479e547ad504058af1a0f55f6a66379dc565091955a8ab5",
+  "replay_code_sha256": "26ab8863cd5d850ced855983a43d81bc5d17a8e8bca59088534f0137c7f2dbeb",
+  "interpolation": "frozen periodic multilinear source velocity and receiving marks, sampled at new nodes",
+  "continuum_certificate": false
+}

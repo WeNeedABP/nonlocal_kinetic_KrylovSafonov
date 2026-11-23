@@ -30,6 +30,10 @@ PRESERVATION_MANIFESTS = (
     Path("docs/research/integration-2026-11-19/preservation.json"),
     Path("research/2026-11-19-duality-regularisation/provenance/preservation.json"),
     Path("research/2026-11-20-duality-regularisation/provenance/preservation.json"),
+    Path("research/2026-11-20-duality-contact/provenance/preservation.json"),
+    Path("research/2026-11-21-communication/provenance/preservation.json"),
+    Path("research/2026-11-22-rigorous-transfer/provenance/preservation.json"),
+    Path("docs/research/integration-2026-11-23/preservation.json"),
 )
 SHA = re.compile(r"[0-9a-f]{40}\Z")
 
@@ -183,6 +187,7 @@ class Layout:
             raise ValueError("Preservation archives must be a list")
         self.archive_by_version = {}
         self.archive_by_preserved = {}
+        archive_edges = collections.defaultdict(set)
         for r in self.archives:
             if not isinstance(r, dict):
                 raise ValueError("Invalid preservation archive record")
@@ -190,19 +195,22 @@ class Layout:
             for field in ("source_commit", "git_blob_sha"):
                 if not isinstance(r.get(field), str) or not SHA.fullmatch(r[field]):
                     raise ValueError("Invalid preservation " + field + ": " + old)
-            # Research windows also retain exact earlier proof versions beside
-            # their notes.  Keep the same-window, original-name and hash suffix
-            # requirements explicit; identity is still checked below against
-            # the complete candidate tree.
-            old_parts, saved_parts = Path(old).parts, Path(saved).parts
+            # Explicit window manifests also retain earlier note/audit versions
+            # under versions/. Historical labels can abbreviate the source
+            # name, but their final 7--40 hex digits must identify its SHA.
+            # Retain the same window, directory depth, and nonempty extension;
+            # the complete object identity is verified against the tree below.
+            old_file, saved_file = Path(old), Path(saved)
+            old_parts, saved_parts = old_file.parts, saved_file.parts
+            version_name = re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*_([0-9a-f]{7,40})", saved_file.stem)
             version_archive = (
                 len(old_parts) == 4 and old_parts[0] == "research"
-                and old_parts[2] == "notes" and len(saved_parts) == 4
+                and old_parts[2] in ("notes", "audits") and len(saved_parts) == 4
                 and saved_parts[:2] == old_parts[:2]
                 and saved_parts[2] == "versions"
-                and saved_parts[3] == (
-                    Path(old).stem + "_" + r["git_blob_sha"][:7] + Path(old).suffix
-                )
+                and bool(old_file.suffix) and saved_file.suffix == old_file.suffix
+                and version_name is not None
+                and r["git_blob_sha"].startswith(version_name.group(1))
             )
             if old == saved or not (saved.startswith("docs/research/archive/") or version_archive):
                 raise ValueError("Preservation destination must be a distinct exact-version archive path: " + saved)
@@ -213,24 +221,43 @@ class Layout:
                 raise ValueError("Invalid preservation size: " + old)
             key = (old, r["git_blob_sha"])
             existing = self.archive_by_version.get(key)
-            # The same version may be attested by several source commits, but
-            # it must resolve to one destination with one complete identity.
-            fields = ("preserved_path", "mode", "object_type", "size_bytes")
+            # Independent branches may preserve the same path/version at
+            # different destinations. Their complete object identities must
+            # agree. Keep every destination and every provenance record, but
+            # choose one canonical resolver independently of manifest order.
+            fields = ("mode", "object_type", "size_bytes")
             if existing and any(existing.get(k) != r.get(k) for k in fields):
                 raise ValueError("Conflicting preservation version: " + old)
             destination = self.archive_by_preserved.get(saved)
             if destination and (destination["original_path"], destination["git_blob_sha"]) != key:
                 raise ValueError("Different source versions share an archive destination: " + saved)
-            self.archive_by_version[key] = r
-            self.archive_by_preserved[saved] = r
+            rank = (saved, r["source_commit"])
+            if existing is None or rank < (existing["preserved_path"], existing["source_commit"]):
+                self.archive_by_version[key] = r
+            if destination is None or r["source_commit"] < destination["source_commit"]:
+                self.archive_by_preserved[saved] = r
+            archive_edges[key].add((saved, r["git_blob_sha"]))
         unique_paths(list(self.archive_by_preserved), "preservation archive")
-        for path, sha in self.archive_by_version:
-            seen = set()
-            while (path, sha) in self.archive_by_version:
-                if path in seen:
-                    raise ValueError("Cycle in preservation archives: " + path)
-                seen.add(path)
-                path = self.archive_by_version[path, sha]["preserved_path"]
+        # Check the whole directed graph, including noncanonical branches.
+        # An iterative traversal also handles long valid archive chains.
+        finished = set()
+        for start in sorted(archive_edges):
+            if start in finished:
+                continue
+            active = {start}
+            stack = [(start, iter(sorted(archive_edges[start])))]
+            while stack:
+                current, destinations = stack[-1]
+                following = next(destinations, None)
+                if following is None:
+                    active.remove(current)
+                    finished.add(current)
+                    stack.pop()
+                elif following in active:
+                    raise ValueError("Cycle in preservation archives: " + following[0])
+                elif following not in finished:
+                    active.add(following)
+                    stack.append((following, iter(sorted(archive_edges.get(following, ())))))
 
     def preserved_path(self, path: str, sha: str | None = None) -> str:
         """Locate a frozen version; an unrelated hash is never redirected."""
@@ -310,15 +337,17 @@ def verify_layout(layout: Layout, tree: dict, baseline: dict | None = None) -> d
             counts[r["action"]] += 1
         if r["current_path"] not in tree:
             failures.append(dict(kind="missing_current_path", path=r["current_path"]))
-    preserved_archives = 0
-    for r in layout.archive_by_version.values():
+    preserved_destinations = 0
+    preserved_versions = set(layout.archive_by_version)
+    for r in layout.archive_by_preserved.values():
         actual = tree.get(r["preserved_path"])
         if (identity(actual) != record_identity(r) or
-                (actual.get("size") is not None and actual["size"] != r.get("size_bytes"))):
+                actual.get("size") != r.get("size_bytes")):
+            preserved_versions.discard((r["original_path"], r["git_blob_sha"]))
             failures.append(dict(kind="preservation_overlay", original_path=r["original_path"],
                                  preserved_path=r["preserved_path"], expected=record_identity(r), actual=identity(actual)))
         else:
-            preserved_archives += 1
+            preserved_destinations += 1
     return dict(baseline_commit=layout.metadata["baseline_commit"],
                 baseline_tree=layout.reconstructed_baseline_tree,
                 baseline_files=len(layout.records), baseline_tree_reconstructed=True,
@@ -326,7 +355,10 @@ def verify_layout(layout: Layout, tree: dict, baseline: dict | None = None) -> d
                 candidate_files=len(tree), candidate_tree=tree_hash(tree),
                 preserved_files=sum(counts.values()), preserved_by_action=dict(counts),
                 preservation_overlay_records=len(layout.archives),
-                preserved_overlay_versions=preserved_archives,
+                preservation_overlay_versions=len(layout.archive_by_version),
+                preservation_overlay_destinations=len(layout.archive_by_preserved),
+                preserved_overlay_versions=len(preserved_versions),
+                preserved_overlay_destinations=preserved_destinations,
                 scope="Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
                 failures=failures)
 

@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "date": "2026-11-23",
+  "archives": [
+    {
+      "original_path": "AGENTS.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/main-0a04d2e3/AGENTS.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "source_branches": [
+        "main"
+      ],
+      "git_blob_sha": "6176a3d2691c3d5d554ec415f1d891f356ce16a8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7516,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/main-0a04d2e3/README.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "source_branches": [
+        "main"
+      ],
+      "git_blob_sha": "2e4199fdb1a488592b74a4c3cf09d6010ba8b49b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6650,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/main-0a04d2e3/SUMMARY.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "source_branches": [
+        "main"
+      ],
+      "git_blob_sha": "c08471c47b3a89ad398a309f776aefff959350cb",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 251591,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/main-0a04d2e3/checkpoint.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "source_branches": [
+        "main"
+      ],
+      "git_blob_sha": "a2d8597d1094cf59529d6f47643878d706dd4d86",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 22986,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/main-0a04d2e3/docs/research/README.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "source_branches": [
+        "main"
+      ],
+      "git_blob_sha": "d537740d4e45574f8e1995ec784960f9c3183ba8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5318,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/main-0a04d2e3/docs/research/CURRENT_STATE.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "source_branches": [
+        "main"
+      ],
+      "git_blob_sha": "4bea42a72af2d92fb983be57de4ce0609c625367",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 176561,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/main-0a04d2e3/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "source_branches": [
+        "main"
+      ],
+      "git_blob_sha": "42cb72740955228c7c8636055bb8f1680d04dc96",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 94748,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/main-0a04d2e3/docs/research/APPROACHES.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "source_branches": [
+        "main"
+      ],
+      "git_blob_sha": "c83988bbf45814454f1f3a4fdb13d11cc553d7d0",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 94843,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "research/README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/main-0a04d2e3/research/README.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "source_branches": [
+        "main"
+      ],
+      "git_blob_sha": "953fc6902bf57463d415d7ee5bb90ae0d3f1f9c9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 2140,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/main-0a04d2e3/tools/repository_layout.py",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "source_branches": [
+        "main"
+      ],
+      "git_blob_sha": "dfb562bbeed19856f7261da33e568bf40e4fc60a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 25825,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "AGENTS.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/contact-a2746f4e/AGENTS.md",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "source_branches": [
+        "research/2026-11-20-duality-contact"
+      ],
+      "git_blob_sha": "6176a3d2691c3d5d554ec415f1d891f356ce16a8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7516,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/contact-a2746f4e/README.md",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "source_branches": [
+        "research/2026-11-20-duality-contact"
+      ],
+      "git_blob_sha": "b8c45289f2165ccc2ec459b2dbed230eb65f8d41",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3766,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/contact-a2746f4e/SUMMARY.md",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "source_branches": [
+        "research/2026-11-20-duality-contact"
+      ],
+      "git_blob_sha": "8849101b757028254c7bb148d397ac0faf73c962",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 77795,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/contact-a2746f4e/checkpoint.md",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "source_branches": [
+        "research/2026-11-20-duality-contact"
+      ],
+      "git_blob_sha": "b4126868f8b87e77ea2e7dd7cd363912895172a0",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10613,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/contact-a2746f4e/docs/research/README.md",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "source_branches": [
+        "research/2026-11-20-duality-contact"
+      ],
+      "git_blob_sha": "d537740d4e45574f8e1995ec784960f9c3183ba8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5318,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/contact-a2746f4e/docs/research/CURRENT_STATE.md",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "source_branches": [
+        "research/2026-11-20-duality-contact"
+      ],
+      "git_blob_sha": "4bea42a72af2d92fb983be57de4ce0609c625367",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 176561,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/contact-a2746f4e/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "source_branches": [
+        "research/2026-11-20-duality-contact"
+      ],
+      "git_blob_sha": "42cb72740955228c7c8636055bb8f1680d04dc96",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 94748,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/contact-a2746f4e/docs/research/APPROACHES.md",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "source_branches": [
+        "research/2026-11-20-duality-contact"
+      ],
+      "git_blob_sha": "c83988bbf45814454f1f3a4fdb13d11cc553d7d0",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 94843,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "research/README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/contact-a2746f4e/research/README.md",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "source_branches": [
+        "research/2026-11-20-duality-contact"
+      ],
+      "git_blob_sha": "953fc6902bf57463d415d7ee5bb90ae0d3f1f9c9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 2140,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/contact-a2746f4e/tools/repository_layout.py",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "source_branches": [
+        "research/2026-11-20-duality-contact"
+      ],
+      "git_blob_sha": "4ab5952cfeb3d8e1c57d1b6bc9b1fd3a3577f600",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 25903,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "AGENTS.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/communication-b85c88e5/AGENTS.md",
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "source_branches": [
+        "research/2026-11-21-communication"
+      ],
+      "git_blob_sha": "6176a3d2691c3d5d554ec415f1d891f356ce16a8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7516,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/communication-b85c88e5/README.md",
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "source_branches": [
+        "research/2026-11-21-communication"
+      ],
+      "git_blob_sha": "65a461bec0f5c066682e86ff7e1194a41c2114d0",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4430,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/communication-b85c88e5/SUMMARY.md",
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "source_branches": [
+        "research/2026-11-21-communication"
+      ],
+      "git_blob_sha": "b300d02f0b8bac3789d81b0ba477ad0dc59eb5f9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 134299,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/communication-b85c88e5/checkpoint.md",
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "source_branches": [
+        "research/2026-11-21-communication"
+      ],
+      "git_blob_sha": "a5a0961d0b6b27c687c0f21ddc81995bbb3bae4f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 32732,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/communication-b85c88e5/docs/research/README.md",
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "source_branches": [
+        "research/2026-11-21-communication"
+      ],
+      "git_blob_sha": "d537740d4e45574f8e1995ec784960f9c3183ba8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5318,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/communication-b85c88e5/docs/research/CURRENT_STATE.md",
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "source_branches": [
+        "research/2026-11-21-communication"
+      ],
+      "git_blob_sha": "4bea42a72af2d92fb983be57de4ce0609c625367",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 176561,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/communication-b85c88e5/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "source_branches": [
+        "research/2026-11-21-communication"
+      ],
+      "git_blob_sha": "42cb72740955228c7c8636055bb8f1680d04dc96",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 94748,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/communication-b85c88e5/docs/research/APPROACHES.md",
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "source_branches": [
+        "research/2026-11-21-communication"
+      ],
+      "git_blob_sha": "c83988bbf45814454f1f3a4fdb13d11cc553d7d0",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 94843,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "research/README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/communication-b85c88e5/research/README.md",
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "source_branches": [
+        "research/2026-11-21-communication"
+      ],
+      "git_blob_sha": "953fc6902bf57463d415d7ee5bb90ae0d3f1f9c9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 2140,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/communication-b85c88e5/tools/repository_layout.py",
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "source_branches": [
+        "research/2026-11-21-communication"
+      ],
+      "git_blob_sha": "dc71845aa22b3739e59db4f5bab093ad363f4bd4",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 25979,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "AGENTS.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/rigorous-003e48f1/AGENTS.md",
+      "source_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "source_branches": [
+        "research/2026-11-22-native-repair",
+        "research/2026-11-22-rigorous-transfer"
+      ],
+      "git_blob_sha": "6176a3d2691c3d5d554ec415f1d891f356ce16a8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7516,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/rigorous-003e48f1/README.md",
+      "source_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "source_branches": [
+        "research/2026-11-22-native-repair",
+        "research/2026-11-22-rigorous-transfer"
+      ],
+      "git_blob_sha": "5723c4eba44c6bba4ab2ece17ab47ff5a7618e4b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6125,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/rigorous-003e48f1/SUMMARY.md",
+      "source_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "source_branches": [
+        "research/2026-11-22-native-repair",
+        "research/2026-11-22-rigorous-transfer"
+      ],
+      "git_blob_sha": "f0d5797c1be4f1ed3cec3a8b38dd6f93a02750b7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 164424,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/rigorous-003e48f1/checkpoint.md",
+      "source_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "source_branches": [
+        "research/2026-11-22-native-repair",
+        "research/2026-11-22-rigorous-transfer"
+      ],
+      "git_blob_sha": "c8dd89adbac5c8a63206a1d5e276cc6906cb01d5",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 28921,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/rigorous-003e48f1/docs/research/README.md",
+      "source_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "source_branches": [
+        "research/2026-11-22-native-repair",
+        "research/2026-11-22-rigorous-transfer"
+      ],
+      "git_blob_sha": "d537740d4e45574f8e1995ec784960f9c3183ba8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5318,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/rigorous-003e48f1/docs/research/CURRENT_STATE.md",
+      "source_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "source_branches": [
+        "research/2026-11-22-native-repair",
+        "research/2026-11-22-rigorous-transfer"
+      ],
+      "git_blob_sha": "31a1e31a27bdf55eaf469f52ccfb11d4c7535071",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 189581,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/rigorous-003e48f1/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "source_branches": [
+        "research/2026-11-22-native-repair",
+        "research/2026-11-22-rigorous-transfer"
+      ],
+      "git_blob_sha": "fbce9f6e09b62302a3d7126ac87f7a4c668d3981",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 108626,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/rigorous-003e48f1/docs/research/APPROACHES.md",
+      "source_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "source_branches": [
+        "research/2026-11-22-native-repair",
+        "research/2026-11-22-rigorous-transfer"
+      ],
+      "git_blob_sha": "3a81296df41532e73dc36a26236cdbe4e3eaa28c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 107863,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "research/README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/rigorous-003e48f1/research/README.md",
+      "source_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "source_branches": [
+        "research/2026-11-22-native-repair",
+        "research/2026-11-22-rigorous-transfer"
+      ],
+      "git_blob_sha": "953fc6902bf57463d415d7ee5bb90ae0d3f1f9c9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 2140,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-23-before-integration/rigorous-003e48f1/tools/repository_layout.py",
+      "source_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "source_branches": [
+        "research/2026-11-22-native-repair",
+        "research/2026-11-22-rigorous-transfer"
+      ],
+      "git_blob_sha": "f3a15088dfe89a3e37225c7577a94d1c588c4dd2",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 25905,
+      "reason": "Exact pre-integration navigation or tool version; distinct branch provenance retained."
+    }
+  ]
+}

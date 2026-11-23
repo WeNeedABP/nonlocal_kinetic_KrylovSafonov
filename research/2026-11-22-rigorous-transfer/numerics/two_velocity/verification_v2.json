@@ -1,0 +1,223 @@
+{
+  "metadata": {
+    "nx": 8,
+    "nv_per_coordinate": 8,
+    "velocity_dimension": 2,
+    "spatial_dimensions_varied": 1,
+    "xperiod": 2.0,
+    "velocity_radius": 2.0,
+    "dx": 0.25,
+    "hv": 0.5,
+    "separation": 0.25,
+    "horizon": 0.15,
+    "steps": 8,
+    "blocks": 2,
+    "dt": 0.01875,
+    "collision_substeps": 2,
+    "collision_dt": 0.009375,
+    "largest_outgoing_euler_mass": 0.4168546985365087,
+    "sigma": 1.0,
+    "kernel_lambda": 0.5,
+    "kernel_Lambda": 1.5,
+    "number_mark_controls": 34,
+    "number_paired_terms": 35,
+    "central_cell": "one independent shared coefficient for both exact square-cell second moments",
+    "mark_aliases": "paired receiving-cell coefficients repeated on every physical alias",
+    "alias_radius": 16,
+    "exact_outer_tail_mass_before_lambda": 0.08571145010209213,
+    "tail_approximation": "outer alias density homogenized, exact total mass retained",
+    "velocity_drift": "v1 on |v1|<=1.25, smooth periodic taper outside",
+    "native_source_sha256": "c57f6a91adf43543cbfd7cb5be02de7477410e0ff7045d4e3445bcd0ac03784c",
+    "code_sha256": "02ab69f53bb95401623b3a0e9d07f61b30fce9ea2bcb02dee8c0cd8ad1176315",
+    "base_code_sha256": "4fab68db73170e806a4f3dfb7148493c49c2bf3bb06ed5b957d5a20f0bdb1caa"
+  },
+  "adjoint_error": 7.105427357601002e-15,
+  "ones_error": 0.0,
+  "mass_error": 5.684341886080802e-14,
+  "minimum_adjoint": 0.13865396667514732,
+  "native_numpy_error": 0.0,
+  "gradient_checks": [
+    {
+      "epsilon": 0.001,
+      "predicted": -1.5330255940692824e-05,
+      "observed": -1.5330257039508632e-05,
+      "error": 1.0988158083077848e-12
+    },
+    {
+      "epsilon": 0.0001,
+      "predicted": -1.5330255940692824e-05,
+      "observed": -1.5330252518819254e-05,
+      "error": 3.4218735700877745e-12
+    },
+    {
+      "epsilon": 1e-05,
+      "predicted": -1.5330255940692824e-05,
+      "observed": -1.5330256161738554e-05,
+      "error": 2.2104572946352041e-13
+    }
+  ],
+  "metrics": {
+    "minimum_fT": 0.4796420884005444,
+    "maximum_fT": 0.5177482716783828,
+    "initial_covector_mass": -1.0269562977782698e-15,
+    "dual_agreement_error": 6.38378239159465e-16,
+    "free_initial_objective": 0.7826524184894726
+  },
+  "fourier_error": 3.3306690738754696e-16,
+  "coupled_fourier_time_refinement": [
+    {
+      "steps": 8,
+      "collision_dt": 0.009375,
+      "maximum_error": 0.017185522116984348
+    },
+    {
+      "steps": 16,
+      "collision_dt": 0.009375,
+      "maximum_error": 0.017205330732412538
+    },
+    {
+      "steps": 32,
+      "collision_dt": 0.0046875,
+      "maximum_error": 0.008514461053902217
+    }
+  ],
+  "constant_row_spatial_symbol_refinement": [
+    {
+      "nv_per_coordinate": 8,
+      "modes": [
+        {
+          "mode": [
+            1,
+            0
+          ],
+          "discrete": -5.325237846249387,
+          "continuum": -4.934802200544679,
+          "absolute_error": 0.39043564570470757
+        },
+        {
+          "mode": [
+            1,
+            1
+          ],
+          "discrete": -7.684938980493845,
+          "continuum": -6.978864199638879,
+          "absolute_error": 0.7060747808549657
+        },
+        {
+          "mode": [
+            2,
+            0
+          ],
+          "discrete": -10.648513251500614,
+          "continuum": -9.869604401089358,
+          "absolute_error": 0.7789088504112556
+        }
+      ]
+    },
+    {
+      "nv_per_coordinate": 16,
+      "modes": [
+        {
+          "mode": [
+            1,
+            0
+          ],
+          "discrete": -5.171516196922233,
+          "continuum": -4.934802200544679,
+          "absolute_error": 0.23671399637755375
+        },
+        {
+          "mode": [
+            1,
+            1
+          ],
+          "discrete": -7.429532740069909,
+          "continuum": -6.978864199638879,
+          "absolute_error": 0.45066854043103
+        },
+        {
+          "mode": [
+            2,
+            0
+          ],
+          "discrete": -10.650477237351899,
+          "continuum": -9.869604401089358,
+          "absolute_error": 0.7808728362625406
+        }
+      ]
+    },
+    {
+      "nv_per_coordinate": 32,
+      "modes": [
+        {
+          "mode": [
+            1,
+            0
+          ],
+          "discrete": -5.062360964347291,
+          "continuum": -4.934802200544679,
+          "absolute_error": 0.12755876380261189
+        },
+        {
+          "mode": [
+            1,
+            1
+          ],
+          "discrete": -7.227835017543701,
+          "continuum": -6.978864199638879,
+          "absolute_error": 0.248970817904822
+        },
+        {
+          "mode": [
+            2,
+            0
+          ],
+          "discrete": -10.343033879876442,
+          "continuum": -9.869604401089358,
+          "absolute_error": 0.4734294787870841
+        }
+      ]
+    }
+  ],
+  "cell_quadrature": [
+    {
+      "rectangle": [
+        -0.25,
+        0.25,
+        0.25,
+        0.75
+      ],
+      "exact": 2.8809680718690824,
+      "quadrature": 2.880968071869086,
+      "error": 3.552713678800501e-15
+    },
+    {
+      "rectangle": [
+        0.25,
+        0.75,
+        0.25,
+        0.75
+      ],
+      "exact": 0.8902680944591719,
+      "quadrature": 0.8902680944591712,
+      "error": 6.661338147750939e-16
+    },
+    {
+      "rectangle": [
+        2.25,
+        2.75,
+        -0.25,
+        0.25
+      ],
+      "exact": 0.016241403218280936,
+      "quadrature": 0.016241403218281693,
+      "error": 7.563394355258879e-16
+    }
+  ],
+  "tail_refinement": {
+    "l1_16_to_32": 7.965087415313238e-06,
+    "l1_32_to_64": 1.0467351766949018e-06
+  },
+  "code_sha256": "02ab69f53bb95401623b3a0e9d07f61b30fce9ea2bcb02dee8c0cd8ad1176315",
+  "scope": "finite-grid verification; no continuum estimate"
+}

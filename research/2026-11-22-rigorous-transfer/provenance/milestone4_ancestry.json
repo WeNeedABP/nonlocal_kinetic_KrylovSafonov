@@ -1,0 +1,138 @@
+{
+  "candidate_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+  "comparisons": [
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "head": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "status": "ahead",
+      "behind_by": 0,
+      "base_commit": {
+        "sha": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7"
+      },
+      "merge_base_commit": {
+        "sha": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7"
+      },
+      "ahead_by": 58,
+      "total_commits": 58
+    },
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+      "head": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "status": "ahead",
+      "behind_by": 0,
+      "base_commit": {
+        "sha": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/cb6e8a7ba09fe00082f28f9e55929dcd68931331"
+      },
+      "merge_base_commit": {
+        "sha": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/cb6e8a7ba09fe00082f28f9e55929dcd68931331"
+      },
+      "ahead_by": 184,
+      "total_commits": 184
+    },
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "head": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "status": "ahead",
+      "behind_by": 0,
+      "base_commit": {
+        "sha": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232"
+      },
+      "merge_base_commit": {
+        "sha": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232"
+      },
+      "ahead_by": 188,
+      "total_commits": 188
+    },
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+      "head": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "status": "ahead",
+      "behind_by": 0,
+      "base_commit": {
+        "sha": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/58482afd6e5d44c392ac7366aed5ec78f7a97da8"
+      },
+      "merge_base_commit": {
+        "sha": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/58482afd6e5d44c392ac7366aed5ec78f7a97da8"
+      },
+      "ahead_by": 55,
+      "total_commits": 55
+    },
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+      "head": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "status": "ahead",
+      "behind_by": 0,
+      "base_commit": {
+        "sha": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/393ad2a2350cc0a40926cce1cfc1db86b02f1de3"
+      },
+      "merge_base_commit": {
+        "sha": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/393ad2a2350cc0a40926cce1cfc1db86b02f1de3"
+      },
+      "ahead_by": 42,
+      "total_commits": 42
+    },
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "head": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "status": "ahead",
+      "behind_by": 0,
+      "base_commit": {
+        "sha": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/c747b08b2d998cc936ae8bfee9d74942d7809563",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/c747b08b2d998cc936ae8bfee9d74942d7809563"
+      },
+      "merge_base_commit": {
+        "sha": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/c747b08b2d998cc936ae8bfee9d74942d7809563",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/c747b08b2d998cc936ae8bfee9d74942d7809563"
+      },
+      "ahead_by": 193,
+      "total_commits": 193
+    },
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "head": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "status": "ahead",
+      "behind_by": 0,
+      "base_commit": {
+        "sha": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/0a04d2e31ea495a6d9a360483f42154d694d959e",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/0a04d2e31ea495a6d9a360483f42154d694d959e"
+      },
+      "merge_base_commit": {
+        "sha": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/0a04d2e31ea495a6d9a360483f42154d694d959e",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/0a04d2e31ea495a6d9a360483f42154d694d959e"
+      },
+      "ahead_by": 4,
+      "total_commits": 4
+    }
+  ]
+}

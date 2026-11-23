@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "scope": "Connector recovery and new research after the execution environment became unavailable; no claim that failed local writes completed",
+  "last_fully_python_verified_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+  "fixed_window_start": "2026-11-22 08:09:04 UTC",
+  "fixed_window_deadline": "2026-11-22 18:09:04 UTC",
+  "outage_observed_by": "2026-11-22 17:13:00 UTC",
+  "research_continued_via": [
+    "GitHub connector",
+    "clock",
+    "independent research workers",
+    "pure JavaScript calculations and tree verification"
+  ],
+  "local_failures": [
+    {
+      "path": "notes/root_bounded_posterior_joint_sum_field_passive_comparison.md",
+      "result": "Failed to write file; remote05210137 authoritative"
+    },
+    {
+      "path": "notes/communication_paid_minimum_height_power_normalization.md",
+      "result": "environment_offline; remote67941506 authoritative"
+    },
+    {
+      "path": "audits/contact_delta_audit_long_horizon_provenance.md",
+      "result": "Failed to write file; remote955e5f4f authoritative"
+    }
+  ],
+  "unavailable_older_local_audit_bytes": [
+    {
+      "sha": "55bf666904c8f70cd5298785ed912a0645ae1b95",
+      "scope": "LHB original audit",
+      "replacement_review_sha": "eabfb2e28e0b8a418abd289ee6f82edf36756caa"
+    },
+    {
+      "sha": "c72fc9f584159af0629c5934de8974aa0a8eed64",
+      "scope": "RBF original audit",
+      "replacement_review_sha": "39ddb6838cd0ceb9c4901f76b6685edf314d3ac3"
+    }
+  ],
+  "probe_provenance": "The reconstructed script and provenance text preserve prior successful patch input. Original random seeds/raw maxima were not retained; no optional experiments were rerun or invented.",
+  "verified_blobs": [
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/root_bounded_posterior_joint_sum_field_passive_comparison.md",
+      "git_blob_sha": "05210137c2f9d40ce8b03f68f74c8b021bdbf86c",
+      "size_bytes": 9540,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/root_terminal_averaging_for_paid_jensen_gap_sources.md",
+      "git_blob_sha": "397d19bca485bbe479f3081393f36e172c0cd6cb",
+      "size_bytes": 6459,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/communication_audit_capped_future_passive_covariance.md",
+      "git_blob_sha": "bab3fdbc01cd2fff6aec1afaa0cbe7361d289b5b",
+      "size_bytes": 3469,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/communication_rooted_entrance_allows_stage_before_power.md",
+      "git_blob_sha": "e5ab5d2ff729a080023ebcf1d3a80cf80e79a36a",
+      "size_bytes": 5934,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/communication_audit_terminal_averaging_paid_jensen_gap.md",
+      "git_blob_sha": "d5c8b34f8c3207a43df7407b59899fb0422327ab",
+      "size_bytes": 3884,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/communication_audit_thin_covariance_headroom_copy.md",
+      "git_blob_sha": "0b63111dd268b90137d28f133edcd29c5492ff56",
+      "size_bytes": 4237,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/challenge_thin_covariance_stopped_floor_and_headroom_copy.md",
+      "git_blob_sha": "3687f8d7abfa67d32788bf5e15630c91391ec989",
+      "size_bytes": 10420,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/audits/challenge_audit_joint_sum_exponential_euler.md",
+      "git_blob_sha": "ebb342912e46a2cb945984697b87e59294eb8a16",
+      "size_bytes": 3195,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/contact_joint_sum_exponential_euler_reserve_and_paid_baseline.md",
+      "git_blob_sha": "e931d184520bf4403fc4a43a425889f346d9c717",
+      "size_bytes": 8268,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/versions/contact_joint_sum_euler_40f21d93.md",
+      "git_blob_sha": "40f21d9313659b532e4f5edd8a21926c3fbe4ad5",
+      "size_bytes": 7925,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/contact_intermediate_power_base_complete_finite_current.md",
+      "git_blob_sha": "70e26e371c0f9e102cdb6995ff78046a0bc8a26f",
+      "size_bytes": 8443,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/contact_gaussian_mixture_probe_provenance.md",
+      "git_blob_sha": "67cf768e6c71d3ce50d9ae947f5536c02eb9c11c",
+      "size_bytes": 2727,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/audits/contact_audit_bounded_posterior_joint_sum_passive_comparison.md",
+      "git_blob_sha": "0cf9ca994b93b8bb0e7cedcc873976789eff9a28",
+      "size_bytes": 5532,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/communication_long_horizon_decaying_native_height_source.md",
+      "git_blob_sha": "9932c3fe63b0a7c579891ec16332914faac15671",
+      "size_bytes": 10796,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/versions/communication_long_horizon_source_version_33ed9a2a.md",
+      "git_blob_sha": "33ed9a2adbde6bad60d535d31fe2e0a6360b8164",
+      "size_bytes": 9799,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/communication_native_fine_face_with_variable_power_and_width.md",
+      "git_blob_sha": "e10271fcfcaa0bfb7b1282d87ec46fb4a300d7b5",
+      "size_bytes": 6613,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/communication_paid_minimum_height_power_normalization.md",
+      "git_blob_sha": "67941506ad59cfb7fd2e9dd5cdd4c475f34f5911",
+      "size_bytes": 7439,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/versions/communication_minimum_normalization_version_3d704ec0.md",
+      "git_blob_sha": "3d704ec007e73fda88053944d076b06bddac0f00",
+      "size_bytes": 7188,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/versions/communication_minimum_normalization_version_495eaea8.md",
+      "git_blob_sha": "495eaea8f3086a97faa65747276f54a6350ebd52",
+      "size_bytes": 7347,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/audits/contact_audit_paid_minimum_height_normalization.md",
+      "git_blob_sha": "33094fe8122fb08b3beb98e5f154487f7c076599",
+      "size_bytes": 3688,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/audits/contact_audit_long_horizon_native_height_source_reconstructed.md",
+      "git_blob_sha": "eabfb2e28e0b8a418abd289ee6f82edf36756caa",
+      "size_bytes": 4508,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/audits/contact_audit_rooted_entrance_stage_before_power_reconstructed.md",
+      "git_blob_sha": "39ddb6838cd0ceb9c4901f76b6685edf314d3ac3",
+      "size_bytes": 2690,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/audits/contact_delta_audit_long_horizon_provenance.md",
+      "git_blob_sha": "955e5f4f671e912537810c588312d9d147067a92",
+      "size_bytes": 1209,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/challenge_tilted_spatial_observer_zero_instantaneous_birth.md",
+      "git_blob_sha": "655b82ee1bb8f417c61dbd4fc0791d13c7cedf3b",
+      "size_bytes": 10791,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/audits/contact_audit_tilted_spatial_observer_zero_birth.md",
+      "git_blob_sha": "bc5f7174688577c9646f25126ccf14972320693e",
+      "size_bytes": 4009,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/versions/contact_intermediate_base_affeb596.md",
+      "git_blob_sha": "affeb5962ab419419c1decd42c34da417d2ae846",
+      "size_bytes": 8360,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/communication_audit_intermediate_power_shared_current.md",
+      "git_blob_sha": "e6c6f608ad3b0cdbf485434f654274cbfa738f37",
+      "size_bytes": 4036,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/communication_audit_tilted_spatial_zero_birth_gap.md",
+      "git_blob_sha": "632b6485b1643e8be39ce6855b3fb4715c5605c1",
+      "size_bytes": 4794,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/challenge_canonical_selector_tilted_gap_calibration.md",
+      "git_blob_sha": "44afd17a489c7653b00d24c2da281a1c0ad2b12a",
+      "size_bytes": 10907,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/audits/contact_audit_canonical_selector_tilted_gap.md",
+      "git_blob_sha": "4058c4488badaa8d95e76b31b65fa10dc10ae450",
+      "size_bytes": 3264,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/versions/root_rare_contamination_ebd67cc8.md",
+      "git_blob_sha": "ebd67cc8800334880916172540b7eb1cd9900000",
+      "size_bytes": 5109,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/root_rare_contamination_large_exponential_gap.md",
+      "git_blob_sha": "12dc24832b2880cd97cc92a6d854c8a418dd8104",
+      "size_bytes": 5145,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/audits/challenge_audit_rare_contamination_large_exponential_gap.md",
+      "git_blob_sha": "c1875616dce54f76b9bd8fa18e127d110f53176b",
+      "size_bytes": 2699,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/contact_joint_convex_gray_loss_and_height_constrained_selector.md",
+      "git_blob_sha": "c3aaaaf860bce0fd447a14af6e8a5dca8e0a2e58",
+      "size_bytes": 11128,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/contact_gaussian_mixture_fisher_kl_probe.py",
+      "git_blob_sha": "cb9d02284ccb0599ffa970606e03bb55fc8e4b47",
+      "size_bytes": 4567,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/versions/communication_tilted_spatial_audit_version_b756980f.md",
+      "git_blob_sha": "b756980fbd536026cc396d8ad2ec4b31ff1b7876",
+      "size_bytes": 4777,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/audits/challenge_audit_joint_convex_gray_constrained_selector.md",
+      "git_blob_sha": "570789198ec9087345d9cfbc75459ab445c54e47",
+      "size_bytes": 4812,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/root_terminal_averaging_future_height_history.md",
+      "git_blob_sha": "b741aea3bfc75136751afb155084fad8094ce21b",
+      "size_bytes": 7022,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/communication_self_consistent_height_constrained_annular_law.md",
+      "git_blob_sha": "4ffe43a1adbaaf37816e643bd8aa0240c35c258b",
+      "size_bytes": 17567,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/versions/communication_self_consistent_annular_law_fad83064.md",
+      "git_blob_sha": "fad83064a85010b67ad7c3e32d9a2dda20570f79",
+      "size_bytes": 17305,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/audits/contact_audit_terminal_averaged_future_history.md",
+      "git_blob_sha": "64dd262f9e47d9d1101c799974057d788ae94b8e",
+      "size_bytes": 4050,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/audits/challenge_audit_self_consistent_height_constrained_law.md",
+      "git_blob_sha": "21e5fcde59d9c83bca164248e8b13dd51f7f8cb8",
+      "size_bytes": 8414,
+      "remote_content_rehashed": true
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/verify_connector_continuation.mjs",
+      "git_blob_sha": "8c0ab3965f5250075643391d395f73005d487d1c",
+      "size_bytes": 5828,
+      "remote_content_rehashed": true
+    }
+  ],
+  "verification_method": "Git object SHA-1 reconstructed in pure JavaScript; complete base tree independently reproduced. New continuation verifies all base leaves are unchanged or exactly archived, all archive entries, expected blobs, index identities and verbatim target. The six Python gates were last run on milestone6 and are not claimed rerun here."
+}

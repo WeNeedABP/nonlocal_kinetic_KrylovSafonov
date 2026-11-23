@@ -1,32 +1,64 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**OPEN TARGET — seven-hour research window ended.** The universal interior Euclidean Hölder estimate for bounded classical solutions with arbitrary measurable, source-increment-even stable-comparable kernels is neither proved nor refuted. The complete unchanged problem is [docs/research/TARGET.md](docs/research/TARGET.md), retained verbatim in [checkpoint.md](checkpoint.md). No receiver symmetry, coefficient continuity, small contrast or factorization is assumed.
+**OPEN TARGET — integrated research state, 23 November 2026.** The universal
+interior Euclidean Hölder estimate for bounded classical solutions with arbitrary
+measurable, increment-even, stable-comparable kernels is neither proved nor
+refuted. The [complete target](docs/research/TARGET.md) and its quantifiers are
+unchanged; its literal marked text remains in [checkpoint.md](checkpoint.md).
 
-Fixed window: **20 November 2026, 05:42:21–12:42:21 UTC** (06:42:21–13:42:21 CET). The fixed deadline was reached; the observed closing clock was **2026-11-20 12:42:22 UTC**, elapsed **7 hours 0 minutes 1 second**. The boundary was expiration of the authorized window.
+## Start here
 
-## Strongest supported results
+- [Integrated mathematical frontier](docs/research/integration-2026-11-23/RESEARCH_FRONTIER.md): supported results, distinct proof routes and exact open gates.
+- [Integration and preservation record](docs/research/integration-2026-11-23/README.md): source heads, exact archives and reproducible verification.
+- [Current checkpoint](checkpoint.md), [summary and historical handoffs](SUMMARY.md), and [result ledger](docs/research/RESULTS.md).
 
-The user's duality/regularisation direction now has an actual global occupation-control optimizer and a source-matched backward kinetic costate. A constant stable reference pays its positive velocity curvature. The resulting dual regularisation gives **strong local spacetime L1 compactness** and localized translation orders `gamma` in velocity and `gamma/(1+sigma)` in position for every `gamma<min(sigma,1)`, `sigma=2s`. These are auxiliary costate estimates; they do not prove the target estimate for the original solution. Read [GOC34](research/2026-11-20-duality-regularisation/notes/mollification_global_occupation_control_and_kinetic_costate.md), [CHR34](research/2026-11-20-duality-regularisation/notes/mollification_costate_reference_curvature_and_hormander_rigidity.md), and [KPC34](research/2026-11-20-duality-regularisation/notes/mollification_global_dual_kinetic_potential_compactness.md).
+The previously separate 20–21 November contact/communication continuation and
+22 November rigorous-transfer/native-repair continuation are combined here.
+Every dated research file, proof, audit, experiment and existing archive keeps
+its original Git object. Earlier navigation and tool versions have exact
+branch-specific archives. Original source heads and histories are retained.
+This is organizational integration, not a new mathematical research window.
 
-The global control value is now sharply calibrated by a fully priced native swap. On a growing allowance `d=alpha^(-kappa)`, it equals `alpha d-alpha^2 d^2/T+O(alpha)`. This proves that a positive common time level really survives in that enlarged control problem. Full-endpoint same-test duality, actual-source traces, jump-energy transfer and equality stability are checked. Here alpha is the native small parameter, not a proved Hölder exponent.
+## Strongest completed regularity results
 
-[OPE34](research/2026-11-20-duality-regularisation/notes/mollification_original_prefix_entropy_from_matched_union_value.md) compares an ORIGINAL bounded-row prefix against the actual optimizer using the SAME future full-phase observer, retaining all source and exit terms. [HAC34](research/2026-11-20-duality-regularisation/notes/challenge_calibrated_height_occupation_time_cancellation.md) sharpens its error to `C(alpha/h+h sqrt(alpha)+alpha+Delta)`. [NMP34](research/2026-11-20-duality-regularisation/notes/duality_calibrated_native_majority_sender_purification.md) constructs honest nonnegative majority tags with structural own-height and `O(alpha)` fine ambiguity on original prefixes.
+Write `sigma=2s` and `theta=lambda/Lambda`. The full original kernel class is
+covered in the all-dimensional small-order sector `sigma<=c_d theta^2`, with
+Euclidean exponent of the form `c'_d theta^2 sigma/(1+sigma)`. Dimension one has
+a stronger linear-ratio order sector. The full class is also covered sufficiently
+near order two, for each fixed dimension and contrast. Small contrast and the
+recorded structured coefficient/solution classes have all-order results with
+their precise additional hypotheses. None of the latest continuations enlarges
+these completed unrestricted-kernel parameter ranges.
 
-The separate original-current route has an exact all-mark balance and source-paid finite-jump estimates confining its unresolved rescaled multiplier to a positive bounded interval at fixed auxiliary row bound. Its sign criterion remains open.
+Read the [small-order proof](research/2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md),
+[near-local corollary](research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md)
+and [scoped result ledger](docs/research/RESULTS.md), including their matching audits.
 
+## Current research routes
 
-The final original-source refinement [CMF34](research/2026-11-20-duality-regularisation/notes/duality_common_bounded_majority_feature_on_original_prefix.md) constructs ONE bounded state feature on both original majority-prefix cohorts. On every declared compact source stop, its complete jump energy and total drift are `O_R(alpha)`. [SJE34](research/2026-11-20-duality-regularisation/notes/duality_squared_source_energy_finite_jump_comparison_limit.md) and SCT therefore give a same-feature signed kinetic current of size `O_R(sqrt(alpha))`, with velocity translation order `sigma/2` and position order `sigma/[2(1+sigma)]`. The original coefficient-row residual remains in the equation.
+| Line | Supported advance | Remaining gate |
+|---|---|---|
+| 20 November global duality | Actual occupation control, strong local costate compactness, matched original-prefix and genuine-contact resources | Original-law full-phase communication or a valid contact-to-oscillation bridge; phase flattening leaves a time level and penalty defect |
+| 20–21 November contact/communication | Actual native particles and complete current; bounded conditional recent-ridge potential | Intermediate/far observer-copy current outside the fixed ridge, on the same weighted history |
+| 22 November rigorous transfer | One common capped calendar law, pooled unscaled action, actual source-feasible optimizer, native negative fine face and matching revealed observer | Selected source-constraint repair with the original material current and an actually available decision reserve |
 
-[JPE34](research/2026-11-20-duality-regularisation/notes/mollification_joint_phase_envelope_final_check.md) recovers the already-tried full-phase convexification mechanism and adds a bound on EACH genuine contact in the transported quadratic metric. This can ensure legal contacts in an expanding source domain. A quantitative contact/normal-image estimate and return to the original oscillation remain unproved.
+The sharpest current sufficient criterion asks for a genuinely `R`-independent
+`H^(-1)` paid-history remainder with fixed finite clock exponents. Its parameter
+selection is proved conditionally; the current estimate is not. An `R/H` error
+does not supply that premise. The alternative stopped power-entropy route has
+a sublinear physical-current bound, but its combined covariance-copy estimate
+remains open. See the [integrated frontier](docs/research/integration-2026-11-23/RESEARCH_FRONTIER.md)
+before transferring any estimate between different actual laws or observers.
 
+## Exact research-window navigation
 
-[ACH34](research/2026-11-20-duality-regularisation/notes/mollification_actual_source_contact_height_transfer.md), the final source-to-contact refinement, uses the EXACT identity `1-U(z)=sum theta_i[1-G(z_i)]+(1/2)sum theta_i|Q_t^(1/2)(z_i-z)|^2`. Actual original-source own-height pays both contact loss and quadratic displacement by `O(alpha)`. With fixed positive Q and JPE's individual contact localization, the lifted genuine-contact law has structural own-height `O(1)`. It is an actual source-to-contact resource, not a contact-volume or receiving-law theorem. The exponential field also has the correct forward subsolution sign after explicit time reversal. A Q-dependent physical displacement bound must retain its smallest eigenvalue; taking Q small to reduce the collision price does not give uniformly small physical displacement for free.
+- [20 November duality/regularisation](research/2026-11-20-duality-regularisation/SOURCE_INDEX.md).
+- [20 November contact continuation](research/2026-11-20-duality-contact/SOURCE_INDEX.md).
+- [21 November communication](research/2026-11-21-communication/SOURCE_INDEX.md).
+- [22 November rigorous transfer](research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md).
 
-
-## Exact bottleneck and next action
-
-Prove a quantitative positive ORIGINAL-law gain for the same-time, full-phase comparison in OPE/HAC, or a full-phase communication lower bound for NMP's newly tagged original prefixes. The available one-jump lower bound is spatial and time-erased; concavity has the wrong direction for importing it. A finite change of jump intensity must reprove its height resource on the changed law. A fixed-stage estimate with constants exploding at the native fine observer is insufficient.
-
-The alternative absolute-height-activity constraint gives a genuinely bounded source allowance but changes the Bellman equation; its constant-reference potential is not yet paid. Phase flattening alone, generic adjoint Lq, and naive velocity convexification do not close the target. The saved AVS/TIP examples exclude the generic adjoint proposal, not this classical theorem.
-
-Read the [window overview](research/2026-11-20-duality-regularisation/README.md), [exact source/review index](research/2026-11-20-duality-regularisation/SOURCE_INDEX.md), and [checkpoint](checkpoint.md) for complete hypotheses, dependencies, failed probes and next steps. Reviews are written mathematical checks, not formal verification. The pre-close milestone 8 is fully verified at `17127a83124bc4ca0cbe6652a54448ff14afee82`; its exact receipts and navigation are preserved. The enclosing final commit contains this closeout and the final reviewed notes; its ref/tree verification is reported in the run handoff. Historical work and the authoritative target remain unchanged.
+The 19 November searchable catalog is a frozen historical snapshot; use these
+later exact source indexes and the dated integration record for subsequent work.
+Written `NO_GAP_FOUND` reviews are scoped reconstructions, not formal verification.
+Numerical screens retain their discretization limitations and prove no continuum
+exponent. Historical launch/deadline text does not authorize another research run.

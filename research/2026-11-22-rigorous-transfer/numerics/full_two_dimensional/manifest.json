@@ -1,0 +1,395 @@
+{
+  "scope": "Completed full 2x+2v finite-grid screening, invariant baselines, frozen replays and bounded velocity-refined optimization; no continuum certificate",
+  "recorded_utc": "2026-11-22 14:39:02 UTC",
+  "files": [
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/challenge_full_two_dimensional_screening_results.md",
+      "bytes": 13373,
+      "sha256": "925ef1432142fd60f34415f5242a9bc7147752af3ede9d3c54339043d922bb1d",
+      "git_blob": "a30d9d4bd57db96a0abf39483284f0612efd31ec"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/notes/challenge_two_velocity_adversarial_screening_results.md",
+      "bytes": 9408,
+      "sha256": "3516883c5dd832f29367d8424f4d7d44cba6e9e5d448612c1c82739718b43f27",
+      "git_blob": "d3082a306524b210f37bbad79f5edd4650babedf"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_frozen_velocity_mark_replay.json",
+      "bytes": 3760,
+      "sha256": "95925e4edcdaa729a563f44cab7d77841bf5c3e7ba9328b7573213ab28dfe2b5",
+      "git_blob": "410ec1ae97c8b13d59849afec20d2217b63df18e"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_refined_n16v12b8.byte_shuffled.zip",
+      "bytes": 76209823,
+      "sha256": "751a2124a0fc09a2c93b3e06633cfbfb78a0b8ff92f5802a9ac53b0e0ee3d5c8",
+      "git_blob": "27ca78c7fc04f3bad784c818ac3c951b9aa92584"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_refined_n16v12b8.json",
+      "bytes": 47052,
+      "sha256": "8d867dda03ee5c06d21e385c4890934a2b81a576f06c5034a6cc63830bf2efa5",
+      "git_blob": "8df6a8be728f52a7daa5290482e8f15ce3c7c345"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_refined_n16v12b8.jsonl",
+      "bytes": 36817,
+      "sha256": "62c6552914dd890a90672417afd1a81f1d909ae9316e6ef9d124dba368ad18b9",
+      "git_blob": "9117dae194b88cedf0b537d70ffe99d136ff56f2"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_refined_n16v12b8.npz",
+      "bytes": 78802522,
+      "sha256": "d0f0c14afff72621cc4283cfdedae7c15ec138672be3a2691a5dd03cfe1f8086",
+      "git_blob": "752dfe05bc6f87b17f7a28f508fa22b6e18cd8bb",
+      "lossless_alternative": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_refined_n16v12b8.byte_shuffled.zip"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_refined_n16v12b8_initialization.json",
+      "bytes": 764,
+      "sha256": "15297b5f4dc159008f76039db352eb05293e0fbb056de4439b1c96b12ce45f2b",
+      "git_blob": "89e23dcb6737ee5b26b61ad72dea25ef1c247449"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v12b8_batch.json",
+      "bytes": 1334,
+      "sha256": "a3642837bc287317cfba270e94a135ea248bfd41e95be20c12089448bbae7c8b",
+      "git_blob": "29b823e004b486ff426c909baf137800f7c8f592"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v12b8_vertical_fixed.json",
+      "bytes": 60458,
+      "sha256": "bc2556906ccfe2a8a67cbb2a5edad2cc2a116b4288b70c4072f5bc5073246cec",
+      "git_blob": "f1ad612bc204c92c7880849670436dce6f4808a5"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v12b8_vertical_fixed.jsonl",
+      "bytes": 49065,
+      "sha256": "4840edff7bd12ed535a84b9306f40170c9c7ed696b65c434e1ca9e6e190b6bd6",
+      "git_blob": "d4a94ce54a44dd22383ff7a654c3398190ed4428"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v12b8_vertical_fixed.npz",
+      "bytes": 457528,
+      "sha256": "dcb85cae7bb479b23dbf7a7946ae2433acada977bf380c35f35dcdeca4efacb1",
+      "git_blob": "d56a15ae1720c5ff0a5b06a546f685e80f99892b"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v12b8_vertical_released.json",
+      "bytes": 60544,
+      "sha256": "758abc43cfef9806485e8db01021132bdb5a36e4eb7f84ee6befaa7a9918d503",
+      "git_blob": "33f6da7867378abcfedd3a8d75e7b42a987b710d"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v12b8_vertical_released.jsonl",
+      "bytes": 49115,
+      "sha256": "7e6b2b296b9b9a4e3c26a4813e113fee9ffe6acee59671b06351efd97beb9ad8",
+      "git_blob": "01995e3ae4f9ac1b515177e62166cf333cfb48d7"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v12b8_vertical_released.npz",
+      "bytes": 753294,
+      "sha256": "c989fd0e1c9c0183a967cc7bd7e1eed70ca460761f60ef2bbd50beb0d7b181b7",
+      "git_blob": "828792f83187f912be2a6fc29d7a38b114887c08"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v8b8_batch.json",
+      "bytes": 1315,
+      "sha256": "b1a0b7a9f38d81828d96dae1b0c94057e52630df2265deb0ff226e2fc1135a7b",
+      "git_blob": "cc99af5724f573baee4e48c4ba21e5b094f321db"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v8b8_vertical_fixed.json",
+      "bytes": 60439,
+      "sha256": "5c043a4bdafcf2bbd4b4c2efaa2dece26f5f0e04d759f6cb88bd3f63135663f1",
+      "git_blob": "3ef9a6ba108a0c2fad3204efe4a012524b11b540"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v8b8_vertical_fixed.jsonl",
+      "bytes": 49070,
+      "sha256": "656981479ee43f1da424b26b812d24ded44574e7b22fd21fd308931e84e70393",
+      "git_blob": "d48353ed6ca67ede0f949897a72f8fbd864c4aa6"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v8b8_vertical_fixed.npz",
+      "bytes": 166230,
+      "sha256": "a3673037206eb345c0ad86c478fb498735dba8ecc93198fc812106a663c8e3d6",
+      "git_blob": "04cea4bd31a0d4fd824d43cbfe6edd94ea8434eb"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v8b8_vertical_released.json",
+      "bytes": 60585,
+      "sha256": "18674b869dd19d60c75c76b9fde32ae4b14ce28c8df35b860596115a2b02fb60",
+      "git_blob": "1af11e6c0f2fa14753be5fdd6d9bebe481825107"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v8b8_vertical_released.jsonl",
+      "bytes": 49199,
+      "sha256": "23629b78c27c7801a78a66d027bda74670a83de600753b826d11e89ef1e8250d",
+      "git_blob": "64381f0dbc634503ee3f3e356ac5dbecf099f505"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v8b8_vertical_released.npz",
+      "bytes": 235577,
+      "sha256": "1f1ebed694dee31e21c87dcfa782967511f24a5b1aabb3409267f269f81ef956",
+      "git_blob": "fa3a3f14661782c4ac3fff973acb5239e39dfdae"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/lossless_archive_verification.json",
+      "bytes": 807,
+      "sha256": "754ae3d467db58169a6fff36934201bd7677ba7362c7ae58b7f7fb4f6c2f4cd9",
+      "git_blob": "e729bfde91c2af71ecc6684434e2474ba75abdb9"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_batch.json",
+      "bytes": 3720,
+      "sha256": "846f5f5854ac793eadf375a37b97b6e8576703fe022a13c58a5bfee697d4c78c",
+      "git_blob": "e28b36267bbbc4542c7ff09c8b4b814daadf66a9"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_crossed_forecast_fixed.json",
+      "bytes": 60530,
+      "sha256": "ace03484bcd50641e415545760a43c944dd6e5c08f0f3937bca5c9fc19d1709d",
+      "git_blob": "bd32807f22453fe01cc36d1850cd22af0c886f07"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_crossed_forecast_fixed.jsonl",
+      "bytes": 48897,
+      "sha256": "2fe2f3cf1ddeea6d08ec1006c14fba15710e4929b089768ba2f7ac452b4aa5c0",
+      "git_blob": "e35da7e382c94e6a60f1e26398292cc1a18d8ff6"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_crossed_forecast_fixed.npz",
+      "bytes": 5057264,
+      "sha256": "9895f36e9536c14880975dda7454f606b3840c272ddd0cfe8d79403eb1b75bda",
+      "git_blob": "b1b9fba660d4793335dcb8ed5e31bdeb079b9bb7"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_crossed_forecast_released.json",
+      "bytes": 60845,
+      "sha256": "00a80c91e94fa27e992e8e040873d696589abd6a3d4b54c4af27ced140f5f349",
+      "git_blob": "3b190b0da013ef27238034f775ed6cc8f8ce7827"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_crossed_forecast_released.jsonl",
+      "bytes": 49197,
+      "sha256": "7cf922192f5f50994a9f255b8f98b82a22efcb24895125475a731911a72ee1ac",
+      "git_blob": "1024233a39413040ffc403026aa388e6b6ce2391"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_crossed_forecast_released.npz",
+      "bytes": 7410794,
+      "sha256": "64a334ea6f4098e42290296c72c25e381074b3d59831629e3dd38295b80900b3",
+      "git_blob": "fe8af7e0a9843c1072b5256aa8dd79765094beaa"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_phase_checker_fixed.json",
+      "bytes": 60521,
+      "sha256": "5825064d12f8884499a5d0f7edc42465f92d09c7cb336e4b9bf0deb6393f7c03",
+      "git_blob": "66ef4be8308d63f4fcbb1038620d234b6f50f315"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_phase_checker_fixed.jsonl",
+      "bytes": 48888,
+      "sha256": "f5aa7d4fdfac78717624c3a95506c7bee862fe541ebedbd108337799697c78a8",
+      "git_blob": "7e66e0bb79388eb63553f102fb1118bd4e19c490"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_phase_checker_fixed.npz",
+      "bytes": 4225115,
+      "sha256": "a75bc5c5dc461dc8d4c2644f27f8194cc855e3d96c28875e9913d867b58574b2",
+      "git_blob": "5d94addbb746409c50804696ee6289b3ff995f57"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_phase_checker_released.json",
+      "bytes": 60708,
+      "sha256": "a6584adf7e71e74a3ec1370b69cd305600873770d8576f495fab0047bbe2da29",
+      "git_blob": "52cbcaefcc1b641b12305123f73cfc59b6b26649"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_phase_checker_released.jsonl",
+      "bytes": 49059,
+      "sha256": "33eafb7eb0c7de9ca08d3d1cb4337e741d393832489b3424c3539799acb010d5",
+      "git_blob": "45d2e0f2d62e73116124ba5eb846beade5fd0d18"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_phase_checker_released.npz",
+      "bytes": 6463371,
+      "sha256": "edbf61d794fb661d0fb34058ca3197368e53d0fd3bdf886313965393b75c6040",
+      "git_blob": "cde861985c49b475032e12beb704f2ff1b09dda9"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_spatial_checker_fixed.json",
+      "bytes": 60378,
+      "sha256": "dd6b6d38099334b0e6213e054b3f4bf02357948cd5a54f9da488241bd6937da7",
+      "git_blob": "74510aca061c82ecb37f13f13f6dc1346936a78b"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_spatial_checker_fixed.jsonl",
+      "bytes": 48747,
+      "sha256": "6a2cd504ea29f24f4ee413652025e3d6ed9d23f453e501798b40b4fa844e52c3",
+      "git_blob": "2df0c900208d24a5420e0ab42a87dbe1dacf845b"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_spatial_checker_fixed.npz",
+      "bytes": 3919704,
+      "sha256": "12e5accfc07fa71c638459b3b63fd6b1f49c68b7626df634945227d1e456f8f8",
+      "git_blob": "605141584bf2528660861bfdab3e38dc970c4795"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_spatial_checker_released.json",
+      "bytes": 60691,
+      "sha256": "10308354d8893de78b9cb3f16b03071c7615f8ae57b975b4e24ed11b9a02989a",
+      "git_blob": "481fd788032b07d13e6c5f287c6330ffe6399ac5"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_spatial_checker_released.jsonl",
+      "bytes": 49041,
+      "sha256": "c69e604378365107ec4eeba3eb051bb5ae525a8be87ce60594a427cb3523f5f1",
+      "git_blob": "da65e84e4138a12f8ad8bf59cdb7146046dbaa17"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_spatial_checker_released.npz",
+      "bytes": 6299754,
+      "sha256": "825a3a11211f7b560a67a454e69773441491ab204758ac01ddf9b5f163646fa1",
+      "git_blob": "d194ad2880f224a3475888246e1d4d734ef45e1d"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_fixed.json",
+      "bytes": 60548,
+      "sha256": "cb5a3ea80b497c642c7b193b93202b2081496ae9aa211c0ac8fda32f1d8df340",
+      "git_blob": "7b97bb3bf16ea530d7410bdb84da5e464cf37551"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_fixed.jsonl",
+      "bytes": 48911,
+      "sha256": "52730f313d8c3da8f63a9dbd96869c7b9053710111f86bb3d2dbdcb6f21fc8ff",
+      "git_blob": "dce421941289b54224b0f9e4c85af5aa2eefb726"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_fixed.npz",
+      "bytes": 3353333,
+      "sha256": "23fe3ea5e99fc868fafda5af8c6e30f32d5db434c405c49762bb3ff22c250bb2",
+      "git_blob": "528078fd87c02874d1a916e9a9b61ed7b05f03df"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_released.json",
+      "bytes": 60767,
+      "sha256": "845fbfd3594bd08c05f53c3f6354dc151a36aa4e3ca4ff3eb9e9b5c21bb2248b",
+      "git_blob": "31c49709eeca0f6ef9182745d9a88d9bfac55c00"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_released.jsonl",
+      "bytes": 49116,
+      "sha256": "bbbf238048965f6c9e30de531e29577e02870181b07e312b7483cab87555de3b",
+      "git_blob": "d60af31f0551ab0832f4183f01e9043ac3f41f77"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_released.npz",
+      "bytes": 5194868,
+      "sha256": "2643da79a0b9e51fa13108755ad6b3a74969f55a44dc62ee67c0f38f992177c2",
+      "git_blob": "43eb96669ea96b294465257b01c34b1d895e813d"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_released_geometry.png",
+      "bytes": 46624,
+      "sha256": "b10af70fe83683f666e3122621fd98f24ee5c8c2513f35a52851d1b185302bde",
+      "git_blob": "e58789987c1c6de02a5b7a9613a62c273b013209",
+      "role": "preserved exploratory plot; half-cell axis placement; excluded from quantitative interpretation"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/refinement_verification.json",
+      "bytes": 2437,
+      "sha256": "3e0af218ff9962bc43265333ba05ee97e607a5df061ed29be11cf943594738e1",
+      "git_blob": "e9126268d2b31be7f4d3c1f3975299ca7e9d6a63"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/verification.json",
+      "bytes": 3096,
+      "sha256": "06373d55b239126392336df1cccdb194b813b4a2fb83c89191e334227ccd3647",
+      "git_blob": "96b842f2a5ca622308e152c67e7caf56114a2ec3"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/vertical_frozen_spatial_time_replay.json",
+      "bytes": 4318,
+      "sha256": "4ba21c42448ca2995fca88e56bd39af46ea3f66536bfe698a085fa27224cce4e",
+      "git_blob": "27de6a4d47844718dcf47996ec116d219daf2a04"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/verification_v2.json",
+      "bytes": 5725,
+      "sha256": "47dbbdab75b96ad71c62c5d7e2b066cd89213b00cb0f225f251a52e1d1baf5de",
+      "git_blob": "bd15796e890148587eb7e4f4e4c48b1a82668e26"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_adversarial_branch_search.py",
+      "bytes": 13679,
+      "sha256": "a46ce629754db0f0fa630979c995bb918138427f23461f62d9b1387aa895deb8",
+      "git_blob": "c09872a1f7842d8a04d73e8a2f79317e5119fea1"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_adversarial_kinetic_oscillation.py",
+      "bytes": 27495,
+      "sha256": "4fab68db73170e806a4f3dfb7148493c49c2bf3bb06ed5b957d5a20f0bdb1caa",
+      "git_blob": "667b6015b04af02fae65aa44de357446631a1539"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_full_two_dimensional_refined_optimization.py",
+      "bytes": 2946,
+      "sha256": "0be98c74f82ad5a53479e547ad504058af1a0f55f6a66379dc565091955a8ab5",
+      "git_blob": "27eca0dc2e70fee906d2264442b0a599fac10ae8"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_full_two_dimensional_refinement_checks.py",
+      "bytes": 1505,
+      "sha256": "55db9cedf0bd2a7cd8579a2ef05d07628b5cee74676edab29b7407c4cebb387c",
+      "git_blob": "82a9bff0ec2252c340ab7f0b6e985b7039721bc0"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_full_two_dimensional_replay.py",
+      "bytes": 4374,
+      "sha256": "ea0762eca50f6b35dc9db670ac4db63983b0cabe0bf41939c402c615fa6ec280",
+      "git_blob": "6765bdd8c84b888ceec566f611a6ed31ba0620a9"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_full_two_dimensional_screen.py",
+      "bytes": 11897,
+      "sha256": "e1ae0ee8ebe9170029c522ac3aabd5b0f3f29d62a7782abfa03e19c953689b6d",
+      "git_blob": "4c07ff6b3930f99a900e5cb1dd7bb1e9e86c8bcf"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_full_two_dimensional_velocity_replay.py",
+      "bytes": 5163,
+      "sha256": "26ab8863cd5d850ced855983a43d81bc5d17a8e8bca59088534f0137c7f2dbeb",
+      "git_blob": "54acdbc2dc21c1a7095242786bb0feabe03a8953"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_lossless_npz_archive.py",
+      "bytes": 5688,
+      "sha256": "527499b19611be719646657c9b0f43aacb69087a92f182d2c44bcf5f0ea12bd3",
+      "git_blob": "2434cfbf27868ada18c23130d3913f2316a449c1"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_two_velocity_accel.cpp",
+      "bytes": 1869,
+      "sha256": "c57f6a91adf43543cbfd7cb5be02de7477410e0ff7045d4e3445bcd0ac03784c",
+      "git_blob": "952b7fa9d4e62a66fd80dddaaa237486d6a09859"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_two_velocity_screen.py",
+      "bytes": 20593,
+      "sha256": "02ab69f53bb95401623b3a0e9d07f61b30fce9ea2bcb02dee8c0cd8ad1176315",
+      "git_blob": "a12e7a104fbd4e1b35ebaee264001fa22c2c4ef6"
+    }
+  ],
+  "lossless_preservation": {
+    "original": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_refined_n16v12b8.npz",
+    "archive": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_refined_n16v12b8.byte_shuffled.zip",
+    "decoder": "research/2026-11-22-rigorous-transfer/scripts/challenge_lossless_npz_archive.py",
+    "report": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/lossless_archive_verification.json",
+    "whole_npz_byte_exact_roundtrip": true,
+    "all_files_below_100000000_bytes": true
+  },
+  "manifest_excludes_itself": true
+}

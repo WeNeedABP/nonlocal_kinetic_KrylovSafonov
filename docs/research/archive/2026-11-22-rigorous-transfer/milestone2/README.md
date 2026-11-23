@@ -1,0 +1,23 @@
+# Nonlocal kinetic Krylov–Safonov research
+
+**OPEN TARGET — active continuation.** The complete authoritative problem is [TARGET](docs/research/TARGET.md), retained verbatim in [checkpoint.md](checkpoint.md). The unrestricted time-dependent Euclidean Hölder estimate for arbitrary measurable increment-even stable-comparable kernels is neither proved nor refuted. Source–receiver symmetry is not assumed.
+
+Fixed window: **22 November 2026, 08:09:04–18:09:04 UTC** (09:09:04–19:09:04 CET). Starting main: `0a04d2e31ea495a6d9a360483f42154d694d959e`. Research branch: `research/2026-11-22-rigorous-transfer`; first verified publication: `df0e57db25945aa9832dd4103df438bfca3e8c33`.
+
+## Supported results and exact scope
+
+The earlier stationary one-dimensional, planar and affine-phase restricted theorems remain valid inputs. This run supplies an [alternative stationary proof](research/2026-11-22-rigorous-transfer/notes/challenge_stationary_one_dimensional_nonlocal_holder.md), with full-tail iteration and independent review; its provenance section credits the prior results. It does not extend their theorem scope.
+
+The [full-phase envelope](research/2026-11-22-rigorous-transfer/notes/contact_global_envelope_regularisation_and_deficit_price.md) now has a rigorous finite-stage regularity/contact argument and deficit-sensitive collision price. A [growing quadratic](research/2026-11-22-rigorous-transfer/notes/contact_growing_quadratic_logarithmic_displacement.md) pays vanishing contact displacement. The [positive-stress identity](research/2026-11-22-rigorous-transfer/notes/contact_positive_stress_and_original_row_current.md) retains the original-row residual; [smooth sender weights](research/2026-11-22-rigorous-transfer/notes/contact_smooth_sender_full_curvature_and_transport.md) pay full contact curvature and material derivative. These are auxiliary contact-law results, not an original forward-law identification.
+
+The stronger current route uses [velocity-only contact resets](research/2026-11-22-rigorous-transfer/notes/contact_velocity_only_reference_resets.md). It retains the original field and full birth/energy on an explicitly constructed constant-reference hybrid, keeps positions continuous, and gives an exact coupling with vanishing added velocity-reset variance. Its finite receiving-domain, tail, source and mesh-order premises remain explicit. [Original-segment contact resets](research/2026-11-22-rigorous-transfer/notes/contact_original_segments_uniform_reset_budget.md) separately pay arbitrary finite reset counts. [Finite quadratic row controls](research/2026-11-22-rigorous-transfer/notes/communication_unscaled_height_under_finite_quadratic_row_controls.md) retain unscaled height moments and original energy on their actual changed laws.
+
+## Bottleneck and decisive tests
+
+A positive same-calendar-time spatial overlap, or a direct native-field comparison exploiting the full source equation, is still missing. Generic small-reset-variance comparison is now explicitly refuted for `0<sigma<3/2`: [forecast-lattice hybrids](research/2026-11-22-rigorous-transfer/notes/root_forecast_lattice_velocity_reset_spatial_separation.md), with the [variance extension](research/2026-11-22-rigorous-transfer/notes/communication_forecast_lattice_reset_variance_extension.md), have a common full constant stable reference, continuous positions and vanishing added velocity variance, yet asymptotically disjoint time-retaining spatial occupations. Their added resets do not satisfy the original row hypotheses or the native full-source/contact conditions. This is an auxiliary counterexample, not a target refutation.
+
+The [stripe test](research/2026-11-22-rigorous-transfer/notes/contact_mollification_commutator_stripe_lower_bound.md) separately shows why contact curvature and small displacement do not pay native field values between contacts. The next concrete action is to use genuine reset geometry together with maximal native-field retention, full receiving energy and the original equation to bridge the surviving gap. Numerical common-row optimization is active and is treated only as a finite-resolution diagnostic.
+
+## Navigation and preservation
+
+[Current window](research/2026-11-22-rigorous-transfer/README.md), [exact source/review index](research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md), [checkpoint](checkpoint.md), [SUMMARY](SUMMARY.md), and the prior [20 November investigation](research/2026-11-20-duality-regularisation/README.md). Read exact proof and audit versions before reuse. Written reviews are not formal verification. Prior navigation is preserved under `docs/research/archive/2026-11-22-rigorous-transfer/`; publication receipts are in the current window's provenance directory.
