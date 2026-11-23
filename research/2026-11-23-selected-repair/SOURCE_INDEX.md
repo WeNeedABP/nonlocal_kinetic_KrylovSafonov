@@ -3,14 +3,16 @@
 **OPEN_TARGET; ACTIVE_RESEARCH.** Exact bytes in the containing commit.
 Authoritative launch target: 524f80602f92cc3a7529e4dff5a6d3a849de0c50;
 readable TARGET.md: 7cec0ec9965a2ec783f4c80b2af915ee29632f24.
-Fixed window: 07:25:45–17:25:45 UTC. Audits govern only their named versions.
-The complete DEFECTIVE selected current remains open. GRD rules out the
-undefective relaxed strengthening; URC rules out an arbitrary-row Cp bound.
-Neither is a native/PDE counterexample. Scoped Gaussian results, exact scalar
-reductions and floating-point tests retain their written limitations.
+Fixed window: 07:25:45–17:25:45 UTC. Audits govern named versions only.
+BRH settles the general-prior finite-p DEFECTIVE relaxed Gaussian/Fisher
+comparison. The complete actual selected rough row remains open. RCD,
+SCC, DGO and SPO give its exact current decomposition, restricted positive
+estimate, sufficient vanishing clock and static logarithmic obstruction.
+Neither SPO nor GRD is a native/PDE counterexample. Later candidate work
+retains its declared verification status. Numerical tests are diagnostic.
 
 FILE: research/2026-11-23-selected-repair/README.md
-SOURCE_HASH: 8332de728c8bd6f48056073200c2d42fb2e8bf71
+SOURCE_HASH: dcb2c6d207d5757a5cadea61691c6a67eef8fd53
 SUMMARY: Selected source-constraint repair — 23 November 2026
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
@@ -39,9 +41,19 @@ SOURCE_HASH: 9a29ffc45c4091b4f44de3906e855d8332549900
 SUMMARY: Independent audit of the corrected observable and remaining mixed current
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/audits/challenge_audit_critical_binary_mixture_reserve.md
+SOURCE_HASH: a13b46d47e7c95f74b03ff7948df94ed59d2d366
+SUMMARY: Independent audit of CBM37
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/audits/challenge_audit_critical_rare_pair_reserve.md
 SOURCE_HASH: 0d664d785fd911583e0f45f031d2d2793dc20313
 SUMMARY: Audit of the critical rare-pair relaxed reserve
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/challenge_audit_critical_source_cost_variation.md
+SOURCE_HASH: fb73eff7b81047ea0768d2a2cf4d2391df746ded
+SUMMARY: Independent audit of CSV37
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/audits/challenge_audit_critical_transport_clock.md
@@ -199,6 +211,11 @@ SOURCE_HASH: 8065e3180dd401802d07fc6f751b1baa73341a6e
 SUMMARY: Audit of the joint power Bregman and capped-copy frequency balance
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/audits/challenge_audit_reverse_holder_uniform_relaxed_reserve.md
+SOURCE_HASH: b86170073b4fb72033fa2e21451333051ef418ba
+SUMMARY: Audit of the uniform finite-p reverse-Holder reserve
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/audits/challenge_audit_scale_stationarity_mass_current.md
 SOURCE_HASH: f9227de59664ad8371db6fdfc7e765b7766e9244
 SUMMARY: Independent audit of exact scale stationarity and scalar mass current
@@ -259,6 +276,11 @@ SOURCE_HASH: db509f0adad0bb1d4bb107e352dac71dcccff5f3
 SUMMARY: Independent audit of the localized covariance endpoints and criterion
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/audits/potential_audit_low_slope_hopf_lax_reserve.md
+SOURCE_HASH: 0c6546f51da83636ea3b1188400845ae7e3d4b09
+SUMMARY: Independent audit of the nonlinear low-slope Hopf--Lax reserve
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/audits/potential_audit_many_small_capped_marks.md
 SOURCE_HASH: ef31337675a215ebe04e3f258148e149768b227d
 SUMMARY: Audit of the many-small-capped-marks observer
@@ -289,6 +311,11 @@ SOURCE_HASH: dbe6c16d725d1c3c6a7b37db41d2f99b84b513b4
 SUMMARY: Independent audit of the explicit potential's natural mark increments
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/audits/potential_audit_uniform_reverse_holder_gaussian_reserve.md
+SOURCE_HASH: 8b3b55c16a2cf36b6f9eef8397162c37833677eb
+SUMMARY: Exact-version audit of the uniform reverse-Holder Gaussian reserve
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/audits/potential_audit_weighted_native_compression.md
 SOURCE_HASH: 9579fa607eb6fbcf216885d415bf23ee980454e4
 SUMMARY: Independent audit of weighted native posterior compression
@@ -314,9 +341,29 @@ SOURCE_HASH: 65062fd0c043d75ab3e0bfbf3eda560b788a243c
 SUMMARY: Independent audit of the native hinge risk/source clock
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/audits/repair_audit_noncentered_gaussian_fractional_reserve.md
+SOURCE_HASH: bc5f0a3534b5c6ad8e8d9fbefb4bc0c30fd5fb53
+SUMMARY: Independent audit of the noncentered Gaussian fractional reserve
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/repair_audit_rough_row_covariance_and_true_receiver.md
+SOURCE_HASH: fbac3e00ba3dc07146bae90978323880661bb3d1
+SUMMARY: Audit ARC37: exact rough-row covariance and true receivers
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/audits/repair_audit_unselected_power_logarithmic_obstruction.md
 SOURCE_HASH: 5a20c23f74a78c3d2f667adef073d942edaf9195
 SUMMARY: Independent audit of the unselected logarithmic power-current obstruction
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/repair_audit_vanishing_defect_gaussian_closing.md
+SOURCE_HASH: 8d68e3dd3e63dc72fb9913728c98eb9d6d9f0149
+SUMMARY: Independent audit of the vanishing-defect Gaussian closing criterion
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/root_audit_actual_posterior_pair_fisher_defect.md
+SOURCE_HASH: e2e59f5ec9dd0a4db682b93a584306652f331907
+SUMMARY: Independent audit of the actual posterior-pair Fisher identity
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/audits/root_audit_affine_cap_contrast_product_energy.md
@@ -327,6 +374,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails
 FILE: research/2026-11-23-selected-repair/audits/root_audit_centered_gaussian_fractional_reserve.md
 SOURCE_HASH: 82389191b6585d1fb35ecb42109a55e453de4455
 SUMMARY: Audit of the centered Gaussian fractional reserve
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/root_audit_complete_subcritical_prior_current.md
+SOURCE_HASH: ef5d7f9e2bf8e6e139469f8901acc780298577e2
+SUMMARY: Independent audit of the complete subcritical-prior current
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/audits/root_audit_corrected_original_positive_resources.md
@@ -439,13 +491,23 @@ SOURCE_HASH: 6035c1640bf0fd7a6622fda35a360d0f203139dc
 SUMMARY: Audit of the scaled observer, unweighted fine face, and low-feature current
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/audits/root_audit_selected_logarithmic_source_calibration.md
+SOURCE_HASH: 381245c05823022ee91b5fe600259beeb4573027
+SUMMARY: Independent audit of the selected logarithmic source calibration
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/audits/root_audit_spatial_trace_and_corrected_first_refresh.md
 SOURCE_HASH: 41689c5e2f89553d97d0b1304a43d1b497c05a76
 SUMMARY: Root audit of the actual spatial trace and corrected first-refresh defect
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/audits/root_audit_subcritical_diameter_high_shadow_clock.md
+SOURCE_HASH: efdb816c0e85be74c70d3ec1fd5ea48aa8f29810
+SUMMARY: Independent audit of the subcritical diameter and high-shadow clock
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/checkpoint.md
-SOURCE_HASH: 835b16f5db8649b98a9011412a4f65cd775ea95f
+SOURCE_HASH: eb911c2a5a15d4c8f621f325718036505ded7d64
 SUMMARY: Selected-repair research checkpoint — 23 November 2026
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
@@ -529,6 +591,11 @@ SOURCE_HASH: e86a21da9d5275df08c8e5ec76f79c62ad54f177
 SUMMARY: repair_selected_receiving_mean_envelope_critical.json
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/data/repair_selected_receiving_mean_envelope_critical_refined.json
+SOURCE_HASH: 509f37b2addddf6e663ad01e052e45976892aadd
+SUMMARY: repair_selected_receiving_mean_envelope_critical_refined.json
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/data/repair_selected_receiving_mean_envelope_failed_zero_endpoint.json
 SOURCE_HASH: 2cf2cc5c225e25e255102af97d660eed2eeb8fa6
 SUMMARY: repair_selected_receiving_mean_envelope_failed_zero_endpoint.json
@@ -542,6 +609,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails
 FILE: research/2026-11-23-selected-repair/data/repair_selected_receiving_mean_envelope_quick.json
 SOURCE_HASH: fc5c125d25bf49adeb7d3da6e8f4d124ff58d838
 SUMMARY: repair_selected_receiving_mean_envelope_quick.json
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/challenge_actual_posterior_pair_fisher_defect.md
+SOURCE_HASH: 0a41d8a227e676702e62adc39c707ef93e7b151f
+SUMMARY: Copy Fisher is an actual posterior-pair distance up to a small base defect
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/notes/challenge_amplitude_averaged_whole_copy_and_boundary_debt.md
@@ -592,6 +664,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails
 FILE: research/2026-11-23-selected-repair/notes/challenge_localized_gray_hinge_reserve_and_complete_current.md
 SOURCE_HASH: 68b66e5173ba296d528dba77fa4dbf2a2f27c958
 SUMMARY: A localized gray hinge reserve and its complete actual current
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/challenge_low_slope_hopf_lax_fractional_reserve.md
+SOURCE_HASH: fbe5ad7ecd862b228d257bdae10d96aec1f4f9f3
+SUMMARY: A nonlinear low-slope Hopf--Lax model retains the full fractional reserve
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/notes/challenge_many_small_capped_marks_and_copy_tail.md
@@ -679,6 +756,11 @@ SOURCE_HASH: 6481e5ec2467d52aeb79a803a98ae07caeea953a
 SUMMARY: Full reserved curvature pays a linear-height refresh and spatial purity
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/notes/challenge_rough_row_covariance_and_true_receiver_decomposition.md
+SOURCE_HASH: 445f86586419687d3687c5f6a24e4fb1b6f72060
+SUMMARY: The rough-row remainder after the positive analytic source decomposition
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/notes/challenge_selected_raw_gaussian_covariance_boundary.md
 SOURCE_HASH: 5440ddc725174715f9e91f891ca74f6356a6e9a2
 SUMMARY: A selected raw Gaussian covariance potential with a paid signed boundary
@@ -709,9 +791,24 @@ SOURCE_HASH: fe0bb1b966915d4aeee36a0d33b59610b4269430
 SUMMARY: A finite-parameter fractional reserve for centered Gaussian features
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/notes/potential_critical_all_cost_gaussian_pair_reserve.md
+SOURCE_HASH: 30bdcfdba133bd1e8c2e1ad9166ca72997d9d267
+SUMMARY: Every fixed critical source-cost mixture has a positive fractional pair reserve
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/potential_critical_binary_mixture_fractional_reserve.md
+SOURCE_HASH: 7ff24a39e045a2ef6785674610c0577fe934452a
+SUMMARY: Critical finite binary mixtures retain a fractional reserve
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/notes/potential_critical_rare_pair_relaxed_reserve.md
 SOURCE_HASH: 63fc80e2a1965d27c440d0f304c80b46f93b8da2
 SUMMARY: A critical rare-pair experiment retains a uniform relaxed fractional reserve
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/potential_critical_source_cost_variation_reserve.md
+SOURCE_HASH: 35d922966e967f88af98e0150b25b2a4488691fb
+SUMMARY: Critical source costs leave an explicit amplified variation debit
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/notes/potential_critical_transport_clock_with_honest_cutoffs.md
@@ -829,6 +926,11 @@ SOURCE_HASH: b6b28cd86cb1588329f2412e374e838efedfd715
 SUMMARY: A native posterior price for the Gaussian negative-kernel loss
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/notes/potential_noncentered_gaussian_feature_fractional_reserve.md
+SOURCE_HASH: e3d54e30f6c4b02076da372394ddfee7c6e0b3b2
+SUMMARY: Noncentered Gaussian features retain the full fractional reserve
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/notes/potential_poisson_association_and_relative_observer_tails.md
 SOURCE_HASH: 27ede46d9aedd365c5cbe58ebed36077be8ba077
 SUMMARY: Poisson association gives relative control of bad observer amplitudes
@@ -847,6 +949,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails
 FILE: research/2026-11-23-selected-repair/notes/potential_power_joint_bregman_and_capped_copy_frequency_balance.md
 SOURCE_HASH: 9e6ca541c5405f4faa8a78d8ba0c87ffe84b59e1
 SUMMARY: A joint power Bregman identity and the capped-copy frequency balance
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/potential_powered_cap_source_law_and_chain_birth.md
+SOURCE_HASH: 453827b23d1e8a72e61927bdf1b1f02a94dddf02
+SUMMARY: A new powered-cap source law retains its nonlinear chain birth
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/notes/potential_spatially_separated_filtered_copy_bound.md
@@ -869,6 +976,11 @@ SOURCE_HASH: 2f0a36352b2ee34a4eaaac2ff5a16298b63aa257
 SUMMARY: An unweighted-base intrinsic floor with a paid convex baseline and actual law
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/notes/repair_actual_prior_tail_and_signed_euler_transfer.md
+SOURCE_HASH: 3dc4f20f06f14c3067f2ff89a270ca985b8873c1
+SUMMARY: ATT37: actual-prior tail and signed Euler transfer
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/notes/repair_affine_cap_contrast_and_product_energy.md
 SOURCE_HASH: b05326efae305434232da62cc60ed8a8ceca355e
 SUMMARY: A global affine cap contrast with small actual action and full product energy
@@ -882,6 +994,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails
 FILE: research/2026-11-23-selected-repair/notes/repair_complete_current_and_averaged_knapsack.md
 SOURCE_HASH: 65edddc55ca7611ab0347c268f35e01bee519765
 SUMMARY: Actual source completion and the covariance-averaged repair program
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/repair_complete_subcritical_projected_prior_current.md
+SOURCE_HASH: 6f8adb9e45648f5b16d739e1be32bd9a3c803856
+SUMMARY: Complete subcritical projected-prior current with an untouched constant floor
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/notes/repair_critical_power_covariance_parameter_interpolation.md
@@ -1064,6 +1181,11 @@ SOURCE_HASH: a2f0a7e6c755c3016a639dc9f61ec1aa20dafbeb
 SUMMARY: A complete gray clock with a retained decision reserve and the exact linear R debit
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/notes/repair_selected_power_logarithmic_source_calibration.md
+SOURCE_HASH: ac48b1a7ccd6d087e9a1f0bef8f8117b79a595ab
+SUMMARY: A logarithmic loss on an actual raw optimizer with honest source capacity
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/notes/repair_selected_power_row_sign_and_material_slack.md
 SOURCE_HASH: c6d482634d11c24cb5a14405c3d8d46a8c757583
 SUMMARY: Actual raw optimality removes every adverse completed up-curvature excess
@@ -1072,6 +1194,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails
 FILE: research/2026-11-23-selected-repair/notes/repair_student_potential_mark_increment_bounds.md
 SOURCE_HASH: 68cb258ad218967e85a6f72472db5ad08a960540
 SUMMARY: Natural mark increments of the explicit Student future potential
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/repair_subcritical_prior_diameter_and_selected_high_shadow_clock.md
+SOURCE_HASH: e01edb62ea0ea94839df8bc902ebe81a4084523b
+SUMMARY: A subcritical prior-diameter clock and its selected high-shadow consequence
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/notes/repair_weak_margin_hinge_excess_calibration.md
@@ -1169,6 +1296,16 @@ SOURCE_HASH: d8f32a47a98f3bd5ed9915e5a89b2291ed848bee
 SUMMARY: Power-current stress tests: rare colors, three sheets, and full baseline source
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/notes/root_primary_source_check_gaussian_reverse_holder.md
+SOURCE_HASH: 19d45b1096817b860982ca28517a590d52da8dfe
+SUMMARY: Primary source check for the Gaussian reverse Holder step
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/root_reverse_holder_uniform_relaxed_gaussian_reserve.md
+SOURCE_HASH: 3f6f2d6eb3dfa164570f1538d93228dfdcc96fff
+SUMMARY: A uniform finite-p Gaussian reserve from reverse Holder and affinity
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/notes/root_sublinear_penalty_losses_conditional_closure.md
 SOURCE_HASH: e462bf3ace3ca23d336eef0bb9d35dddaaf8cf21
 SUMMARY: Conditional closure with sublinear penalty loss and variable clock exponents
@@ -1184,13 +1321,38 @@ SOURCE_HASH: 1d186f1ac5a95cc8f6f6e6473799a5b68d8fed97
 SUMMARY: Unweighted Gaussian, actual-knapsack, and receiving-level diagnostics
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+FILE: research/2026-11-23-selected-repair/notes/root_vanishing_defect_gaussian_closing_criterion.md
+SOURCE_HASH: c16daeb7a41a0780877460d63329f5fbd17926dd
+SUMMARY: The Gaussian closing criterion only needs an o(p^(sigma/2)) defect
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/provenance/milestone6_ancestry_receipt.json
+SOURCE_HASH: ded09f0791c139c71ffeba0c9b3a476499b99e1e
+SUMMARY: milestone6_ancestry_receipt.json
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/provenance/milestone6_publication.json
+SOURCE_HASH: 7f6457c8a93fc2ec6aea50333a0bb700c9f94242
+SUMMARY: milestone6_publication.json
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/provenance/milestone6_published_verification.json
+SOURCE_HASH: 454723e834784b1b9a0e368a2eadc677c07817a3
+SUMMARY: milestone6_published_verification.json
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/provenance/milestone6_snapshot.json
+SOURCE_HASH: adafdee19b10fe32e23196c7a35f1974a1b5a958
+SUMMARY: milestone6_snapshot.json
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
 FILE: research/2026-11-23-selected-repair/provenance/preservation.json
-SOURCE_HASH: f4444e7d0cc4a1517e039b409b1e9445899648f6
+SOURCE_HASH: 874cc516033536d95252bc25d5303a6e17a9797a
 SUMMARY: preservation.json
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/results/challenge_relaxed_large_fisher_mixed.json
-SOURCE_HASH: f9da3820be58e45b7717dfc41ee26d13d2e57c9e
+SOURCE_HASH: 55ab0abfd7d422ae96aa4a3d9c86f36c87408360
 SUMMARY: challenge_relaxed_large_fisher_mixed.json
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
@@ -1392,6 +1554,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails
 FILE: research/2026-11-23-selected-repair/versions/repair_selected_receiving_mean_envelope_probe_before_zero_endpoint_62c29efd0ca4.py
 SOURCE_HASH: 62c29efd0ca4eba6a5335aef34e19b221958f869
 SUMMARY: repair_selected_receiving_mean_envelope_probe_before_zero_endpoint_62c29efd0ca4.py
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/versions/repair_subcritical_prior_diameter_before_floor_wording_246039a43efb.md
+SOURCE_HASH: 246039a43efbdf5365acfe46be9cdae9d597400d
+SUMMARY: A subcritical prior-diameter clock and its selected high-shadow consequence
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/versions/repair_weighted_base_posterior_pair_source_marginals_939cf201.md

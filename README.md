@@ -1,54 +1,52 @@
 # Nonlocal kinetic Krylov–Safonov research
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** This is the concise overview. The complete
-authoritative statement is [TARGET.md](docs/research/TARGET.md), preserved
-from [launch_message.txt](launch_message.txt). The target asks for uniform
-positive Euclidean interior Holder regularity for every stated measurable,
+authoritative problem is [TARGET.md](docs/research/TARGET.md), preserved from
+[launch_message.txt](launch_message.txt). It asks for uniform positive
+Euclidean interior Holder regularity for every stated measurable,
 increment-even, stable-comparable kinetic kernel, or a refutation at one
-fixed structural tuple. Full velocity tails remain part of that target.
+fixed structural tuple. All full velocity tails remain part of the target.
 
 The active ten-hour window is **07:25:45–17:25:45 UTC, 23 November 2026**.
 Task branch: `research/2026-11-23-selected-repair`.
-Preceding verified milestone: `1167b977edcd02f63f907fb6f924f6995c399bb1`.
+Preceding verified publication: `cf53d8c2684edbbb75fe2992584e98e95fef1981`.
 
 ## Research map
 
 - [Current state](docs/research/CURRENT_STATE.md) and [open obligations](docs/research/OPEN_PROBLEMS.md).
-- [Latest checkpoint](checkpoint.md), including the exact target and fixed clock.
+- [Checkpoint](checkpoint.md), including the complete exact target and fixed clock.
 - [Current window](research/2026-11-23-selected-repair/README.md) and [exact source/audit index](research/2026-11-23-selected-repair/SOURCE_INDEX.md).
-- [Summary index](SUMMARY.md) for preserved earlier regimes, approaches and recoveries.
+- [Summary index](SUMMARY.md) for inherited regimes, earlier attempts and recoveries.
 
-## Strongest supported route
+## Strongest new result
 
-No completed regularity sector has been enlarged. The positive unweighted
-power gap has an actual-law/source ledger, a paid fixed-power baseline,
-positive coarse and native fine endpoints, and complete low-feature current
-and copy localization. Its large-power parameter budget is now explicit.
-An audited deterministic Gaussian criterion reduces closure to a complete
-selected physical/Fisher inequality with a vanishing clock; see DGI/UPF/IPS/
-LFC/LCP/LFB in the [source index](research/2026-11-23-selected-repair/SOURCE_INDEX.md).
+**BRH37 proves the uniform finite-p relaxed Gaussian/Fisher reserve for
+arbitrary finite priors and bounded feature measures.** It includes rare
+sources, nonbinary heights and the unfloored case. The full stable error
+is of order p^(1+sigma/2). Two independent audits and a primary-source
+check support its exact proof; see the [source index](research/2026-11-23-selected-repair/SOURCE_INDEX.md).
+No completed regularity sector is yet enlarged.
 
-The new Gaussian bridge has an exact constant decision metric, endpoint
-score, and nonnegative gradient/Hessian energies (GBF/GTE). Centered Gaussian
-prior/feature pairs have a uniform finite-parameter fractional reserve (GGR).
-The actual raw
-optimizer removes adverse up-curvature excess (SPS), and a near-level
-logarithmic base term has a full Cp clock (NLC). The original material price,
-negative raw repair, high-feature Gaussian reserve and literal copy still
-need one complete allocation. RME makes the remaining sourcewise scalar
-optimization explicit with one common multiplier and true receiving caps.
+The native unweighted power gap already has its source/baseline ledger,
+coarse/fine endpoints and low-feature budgets. DGO shows the remaining
+complete selected estimate only needs an error o(p^(sigma/2)). SCC gives
+that estimate for a genuinely subcritical whole-prior projected diameter,
+retaining the entire BRH constant floor. This restriction is not available
+for an arbitrary native stable history without a separate transfer proof.
 
-## Failed strengthening and next action
+## Bottleneck and next action
 
-The fully relaxed **undefective** Fisher bound fails at high frequencies
-(GRD), but its examples fit inside the allowed Cp error. An arbitrary-row
-Cp estimate also fails by a p log(1/p) example (URC); the actual optimizer
-excludes its adverse marks. Neither result refutes the target or the current
-defective selected route. The next action is to prove that defective
-comparison, retaining the actual receiving surplus and exact source slack.
+RCD isolates the remaining signed covariance between the physical row and
+the original base/colored posteriors. Its actual receiving surpluses, signed
+source price, raw gain and full curvature allowance must pay that remainder
+while preserving enough BRH reserve for the Gaussian copy. This is now the
+main analytic obligation.
 
-Scoped Gaussian examples and numerical knapsack probes are supporting tests,
-not a general proof. Wide-separation quadrature limitations are recorded and
-being resolved. Earlier hinge and spatial-trace routes remain parked at their
-specific signed-gauge and actual-history gates. All earlier sources, corrected
-versions and exact navigation snapshots remain preserved.
+SPO disproves a generic static selected Cp error at order one by a complete
+p log(1/p) calibration; the larger error is still admissible in DGO. GRD
+rules out an undefective relaxed bound but is covered by BRH's defect.
+Neither is a counterexample to the original target. Current work examines
+honest tail transfer, critical source configurations and a separately
+constructed effective-height source law. Gaussian/critical models and
+numerical probes retain their stated scopes. All earlier exact sources and
+changed navigation versions are preserved.

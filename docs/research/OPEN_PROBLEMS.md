@@ -1,21 +1,23 @@
-# Open obligations — actual-current and defective-Gaussian milestone
+# Open obligations — uniform relaxed Gaussian reserve milestone
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window 07:25:45–17:25:45 UTC.
-Preceding verified publication: 1167b977edcd02f63f907fb6f924f6995c399bb1.
+Preceding verified publication: cf53d8c2684edbbb75fe2992584e98e95fef1981.
 
-1. Prove or falsify a DEFECTIVE Gaussian/Fisher comparison on one actual
-   prior, retaining the true receiving surplus where necessary. The fully
-   relaxed UNDEFECTIVE G21 in GBF has been ruled out by GRD; do not reuse it.
-2. Complete the selected rough-row allocation: original full raw coefficient,
-   signed material price and slack, near-level harmonic term, negative raw
-   repair, full curvature source, and literal copy. RME provides a concrete
-   one-multiplier scalar problem; an arbitrary-row replacement is insufficient.
-3. Audit every complete candidate and its actual-law/parameter order before
-   applying DGI or IPS/UPF. In particular, intrinsic-floor constants cannot
-   create a circular floor/coarse-gap choice. Preserve every physical tail.
-4. Keep the native low-feature budget and source baseline on the same actual
-   law. Scoped Gaussian models and floating-point stress tests guide the next
-   proof but do not enlarge the target's established parameter range.
+1. Pay RCD's exact signed rough-row covariance using the actual raw
+   selector, original source/material price, full-J allowance and true
+   receiving surplus. Retain enough of BRH's global constant joint floor
+   to absorb the literal Gaussian copy. A uniform o(p^(sigma/2)) remainder
+   suffices; a generic static Cp bound is not required and fails in SPO.
+2. Audit the proposed original-prior tail transfer. Compact comparison
+   tests may not replace the physical law or the retained original floor.
+   Critical compact source geometry still needs the selected estimate.
+3. Investigate the reparametrized source variable v=u^(c/2) only as a
+   separately constructed actual law. Verify strict feasibility via the
+   convex-chain birth, both cohort budgets, source price and native faces.
+4. Test any critical rare-source obstruction with every positive raw strip,
+   signed source capacity and full tail. Distinguish instantaneous feasible
+   fields from an actual native global history. Audit a complete candidate
+   before applying DGO or claiming an enlarged target regime.
 
 See the [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
 

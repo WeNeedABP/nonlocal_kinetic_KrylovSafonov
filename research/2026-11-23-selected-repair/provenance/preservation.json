@@ -572,6 +572,116 @@
       "object_type": "blob",
       "size_bytes": 24340,
       "reason": "Exact fifth published milestone version before actual-current and defective-Gaussian refinements"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-cf53d8c2/README.md",
+      "source_commit": "cf53d8c2684edbbb75fe2992584e98e95fef1981",
+      "git_blob_sha": "c784a12c28f4ef434d3de7951bb832db303dd78f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3174,
+      "reason": "Exact sixth published milestone version before the uniform finite-p relaxed Gaussian reserve"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-cf53d8c2/SUMMARY.md",
+      "source_commit": "cf53d8c2684edbbb75fe2992584e98e95fef1981",
+      "git_blob_sha": "eb996578ef1b4246103c015b68f42de80d8ce17c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 167653,
+      "reason": "Exact sixth published milestone version before the uniform finite-p relaxed Gaussian reserve"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-cf53d8c2/checkpoint.md",
+      "source_commit": "cf53d8c2684edbbb75fe2992584e98e95fef1981",
+      "git_blob_sha": "835b16f5db8649b98a9011412a4f65cd775ea95f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9817,
+      "reason": "Exact sixth published milestone version before the uniform finite-p relaxed Gaussian reserve"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-cf53d8c2/docs/research/CURRENT_STATE.md",
+      "source_commit": "cf53d8c2684edbbb75fe2992584e98e95fef1981",
+      "git_blob_sha": "8adc816df504e2103bf58029a2238496be7606dc",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 195534,
+      "reason": "Exact sixth published milestone version before the uniform finite-p relaxed Gaussian reserve"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-cf53d8c2/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "cf53d8c2684edbbb75fe2992584e98e95fef1981",
+      "git_blob_sha": "50f54feef2523abca142d34c5883fa3aa6340248",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 111579,
+      "reason": "Exact sixth published milestone version before the uniform finite-p relaxed Gaussian reserve"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-cf53d8c2/docs/research/APPROACHES.md",
+      "source_commit": "cf53d8c2684edbbb75fe2992584e98e95fef1981",
+      "git_blob_sha": "97e712a5a4ca18338378abecabc4d5696028d4b0",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 114059,
+      "reason": "Exact sixth published milestone version before the uniform finite-p relaxed Gaussian reserve"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-cf53d8c2/research/2026-11-23-selected-repair/README.md",
+      "source_commit": "cf53d8c2684edbbb75fe2992584e98e95fef1981",
+      "git_blob_sha": "8332de728c8bd6f48056073200c2d42fb2e8bf71",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6576,
+      "reason": "Exact sixth published milestone version before the uniform finite-p relaxed Gaussian reserve"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-cf53d8c2/research/2026-11-23-selected-repair/checkpoint.md",
+      "source_commit": "cf53d8c2684edbbb75fe2992584e98e95fef1981",
+      "git_blob_sha": "835b16f5db8649b98a9011412a4f65cd775ea95f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9817,
+      "reason": "Exact sixth published milestone version before the uniform finite-p relaxed Gaussian reserve"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-cf53d8c2/research/2026-11-23-selected-repair/SOURCE_INDEX.md",
+      "source_commit": "cf53d8c2684edbbb75fe2992584e98e95fef1981",
+      "git_blob_sha": "ad52620f1c0517b4c6401a71155670d8552ed287",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 108851,
+      "reason": "Exact sixth published milestone version before the uniform finite-p relaxed Gaussian reserve"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-cf53d8c2/research/2026-11-23-selected-repair/provenance/preservation.json",
+      "source_commit": "cf53d8c2684edbbb75fe2992584e98e95fef1981",
+      "git_blob_sha": "f4444e7d0cc4a1517e039b409b1e9445899648f6",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 29636,
+      "reason": "Exact sixth published milestone version before the uniform finite-p relaxed Gaussian reserve"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/results/challenge_relaxed_large_fisher_mixed.json",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-cf53d8c2/research/2026-11-23-selected-repair/results/challenge_relaxed_large_fisher_mixed.json",
+      "source_commit": "cf53d8c2684edbbb75fe2992584e98e95fef1981",
+      "git_blob_sha": "f9da3820be58e45b7717dfc41ee26d13d2e57c9e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 1720,
+      "reason": "Exact sixth published milestone version before the uniform finite-p relaxed Gaussian reserve"
     }
   ]
 }

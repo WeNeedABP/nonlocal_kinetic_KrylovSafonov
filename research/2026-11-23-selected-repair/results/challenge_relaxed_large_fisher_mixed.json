@@ -58,6 +58,38 @@
         1.2,
         0.0
       ]
+    },
+    {
+      "p": 0.1,
+      "I": 0.5719934952422496,
+      "V": 0.2907417975017946,
+      "gaussian_current": 0.1482872194195341,
+      "current_over_fisher": 0.5100306206183471,
+      "variance_scale": 1.0,
+      "order": 24,
+      "outer_order": 10,
+      "max_old_logB_discrepancy": 8.881784197001252e-16,
+      "min_sampled_oriented_current": 2.370273755047947e-09,
+      "sampled_mark_count": 3230,
+      "name": "four_levels",
+      "scaled_positions": [
+        -1.8,
+        -0.5,
+        0.4,
+        1.5
+      ],
+      "base_cost": [
+        0.2,
+        0.0,
+        0.15,
+        0.6
+      ],
+      "feature_cost": [
+        0.0,
+        1.1,
+        0.4,
+        0.05
+      ]
     }
   ]
 }
