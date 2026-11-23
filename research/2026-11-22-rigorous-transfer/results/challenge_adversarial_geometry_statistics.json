@@ -1,0 +1,18 @@
+[
+  {
+    "tag": "challenge_adversarial_paired32_c10_b32",
+    "free_initial_value": 0.583195830915439,
+    "vertical_half_period_initial_value": 0.5831890290314184,
+    "relative_value_loss": 1.1663121819480101e-05,
+    "rate_weighted_radial_rms": 0.12553243940637207,
+    "rate_weighted_temporal_rms": 0.2112817914840149
+  },
+  {
+    "tag": "challenge_adversarial_paired64_c10_b32",
+    "free_initial_value": 0.4619139397777223,
+    "vertical_half_period_initial_value": 0.46181320824061345,
+    "relative_value_loss": 0.00021807425244051084,
+    "rate_weighted_radial_rms": 0.10517320824108889,
+    "rate_weighted_temporal_rms": 0.24949603081179078
+  }
+]

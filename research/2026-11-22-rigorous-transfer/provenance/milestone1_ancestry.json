@@ -1,0 +1,112 @@
+{
+  "candidate_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+  "candidate_tree": "d41ea16713875367da323b4d11a33c6e257f12f6",
+  "scope": "Exact fields returned by GitHub compare for each recorded source and initial main; all behind_by=0 with exact base and merge-base identities.",
+  "comparisons": [
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "head": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "status": "ahead",
+      "ahead_by": 55,
+      "behind_by": 0,
+      "total_commits": 55,
+      "base_commit": {
+        "sha": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7"
+      },
+      "merge_base_commit": {
+        "sha": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7"
+      }
+    },
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+      "head": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "status": "ahead",
+      "ahead_by": 181,
+      "behind_by": 0,
+      "total_commits": 181,
+      "base_commit": {
+        "sha": "cb6e8a7ba09fe00082f28f9e55929dcd68931331"
+      },
+      "merge_base_commit": {
+        "sha": "cb6e8a7ba09fe00082f28f9e55929dcd68931331"
+      }
+    },
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "head": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "status": "ahead",
+      "ahead_by": 185,
+      "behind_by": 0,
+      "total_commits": 185,
+      "base_commit": {
+        "sha": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232"
+      },
+      "merge_base_commit": {
+        "sha": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232"
+      }
+    },
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+      "head": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "status": "ahead",
+      "ahead_by": 52,
+      "behind_by": 0,
+      "total_commits": 52,
+      "base_commit": {
+        "sha": "58482afd6e5d44c392ac7366aed5ec78f7a97da8"
+      },
+      "merge_base_commit": {
+        "sha": "58482afd6e5d44c392ac7366aed5ec78f7a97da8"
+      }
+    },
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+      "head": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "status": "ahead",
+      "ahead_by": 39,
+      "behind_by": 0,
+      "total_commits": 39,
+      "base_commit": {
+        "sha": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3"
+      },
+      "merge_base_commit": {
+        "sha": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3"
+      }
+    },
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "head": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "status": "ahead",
+      "ahead_by": 190,
+      "behind_by": 0,
+      "total_commits": 190,
+      "base_commit": {
+        "sha": "c747b08b2d998cc936ae8bfee9d74942d7809563"
+      },
+      "merge_base_commit": {
+        "sha": "c747b08b2d998cc936ae8bfee9d74942d7809563"
+      }
+    },
+    {
+      "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "base": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "head": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "status": "ahead",
+      "ahead_by": 1,
+      "behind_by": 0,
+      "total_commits": 1,
+      "base_commit": {
+        "sha": "0a04d2e31ea495a6d9a360483f42154d694d959e"
+      },
+      "merge_base_commit": {
+        "sha": "0a04d2e31ea495a6d9a360483f42154d694d959e"
+      }
+    }
+  ]
+}

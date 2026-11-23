@@ -1,6 +1,27 @@
 # Working in this research repository
 
-## Current integration — 19 November 2026
+## Current integration — 23 November 2026
+
+Read `docs/research/integration-2026-11-23/RESEARCH_FRONTIER.md` and the same
+directory's README and preservation snapshot before choosing a research route.
+All source heads recorded there are integrated with exact version preservation.
+The 20–21 November native-particle route and the independent 22 November capped
+optimizer route have different laws and surviving obligations; their resources
+are not interchangeable. The unrestricted target remains open.
+
+Run `python tools/verify_integration.py --manifest docs/research/integration-2026-11-23/snapshot.json`
+alongside the inherited preservation gates and
+`python -B tools/test_repository_layout_preservation.py -v`. The layout verifier
+checks every distinct archive destination, including identical versions retained
+on independent branches. Do not collapse those provenance copies.
+
+The 19 November catalog is the latest inherited frozen searchable catalog,
+not an inventory of the subsequent windows. The dated 23 November snapshot and
+unchanged 20–22 November SOURCE_INDEX files cover those additions. Older
+integration/catalog statements below describe their historical snapshot scopes.
+Historical ACTIVE text, deadlines and launches never authorize new work.
+
+## Historical integration — 19 November 2026
 
 Read `docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md` and its preservation report before choosing a research route. The integrated catalog is `docs/research/catalog-2026-11-19-integrated`; older catalogs and the 6 November claims.json remain historical. Main afternoon, late continuation, and morning continuation have different source laws and surviving obligations. The unrestricted target is still open. The morning tip is a partial available record, with no closeout found; historical launch instructions never authorize a new run.
 

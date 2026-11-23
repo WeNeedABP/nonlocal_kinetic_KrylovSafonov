@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "archives": [
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-20-before-duality-contact/README.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "2e4199fdb1a488592b74a4c3cf09d6010ba8b49b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6650,
+      "reason": "Exact starting version before the newly authorized 20 November duality-contact research window"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-20-before-duality-contact/SUMMARY.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "c08471c47b3a89ad398a309f776aefff959350cb",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 251591,
+      "reason": "Exact starting version before the newly authorized 20 November duality-contact research window"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-20-before-duality-contact/checkpoint.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "a2d8597d1094cf59529d6f47643878d706dd4d86",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 22986,
+      "reason": "Exact starting version before the newly authorized 20 November duality-contact research window"
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-20-before-duality-contact/tools/repository_layout.py",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "dfb562bbeed19856f7261da33e568bf40e4fc60a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 25825,
+      "reason": "Exact starting version before the newly authorized 20 November duality-contact research window"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-01/checkpoint.md",
+      "source_commit": "d76fc3293c4e9a1032583205a92edc68e3f2c479",
+      "git_blob_sha": "e2665d750c2db70e0486e162c0c9b5b7791ac6b8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9537,
+      "reason": "Exact published milestone 1 navigation before active-run status update"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-01/SUMMARY.md",
+      "source_commit": "d76fc3293c4e9a1032583205a92edc68e3f2c479",
+      "git_blob_sha": "76f67513ba30c3eebf2ae30e3a16b371e134a236",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 16188,
+      "reason": "Exact published milestone 1 navigation before active-run status update"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-01/README.md",
+      "source_commit": "d76fc3293c4e9a1032583205a92edc68e3f2c479",
+      "git_blob_sha": "9585d822e697b9880e75b43daff803904999ee26",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3920,
+      "reason": "Exact published milestone 1 navigation before milestone 2 research update"
+    },
+    {
+      "original_path": "research/2026-11-20-duality-contact/README.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-01/research/2026-11-20-duality-contact/README.md",
+      "source_commit": "d76fc3293c4e9a1032583205a92edc68e3f2c479",
+      "git_blob_sha": "05f83d9815328a697a48d61e7058e0cc6a9f3e58",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4376,
+      "reason": "Exact published milestone 1 navigation before milestone 2 research update"
+    },
+    {
+      "original_path": "research/2026-11-20-duality-contact/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-01/research/2026-11-20-duality-contact/SOURCE_INDEX.md",
+      "source_commit": "d76fc3293c4e9a1032583205a92edc68e3f2c479",
+      "git_blob_sha": "220cef760204d6b1628a89149324074456bd444c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 14115,
+      "reason": "Exact published milestone 1 navigation before milestone 2 research update"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-02/checkpoint.md",
+      "source_commit": "49f355b7bc68fe6e04ee64aafdd658757baa2b32",
+      "git_blob_sha": "7f9889a285ad0826b99fc7f1b098943ca83ca40c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9742,
+      "reason": "Exact published milestone 2 navigation before live-run status update"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-02/SUMMARY.md",
+      "source_commit": "49f355b7bc68fe6e04ee64aafdd658757baa2b32",
+      "git_blob_sha": "6fd98e5209df79c33e42f824669a47b34ec2fc25",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 30044,
+      "reason": "Exact published milestone 2 navigation before live-run status update"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-02/README.md",
+      "source_commit": "49f355b7bc68fe6e04ee64aafdd658757baa2b32",
+      "git_blob_sha": "04db280415ae6862f7d3473e4ab44bd77d0e40da",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4139,
+      "reason": "Exact published milestone 2 navigation before milestone 3 research update"
+    },
+    {
+      "original_path": "research/2026-11-20-duality-contact/README.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-02/research/2026-11-20-duality-contact/README.md",
+      "source_commit": "49f355b7bc68fe6e04ee64aafdd658757baa2b32",
+      "git_blob_sha": "3976a5b55bb16b945769ccb7afc1f3a6703f7c15",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4519,
+      "reason": "Exact published milestone 2 navigation before milestone 3 research update"
+    },
+    {
+      "original_path": "research/2026-11-20-duality-contact/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-02/research/2026-11-20-duality-contact/SOURCE_INDEX.md",
+      "source_commit": "49f355b7bc68fe6e04ee64aafdd658757baa2b32",
+      "git_blob_sha": "5eefe08ffd5bd75ef312233a3f124adeb578b0cc",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 27873,
+      "reason": "Exact published milestone 2 navigation before milestone 3 research update"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-03/checkpoint.md",
+      "source_commit": "41c1f6698a09deae1340229b2098de0f2bebd3f0",
+      "git_blob_sha": "5fc3a5713d8b23b0f335da378c1c1d804d7d240c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10800,
+      "reason": "Exact published milestone 3 navigation before live-run status update"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-03/SUMMARY.md",
+      "source_commit": "41c1f6698a09deae1340229b2098de0f2bebd3f0",
+      "git_blob_sha": "62d4cf229edd9207819f91a5fe3a9986c80d0ff9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 47838,
+      "reason": "Exact published milestone 3 navigation before live-run status update"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-03/README.md",
+      "source_commit": "41c1f6698a09deae1340229b2098de0f2bebd3f0",
+      "git_blob_sha": "a9dd466ec6dd1d300d50d8c23b19494eedb374ff",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4024,
+      "reason": "Exact published milestone 3 navigation before milestone 4 research update"
+    },
+    {
+      "original_path": "research/2026-11-20-duality-contact/README.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-03/research/2026-11-20-duality-contact/README.md",
+      "source_commit": "41c1f6698a09deae1340229b2098de0f2bebd3f0",
+      "git_blob_sha": "7bc5658e7e3afe07740db7d425dbfbe366dc0f16",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4620,
+      "reason": "Exact published milestone 3 navigation before milestone 4 research update"
+    },
+    {
+      "original_path": "research/2026-11-20-duality-contact/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-03/research/2026-11-20-duality-contact/SOURCE_INDEX.md",
+      "source_commit": "41c1f6698a09deae1340229b2098de0f2bebd3f0",
+      "git_blob_sha": "2de31226d1f4af101ab460bc2c064c91b81ec8a3",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 45389,
+      "reason": "Exact published milestone 3 navigation before milestone 4 research update"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-04/checkpoint.md",
+      "source_commit": "2e315c96d1defc6e6df470c937be41dc8df55f64",
+      "git_blob_sha": "d2fc90b5a73ec03826f82a9f3854973887f4f77d",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10039,
+      "reason": "Exact published milestone 4 navigation before live-run publication status update"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-04/SUMMARY.md",
+      "source_commit": "2e315c96d1defc6e6df470c937be41dc8df55f64",
+      "git_blob_sha": "4cb3811836fc7a657ec98b7fa9a9b1c2e74b1039",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 60152,
+      "reason": "Exact published milestone 4 navigation before live-run publication status update"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-04/README.md",
+      "source_commit": "2e315c96d1defc6e6df470c937be41dc8df55f64",
+      "git_blob_sha": "e1ed81dcc4734f2eecfe6ae6632a7cff43fcd9a7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3700,
+      "reason": "Exact published milestone 4 navigation before milestone 5 research update"
+    },
+    {
+      "original_path": "research/2026-11-20-duality-contact/README.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-04/research/2026-11-20-duality-contact/README.md",
+      "source_commit": "2e315c96d1defc6e6df470c937be41dc8df55f64",
+      "git_blob_sha": "57d5a11dddf4eafec3e0a7e85238300d2ab177e7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4961,
+      "reason": "Exact published milestone 4 navigation before milestone 5 research update"
+    },
+    {
+      "original_path": "research/2026-11-20-duality-contact/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-04/research/2026-11-20-duality-contact/SOURCE_INDEX.md",
+      "source_commit": "2e315c96d1defc6e6df470c937be41dc8df55f64",
+      "git_blob_sha": "e2398a6825e2622ee172302f7581ae368017abfe",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 57395,
+      "reason": "Exact published milestone 4 navigation before milestone 5 research update"
+    }
+  ]
+}

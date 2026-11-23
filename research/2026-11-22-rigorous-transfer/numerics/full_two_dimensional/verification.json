@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "nx": 36,
+    "nv_per_coordinate": 8,
+    "velocity_dimension": 2,
+    "spatial_dimensions_varied": 2,
+    "xperiod": 2.0,
+    "velocity_radius": 2.0,
+    "dx": 0.3333333333333333,
+    "hv": 0.5,
+    "separation": 0.3333333333333333,
+    "horizon": 0.15,
+    "steps": 8,
+    "blocks": 2,
+    "dt": 0.01875,
+    "collision_substeps": 2,
+    "collision_dt": 0.009375,
+    "largest_outgoing_euler_mass": 0.4168546985365087,
+    "sigma": 1.0,
+    "kernel_lambda": 0.5,
+    "kernel_Lambda": 1.5,
+    "number_mark_controls": 34,
+    "number_paired_terms": 35,
+    "central_cell": "one independent shared coefficient for both exact square-cell second moments",
+    "mark_aliases": "paired receiving-cell coefficients repeated on every physical alias",
+    "alias_radius": 16,
+    "exact_outer_tail_mass_before_lambda": 0.08571145010209213,
+    "tail_approximation": "outer alias density homogenized, exact total mass retained",
+    "velocity_drift": "componentwise vi on |vi|<=1.25, smooth periodic taper outside",
+    "native_source_sha256": "c57f6a91adf43543cbfd7cb5be02de7477410e0ff7045d4e3445bcd0ac03784c",
+    "code_sha256": "e1ae0ee8ebe9170029c522ac3aabd5b0f3f29d62a7782abfa03e19c953689b6d",
+    "base_code_sha256": "4fab68db73170e806a4f3dfb7148493c49c2bf3bb06ed5b957d5a20f0bdb1caa",
+    "nx_per_coordinate": 6,
+    "total_spatial_cells": 36,
+    "transport": "exact semigroup of tensor sum of two positive upwind generators",
+    "two_velocity_code_sha256": "02ab69f53bb95401623b3a0e9d07f61b30fce9ea2bcb02dee8c0cd8ad1176315"
+  },
+  "transport_adjoint_error": 3.552713678800501e-15,
+  "transport_mass_error": 2.2737367544323206e-13,
+  "transport_positive_min": 0.002670449182984924,
+  "gradient_checks": [
+    {
+      "epsilon": 0.001,
+      "predicted": 0.0019079017029027675,
+      "observed": 0.0019079016970284524,
+      "error": 5.874315140222408e-12
+    },
+    {
+      "epsilon": 0.0001,
+      "predicted": 0.0019079017029027675,
+      "observed": 0.0019079017038459156,
+      "error": 9.431481203664438e-13
+    },
+    {
+      "epsilon": 1e-05,
+      "predicted": 0.0019079017029027675,
+      "observed": 0.0019079017150869235,
+      "error": 1.218415602785572e-11
+    }
+  ],
+  "metrics": {
+    "minimum_fT": 0.43383936876673634,
+    "maximum_fT": 0.5656498560592561,
+    "initial_covector_mass": -9.575673587391975e-16,
+    "dual_agreement_error": 6.661338147750939e-16,
+    "free_initial_objective": 0.8251775527339077
+  },
+  "coupled_fourier_time_refinement": [
+    {
+      "steps": 8,
+      "collision_dt": 0.009375,
+      "max_error": 0.016671169514185985
+    },
+    {
+      "steps": 16,
+      "collision_dt": 0.009375,
+      "max_error": 0.01674297950162973
+    },
+    {
+      "steps": 32,
+      "collision_dt": 0.0046875,
+      "max_error": 0.008258477798527952
+    }
+  ],
+  "x2_invariant_reduction_error": 7.771561172376096e-16,
+  "code_sha256": "e1ae0ee8ebe9170029c522ac3aabd5b0f3f29d62a7782abfa03e19c953689b6d",
+  "inherited_velocity_verification": "two_velocity/verification_v2.json",
+  "scope": "same finite-grid operators only; no continuum certificate"
+}

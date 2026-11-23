@@ -1,0 +1,828 @@
+{
+  "code_sha256": "a46ce629754db0f0fa630979c995bb918138427f23461f62d9b1387aa895deb8",
+  "base_code_sha256": "4fab68db73170e806a4f3dfb7148493c49c2bf3bb06ed5b957d5a20f0bdb1caa",
+  "elapsed_seconds": 2169.423870184997,
+  "configuration": {
+    "verify": false,
+    "nx": 32,
+    "nv": 64,
+    "steps": 128,
+    "blocks": 32,
+    "contrast": 10.0,
+    "cfl": 0.7,
+    "pattern": "all",
+    "seed": 6000,
+    "fixed_iterations": 300,
+    "free_iterations": 300,
+    "fixed_seconds": 180.0,
+    "free_seconds": 180.0,
+    "output": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32"
+  },
+  "runs": [
+    {
+      "pattern": "checker_2x2",
+      "seed": 6000,
+      "initial_complemented": true,
+      "fixed_artifact": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_checker_2x2_fixed.json",
+      "released_artifact": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_checker_2x2_released.json",
+      "fixed_objective": 0.47632976157198326,
+      "free_objective_before_release": 0.5706676812359162,
+      "released_objective": 0.5765121649129654,
+      "fixed_geometry": {
+        "free_initial_objective": 0.5706676812359162,
+        "best_velocity_independent_objective": 0.5686972510055611,
+        "best_vertical_halfperiod_objective": 0.5686972510055611,
+        "best_vertical_halfperiod_start": 18,
+        "relative_loss_velocity_independent": 0.0034528505733627704,
+        "relative_loss_vertical_halfperiod": 0.0034528505733627704,
+        "initial_field_mean": 0.5,
+        "velocity_dependence_fraction": 0.5,
+        "strongest_initial_fourier_modes": [
+          {
+            "kx": -2,
+            "kv": -2,
+            "power": 175026.76561612185
+          },
+          {
+            "kx": 2,
+            "kv": 2,
+            "power": 175026.76561612185
+          },
+          {
+            "kx": -2,
+            "kv": 2,
+            "power": 175026.76561612176
+          },
+          {
+            "kx": 2,
+            "kv": -2,
+            "power": 175026.76561612176
+          },
+          {
+            "kx": -6,
+            "kv": -2,
+            "power": 21582.312739119803
+          },
+          {
+            "kx": 6,
+            "kv": -2,
+            "power": 21582.312739119796
+          },
+          {
+            "kx": -6,
+            "kv": 2,
+            "power": 21582.312739119796
+          },
+          {
+            "kx": 6,
+            "kv": 2,
+            "power": 21582.312739119796
+          },
+          {
+            "kx": -2,
+            "kv": -6,
+            "power": 19955.39361886889
+          },
+          {
+            "kx": 2,
+            "kv": -6,
+            "power": 19955.39361886889
+          }
+        ]
+      },
+      "released_geometry": {
+        "free_initial_objective": 0.5765121649129654,
+        "best_velocity_independent_objective": 0.5764508723971717,
+        "best_vertical_halfperiod_objective": 0.5764508723971719,
+        "best_vertical_halfperiod_start": 17,
+        "relative_loss_velocity_independent": 0.00010631608407244848,
+        "relative_loss_vertical_halfperiod": 0.00010631608407225591,
+        "initial_field_mean": 0.50537109375,
+        "velocity_dependence_fraction": 0.01611328125,
+        "strongest_initial_fourier_modes": [
+          {
+            "kx": 1,
+            "kv": 0,
+            "power": 423204.8150955723
+          },
+          {
+            "kx": -1,
+            "kv": 0,
+            "power": 423204.8150955723
+          },
+          {
+            "kx": -3,
+            "kv": 0,
+            "power": 45473.44451806671
+          },
+          {
+            "kx": 3,
+            "kv": 0,
+            "power": 45473.44451806671
+          },
+          {
+            "kx": 5,
+            "kv": 0,
+            "power": 15297.608723891619
+          },
+          {
+            "kx": -5,
+            "kv": 0,
+            "power": 15297.608723891619
+          },
+          {
+            "kx": -7,
+            "kv": 0,
+            "power": 7042.539448300859
+          },
+          {
+            "kx": 7,
+            "kv": 0,
+            "power": 7042.539448300859
+          },
+          {
+            "kx": 9,
+            "kv": 0,
+            "power": 3719.712023924706
+          },
+          {
+            "kx": -9,
+            "kv": 0,
+            "power": 3719.712023924706
+          }
+        ]
+      }
+    },
+    {
+      "pattern": "checker_4x3",
+      "seed": 6001,
+      "initial_complemented": false,
+      "fixed_artifact": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_checker_4x3_fixed.json",
+      "released_artifact": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_checker_4x3_released.json",
+      "fixed_objective": 0.470521971755422,
+      "free_objective_before_release": 0.571274703720356,
+      "released_objective": 0.5765172289561887,
+      "fixed_geometry": {
+        "free_initial_objective": 0.571274703720356,
+        "best_velocity_independent_objective": 0.5708805046423154,
+        "best_vertical_halfperiod_objective": 0.5705553361289551,
+        "best_vertical_halfperiod_start": 16,
+        "relative_loss_velocity_independent": 0.0006900341910353121,
+        "relative_loss_vertical_halfperiod": 0.0012592323565459949,
+        "initial_field_mean": 0.5,
+        "velocity_dependence_fraction": 0.5,
+        "strongest_initial_fourier_modes": [
+          {
+            "kx": 4,
+            "kv": 3,
+            "power": 181513.82330071746
+          },
+          {
+            "kx": -4,
+            "kv": 3,
+            "power": 181513.82330071746
+          },
+          {
+            "kx": 4,
+            "kv": -3,
+            "power": 181513.82330071746
+          },
+          {
+            "kx": -4,
+            "kv": -3,
+            "power": 181513.82330071746
+          },
+          {
+            "kx": -12,
+            "kv": 3,
+            "power": 31142.848562016105
+          },
+          {
+            "kx": 12,
+            "kv": -3,
+            "power": 31142.848562016094
+          },
+          {
+            "kx": -12,
+            "kv": -3,
+            "power": 31142.848562016083
+          },
+          {
+            "kx": 12,
+            "kv": 3,
+            "power": 31142.848562016075
+          },
+          {
+            "kx": -4,
+            "kv": 9,
+            "power": 20298.31599549416
+          },
+          {
+            "kx": 4,
+            "kv": 9,
+            "power": 20298.315995494148
+          }
+        ]
+      },
+      "released_geometry": {
+        "free_initial_objective": 0.5765172289561887,
+        "best_velocity_independent_objective": 0.5764561642111803,
+        "best_vertical_halfperiod_objective": 0.5764561642111802,
+        "best_vertical_halfperiod_start": 17,
+        "relative_loss_velocity_independent": 0.00010592006958578489,
+        "relative_loss_vertical_halfperiod": 0.00010592006958597746,
+        "initial_field_mean": 0.5009765625,
+        "velocity_dependence_fraction": 0.0166015625,
+        "strongest_initial_fourier_modes": [
+          {
+            "kx": -1,
+            "kv": 0,
+            "power": 422319.8084189245
+          },
+          {
+            "kx": 1,
+            "kv": 0,
+            "power": 422319.8084189245
+          },
+          {
+            "kx": 3,
+            "kv": 0,
+            "power": 44650.553159348856
+          },
+          {
+            "kx": -3,
+            "kv": 0,
+            "power": 44650.553159348856
+          },
+          {
+            "kx": 5,
+            "kv": 0,
+            "power": 14589.491506955465
+          },
+          {
+            "kx": -5,
+            "kv": 0,
+            "power": 14589.491506955465
+          },
+          {
+            "kx": 7,
+            "kv": 0,
+            "power": 6484.381874342148
+          },
+          {
+            "kx": -7,
+            "kv": 0,
+            "power": 6484.381874342148
+          },
+          {
+            "kx": -9,
+            "kv": 0,
+            "power": 3323.869597883415
+          },
+          {
+            "kx": 9,
+            "kv": 0,
+            "power": 3323.869597883415
+          }
+        ]
+      }
+    },
+    {
+      "pattern": "diagonal_1x2v",
+      "seed": 6002,
+      "initial_complemented": false,
+      "fixed_artifact": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_diagonal_1x2v_fixed.json",
+      "released_artifact": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_diagonal_1x2v_released.json",
+      "fixed_objective": 0.4851435408001131,
+      "free_objective_before_release": 0.5750290651978189,
+      "released_objective": 0.5766030174972961,
+      "fixed_geometry": {
+        "free_initial_objective": 0.5750290651978189,
+        "best_velocity_independent_objective": 0.5741198986706723,
+        "best_vertical_halfperiod_objective": 0.5741198986706723,
+        "best_vertical_halfperiod_start": 17,
+        "relative_loss_velocity_independent": 0.0015810792569831388,
+        "relative_loss_vertical_halfperiod": 0.0015810792569831388,
+        "initial_field_mean": 0.5,
+        "velocity_dependence_fraction": 0.5,
+        "strongest_initial_fourier_modes": [
+          {
+            "kx": -1,
+            "kv": -2,
+            "power": 426339.8150955722
+          },
+          {
+            "kx": 1,
+            "kv": 2,
+            "power": 426339.8150955722
+          },
+          {
+            "kx": -3,
+            "kv": -6,
+            "power": 48608.4445180667
+          },
+          {
+            "kx": 3,
+            "kv": 6,
+            "power": 48608.44451806669
+          },
+          {
+            "kx": -5,
+            "kv": -10,
+            "power": 18432.608723891623
+          },
+          {
+            "kx": 5,
+            "kv": 10,
+            "power": 18432.608723891623
+          },
+          {
+            "kx": 7,
+            "kv": 14,
+            "power": 10177.539448300864
+          },
+          {
+            "kx": -7,
+            "kv": -14,
+            "power": 10177.539448300864
+          },
+          {
+            "kx": -9,
+            "kv": -18,
+            "power": 6854.712023924702
+          },
+          {
+            "kx": 9,
+            "kv": 18,
+            "power": 6854.712023924702
+          }
+        ]
+      },
+      "released_geometry": {
+        "free_initial_objective": 0.5766030174972961,
+        "best_velocity_independent_objective": 0.5765629062335579,
+        "best_vertical_halfperiod_objective": 0.5765629062335579,
+        "best_vertical_halfperiod_start": 17,
+        "relative_loss_velocity_independent": 6.956478291140904e-05,
+        "relative_loss_vertical_halfperiod": 6.956478291140904e-05,
+        "initial_field_mean": 0.5,
+        "velocity_dependence_fraction": 0.01953125,
+        "strongest_initial_fourier_modes": [
+          {
+            "kx": -1,
+            "kv": 0,
+            "power": 421270.84100629686
+          },
+          {
+            "kx": 1,
+            "kv": 0,
+            "power": 421270.84100629686
+          },
+          {
+            "kx": 3,
+            "kv": 0,
+            "power": 43656.23528124611
+          },
+          {
+            "kx": -3,
+            "kv": 0,
+            "power": 43656.23528124611
+          },
+          {
+            "kx": 5,
+            "kv": 0,
+            "power": 13696.15280167029
+          },
+          {
+            "kx": -5,
+            "kv": 0,
+            "power": 13696.15280167029
+          },
+          {
+            "kx": 7,
+            "kv": 0,
+            "power": 5722.978816484248
+          },
+          {
+            "kx": -7,
+            "kv": 0,
+            "power": 5722.978816484248
+          },
+          {
+            "kx": -9,
+            "kv": 0,
+            "power": 2705.272655741319
+          },
+          {
+            "kx": 9,
+            "kv": 0,
+            "power": 2705.272655741319
+          }
+        ]
+      }
+    },
+    {
+      "pattern": "sheared_2x1v",
+      "seed": 6003,
+      "initial_complemented": false,
+      "fixed_artifact": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_sheared_2x1v_fixed.json",
+      "released_artifact": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_sheared_2x1v_released.json",
+      "fixed_objective": 0.49534117161887553,
+      "free_objective_before_release": 0.569408442590684,
+      "released_objective": 0.5766805911527818,
+      "fixed_geometry": {
+        "free_initial_objective": 0.569408442590684,
+        "best_velocity_independent_objective": 0.5647710454691457,
+        "best_vertical_halfperiod_objective": 0.5647710454691457,
+        "best_vertical_halfperiod_start": 17,
+        "relative_loss_velocity_independent": 0.008144236675591212,
+        "relative_loss_vertical_halfperiod": 0.008144236675591212,
+        "initial_field_mean": 0.5,
+        "velocity_dependence_fraction": 0.5,
+        "strongest_initial_fourier_modes": [
+          {
+            "kx": 2,
+            "kv": 1,
+            "power": 425313.3437254671
+          },
+          {
+            "kx": -2,
+            "kv": -1,
+            "power": 425313.3437254671
+          },
+          {
+            "kx": -6,
+            "kv": -3,
+            "power": 47561.91286730296
+          },
+          {
+            "kx": 6,
+            "kv": 3,
+            "power": 47561.91286730295
+          },
+          {
+            "kx": 10,
+            "kv": 5,
+            "power": 17344.35915745232
+          },
+          {
+            "kx": -10,
+            "kv": -5,
+            "power": 17344.35915745232
+          },
+          {
+            "kx": -14,
+            "kv": -7,
+            "power": 9022.441915674526
+          },
+          {
+            "kx": 14,
+            "kv": 7,
+            "power": 9022.441915674524
+          },
+          {
+            "kx": -14,
+            "kv": 9,
+            "power": 5601.647648389164
+          },
+          {
+            "kx": 14,
+            "kv": -9,
+            "power": 5601.647648389162
+          }
+        ]
+      },
+      "released_geometry": {
+        "free_initial_objective": 0.5766805911527818,
+        "best_velocity_independent_objective": 0.576640620161476,
+        "best_vertical_halfperiod_objective": 0.576640620161476,
+        "best_vertical_halfperiod_start": 17,
+        "relative_loss_velocity_independent": 6.931218410856115e-05,
+        "relative_loss_vertical_halfperiod": 6.931218410856115e-05,
+        "initial_field_mean": 0.5,
+        "velocity_dependence_fraction": 0.01171875,
+        "strongest_initial_fourier_modes": [
+          {
+            "kx": -1,
+            "kv": 0,
+            "power": 423273.34893481596
+          },
+          {
+            "kx": 1,
+            "kv": 0,
+            "power": 423273.34893481596
+          },
+          {
+            "kx": 3,
+            "kv": 0,
+            "power": 45584.98126972357
+          },
+          {
+            "kx": -3,
+            "kv": 0,
+            "power": 45584.98126972357
+          },
+          {
+            "kx": 5,
+            "kv": 0,
+            "power": 15488.60449678197
+          },
+          {
+            "kx": -5,
+            "kv": 0,
+            "power": 15488.60449678197
+          },
+          {
+            "kx": 7,
+            "kv": 0,
+            "power": 7337.353435560214
+          },
+          {
+            "kx": -7,
+            "kv": 0,
+            "power": 7337.353435560214
+          },
+          {
+            "kx": -9,
+            "kv": 0,
+            "power": 4126.898036665353
+          },
+          {
+            "kx": 9,
+            "kv": 0,
+            "power": 4126.898036665353
+          }
+        ]
+      }
+    },
+    {
+      "pattern": "multiscale",
+      "seed": 6004,
+      "initial_complemented": false,
+      "fixed_artifact": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_multiscale_fixed.json",
+      "released_artifact": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_multiscale_released.json",
+      "fixed_objective": 0.563495896176734,
+      "free_objective_before_release": 0.574538749052294,
+      "released_objective": 0.5765901766044657,
+      "fixed_geometry": {
+        "free_initial_objective": 0.574538749052294,
+        "best_velocity_independent_objective": 0.573936274416265,
+        "best_vertical_halfperiod_objective": 0.5738616092214289,
+        "best_vertical_halfperiod_start": 16,
+        "relative_loss_velocity_independent": 0.0010486231555707987,
+        "relative_loss_vertical_halfperiod": 0.0011785799164668771,
+        "initial_field_mean": 0.5,
+        "velocity_dependence_fraction": 0.2177734375,
+        "strongest_initial_fourier_modes": [
+          {
+            "kx": 1,
+            "kv": 0,
+            "power": 188951.03296189712
+          },
+          {
+            "kx": -1,
+            "kv": 0,
+            "power": 188951.03296189712
+          },
+          {
+            "kx": 3,
+            "kv": -2,
+            "power": 107821.97885056258
+          },
+          {
+            "kx": -3,
+            "kv": 2,
+            "power": 107821.97885056258
+          },
+          {
+            "kx": -7,
+            "kv": -3,
+            "power": 56092.52330918726
+          },
+          {
+            "kx": 7,
+            "kv": 3,
+            "power": 56092.52330918724
+          },
+          {
+            "kx": -3,
+            "kv": -5,
+            "power": 11789.122000399826
+          },
+          {
+            "kx": 3,
+            "kv": 5,
+            "power": 11789.122000399824
+          },
+          {
+            "kx": -5,
+            "kv": -5,
+            "power": 11513.086416516995
+          },
+          {
+            "kx": 5,
+            "kv": 5,
+            "power": 11513.086416516995
+          }
+        ]
+      },
+      "released_geometry": {
+        "free_initial_objective": 0.5765901766044657,
+        "best_velocity_independent_objective": 0.5765379847222534,
+        "best_vertical_halfperiod_objective": 0.5765379847222534,
+        "best_vertical_halfperiod_start": 17,
+        "relative_loss_velocity_independent": 9.051816061043557e-05,
+        "relative_loss_vertical_halfperiod": 9.051816061043557e-05,
+        "initial_field_mean": 0.49462890625,
+        "velocity_dependence_fraction": 0.01318359375,
+        "strongest_initial_fourier_modes": [
+          {
+            "kx": -1,
+            "kv": 0,
+            "power": 423612.8150955724
+          },
+          {
+            "kx": 1,
+            "kv": 0,
+            "power": 423612.8150955724
+          },
+          {
+            "kx": 3,
+            "kv": 0,
+            "power": 45881.4445180667
+          },
+          {
+            "kx": -3,
+            "kv": 0,
+            "power": 45881.4445180667
+          },
+          {
+            "kx": 5,
+            "kv": 0,
+            "power": 15705.60872389162
+          },
+          {
+            "kx": -5,
+            "kv": 0,
+            "power": 15705.60872389162
+          },
+          {
+            "kx": 7,
+            "kv": 0,
+            "power": 7450.539448300859
+          },
+          {
+            "kx": -7,
+            "kv": 0,
+            "power": 7450.539448300859
+          },
+          {
+            "kx": -9,
+            "kv": 0,
+            "power": 4127.712023924706
+          },
+          {
+            "kx": 9,
+            "kv": 0,
+            "power": 4127.712023924706
+          }
+        ]
+      }
+    },
+    {
+      "pattern": "random_spectral",
+      "seed": 6005,
+      "initial_complemented": true,
+      "fixed_artifact": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_random_spectral_fixed.json",
+      "released_artifact": "research/2026-11-22-rigorous-transfer/results/challenge_branch32_c10_b32_random_spectral_released.json",
+      "fixed_objective": 0.4897610189150703,
+      "free_objective_before_release": 0.5636835791020935,
+      "released_objective": 0.5763046238767681,
+      "fixed_geometry": {
+        "free_initial_objective": 0.5636835791020935,
+        "best_velocity_independent_objective": 0.5597348139356306,
+        "best_vertical_halfperiod_objective": 0.559706061779899,
+        "best_vertical_halfperiod_start": 18,
+        "relative_loss_velocity_independent": 0.00700528685393499,
+        "relative_loss_vertical_halfperiod": 0.0070562944702601185,
+        "initial_field_mean": 0.5234375,
+        "velocity_dependence_fraction": 0.41796875,
+        "strongest_initial_fourier_modes": [
+          {
+            "kx": 3,
+            "kv": 2,
+            "power": 105166.27187194809
+          },
+          {
+            "kx": -3,
+            "kv": -2,
+            "power": 105166.27187194809
+          },
+          {
+            "kx": -2,
+            "kv": 1,
+            "power": 98035.27695512908
+          },
+          {
+            "kx": 2,
+            "kv": -1,
+            "power": 98035.27695512908
+          },
+          {
+            "kx": -1,
+            "kv": -1,
+            "power": 73680.67949013958
+          },
+          {
+            "kx": 1,
+            "kv": 1,
+            "power": 73680.67949013958
+          },
+          {
+            "kx": 5,
+            "kv": -3,
+            "power": 44944.89288296198
+          },
+          {
+            "kx": -5,
+            "kv": 3,
+            "power": 44944.89288296196
+          },
+          {
+            "kx": 7,
+            "kv": 1,
+            "power": 25377.299234858514
+          },
+          {
+            "kx": -7,
+            "kv": -1,
+            "power": 25377.299234858514
+          }
+        ]
+      },
+      "released_geometry": {
+        "free_initial_objective": 0.5763046238767681,
+        "best_velocity_independent_objective": 0.5762205141589561,
+        "best_vertical_halfperiod_objective": 0.576220514158956,
+        "best_vertical_halfperiod_start": 17,
+        "relative_loss_velocity_independent": 0.00014594663017991884,
+        "relative_loss_vertical_halfperiod": 0.00014594663018011148,
+        "initial_field_mean": 0.50537109375,
+        "velocity_dependence_fraction": 0.02197265625,
+        "strongest_initial_fourier_modes": [
+          {
+            "kx": -1,
+            "kv": 0,
+            "power": 422352.0431684645
+          },
+          {
+            "kx": 1,
+            "kv": 0,
+            "power": 422352.0431684645
+          },
+          {
+            "kx": 3,
+            "kv": 0,
+            "power": 44645.75762319988
+          },
+          {
+            "kx": -3,
+            "kv": 0,
+            "power": 44645.75762319988
+          },
+          {
+            "kx": -5,
+            "kv": 0,
+            "power": 14516.272924744324
+          },
+          {
+            "kx": 5,
+            "kv": 0,
+            "power": 14516.272924744324
+          },
+          {
+            "kx": -7,
+            "kv": 0,
+            "power": 6321.764274202152
+          },
+          {
+            "kx": 7,
+            "kv": 0,
+            "power": 6321.764274202152
+          },
+          {
+            "kx": -9,
+            "kv": 0,
+            "power": 3064.4871980234143
+          },
+          {
+            "kx": 9,
+            "kv": 0,
+            "power": 3064.4871980234143
+          }
+        ]
+      }
+    }
+  ],
+  "final": true
+}

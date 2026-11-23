@@ -1,0 +1,106 @@
+{
+  "source": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/n16v8b8_vertical_released.npz",
+  "source_npz_sha256": "2643da79a0b9e51fa13108755ad6b3a74969f55a44dc62ee67c0f38f992177c2",
+  "source_q_sha256": "9e20ecf976b87f2046f45e21425e41523a630ece14442118cacdaa440b8dc28c",
+  "code_sha256": "ea0762eca50f6b35dc9db670ac4db63983b0cabe0bf41939c402c615fa6ec280",
+  "cases": [
+    {
+      "nx_per_coordinate": 16,
+      "nv_per_coordinate": 8,
+      "steps": 128,
+      "collision_dt": 0.00390625,
+      "separation": 0.125,
+      "frozen_initial_gap": 0.6847891965354654,
+      "free_initial_gap": 0.6847891965354654,
+      "dual_error": 1.4432899320127035e-15,
+      "minimum_fT": 0.0035940364471990227,
+      "maximum_fT": 0.9986542347000309,
+      "covector_mass": 2.220446049250313e-16,
+      "elapsed_seconds": 0.792523133000941,
+      "geometry": {
+        "free_objective": 0.6847891965354654,
+        "best_x2_v2_independent_initial": 0.6744295317678486,
+        "best_velocity_independent_initial": 0.6846320526277205,
+        "best_x1_only_initial": 0.6731009939064176,
+        "transverse_pair_gain": 0.01035966476761685,
+        "transverse_pair_dependence_fraction": 0.08172607421875,
+        "full_velocity_gain": 0.0001571439077449055
+      }
+    },
+    {
+      "nx_per_coordinate": 16,
+      "nv_per_coordinate": 8,
+      "steps": 512,
+      "collision_dt": 0.001953125,
+      "separation": 0.125,
+      "frozen_initial_gap": 0.6844409252439079,
+      "free_initial_gap": 0.6844409485349054,
+      "dual_error": 1.6653345369377348e-15,
+      "minimum_fT": 0.003830883424388032,
+      "maximum_fT": 0.998550398814863,
+      "covector_mass": 1.1102230246251565e-15,
+      "elapsed_seconds": 1.9534760320020723,
+      "geometry": {
+        "free_objective": 0.6844409485349054,
+        "best_x2_v2_independent_initial": 0.6740076732794515,
+        "best_velocity_independent_initial": 0.6842784767949988,
+        "best_x1_only_initial": 0.6727215235787594,
+        "transverse_pair_gain": 0.0104332752554539,
+        "transverse_pair_dependence_fraction": 0.0816650390625,
+        "full_velocity_gain": 0.00016247173990668884
+      }
+    },
+    {
+      "nx_per_coordinate": 32,
+      "nv_per_coordinate": 8,
+      "steps": 512,
+      "collision_dt": 0.001953125,
+      "separation": 0.125,
+      "frozen_initial_gap": 0.7051655954487067,
+      "free_initial_gap": 0.7062199096157796,
+      "dual_error": 1.1102230246251565e-16,
+      "minimum_fT": 0.0004326921469524625,
+      "maximum_fT": 0.9998913061645986,
+      "covector_mass": -9.992007221626409e-16,
+      "elapsed_seconds": 7.356043940002564,
+      "geometry": {
+        "free_objective": 0.7062199096157796,
+        "best_x2_v2_independent_initial": 0.7007648442724574,
+        "best_velocity_independent_initial": 0.7060897118406766,
+        "best_x1_only_initial": 0.7005300606972,
+        "transverse_pair_gain": 0.005455065343322185,
+        "transverse_pair_dependence_fraction": 0.0860443115234375,
+        "full_velocity_gain": 0.00013019777510303587
+      }
+    },
+    {
+      "nx_per_coordinate": 64,
+      "nv_per_coordinate": 8,
+      "steps": 512,
+      "collision_dt": 0.001953125,
+      "separation": 0.125,
+      "frozen_initial_gap": 0.7335858636329724,
+      "free_initial_gap": 0.7348445480763359,
+      "dual_error": 2.1094237467877974e-15,
+      "minimum_fT": 3.7897612839787875e-05,
+      "maximum_fT": 0.9999946314889993,
+      "covector_mass": -4.107825191113079e-15,
+      "elapsed_seconds": 36.28581844300061,
+      "geometry": {
+        "free_objective": 0.7348445480763359,
+        "best_x2_v2_independent_initial": 0.7312810052081438,
+        "best_velocity_independent_initial": 0.7347048912633676,
+        "best_x1_only_initial": 0.7312373715200722,
+        "transverse_pair_gain": 0.00356354286819216,
+        "transverse_pair_dependence_fraction": 0.08217620849609375,
+        "full_velocity_gain": 0.0001396568129683473
+      }
+    }
+  ],
+  "interpolation": "periodic bilinear source-position row interpolation; unchanged velocity and mark grid",
+  "initial_field": "periodic bilinear interpolation of the frozen initial values; also exact free-initial discrete supremum",
+  "target_separation": 0.125,
+  "continuum_certificate": false,
+  "elapsed_seconds": 46.39393769099843,
+  "final": true
+}

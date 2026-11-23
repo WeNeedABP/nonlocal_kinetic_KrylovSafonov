@@ -1,0 +1,197 @@
+{
+  "scope": "Completed 1x+2v screening batch and exact executed source/validation bytes; no continuum certificate",
+  "files": [
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_batch.json",
+      "bytes": 3685,
+      "sha256": "ab8dadc87158a9747116f31231e62b6861af707962337160dc324d2fc8508b85",
+      "git_blob": "8287ffa86a1888b805bd239b6e5106250d17aabd"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_forecast_code_fixed.json",
+      "bytes": 29366,
+      "sha256": "00653b871432a18736540cbec7c634dd137ce5941b978afdd5f4781bdece97c9",
+      "git_blob": "ce4597dd3c4f97ae597b2a86c594b2b0b8bf2d51"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_forecast_code_fixed.jsonl",
+      "bytes": 22919,
+      "sha256": "60f051f9f972f7a5ec50c7957f85fa75ba1c82c93e996f5a858994fa100c8336",
+      "git_blob": "a974e7633fa1eacf3b02e89c7e0e452b09e2bad0"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_forecast_code_fixed.npz",
+      "bytes": 3232760,
+      "sha256": "e01ee1cfe950afa7681e8ba36584e65449c204b1cb7d53f7a6fb1ff7bfc8bb78",
+      "git_blob": "6f5b6981a5b1e78f9e4684838036e72b2fccc6db"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_forecast_code_released.json",
+      "bytes": 29089,
+      "sha256": "7c1d2029a736938b5f2d1a7c28006e921895540e5800791132e5008aca229b1e",
+      "git_blob": "dbc1465bb1707e71a5e01122e5f1d8b85c0f3f4b"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_forecast_code_released.jsonl",
+      "bytes": 22696,
+      "sha256": "fca468013ece0f968cfa0421c72bf3f1a1a79a03094348bfccad33b2516b86e3",
+      "git_blob": "9e46f0be2de20399c774259fb8d2c4be427db61f"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_forecast_code_released.npz",
+      "bytes": 5780554,
+      "sha256": "613b3a97567e223f8cad6e7fcf754c6cbec171496cc4ae7d6a2ca5b97de4c5f5",
+      "git_blob": "73f5421e24440c717cb4b435df30a0e5f0128d63"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_multiscale_transverse_fixed.json",
+      "bytes": 27472,
+      "sha256": "622f5a3f68874403a465513a0453e90134cb416502bc3990fd9775ca623c1d10",
+      "git_blob": "e7417d097d42e2a9f535cccf83edb138b7728064"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_multiscale_transverse_fixed.jsonl",
+      "bytes": 21310,
+      "sha256": "ac84b2d7ce0808f6dc3df3dcf1702023da2cd97076e44dd38dad7411fb0f015a",
+      "git_blob": "7a87f9193bda0cd02e23703429f3d9436c4e159a"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_multiscale_transverse_fixed.npz",
+      "bytes": 3062714,
+      "sha256": "055103cdde48f14a8b48d80128b2bbaf9f8ac7419c4f08474734861ceeea1fcd",
+      "git_blob": "5769750b61c718d5824b8b5124ea9f009d55ccfe"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_multiscale_transverse_released.json",
+      "bytes": 28121,
+      "sha256": "646996f6106b8b553e55676fb509831288fd85269a04dc0a3a6f0d8721b6a82a",
+      "git_blob": "d3bb51549461eb5d60061bd789fcf71c8d433e0a"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_multiscale_transverse_released.jsonl",
+      "bytes": 21880,
+      "sha256": "b4a15216c5c5c9d58b138a5a05f5ea6a261c6c568c3ff1a6dccbbc96a7326e7c",
+      "git_blob": "2357a009b7210d00ff6616361b742f84d1ce5dcd"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_multiscale_transverse_released.npz",
+      "bytes": 5529749,
+      "sha256": "d4a6fd5dda13c6a11cc37104d955a5b831e84f88c25a0e452bcc261bc42e3f27",
+      "git_blob": "689bb290ac36c054153effd772fc3d329e7f36d4"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_transverse_checker_fixed.json",
+      "bytes": 28881,
+      "sha256": "f7a0bd80e5ff550595d4976d81043720387a741ee05836f5bba31b8acd243ba0",
+      "git_blob": "2f54f7232c2368b00d2540b8a2e0ddba3475cbb7"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_transverse_checker_fixed.jsonl",
+      "bytes": 22515,
+      "sha256": "7968d725557b2bd2523c53243403d06d2a798446a887d290c3e7aa62d3a43631",
+      "git_blob": "4e3030d57099c84572e5a871e2acde48dc967a44"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_transverse_checker_fixed.npz",
+      "bytes": 3670985,
+      "sha256": "8db0d7a94282db35de317b2223152ab21017ff99bdb17802894bc9cdb08b96a2",
+      "git_blob": "327f7af40b4dbd306183f19c393f5219fc89e322"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_transverse_checker_released.json",
+      "bytes": 30061,
+      "sha256": "633a3e8e8a92c127b19532e0fa44a4978ba9c68ae4cf2954b17756ca6663b7dd",
+      "git_blob": "9b4776a5ed245bd1886f4a3f30f737b7b847177e"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_transverse_checker_released.jsonl",
+      "bytes": 23513,
+      "sha256": "048ec5ecd117b1fca9d6ae5057c453fe37f822e0b229ab1680daad840ee0fa31",
+      "git_blob": "20f75b8101ae722d8342bab4dfe2b9bd3ce3b057"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_transverse_checker_released.npz",
+      "bytes": 6271476,
+      "sha256": "eee103d93eb43c257918b01fd63fba89baa4d47aed59441b29b4e49c37d2a843",
+      "git_blob": "3cf60af0b91c80af815554926719d6380ed11aaa"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_vertical_fixed.json",
+      "bytes": 27891,
+      "sha256": "6fffa29ed91188b5bdd4b30469ff49c4dc5b298a317f7357fa51e5c728b4e826",
+      "git_blob": "81c07f91082fdd24e0a1b02093ddb9d735e67511"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_vertical_fixed.jsonl",
+      "bytes": 21674,
+      "sha256": "c2a1dcf1ac70efca681a83f38c468d73f3f05615f3336ad63f80c1f3ae982f1d",
+      "git_blob": "d2ac8934852dba8cd16e2b2ebed0976635e2e753"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_vertical_fixed.npz",
+      "bytes": 2148813,
+      "sha256": "83a0b83f554fe170681524e54561a27f6ce987efaa5cccf1370a0d56cab82b03",
+      "git_blob": "82db5ddf4c14f5efa0abe639be604a53b22a2fce"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_vertical_released.json",
+      "bytes": 30053,
+      "sha256": "1024b3de5642cac0ae6c1c61e570c0ddab7b2cb639aa6e20e03ae779a99f6e3e",
+      "git_blob": "58dd1262ccd50b467309731caaa1378a36092397"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_vertical_released.jsonl",
+      "bytes": 23506,
+      "sha256": "f5ee6b87fab75bb92935660e5a73bb22ababad10a8b2492b2a9ae7364c19aee3",
+      "git_blob": "ca15f70c3f7a0291613924fd9cfd41cc2315bf58"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/n32v16b8_vertical_released.npz",
+      "bytes": 4376580,
+      "sha256": "6163ed478f0ef3bd15009613d878e998433f11b85c047645695e84f053faa66b",
+      "git_blob": "8a325b11b689240f6a4faba8003fff48cca076dc"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/verification.json",
+      "bytes": 3167,
+      "sha256": "eec1cd435694281b23ec13afab0bc67b30ef67287a00bd11b01e528f12655ffd",
+      "git_blob": "1b08abd940c2c7a36e940ba961db09cbc1072d45"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/numerics/two_velocity/verification_v2.json",
+      "bytes": 5725,
+      "sha256": "47dbbdab75b96ad71c62c5d7e2b066cd89213b00cb0f225f251a52e1d1baf5de",
+      "git_blob": "bd15796e890148587eb7e4f4e4c48b1a82668e26"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_two_velocity_screen.py",
+      "bytes": 20593,
+      "sha256": "02ab69f53bb95401623b3a0e9d07f61b30fce9ea2bcb02dee8c0cd8ad1176315",
+      "git_blob": "a12e7a104fbd4e1b35ebaee264001fa22c2c4ef6"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_two_velocity_accel.cpp",
+      "bytes": 1869,
+      "sha256": "c57f6a91adf43543cbfd7cb5be02de7477410e0ff7045d4e3445bcd0ac03784c",
+      "git_blob": "952b7fa9d4e62a66fd80dddaaa237486d6a09859"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/versions/challenge_two_velocity_screen_7a807811.py",
+      "bytes": 18734,
+      "sha256": "7a8078117b3d92c4ca2385eeba911db5e92afccbbc1fd4dc7d2b85e709b48d3b",
+      "git_blob": "299f33fb03cd458df015c7ccb9f08ef8cf6b6745"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_adversarial_kinetic_oscillation.py",
+      "bytes": 27495,
+      "sha256": "4fab68db73170e806a4f3dfb7148493c49c2bf3bb06ed5b957d5a20f0bdb1caa",
+      "git_blob": "667b6015b04af02fae65aa44de357446631a1539"
+    },
+    {
+      "path": "research/2026-11-22-rigorous-transfer/scripts/challenge_adversarial_branch_search.py",
+      "bytes": 13679,
+      "sha256": "a46ce629754db0f0fa630979c995bb918138427f23461f62d9b1387aa895deb8",
+      "git_blob": "c09872a1f7842d8a04d73e8a2f79317e5119fea1"
+    }
+  ]
+}

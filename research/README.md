@@ -1,3 +1,18 @@
+# Research collections — integrated 23 November 2026
+
+The [unified frontier](../docs/research/integration-2026-11-23/RESEARCH_FRONTIER.md)
+and [integration record](../docs/research/integration-2026-11-23/README.md) cover
+all current source histories. Later unchanged window indexes are:
+
+- [20 November global duality](2026-11-20-duality-regularisation/SOURCE_INDEX.md).
+- [20 November contact continuation](2026-11-20-duality-contact/SOURCE_INDEX.md).
+- [21 November communication](2026-11-21-communication/SOURCE_INDEX.md).
+- [22 November rigorous transfer](2026-11-22-rigorous-transfer/SOURCE_INDEX.md).
+
+## Earlier collection navigation — retained historical body
+
+---
+
 # Research collections
 
 Start with the [current state](../docs/research/CURRENT_STATE.md), [exact target](../docs/research/TARGET.md),

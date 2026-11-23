@@ -1,3 +1,16 @@
+# Research navigation — integrated 23 November 2026
+
+Start with the [current integrated frontier](integration-2026-11-23/RESEARCH_FRONTIER.md),
+[preservation record](integration-2026-11-23/README.md), [current state](CURRENT_STATE.md)
+and [open obligations](OPEN_PROBLEMS.md). Both previously divergent research
+continuations are available at their unchanged dated paths. The 19 November
+catalog below is a historical snapshot; use the later window indexes listed in
+the [root overview](../../README.md) for subsequent work.
+
+## Earlier navigation — retained historical body
+
+---
+
 # Research navigation — integrated 19 November 2026
 
 This is the maintained map of a preserved research archive. Sources retain their exact original bytes, hashes and provenance. The user-requested [physical cleanup](migration-2026-11-05/README.md) places legacy notes, checkpoints and computations in dedicated folders and records every old-to-new location. Current navigation uses the new paths; historical notes retain their original link context, available through lookup and original-layout export.

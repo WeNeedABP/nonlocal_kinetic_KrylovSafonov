@@ -1,0 +1,21 @@
+{
+  "archive": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_refined_n16v12b8.byte_shuffled.zip",
+  "archive_bytes": 76209823,
+  "archive_sha256": "751a2124a0fc09a2c93b3e06633cfbfb78a0b8ff92f5802a9ac53b0e0ee3d5c8",
+  "elapsed_seconds": 53.113395895001304,
+  "encoder": {
+    "original_deflate_level": "zlib default (6)",
+    "original_members_force_zip64": true,
+    "python": "3.12.14",
+    "zlib": "1.3.2",
+    "zlib_runtime": "1.3.2"
+  },
+  "source": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/checker_refined_n16v12b8.npz",
+  "source_bytes": 78802522,
+  "verification": {
+    "byte_exact": true,
+    "decoded_bytes": 78802522,
+    "member_count": 6,
+    "original_sha256": "d0f0c14afff72621cc4283cfdedae7c15ec138672be3a2691a5dd03cfe1f8086"
+  }
+}

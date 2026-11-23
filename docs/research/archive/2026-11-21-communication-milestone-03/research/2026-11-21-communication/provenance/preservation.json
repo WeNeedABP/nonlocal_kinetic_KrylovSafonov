@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "archives": [
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-21-before-communication/README.md",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "git_blob_sha": "b8c45289f2165ccc2ec459b2dbed230eb65f8d41",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3766,
+      "reason": "Exact version at new 21 November ten-hour continuation base; previous recovered work preserved."
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-21-before-communication/SUMMARY.md",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "git_blob_sha": "8849101b757028254c7bb148d397ac0faf73c962",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 77795,
+      "reason": "Exact version at new 21 November ten-hour continuation base; previous recovered work preserved."
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-21-before-communication/checkpoint.md",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "git_blob_sha": "b4126868f8b87e77ea2e7dd7cd363912895172a0",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10613,
+      "reason": "Exact version at new 21 November ten-hour continuation base; previous recovered work preserved."
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-21-before-communication/tools/repository_layout.py",
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "git_blob_sha": "4ab5952cfeb3d8e1c57d1b6bc9b1fd3a3577f600",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 25903,
+      "reason": "Exact version at new 21 November ten-hour continuation base; previous recovered work preserved."
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-01/README.md",
+      "source_commit": "92b36d81e56bbe55c4770adac8e190c6ca14a58e",
+      "git_blob_sha": "07aa2f1f8426d631d057ca83988e25d67c6821c1",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4238,
+      "reason": "Exact published milestone 1 navigation/provenance before advancing the live investigation."
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-01/SUMMARY.md",
+      "source_commit": "92b36d81e56bbe55c4770adac8e190c6ca14a58e",
+      "git_blob_sha": "9210e70aa5e56df01a9dc2264ccf6fe7a5ed133f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 84677,
+      "reason": "Exact published milestone 1 navigation/provenance before advancing the live investigation."
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-01/checkpoint.md",
+      "source_commit": "92b36d81e56bbe55c4770adac8e190c6ca14a58e",
+      "git_blob_sha": "a812c4098575864af8d8f1799d17f3cc510b31b3",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10678,
+      "reason": "Exact published milestone 1 navigation/provenance before advancing the live investigation."
+    },
+    {
+      "original_path": "research/2026-11-21-communication/README.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-01/research/2026-11-21-communication/README.md",
+      "source_commit": "92b36d81e56bbe55c4770adac8e190c6ca14a58e",
+      "git_blob_sha": "4b1e92b4f188fd5e6ff1af7654f50cc1678efbf9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3077,
+      "reason": "Exact published milestone 1 navigation/provenance before advancing the live investigation."
+    },
+    {
+      "original_path": "research/2026-11-21-communication/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-01/research/2026-11-21-communication/SOURCE_INDEX.md",
+      "source_commit": "92b36d81e56bbe55c4770adac8e190c6ca14a58e",
+      "git_blob_sha": "fc92e8936db5e38e65851d42304e45661fbee66e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5443,
+      "reason": "Exact published milestone 1 navigation/provenance before advancing the live investigation."
+    },
+    {
+      "original_path": "research/2026-11-21-communication/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-01/research/2026-11-21-communication/provenance/preservation.json",
+      "source_commit": "92b36d81e56bbe55c4770adac8e190c6ca14a58e",
+      "git_blob_sha": "b12b5521865b709e1393870c6799abdb3035abca",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 2019,
+      "reason": "Exact published milestone 1 navigation/provenance before advancing the live investigation."
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-02/README.md",
+      "source_commit": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+      "git_blob_sha": "d69e461cb84905e9185fcc2a8a05e4fc22e18d45",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4010,
+      "reason": "Exact published milestone 2 navigation/provenance before the next substantive update."
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-02/SUMMARY.md",
+      "source_commit": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+      "git_blob_sha": "60e3f3338289d22d1dcef0c2c105ae51dec623f2",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 92246,
+      "reason": "Exact published milestone 2 navigation/provenance before the next substantive update."
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-02/checkpoint.md",
+      "source_commit": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+      "git_blob_sha": "f0ab739178897dc3f7fbc6fc161bd8f0f658f69c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11731,
+      "reason": "Exact published milestone 2 navigation/provenance before the next substantive update."
+    },
+    {
+      "original_path": "research/2026-11-21-communication/README.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-02/research/2026-11-21-communication/README.md",
+      "source_commit": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+      "git_blob_sha": "3c512c96a86aa9ca1415d92a8f29c8cd8cd70219",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3550,
+      "reason": "Exact published milestone 2 navigation/provenance before the next substantive update."
+    },
+    {
+      "original_path": "research/2026-11-21-communication/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-02/research/2026-11-21-communication/SOURCE_INDEX.md",
+      "source_commit": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+      "git_blob_sha": "762b80d81767cca304ac27147ae3b1646a5f87b9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10647,
+      "reason": "Exact published milestone 2 navigation/provenance before the next substantive update."
+    },
+    {
+      "original_path": "research/2026-11-21-communication/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-21-communication-milestone-02/research/2026-11-21-communication/provenance/preservation.json",
+      "source_commit": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+      "git_blob_sha": "425550423ba3dbfedb3840b305841260f90f19af",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5087,
+      "reason": "Exact published milestone 2 navigation/provenance before the next substantive update."
+    }
+  ]
+}

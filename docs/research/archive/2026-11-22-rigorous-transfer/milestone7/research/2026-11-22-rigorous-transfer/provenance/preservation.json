@@ -1,0 +1,606 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "archives": [
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/initial-navigation/README.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "2e4199fdb1a488592b74a4c3cf09d6010ba8b49b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6650,
+      "reason": "Exact starting version before authorized 22 November research window"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/initial-navigation/SUMMARY.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "c08471c47b3a89ad398a309f776aefff959350cb",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 251591,
+      "reason": "Exact starting version before authorized 22 November research window"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/initial-navigation/checkpoint.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "a2d8597d1094cf59529d6f47643878d706dd4d86",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 22986,
+      "reason": "Exact starting version before authorized 22 November research window"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/initial-navigation/docs/research/APPROACHES.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "c83988bbf45814454f1f3a4fdb13d11cc553d7d0",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 94843,
+      "reason": "Exact starting version before authorized 22 November research window"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/initial-navigation/docs/research/CURRENT_STATE.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "4bea42a72af2d92fb983be57de4ce0609c625367",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 176561,
+      "reason": "Exact starting version before authorized 22 November research window"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/initial-navigation/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "42cb72740955228c7c8636055bb8f1680d04dc96",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 94748,
+      "reason": "Exact starting version before authorized 22 November research window"
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/initial-navigation/tools/repository_layout.py",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "dfb562bbeed19856f7261da33e568bf40e4fc60a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 25825,
+      "reason": "Exact starting version before authorized 22 November research window"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/README.md",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "93a1f68b8cbdca416f29513a9e4fe680d257b262",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4465,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/SUMMARY.md",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "b3f0d4a19a4731206ddcb0d34c30d9abcb47d402",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11127,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/checkpoint.md",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "b03fa7b136db4d1d6f77b927943bc3404a0e837c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6767,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "f4cdb1078f840069e55a914aa7b87347aadcef72",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 1888,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "1d17e73b74a6e29291ac501916391b324a07f81a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8670,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/notes/challenge_stationary_one_dimensional_nonlocal_holder.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/research/2026-11-22-rigorous-transfer/notes/challenge_stationary_one_dimensional_nonlocal_holder.md",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "83773246e0a52dbd3f62e4df3f890e8774adc8ad",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 16174,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone1/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "df0e57db25945aa9832dd4103df438bfca3e8c33",
+      "git_blob_sha": "0c94c0d6c726e7e3a49079e3543137d8c86e61ff",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3465,
+      "reason": "Exact first publication version before continued research and provenance updates"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/README.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "dd5e7b1ab7487bd0b5b80d8195a09e7e3ac4ba16",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4750,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/SUMMARY.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "837bb36d1b829edda9267b4870d0203578046901",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 18666,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/checkpoint.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "cbaeaa2d6ce7682ffaeb184458fb49237b3e890d",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8327,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/docs/research/CURRENT_STATE.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "d98fcf18aab1a4cd6d6487044a473a755e5d8fd8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 177698,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "b40b310c5b4a7b76f0e64bf797eb845b602df046",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 95885,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/docs/research/APPROACHES.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "0ddb564bfcb26e388a6e4af10d2f5006da03a773",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 95980,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "4804ba40458f8738bc6f40ff87d2af934710cdd4",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 2298,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "dc0a2a78c2952c3b66290ab7ba62fec4f9986368",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 16209,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone2/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "a9d86f3da90652319f4ff17a6c27f0ff2d6941a3",
+      "git_blob_sha": "672501c457cbc931c625ba304e471717bf21eda9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7148,
+      "reason": "Exact second published version before the balanced-clock, native-classifier and all-scale information milestone"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/README.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "56cac0ceca84ed67691ddf7d30711d6bc1843984",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5259,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/SUMMARY.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "3618c48f7e121fc9d79e156f357835e31fefdfaf",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 86928,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/checkpoint.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "3322109789dd363a22aa448213f3e078161602c1",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11327,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/docs/research/CURRENT_STATE.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "98860ce2ca370878f147600be8273709c7e4cb3c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 178950,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "214d8b00e4c1efd9f2beb4aabe553d3c7f0aa52e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 97137,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/docs/research/APPROACHES.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "e1ee6ea6cc6ed9117557bcab07f4bf349f2672b8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 97232,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "e5cea21fc5ffaa243c5451bf991a980d0ddb85fb",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4055,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "f3062620dd1397f6b7e1450d75ca6f8e4c73618b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 84471,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone3/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "ea6958150d3a07c27a62de0ac80846e8a334fe56",
+      "git_blob_sha": "a08adf1ad35ef0ddbb82bdbf7682534e44908554",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11972,
+      "reason": "Exact third published version before direct conservative calendar law, independent-base entropy and all-order one-dimensional vertical-anchor milestone"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/README.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "2c578484393dfd1b8c3772599bf98d364b791168",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5169,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/SUMMARY.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "48793c68b2270f90b5006906a54add3b4182b3ae",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 101729,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/checkpoint.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "6ec01bb8ba156c67837f49686fbdbb72b4abc2d9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11471,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/docs/research/CURRENT_STATE.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "3b8ff97da4ff6e94139e07e4157425dfb0277ded",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 179685,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "bec40dfd0451009b2747be8553632dd8004c3bd1",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 97872,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/docs/research/APPROACHES.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "a2ef97c479f6905b657b4683b186ad7387cafae3",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 97967,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "2ff3bbae448193f12331f2ea068bf39fa6f0de78",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5478,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "3d6cf37de8c1b7f97bd32944f3e92d5c20ed0408",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 99272,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone4/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "0ad167103582a473aa9035d10aa435f2b5b3ce86",
+      "git_blob_sha": "5a9cda7e1adc2bdd6c351b3db1107b10eb052549",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 17158,
+      "reason": "Exact fourth publication before pooled cap resources, disjoint field entropy and the positive-gray-reservoir countertest"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/README.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "be089585dfce4c69e0aa91f2aeb19671c4e92631",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6599,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/SUMMARY.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "b5cedfcc0c81296ccead718641eeed35ca0db046",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 114934,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/checkpoint.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "7e0b06627b22b0e7142c106a73f51a5814dbe478",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 14443,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/docs/research/CURRENT_STATE.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "d7be2c5b82ef59fa365884d08487db028ac5421d",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 179706,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "ad3ff6e896eba58209bff4a9293a038e78bba82c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 98701,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/docs/research/APPROACHES.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "b57dca448275fc900a5e1d0c119c80aee6fa08d5",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 97988,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "cc2e941ffe6d3d83d424067f6c24f714ec236d66",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6773,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "4ca8ad8f9ac66de4d70aa53e29f35d6d39eb6414",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 112477,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone5/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "8143ed2739d7bf05fcd4291eced16b6e4e66c373",
+      "git_blob_sha": "8f109646fab5b561eac600b988ac2de124ae6381",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 22066,
+      "reason": "Exact fifth publication before native all-scale fine face, global mixed cap current, entropy-floor criterion and revealed passive clocks"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/README.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "fa04b3ea138e3510f8b2f8fbb250360d34c675dc",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5771,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/SUMMARY.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "6878cc3599e1b77c0ebefe6d770cbe137d5f1bbf",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 126178,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/checkpoint.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "fca6df8613732592818deb725dfa2484bc9f22ad",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 16403,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/docs/research/APPROACHES.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "6cf863db97b180a6924ddb337defaeccfe37f15e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 98102,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/docs/research/CURRENT_STATE.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "a60b5a7202aeacffe7e262ffdf03402ff4e13e8f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 179820,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "edfabc0effd2835562e0a3ca419d7cfbbd038c0c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 98865,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/README.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/research/2026-11-22-rigorous-transfer/README.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "b223f33b9ad5e3d6b92652cc7d8294dbaf73844f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7882,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "240ba1f8690c7436bc4e4e9dedf7399133e064e7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 123721,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-22-rigorous-transfer/milestone6/research/2026-11-22-rigorous-transfer/provenance/preservation.json",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "c202163889ee3429248cf6d91916c9f41f230ab4",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 27119,
+      "reason": "Exact sixth milestone before connector-only continuation during the execution-environment outage"
+    },
+    {
+      "original_path": "research/2026-11-22-rigorous-transfer/notes/communication_long_horizon_decaying_native_height_source.md",
+      "preserved_path": "research/2026-11-22-rigorous-transfer/versions/communication_long_horizon_source_version_33ed9a2a.md",
+      "source_commit": "e3ec2fb081174c39870447eab5579f89a019f683",
+      "git_blob_sha": "33ed9a2adbde6bad60d535d31fe2e0a6360b8164",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9799,
+      "reason": "Exact prior source before the explicit long-horizon ancestry correction"
+    }
+  ]
+}

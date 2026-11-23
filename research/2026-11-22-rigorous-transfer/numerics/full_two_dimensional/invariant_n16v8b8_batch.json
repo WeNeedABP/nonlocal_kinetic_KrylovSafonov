@@ -1,0 +1,37 @@
+{
+  "runs": [
+    {
+      "pattern": "vertical",
+      "fixed": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v8b8_vertical_fixed.json",
+      "released": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v8b8_vertical_released.json",
+      "fixed_value": 0.6647158964561929,
+      "released_value": 0.6657291945432083,
+      "released_geometry": {
+        "free_objective": 0.6657291945432083,
+        "best_v2_independent_initial": 0.6657195903883146,
+        "best_velocity_independent_initial": 0.6639947424458559,
+        "best_vertical_halfperiod": 0.6639947424458559,
+        "hidden_v2_objective_gain": 9.604154893705363e-06,
+        "hidden_v2_dependence_fraction": 0.005859375,
+        "velocity_dependence_fraction": 0.041015625
+      }
+    }
+  ],
+  "arguments": {
+    "verify": false,
+    "nx": 16,
+    "nv": 8,
+    "steps": 128,
+    "blocks": 8,
+    "contrast": 10.0,
+    "aliases": 32,
+    "pattern": "vertical",
+    "seed": 8600,
+    "phase_seconds": 120.0,
+    "iterations": 120,
+    "output": "research/2026-11-22-rigorous-transfer/numerics/full_two_dimensional/invariant_n16v8b8"
+  },
+  "elapsed_seconds": 29.632734750994132,
+  "code_sha256": "02ab69f53bb95401623b3a0e9d07f61b30fce9ea2bcb02dee8c0cd8ad1176315",
+  "final": true
+}
