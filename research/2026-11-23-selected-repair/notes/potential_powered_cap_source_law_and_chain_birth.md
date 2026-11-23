@@ -7,6 +7,12 @@ selector interface, own-cohort and baseline ledgers, and complete
 current allocation. No vanishing bound for its remaining selected
 rough-row covariance is asserted.
 
+Version 2 makes the physical background large enough that every inactive
+cap constraint is automatic. The exact previous version
+`453827b23d1e8a72e61927bdf1b1f02a94dddf02` is preserved at
+`../versions/potential_powered_cap_source_law_and_chain_birth_453827b2.md`.
+The clarification was requested by `/root/proof_frontier` in its audit.
+
 ## 1. A new law, with the original native cap fields retained
 
 Use the original native fields
@@ -110,7 +116,16 @@ Fix p in (0,1/4], a positive-age observer band, H sufficiently large
 for the own-cohort bound below, and a finite symmetric controlled
 annulus E. The actual physical row has an ordinary constant stable
 background and a bounded increment-even excess on E, as in SLO.
-Choose the background below lambda and the upper row box above Lambda.
+Choose the background explicitly as `a_floor=3lambda/4` and the upper
+row box above Lambda. Then
+`a_floor>=delta_v+rho_v`, since `delta_v+rho_v<=lambda/2`.
+At every inactive source u_i=0 one has J_(v_i)=B_i and
+`A_q v_i>=a_floor B_i` for EVERY row in the chosen box. Thus V6 is
+automatic there, including all receiving births. Only the unique active
+cap has a scalar source constraint; the original one-active-constraint
+SLO/knapsack interface has not silently become a two-constraint problem.
+At a common plateau both constraints are automatic. This background
+still leaves the strict reference row in the interior of the row box.
 
 The original reference may first be replaced by that background outside
 E. At a fixed classical stage, the bounded C_v^2 norm controls the

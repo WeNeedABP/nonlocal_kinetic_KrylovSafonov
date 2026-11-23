@@ -1,23 +1,24 @@
-# Open obligations — uniform relaxed Gaussian reserve milestone
+# Open obligations — native all-order contact-transfer milestone
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window 07:25:45–17:25:45 UTC.
-Preceding verified publication: cf53d8c2684edbbb75fe2992584e98e95fef1981.
+Preceding verified publication: f1d93db71e6fc05b45e246c2c188a7a75be23702.
 
-1. Pay RCD's exact signed rough-row covariance using the actual raw
-   selector, original source/material price, full-J allowance and true
-   receiving surplus. Retain enough of BRH's global constant joint floor
-   to absorb the literal Gaussian copy. A uniform o(p^(sigma/2)) remainder
-   suffices; a generic static Cp bound is not required and fails in SPO.
-2. Audit the proposed original-prior tail transfer. Compact comparison
-   tests may not replace the physical law or the retained original floor.
-   Critical compact source geometry still needs the selected estimate.
-3. Investigate the reparametrized source variable v=u^(c/2) only as a
-   separately constructed actual law. Verify strict feasibility via the
-   convex-chain birth, both cohort budgets, source price and native faces.
-4. Test any critical rare-source obstruction with every positive raw strip,
-   signed source capacity and full tail. Distinguish instantaneous feasible
-   fields from an actual native global history. Audit a complete candidate
-   before applying DGO or claiming an enlarged target regime.
+1. Pay the actual selected rough current on the compact active-source,
+   true mean-increasing branch. Keep the signed source capacity and slack,
+   one raw multiplier per source, full J_v and chain birth. A posterior row
+   in the same ellipticity box is not automatically feasible there.
+2. Use GMC's exact critical mark window and preserve the entire BRH constant
+   floor for the literal DGI copy. A vanishing normalized defect suffices.
+   The now-proved contact/material transfer is an available interface, not
+   a substitute for the missing sign of S_q.
+3. If combining ACT's complete transferred-current identity with original
+   RCD receiver resources, declare a convex allocation. Do not add the
+   same true receiving surplus or covariance correction a second time.
+4. Keep native restrictions when testing candidates: continuously evolved
+   positive-time law, fixed field stage before p, fixed exterior, original
+   prior and full tails, alpha chosen after fixed structural constants.
+   Gaussian or rare static models do not settle the target. Audit any
+   complete candidate before invoking DGO or claiming a new regularity sector.
 
 See the [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
 

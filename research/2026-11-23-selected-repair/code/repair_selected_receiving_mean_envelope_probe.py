@@ -36,7 +36,7 @@ class SourceEnvelope:
     """Normalized receiving features s=u_receiver/u_sender, cap=1/u."""
 
     def __init__(self, model, source, marks=240, a=1., delta=.1,
-                 kappa=.025, reference=3., extra=0.):
+                 kappa=.025, reference=3., extra=0., tail_factor=3e3):
         self.model = model
         self.source = source
         self.a, self.delta, self.kappa = a, delta, kappa
@@ -48,7 +48,7 @@ class SourceEnvelope:
         nodes, weights = leggauss(marks)
         spread = max(1., np.ptp(model.x))
         self.w0 = 2e-4/spread
-        self.w1 = 3e3*max(1., self.k/spread)
+        self.w1 = tail_factor*max(1., self.k/spread)
         low, high = np.log(self.w0), np.log(self.w1)
         self.lw = (low+high)/2+(high-low)*nodes/2
         self.weights = (high-low)*weights/2

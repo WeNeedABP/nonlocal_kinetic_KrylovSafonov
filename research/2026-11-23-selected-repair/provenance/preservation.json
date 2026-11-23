@@ -682,6 +682,136 @@
       "object_type": "blob",
       "size_bytes": 1720,
       "reason": "Exact sixth published milestone version before the uniform finite-p relaxed Gaussian reserve"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/README.md",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "6e63f0377fb4eb839de8d40f173980661b370e9c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 2961,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/SUMMARY.md",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "1c5cc79d239d670017d60671641e41d406e4e33d",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 167727,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/checkpoint.md",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "eb911c2a5a15d4c8f621f325718036505ded7d64",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10571,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/docs/research/CURRENT_STATE.md",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "35d71a477894ed5aa6708c809ee9669633d0ba97",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 196138,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "5f1700d3b48f5510ce3a53974f6efb6cc35b9324",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 111669,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/docs/research/APPROACHES.md",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "1da4c86c02f42fe7dfeec54fec2fdb9a343d0109",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 114663,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/research/2026-11-23-selected-repair/README.md",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "dcb2c6d207d5757a5cadea61691c6a67eef8fd53",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7280,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/research/2026-11-23-selected-repair/checkpoint.md",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "eb911c2a5a15d4c8f621f325718036505ded7d64",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10571,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/research/2026-11-23-selected-repair/SOURCE_INDEX.md",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "a1ecd8b9b6b01344fb2465660e25813c79293031",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 121665,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/research/2026-11-23-selected-repair/provenance/preservation.json",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "874cc516033536d95252bc25d5303a6e17a9797a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 35522,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/code/repair_selected_receiving_mean_envelope_probe.py",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/research/2026-11-23-selected-repair/code/repair_selected_receiving_mean_envelope_probe.py",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "6b6e9ad7dde54fd2cecf2683910975fbdc77cfe9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 16701,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/notes/potential_powered_cap_source_law_and_chain_birth.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/research/2026-11-23-selected-repair/notes/potential_powered_cap_source_law_and_chain_birth.md",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "453827b23d1e8a72e61927bdf1b1f02a94dddf02",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 13519,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/results/challenge_relaxed_large_fisher_mixed.json",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/research/2026-11-23-selected-repair/results/challenge_relaxed_large_fisher_mixed.json",
+      "source_commit": "f1d93db71e6fc05b45e246c2c188a7a75be23702",
+      "git_blob_sha": "55ab0abfd7d422ae96aa4a3d9c86f36c87408360",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 2416,
+      "reason": "Exact seventh published milestone version before the native polynomial-price and all-order contact transfer"
     }
   ]
 }

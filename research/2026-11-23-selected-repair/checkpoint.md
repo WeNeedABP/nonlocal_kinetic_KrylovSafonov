@@ -14,7 +14,7 @@ Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
 Main: fb881e69d8a65f99c6d090b5c3767608730d6bb9.
 Main tree: 3d3c58ac63e52405448cb83ee15d9c47f0a429c4.
 Task branch: research/2026-11-23-selected-repair.
-Preceding verified milestone M6: cf53d8c2684edbbb75fe2992584e98e95fef1981.
+Preceding verified milestone M7: f1d93db71e6fc05b45e246c2c188a7a75be23702.
 Access: GitHub connector, selective local materialization and complete Git
 inventories. Ordinary task-owned commits/pushes authorized; no force update.
 Authoritative target: launch_message.txt, blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50.
@@ -23,128 +23,151 @@ The complete exact marked target is retained below without alteration.
 
 ## Current concrete research state
 
-Observed intermediate snapshot preparation: 2026-11-23 13:42:20 UTC.
+Observed intermediate snapshot preparation: 2026-11-23 14:35:10 UTC.
 This is an INTERMEDIATE publication. Research continues after the push.
 
 The unrestricted target remains OPEN. No completed regularity parameter
-sector is enlarged. All inherited small-order, near-local, small-contrast and
-structured results retain their exact earlier hypotheses and audits.
+sector is enlarged. The inherited small-order, near-local, small-contrast
+and structured results keep their exact hypotheses and audits.
 
-BRH37 is the principal new proved result. It establishes the GENERAL-PRIOR,
-FINITE-p independently relaxed Gaussian/Fisher comparison. For every finite
-original prior mu, bounded feature g>=0 with positive colored mass, positive
-Gamma, and L^T Gamma^-1 L=kappa^2 I, the original relaxed current satisfies
+BRH37 remains the principal general analytic theorem: for arbitrary finite
+original priors, bounded nonnegative feature measures, positive Gamma and
+L^T Gamma^-1 L=kappa^2 I, its independently relaxed full-stable current
+has the uniform finite-p lower bound
 
-    E_W Bcal(LW)>=c kappa^-2 V_L-C p G_max^p mu(1),
     int Bcal(Lw)nu_sigma(dw)
        >=c p^(sigma/2)kappa^(sigma-2)V_L
                          -C p^(1+sigma/2)kappa^sigma G_max^p mu(1).
 
-Here W has covariance b/(p kappa^2)I, b>=4. Constants are independent of
-source rarity, shape, lower feature floor, p<=1/4 and fixed power c. The
-actual tilted physical Gaussian fibers are retained. Positive-exponent
-Gaussian reverse Holder, exact Gaussian affinity, conditional physical
-entropy and the actual colored/base own-noise identities prove the result.
-The unfloored source norms have a direct strict Gaussian margin. The full
-stable tail is retained. Two independent exact-byte audits passed at
-BRH blob 3f6f2d6eb3dfa164570f1538d93228dfdcc96fff; primary Theorem1(ii) of
-Chen-Dafnis-Paouris arXiv:1306.2410v2 was read and checked. This resolves
-the general-prior DEFECTIVE relaxed gate, including rare/nonbinary sources;
-it is not restricted to Gaussian priors or an asymptotic model.
+The exact proof 3f6f2d6eb3dfa164570f1538d93228dfdcc96fff has two independent
+audits and a primary-source Gaussian reverse-Holder check. It includes
+rare/nonbinary priors and the unfloored case. Its constants do not depend
+on the fixed cap power. This pays the retained global constant joint floor
+against DGI's literal deterministic Gaussian copy. No extra Poisson copy
+is added. The complete selected rough-row estimate remains open.
 
-The complete selected rough current is still open. RCD gives its exact
-same-prior decomposition into the positive analytic source current, true
-receiving and height-transform surpluses, and a signed row covariance.
-That covariance is the incoming R^p increment times the difference between
-the original base and colored posterior averages of the actual row.
-The signed material source, raw optimization, full curvature allowance and
-literal copy cannot be omitted. BRH pays only the retained global constant
-joint floor, not this additional rough-row remainder.
+GMC37 now confines the possibly nonvanishing rough remainder to the genuine
+critical normalized mark window eta<=sqrt(p)kappa|w|<=R. Its same-prior
+Gaussian moment pays subcritical marks; exact negative-power masses pay
+the distant tail. The full BRH floor is retained on every mark. SMR gives
+the explicit remaining paired mean and its O(p) reassignment fluctuation.
 
-SPO is an independently audited STATIC selected-source calibration with
-negative p log(1/p) current at sigma=1, despite honest full-J capacity, one
-common actual raw multiplier, true caps and full tails. Its Fisher is O(p).
-Thus a universal static Cp selected error is too strong. It is NOT a native
-history or a counterexample to the target. DGO proves that the closing
-argument only needs an error omega(p)=o(p^(sigma/2)); its exact copy
-absorption and native parameter order have an independent audit. The
-logarithmic loss remains admissible at order one.
+VSL37 constructs a NEW actual source law for v=u^alpha, c=2alpha, retaining
+both full J_v and the convex-chain birth B_alpha. Its reference feasibility,
+cohort/fine budgets, scalar source price and baseline variation have been
+rederived and audited. No old-law source inequality is silently transferred.
+The exact two-atom entrance factorization in NPR37 permits fixing the native
+classical field stage before p; the former k-height stage condition was
+only sufficient. NEL37 pays a short initial calendar layer with the generic
+rough bound and BRH before invoking any positive-time support statement.
 
-PFD identifies the actual copy Fisher, up to a genuine Cp base defect, with
-the actual base/colored posterior-pair squared distance. SDH proves a full
-stable subcritical projected-diameter base clock and a signed high-shadow
-residual estimate. SCC strengthens this to a COMPLETE physical/material
-bound for every feasible bounded row whose ENTIRE original projected prior
-has D sqrt(p)->0. It keeps the full constant joint floor untouched. With
-BRH, this restricted class has a complete Fisher-reserve estimate. Its
-whole-prior diameter hypothesis is substantive: native stable tails and
-critical separations cannot be discarded or refitted into local priors.
-ATT records a proposed analytic tail/signed-test transfer with its exact
-active-source scope; it still does not make a compact prior subcritical.
+NPR's inherited polynomial phase-ball support applies to the continuously
+running actual law. It removes exponential base rarity on fixed compacts.
+NPP37 uses those actual small balls and alpha>=Q to prove the GLOBAL native
+material-price bound pi_v<=C_stage p^-Q. It retains every Gaussian output
+and physical receiver. The exact price ratio then gives a vanishing
+one-sided actual/relaxed receiver error. Independent audit passed.
 
-GGR/GNR prove finite-p centered and noncentered Gaussian-class reserves.
-CBM/CSV/CAP and HLC record audited critical-mixture/feature-cost limiting
-mechanisms; BRH now supplies the general finite-p relaxed comparison they
-motivated. Their exact hypotheses and limiting order are preserved, not
-silently promoted. GBF/GTE, GSH, the actual-receiver surplus, selected scalar
-envelopes and their earlier audits remain available. GRD's undefective
-high-frequency obstruction is consistent with BRH's p^(1+sigma/2) defect.
+NBO/NWC give the bounded old negative-power obstacle w=B^(-p/(2-p)),
+v<=a_p w, a_p-1=O(p log(1/p)), and exact price-weighted contact estimates,
+including all low-feature powers needed below. GCT37 uses a truncated
+Gaussian moment-generating bound to retain the contact gap in BOTH physical
+Hessian bounds. Its audited full-tail estimate is
 
-The unweighted positive gap Z=N-U_c retains its actual-law/source ledger,
-fixed-power O(c/H) baseline, positive coarse and native fine endpoints,
-and low-feature current/copy budgets. DGI's deterministic covariance has
-an exact local copy paid by any complete DGO current bound. No additional
-whole Poisson copy is added. Intrinsic-floor parameter circularity remains
-a separate obligation unless the direct unfloored interfaces are used.
+    int pi_v [L_q(a_p w-v)]_- dmu
+       <=C_stage p^(1-sigma/2)[1+log(1/p)],  0<sigma<2.
 
-Current follow-up work targets the selected covariance/receiving allocation,
-honest tail transfer, and a possible NEW source-feasibility variable
-v=u^(c/2) that retains convex-chain birth. The latter requires a newly
-constructed law and rechecked native cohort/fine budgets; no old-law lemma
-is silently transferred. Critical rare-source static probes are being
-checked, including the exponentially growing raw strips, full-J capacity
-and native-cohort restrictions. They are not established counterexamples.
+This strengthens the earlier below-order-one PCT result. It uses the same
+actual law, full tails and fixed native stage, with p chosen afterwards.
+MDI37 gives an exact signed material-variation identity with the complete
+covariance derivative retained. ACT37 combines it with GCT to transfer the
+original source inequality in the exact old weighted aggregate for EVERY
+sigma<2. The source-transfer covariance correction leaves the original copy
+exactly once. This is not a pointwise new source law for w, and the original
+receiver surplus cannot be appended again after using that complete transfer.
 
-Numerical source-knapsack tests are diagnostic. Independent LP/minimization
-checks, refined wide-separation quadrature and corrected failed runs are
-preserved. No floating-point current or sampled envelope is a proof.
+The remaining current is explicit. With J=K(R^p), C=v^(2/p)B,
+
+    S_q=(1-p)int L_q J dmu-(2-p)int (C/w)L_q w dmu,
+    (1-p)N'=S_q+[(2-p)/2]int pi_v(v/w)A_q w dmu+Copy_N.
+
+RCD/SMR identify the signed row difference between original base outputs
+and colored/contact sources in S_q. A posterior-averaged row belongs to
+the ellipticity box but is NOT known source-feasible at the old source.
+Source transfer alone rearranges this term; it does not prove its sign.
+
+SPS applied to VSL further localizes the actual selected negative COMPLETED
+excess: outside both compact native supports it is nonnegative because the
+source constraints are automatic, and at an active source its true paired
+mean S<=2 is nonnegative by the actual raw optimizer. Only compact active
+sources with true S>2 remain, with the exact signed capacity/material slack.
+The entire prior, all Gaussian outputs and all receiving marks remain
+original. ATT's separate analytic-prior tail transfer is therefore an
+optional alternative, not a required truncation of this current route.
+
+FCS proves that the fixed native exterior suppresses the high-absolute,
+high-relative-dual negative branch. RCL and PJM give actual receiver/birth
+and paired-curvature clocks with explicit resource allocations. WCL proves
+same-Euler-weight quadratic-contact localization; it does not by itself
+pay the row transport. GCB records a positive Gaussian-contact family with
+retained large-alpha birth, with explicit nontransfer to native logarithmic
+tails. Its exact proof/audit status is recorded in the source index.
+
+SPO's order-one static p log(1/p) calibration and RCS's scoped rare critical
+calibration retain their declared restrictions. Neither is a native history
+or a target counterexample. Fixed native collars, positive-time polynomial
+support and alpha chosen after the structural contrast exclude promoting
+their simplest bad mechanisms. DGO only needs a vanishing normalized defect,
+not a universal Cp selected bound. SCC's complete subcritical whole-prior
+result remains valid within its substantive diameter restriction.
+
+The next substantive task is the source-feasible repair of the posterior
+row on the actual compact, mean-increasing branch, using the raw optimizer,
+one common multiplier per source, full curvature and retained birth without
+double spending the BRH floor or receiver surplus. All earlier sources,
+failed approaches and exact published versions are preserved. Numerical
+probes remain diagnostic rather than proofs.
 
 ## Next executable actions
 
-1. Pay RCD's exact signed rough-row covariance using the actual raw
-   selector, original source/material price, full-J allowance and true
-   receiving surplus. Retain enough of BRH's global constant joint floor
-   to absorb the literal Gaussian copy. A uniform o(p^(sigma/2)) remainder
-   suffices; a generic static Cp bound is not required and fails in SPO.
-2. Audit the proposed original-prior tail transfer. Compact comparison
-   tests may not replace the physical law or the retained original floor.
-   Critical compact source geometry still needs the selected estimate.
-3. Investigate the reparametrized source variable v=u^(c/2) only as a
-   separately constructed actual law. Verify strict feasibility via the
-   convex-chain birth, both cohort budgets, source price and native faces.
-4. Test any critical rare-source obstruction with every positive raw strip,
-   signed source capacity and full tail. Distinguish instantaneous feasible
-   fields from an actual native global history. Audit a complete candidate
-   before applying DGO or claiming an enlarged target regime.
+1. Pay the actual selected rough current on the compact active-source,
+   true mean-increasing branch. Keep the signed source capacity and slack,
+   one raw multiplier per source, full J_v and chain birth. A posterior row
+   in the same ellipticity box is not automatically feasible there.
+2. Use GMC's exact critical mark window and preserve the entire BRH constant
+   floor for the literal DGI copy. A vanishing normalized defect suffices.
+   The now-proved contact/material transfer is an available interface, not
+   a substitute for the missing sign of S_q.
+3. If combining ACT's complete transferred-current identity with original
+   RCD receiver resources, declare a convex allocation. Do not add the
+   same true receiving surplus or covariance correction a second time.
+4. Keep native restrictions when testing candidates: continuously evolved
+   positive-time law, fixed field stage before p, fixed exterior, original
+   prior and full tails, alpha chosen after fixed structural constants.
+   Gaussian or rare static models do not settle the target. Audit any
+   complete candidate before invoking DGO or claiming a new regularity sector.
 
-Root owns independent audits, source synthesis and publication. The repair
-worker owns selected source/rough-current and tail transfer. The challenge
-worker owns the exact rough covariance/receiving decomposition. The potential
-worker investigates the effective-height feasibility law and retained birth.
-BRH's general relaxed comparison is proved; do not restart it as an open gate.
+Root owns independent audits, synthesis and publication. The repair worker
+owns the actual selected down-branch/source-feasible comparator. The challenge
+worker audits exact identities and tests scoped analytic alternatives. The
+potential worker owns native obstacle/material interfaces and contact transfer.
+The general BRH reserve and native all-order contact estimates are proved;
+do not restart those as open gates or infer current closure from them.
 
 ## Preservation and publication
 
 M1 ae4528f43475e42e975f07793c50fbf9eeff7039; M2 732cb4782fb90175d36a450d123fbe4558fd5196;
 M3 3bfb3dcc2e12e5f7da583c1ff01d6f61dbdcdac3; M4 1fdccff9ebb5fcd34945b4aeabead4a911d222dc;
-M5 1167b977edcd02f63f907fb6f924f6995c399bb1; M6 cf53d8c2684edbbb75fe2992584e98e95fef1981.
-M6 was pushed at 13:14:15 UTC; tree 2c081bf672e90a6343d9e360ec5126477a8aee40.
-Its complete 11,755-file remote inventory, eight preservation checks,
-11 layout tests and 16 ancestry comparisons passed. Its receipts are saved
-in this window's provenance directory. Main was verified at the stated tip.
+M5 1167b977edcd02f63f907fb6f924f6995c399bb1; M6 cf53d8c2684edbbb75fe2992584e98e95fef1981;
+M7 f1d93db71e6fc05b45e246c2c188a7a75be23702.
+M7 was pushed at 13:54:12 UTC; tree 6c2eab4f9853fd7e54b93af6137214f07b255325.
+Its complete 11,799-file remote inventory, eight preservation checks,
+11 layout tests and 17 ancestry comparisons passed. Every remote leaf was
+matched against the candidate, and the published complete verification is
+true. Its receipts are saved in this window's provenance directory.
 
-This milestone preserves exact M6 navigation and every changed published
-task-source version under docs/research/archive/2026-11-23-selected-repair-milestone-cf53d8c2/.
+This milestone preserves exact M7 navigation and every changed published
+task-source version under docs/research/archive/2026-11-23-selected-repair-milestone-f1d93db7/.
 The manifest records source commit, exact Git hash, mode, type and destination.
 The containing Git commit identifies this snapshot. Later local research
 belongs to a subsequent milestone. Audits govern their named exact versions.
