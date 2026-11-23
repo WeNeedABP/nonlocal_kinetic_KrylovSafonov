@@ -1,3 +1,30 @@
+# Active proof approach — 23 November 2026
+
+Follow the actual source-feasible native-history route in the merged frontier.
+Complete the original sources before estimating the selected collision. Keep a
+fixed fraction of the constant stable floor as a decision reserve after paying
+the revealed capped covariance observer. Split the remaining literal decision
+current into its gray-height and hard-label terms, and compare the latter with
+the constrained raw optimizer and genuine kinetic history.
+
+SLC37 relaxes the quantitative goal to any strictly sublinear-in-R debit over H
+at fixed finite clocks. GWC37/GTC37 offer paid gray-weighted clocks; their use
+requires a proved domination on the same law. PGR37 isolates the observer gray
+remainder without changing laws. RGC37 is a complete fallback bound with linear
+R/H debit and a positive reserve, not a closing theorem.
+
+Do not repeat the known pointwise cancellation of a source-selected negative
+part by an unselected Euler identity. Do not replace a posterior pair by an
+independent actual pair without its exact weight and dynamics. The finite-state
+rare-birth diagnostic checks this distinction; it does not disprove the target.
+
+See the [window](../../research/2026-11-23-selected-repair/README.md) and
+[exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
+
+---
+
+## Preserved preceding approaches
+
 # Integrated approach map — 23 November 2026
 
 Read the [unified frontier](integration-2026-11-23/RESEARCH_FRONTIER.md) before

@@ -1,0 +1,212 @@
+{
+  "parameters": {
+    "a": 0.25,
+    "b": 3.0,
+    "original_scale": 1.0,
+    "target_contrast": 0.1,
+    "observer_contrast": 0.75,
+    "B": 1.0,
+    "curvature_reserve": 0.1,
+    "source_slack": 1e-08,
+    "t_birth": 0.02,
+    "t_root": 0.03,
+    "t_terminal": 0.04,
+    "t_buffer_end": 0.05,
+    "birth_scale": 1.0
+  },
+  "scope": "Exploratory exact-formula evaluation; no rigorous interval certification.",
+  "results": [
+    {
+      "R": 100.0,
+      "L": 4.605170185988092,
+      "H": 460.51701859880916,
+      "root_iterations": 7,
+      "injection_probability_more": 0.5250052334368449,
+      "k_original": [
+        0.8181818181818181,
+        1.2222222222222223
+      ],
+      "root_dimensionless_heights_times_R": [
+        0.138766700480006,
+        0.1715319536702854
+      ],
+      "rare_mass": 0.004333527871542019,
+      "rare_mass_times_L": 0.01995663335417374,
+      "root_abs_psi_max": 2.7755575615628914e-17,
+      "root_complete_current_per_rare_mass": -0.0032874449179105553,
+      "limiting_J0": -0.0032882553229272382,
+      "unscaled_source_budget": 0.021625270855737715,
+      "unscaled_curvature_action_trapezoid": 0.006969205873238869,
+      "unscaled_material_action_trapezoid": 1.2855714833239098e-05,
+      "mean_D_at_root": 0.0030635640283517103,
+      "PGC_ledger_lhs_trapezoid": 0.003760484615675597,
+      "H_times_gray_at_root": 0.0030611873041807244,
+      "L_times_shifted_F_at_midpoint": 1.2176943485232817e-07,
+      "L_times_shifted_derivative_at_crossing": -6.544413798452323e-05,
+      "shifted_crossing_time": 0.02999164801153239,
+      "terminal_age_at_crossing": 0.010008351988467612,
+      "sampled_raw_optimizer_sign_violation": 0.0,
+      "note": "Finite-state fixed-observer diagnostic only; no kinetic/RTO transfer."
+    },
+    {
+      "R": 1000.0,
+      "L": 6.907755278982137,
+      "H": 6907.755278982137,
+      "root_iterations": 5,
+      "injection_probability_more": 0.525008354690017,
+      "k_original": [
+        0.8181818181818181,
+        1.2222222222222223
+      ],
+      "root_dimensionless_heights_times_R": [
+        0.13915575438460678,
+        0.17202653869942824
+      ],
+      "rare_mass": 0.002891109217138109,
+      "rare_mass_times_L": 0.019971074956799686,
+      "root_abs_psi_max": 1.1102230246251565e-16,
+      "root_complete_current_per_rare_mass": -0.0032881764126307424,
+      "limiting_J0": -0.0032882553229272382,
+      "unscaled_source_budget": 0.021687351127777074,
+      "unscaled_curvature_action_trapezoid": 0.006994273413896818,
+      "unscaled_material_action_trapezoid": 1.2904917891722821e-05,
+      "mean_D_at_root": 0.003074499205333031,
+      "PGC_ledger_lhs_trapezoid": 0.003773926546722713,
+      "H_times_gray_at_root": 0.003074259891651197,
+      "L_times_shifted_F_at_midpoint": 1.2122551009198947e-07,
+      "L_times_shifted_derivative_at_crossing": -6.550578972946045e-05,
+      "shifted_crossing_time": 0.029991655891536267,
+      "terminal_age_at_crossing": 0.010008344108463733,
+      "sampled_raw_optimizer_sign_violation": 0.0,
+      "note": "Finite-state fixed-observer diagnostic only; no kinetic/RTO transfer."
+    },
+    {
+      "R": 10000.0,
+      "L": 9.210340371976184,
+      "H": 92103.40371976183,
+      "root_iterations": 4,
+      "injection_probability_more": 0.5250099153024506,
+      "k_original": [
+        0.8181818181818181,
+        1.2222222222222223
+      ],
+      "root_dimensionless_heights_times_R": [
+        0.1391948142556284,
+        0.1720761902028054
+      ],
+      "rare_mass": 0.002169116468898834,
+      "rare_mass_times_L": 0.01997830098501735,
+      "root_abs_psi_max": 1.942890293094024e-16,
+      "root_complete_current_per_rare_mass": -0.003288247453356135,
+      "limiting_J0": -0.0032882553229272382,
+      "unscaled_source_budget": 0.02169353399471148,
+      "unscaled_curvature_action_trapezoid": 0.006998798630805952,
+      "unscaled_material_action_trapezoid": 1.29129784483827e-05,
+      "mean_D_at_root": 0.0030764872062159234,
+      "PGC_ledger_lhs_trapezoid": 0.0037763670692965187,
+      "H_times_gray_at_root": 0.003076463251404983,
+      "L_times_shifted_F_at_midpoint": 1.2120582392241814e-07,
+      "L_times_shifted_derivative_at_crossing": -6.553092594194342e-05,
+      "shifted_crossing_time": 0.029991659091662883,
+      "terminal_age_at_crossing": 0.010008340908337118,
+      "sampled_raw_optimizer_sign_violation": 0.0,
+      "note": "Finite-state fixed-observer diagnostic only; no kinetic/RTO transfer."
+    },
+    {
+      "R": 100000.0,
+      "L": 11.512925464970229,
+      "H": 1151292.546497023,
+      "root_iterations": 4,
+      "injection_probability_more": 0.5250108516653348,
+      "k_original": [
+        0.8181818181818181,
+        1.2222222222222223
+      ],
+      "root_dimensionless_heights_times_R": [
+        0.1391987217944918,
+        0.17208115729164666
+      ],
+      "rare_mass": 0.0017356699073964581,
+      "rare_mass_times_L": 0.0199826382756472,
+      "root_abs_psi_max": 2.220446049250313e-16,
+      "root_complete_current_per_rare_mass": -0.003288254536185326,
+      "limiting_J0": -0.0032882553229272382,
+      "unscaled_source_budget": 0.021694121628755048,
+      "unscaled_curvature_action_trapezoid": 0.007000507349123472,
+      "unscaled_material_action_trapezoid": 1.2915736837356008e-05,
+      "mean_D_at_root": 0.0030772427224246544,
+      "PGC_ledger_lhs_trapezoid": 0.0037772934573370017,
+      "H_times_gray_at_root": 0.003077240326275545,
+      "L_times_shifted_F_at_midpoint": 1.21225899991951e-07,
+      "L_times_shifted_derivative_at_crossing": -6.554532524210531e-05,
+      "shifted_crossing_time": 0.029991660922389092,
+      "terminal_age_at_crossing": 0.010008339077610909,
+      "sampled_raw_optimizer_sign_violation": 0.0,
+      "note": "Finite-state fixed-observer diagnostic only; no kinetic/RTO transfer."
+    },
+    {
+      "R": 1000000.0,
+      "L": 13.815510557964274,
+      "H": 13815510.557964273,
+      "root_iterations": 4,
+      "injection_probability_more": 0.5250114759053401,
+      "k_original": [
+        0.8181818181818181,
+        1.2222222222222223
+      ],
+      "root_dimensionless_heights_times_R": [
+        0.1391991125639026,
+        0.17208165401992429
+      ],
+      "rare_mass": 0.0014466009357026425,
+      "rare_mass_times_L": 0.019985530500360855,
+      "root_abs_psi_max": 1.1102230246251565e-16,
+      "root_complete_current_per_rare_mass": -0.00328825524425533,
+      "limiting_J0": -0.0032882553229272382,
+      "unscaled_source_budget": 0.021694159385979826,
+      "unscaled_curvature_action_trapezoid": 0.007001532510777195,
+      "unscaled_material_action_trapezoid": 1.2917340326994835e-05,
+      "mean_D_at_root": 0.0030776968756084542,
+      "PGC_ledger_lhs_trapezoid": 0.003777850126686174,
+      "H_times_gray_at_root": 0.0030776966359573827,
+      "L_times_shifted_F_at_midpoint": 1.2124290607656172e-07,
+      "L_times_shifted_derivative_at_crossing": -6.555484935730686e-05,
+      "shifted_crossing_time": 0.029991662132701935,
+      "terminal_age_at_crossing": 0.010008337867298066,
+      "sampled_raw_optimizer_sign_violation": 0.0,
+      "note": "Finite-state fixed-observer diagnostic only; no kinetic/RTO transfer."
+    },
+    {
+      "R": 10000000.0,
+      "L": 16.11809565095832,
+      "H": 161180956.5095832,
+      "root_iterations": 3,
+      "injection_probability_more": 0.5250119217901157,
+      "k_original": [
+        0.8181818181818181,
+        1.2222222222222223
+      ],
+      "root_dimensionless_heights_times_R": [
+        0.13919915164099905,
+        0.17208170369294581
+      ],
+      "rare_mass": 0.0012400718515243661,
+      "rare_mass_times_L": 0.01998759671693072,
+      "root_abs_psi_max": 5.551115123125783e-17,
+      "root_complete_current_per_rare_mass": -0.0032882553150601086,
+      "limiting_J0": -0.0032882553229272382,
+      "unscaled_source_budget": 0.02169414797912692,
+      "unscaled_curvature_action_trapezoid": 0.0070022525014313665,
+      "unscaled_material_action_trapezoid": 1.29184602780027e-05,
+      "mean_D_at_root": 0.0030780159415861813,
+      "PGC_ledger_lhs_trapezoid": 0.003778241191729318,
+      "H_times_gray_at_root": 0.0030780159176185817,
+      "L_times_shifted_F_at_midpoint": 1.2125544767906472e-07,
+      "L_times_shifted_derivative_at_crossing": -6.556164499799821e-05,
+      "shifted_crossing_time": 0.02999166299609668,
+      "terminal_age_at_crossing": 0.010008337003903321,
+      "sampled_raw_optimizer_sign_violation": 0.0,
+      "note": "Finite-state fixed-observer diagnostic only; no kinetic/RTO transfer."
+    }
+  ]
+}

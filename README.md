@@ -1,64 +1,62 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**OPEN TARGET — integrated research state, 23 November 2026.** The universal
-interior Euclidean Hölder estimate for bounded classical solutions with arbitrary
-measurable, increment-even, stable-comparable kernels is neither proved nor
-refuted. The [complete target](docs/research/TARGET.md) and its quantifiers are
-unchanged; its literal marked text remains in [checkpoint.md](checkpoint.md).
+**OPEN TARGET — active research, 23 November 2026.** The universal interior
+Euclidean Hölder estimate for the full measurable, increment-even,
+stable-comparable kernel class is neither proved nor refuted. The
+[complete target](docs/research/TARGET.md) is unchanged; its literal marked
+statement is retained in [checkpoint.md](checkpoint.md).
 
-## Start here
+## Current continuation
 
-- [Integrated mathematical frontier](docs/research/integration-2026-11-23/RESEARCH_FRONTIER.md): supported results, distinct proof routes and exact open gates.
-- [Integration and preservation record](docs/research/integration-2026-11-23/README.md): source heads, exact archives and reproducible verification.
-- [Current checkpoint](checkpoint.md), [summary and historical handoffs](SUMMARY.md), and [result ledger](docs/research/RESULTS.md).
+The new authorized ten-hour window runs from **07:25:45 to 17:25:45 UTC**
+(08:25:45–18:25:45 CET). The explicit ten-hour budget controls over the launch's
+later four-hour template wording. This deadline remains fixed across resumptions.
+Work is on `research/2026-11-23-selected-repair`, based on integrated main
+`fb881e69d8a65f99c6d090b5c3767608730d6bb9`.
 
-The previously separate 20–21 November contact/communication continuation and
-22 November rigorous-transfer/native-repair continuation are combined here.
-Every dated research file, proof, audit, experiment and existing archive keeps
-its original Git object. Earlier navigation and tool versions have exact
-branch-specific archives. Original source heads and histories are retained.
-This is organizational integration, not a new mathematical research window.
+- [Current research window](research/2026-11-23-selected-repair/README.md),
+  [exact source and audit index](research/2026-11-23-selected-repair/SOURCE_INDEX.md),
+  and [checkpoint](checkpoint.md).
+- [Inherited unified frontier](docs/research/integration-2026-11-23/RESEARCH_FRONTIER.md),
+  [scoped result ledger](docs/research/RESULTS.md), and [historical summary](SUMMARY.md).
+- [Integration preservation record](docs/research/integration-2026-11-23/README.md).
+  Every imported research object remains preserved. New navigation has exact
+  preceding versions under `docs/research/archive/2026-11-23-before-selected-repair/`.
 
-## Strongest completed regularity results
+## Strongest completed target results
 
 Write `sigma=2s` and `theta=lambda/Lambda`. The full original kernel class is
 covered in the all-dimensional small-order sector `sigma<=c_d theta^2`, with
-Euclidean exponent of the form `c'_d theta^2 sigma/(1+sigma)`. Dimension one has
-a stronger linear-ratio order sector. The full class is also covered sufficiently
-near order two, for each fixed dimension and contrast. Small contrast and the
-recorded structured coefficient/solution classes have all-order results with
-their precise additional hypotheses. None of the latest continuations enlarges
-these completed unrestricted-kernel parameter ranges.
+Euclidean exponent of the form `c'_d theta^2 sigma/(1+sigma)`; dimension one has
+a stronger linear-ratio sector. The full class is also covered sufficiently
+near order two at fixed dimension and contrast. Small contrast and the recorded
+structured classes have all-order results with their precise hypotheses.
+This continuation has not enlarged those completed parameter ranges.
+See the [small-order proof](research/2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md),
+[near-local corollary](research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md),
+and their matched audits in the result ledger.
 
-Read the [small-order proof](research/2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md),
-[near-local corollary](research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md)
-and [scoped result ledger](docs/research/RESULTS.md), including their matching audits.
+## Current mathematical frontier
 
-## Current research routes
+The 22 November construction supplies one actual source-feasible optimized
+native history, a revealed capped future covariance observer, a favorable
+shifted source completion, pooled unscaled height/action budgets, and a native
+negative fine strip. The present work keeps those same laws and full tails.
 
-| Line | Supported advance | Remaining gate |
-|---|---|---|
-| 20 November global duality | Actual occupation control, strong local costate compactness, matched original-prefix and genuine-contact resources | Original-law full-phase communication or a valid contact-to-oscillation bridge; phase flattening leaves a time level and penalty defect |
-| 20–21 November contact/communication | Actual native particles and complete current; bounded conditional recent-ridge potential | Intermediate/far observer-copy current outside the fixed ridge, on the same weighted history |
-| 22 November rigorous transfer | One common capped calendar law, pooled unscaled action, actual source-feasible optimizer, native negative fine face and matching revealed observer | Selected source-constraint repair with the original material current and an actually available decision reserve |
+| New result | Scope and exact remaining obligation |
+|---|---|
+| SLC37: sublinear gray-penalty closing criterion | Conditional: `Psi(R)/H` with `Psi=o(R)` suffices at fixed finite clocks; the actual complete-current bound is still needed |
+| ACK37 and RGC37: complete source completion and relative gray clock | Complete finite-stage current retains a positive decision reserve, but its general error is still `R/H` |
+| GWC37 and GTC37: gray-weighted stopped and transport clocks | Audited auxiliary bounds of order `log H/H`; the selected current has not been dominated by these actual-history clocks |
+| PGR37 and rare-birth diagnostic | New exact decompositions and method tests are indexed with their version-specific audit status; neither resolves the native hard-label current |
 
-The sharpest current sufficient criterion asks for a genuinely `R`-independent
-`H^(-1)` paid-history remainder with fixed finite clock exponents. Its parameter
-selection is proved conditionally; the current estimate is not. An `R/H` error
-does not supply that premise. The alternative stopped power-entropy route has
-a sublinear physical-current bound, but its combined covariance-copy estimate
-remains open. See the [integrated frontier](docs/research/integration-2026-11-23/RESEARCH_FRONTIER.md)
-before transferring any estimate between different actual laws or observers.
+The immediate action is to estimate the remaining hard-label, source-selected
+current using actual kinetic history and the retained decision reserve. A
+posterior pair sampled from the Gaussian observer cannot silently be replaced
+by an independent pair of actual particles. Rare finite-state examples and
+unweighted PGC budgets alone do not settle this obligation.
 
-## Exact research-window navigation
-
-- [20 November duality/regularisation](research/2026-11-20-duality-regularisation/SOURCE_INDEX.md).
-- [20 November contact continuation](research/2026-11-20-duality-contact/SOURCE_INDEX.md).
-- [21 November communication](research/2026-11-21-communication/SOURCE_INDEX.md).
-- [22 November rigorous transfer](research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md).
-
-The 19 November searchable catalog is a frozen historical snapshot; use these
-later exact source indexes and the dated integration record for subsequent work.
+The duality/contact routes remain available with their distinct unresolved
+original-law communication and observer-copy gates; see the inherited frontier.
 Written `NO_GAP_FOUND` reviews are scoped reconstructions, not formal verification.
-Numerical screens retain their discretization limitations and prove no continuum
-exponent. Historical launch/deadline text does not authorize another research run.
+Numerical diagnostics retain their stated finite-model limitations.

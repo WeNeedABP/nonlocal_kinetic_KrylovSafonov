@@ -1,59 +1,56 @@
-# Integrated checkpoint — 23 November 2026
+# Selected-repair research checkpoint — 23 November 2026
 
-**OPEN_TARGET; ORGANIZATIONAL_INTEGRATION.** All research branches visible at
-the start of this integration are retained by commit ancestry and exact file
-identity. This checkpoint reconciles their navigation; it adds no theorem and
-does not restart any historical research window.
+**OPEN_TARGET; ACTIVE_RESEARCH.** New user-authorized ten-hour window.
+Observed start: 2026-11-23 07:25:45 UTC (08:25:45 CET).
+Fixed deadline: 2026-11-23 17:25:45 UTC (18:25:45 CET).
+The explicit PROJECT_WINDOW_BUDGET=10 hours controls over the later four-hour template references. The deadline remains fixed across resumptions.
 
-## Authoritative current state
+## Repository and exact target
 
-Read the [integrated frontier](docs/research/integration-2026-11-23/RESEARCH_FRONTIER.md)
-for the complete branch-aware synthesis and the
-[preservation record](docs/research/integration-2026-11-23/README.md) for source
-heads, archive paths and verification commands.
+Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
+Base main: fb881e69d8a65f99c6d090b5c3767608730d6bb9.
+Base tree: 3d3c58ac63e52405448cb83ee15d9c47f0a429c4.
+Task branch: research/2026-11-23-selected-repair (this milestone is prepared for an ordinary branch commit; its commit is identified by the containing Git history).
+Access: GitHub connector with a selectively materialized local working tree; complete Git inventories preserve untouched objects. GIT_SYNC=COMMIT_AND_PUSH via ordinary non-force GitHub object/ref updates.
+Authoritative target: launch_message.txt, blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50; readable contract docs/research/TARGET.md, blob 7cec0ec9965a2ec783f4c80b2af915ee29632f24. Exact marked block retained below.
 
-The full measurable increment-even kernel class has completed small-order and
-near-local parameter sectors. Small contrast and the recorded proper classes
-retain their assumptions. The unrestricted target is still neither proved nor
-refuted.
+## Compact contract
 
-The main 20 November line supplies global occupation-control costates, strong
-local L1 compactness and source-matched prefix/contact resources. The separate
-20–21 November continuation supplies actual native particles, complete currents
-and a bounded fixed-width recent-ridge potential. The 22 November line supplies
-a direct common calendar law for globally capped native heights, pooled unscaled
-action, an actual source-constrained optimizer, a native negative fine face and
-a matching revealed covariance observer.
+Prove for every fixed (d,s,lambda,Lambda) some positive Euclidean interior exponent and finite constant uniform over all stated measurable increment-even stable-comparable kernels and bounded classical solutions; or refute at one fixed tuple for every positive exponent and finite constant. Keep the original domain, full velocity tails, essential source norm, actual classical hypotheses, source-increment evenness without source-receiver symmetry, and all dependencies. Restricted lemmas and process/toy countertests do not resolve the target.
 
-## Open gates, with their scopes retained
+## Recovered frontier
 
-1. On the 22 November actual optimized history, control the selected source-
-   constraint repair together with the original material subtraction and all
-   receiving tails. The conditional GRC36 closure requires an R-independent
-   H^(-1) history error with finite uniform clock exponents; an R/H error is
-   insufficient. The decision reserve cannot be spent twice on copy and repair.
-2. Alternatively close the stopped power-entropy current including the moving
-   covariance copy. The physical bound is sublinear in the power; the available
-   complete copy bound is not.
-3. On the separate 21 November weighted particle law, pay the intermediate/far
-   copy current beyond BRC's fixed-width ridge. Its potential is not automatically
-   a resource on the 22 November law.
-4. The duality/contact route still needs same-time full-phase original-law
-   communication or a justified contact-to-oscillation bridge. Auxiliary
-   costate compactness alone leaves a time-only level and penalty defect.
+The merged 23 November frontier is the existing synthesis. Full-class small-order and near-local sectors, small contrast, and recorded structured classes retain their scopes. The unrestricted target is open.
+The 22 November SLO/RTO construction supplies one genuine common source-feasible optimized history, an independent revealed capped future covariance, the shifted signed gap and a uniform native negative strip. NCA identifies exact constraint repair; NFR pays the matching constant-floor observer current. PGC pays unscaled pooled native action and O(1/H) unweighted exponential feature action.
+GRC36 is CONDITIONAL. New SLC37 relaxes its sufficient error premise to any strictly sublinear Psi(R)/H at fixed finite relative/inverse-age exponents, with the exact parameter criterion and varying-exponent qualifications in its note. The required complete native current estimate remains unproved.
 
-## Provenance and continuation
+## Active action and worker ownership
 
-Every prior root checkpoint and summary is retained in the
-[branch-specific archive](docs/research/archive/2026-11-23-before-integration).
-Every dated research source, audit, source index and data object keeps its exact
-existing identity. The 19 November catalog remains a frozen historical snapshot;
-the later window indexes and this dated integration are the current additions.
-Existing proof reviews remain scoped written reconstructions, not formal proof
-certificates. Experimental and method countertests remain distinct from target
-counterexamples. New mathematical work requires the current user's task scope.
+Root: derive the complete fixed-terminal covariance-averaged constrained current, tracking original material terms, aligned height credit, observer payment and remaining reserve.
+Parallel mathematical tasks: constrained-current cancellation; a native-history challenge to uniformity; and a possible occupation/potential mechanism on the same law. Assignments and concrete results will be recorded in the dated window index. No historical research window is restarted.
+First probe: use the exact fractional-knapsack dual and source-completed current to test whether the R/H part cancels before taking the selected negative part; identify the earliest surviving term.
+Fallback: express the surviving selected term through actual conditional occupation and test a bounded-potential correction with all receiving increments retained.
 
-## Complete authoritative target — verbatim
+## First substantive milestone
+
+- SLC37: independently audited conditional closure for strictly sublinear penalty losses, including `R^a/H` for a<1, polylogarithmic factors, and precisely tracked slowly growing clocks.
+- ACK37: exact complete source cancellation and covariance-averaged knapsack formula; version-specific review status is in SOURCE_INDEX.
+- RGC37: independently audited complete relative gray clock with observer intensity a/2 and a retained a/4 decision reserve. The remaining generic debit is linear R/H.
+- GWC37/GTC37: independently audited auxiliary stopped and globally weighted transport clocks. The gray-weighted cost is O(log H/H) for the stated actual-history clocks; no domination of the selected posterior current is claimed.
+- CTC37/PGR37/RBD37: honest critical cutoffs, exact posterior gray decomposition and a finite-state rare-birth diagnostic are recorded with their current audit status. RBD's initial reference-row clarification is preserved as an exact version.
+
+The next executable mathematical action is to pay the hard-label source-selected
+current left by the posterior decomposition, using actual kinetic history and
+the retained decision reserve. The gray estimate alone does not close the proof.
+Root owns navigation/checkpoint/publication; workers continue constrained-current,
+history/occupation and independent challenge/audit calculations. The window is
+ACTIVE; no elapsed-window or final-resolution claim is made here.
+
+## Preservation
+
+Previous maintained navigation/tool bytes are retained under docs/research/archive/2026-11-23-before-selected-repair/. Frozen research sources, audits, indexes, catalogs and numerical data are unchanged. New notes belong in research/2026-11-23-selected-repair/.
+
+## Exact authoritative target
 
 <TARGET_PROBLEM_BEGIN>
 

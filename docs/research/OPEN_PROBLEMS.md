@@ -1,3 +1,27 @@
+# Active obligations — 23 November 2026
+
+The unrestricted target remains **OPEN**. The new ten-hour window ends at the
+fixed 2026-11-23 17:25:45 UTC deadline. The immediate executable obligation is:
+
+1. Control the complete source-selected hard-label decision current on the
+   actual RTO native law, using the retained decision reserve or a genuinely
+   paid same-history clock.
+2. Obtain a debit `Psi(R)/H` with `Psi=o(R)` at fixed finite relative/inverse-age
+   exponents, or another parameter family satisfying SLC37's exact criterion.
+3. Keep the actual original material terms, full receiving tails, covariance
+   averaging before optimization, and all H/R/stage dependencies through the
+   native coarse/fine contradiction and subsequent limiting argument.
+
+The current complete relative estimate pays only `R/H`. Auxiliary stopped clocks
+are not yet estimates of the selected posterior current. A finite-state rare-birth
+obstruction is a method diagnostic, not a native kinetic counterexample.
+See the [current source index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md)
+for exact versions and review status.
+
+---
+
+## Preserved preceding open-problem record
+
 # Integrated open obligations — 23 November 2026
 
 The unrestricted target remains OPEN. See the

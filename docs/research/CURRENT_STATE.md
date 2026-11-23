@@ -1,3 +1,27 @@
+# Active continuation — 23 November 2026
+
+**OPEN_TARGET; ACTIVE_RESEARCH.** The new fixed window is 07:25:45–17:25:45 UTC.
+The exact target, all prior completed regimes and every imported research object
+are unchanged. Read the [current window](../../research/2026-11-23-selected-repair/README.md)
+and its [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
+
+The new conditional closing criterion SLC37 permits any strictly sublinear
+gray-penalty error `Psi(R)/H` with fixed finite clock exponents; an R-independent
+error is sufficient but not necessary. The complete source-completed current
+RGC37 has a uniform relative clock and retains `a/4` of the same-prior decision
+reserve after paying a fixed-intensity observer. Its general debit remains
+linear `R/H`, so it does not satisfy the criterion.
+
+GWC37 and GTC37 provide actual stopped gray-weighted occupation estimates;
+the new posterior decomposition isolates a potentially admissible gray error.
+The remaining hard-label selected current and its connection to a paid actual
+history remain open. The current index records exact audit statuses. No target
+regularity range is enlarged by this milestone.
+
+---
+
+## Preserved preceding current-state narrative
+
 # Current integrated state — 23 November 2026
 
 **OPEN_TARGET; ORGANIZATIONAL_INTEGRATION.** The
