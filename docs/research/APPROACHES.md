@@ -1,22 +1,24 @@
-# Active proof approach — 23 November 2026
+# Active approach — corrected actual-history current, 23 November 2026
 
-Follow the actual source-feasible native-history route in the merged frontier.
-Complete the original sources before estimating the selected collision. Keep a
-fixed fraction of the constant stable floor as a decision reserve after paying
-the revealed capped covariance observer. Split the remaining literal decision
-current into its gray-height and hard-label terms, and compare the latter with
-the constrained raw optimizer and genuine kinetic history.
+Continue the same source-feasible native-history route. The independently
+revealed capped future covariance remains genuine, and observer averages are
+taken before any feedback optimization. Preserve a constant-floor decision
+reserve and use the common future cap buffer before differentiating.
 
-SLC37 relaxes the quantitative goal to any strictly sublinear-in-R debit over H
-at fixed finite clocks. GWC37/GTC37 offer paid gray-weighted clocks; their use
-requires a proved domination on the same law. PGR37 isolates the observer gray
-remainder without changing laws. RGC37 is a complete fallback bound with linear
-R/H debit and a positive reserve, not a closing theorem.
+The current concrete candidate weights the observation kernel by exp(-gamma P),
+where P is a universal translated Student-barrier potential for the complete
+negative Gaussian/capped-copy score clock. Keep the gray penalty unweighted.
+WCC37 gives its exact lower current. QRC37 gives a parallel quadratic-risk
+calculation with the actual finite copy adaptation square and paid field terms.
+The only unclosed kernel term is written explicitly; it must be controlled by
+the actual retained reserves rather than dropped or renamed a small product.
 
-Do not repeat the known pointwise cancellation of a source-selected negative
-part by an unselected Euler identity. Do not replace a posterior pair by an
-independent actual pair without its exact weight and dynamics. The finite-state
-rare-birth diagnostic checks this distinction; it does not disprove the target.
+The auxiliary occupation clocks and affine cap contrast remain useful. EAM37
+now permits normalized kernels with all required fixed inverse-mass moments,
+but normalization has a signed actual-copy defect. A universal nonnegative
+normalized-kernel operator is too strong. The native velocity-refresh/overlap
+route is being investigated independently as a possible way to use the same
+height and curvature budgets without that kernel comparison.
 
 See the [window](../../research/2026-11-23-selected-repair/README.md) and
 [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).

@@ -1,22 +1,24 @@
-# Active continuation — 23 November 2026
+# Active continuation — corrected-current milestone, 23 November 2026
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** The new fixed window is 07:25:45–17:25:45 UTC.
-The exact target, all prior completed regimes and every imported research object
-are unchanged. Read the [current window](../../research/2026-11-23-selected-repair/README.md)
+**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window: 07:25:45–17:25:45 UTC.
+The first milestone is pushed at ae4528f43475e42e975f07793c50fbf9eeff7039.
+Read the [current window](../../research/2026-11-23-selected-repair/README.md)
 and its [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
 
-The new conditional closing criterion SLC37 permits any strictly sublinear
-gray-penalty error `Psi(R)/H` with fixed finite clock exponents; an R-independent
-error is sufficient but not necessary. The complete source-completed current
-RGC37 has a uniform relative clock and retains `a/4` of the same-prior decision
-reserve after paying a fixed-intensity observer. Its general debit remains
-linear `R/H`, so it does not satisfy the criterion.
+The original unrestricted target and completed parameter ranges are unchanged.
+WCC37 now gives a complete corrected entropy-current reduction: the actual
+capped observer and adverse Gaussian kernel current have a universal negative
+score majorant, paid by a translated potential, while favorable source and
+decision reserves remain. EAM37 proves all fixed exponential amplitude moments;
+normalization factors and actual physical increments are quantitatively legal.
+QRC37 independently reformulates the calculation as quadratic posterior risk:
+its true finite copy has a favorable adaptation square, and all actual field
+source and mixed cap-contrast terms have O(1/H)+O(1/(R age)) debits.
 
-GWC37 and GTC37 provide actual stopped gray-weighted occupation estimates;
-the new posterior decomposition isolates a potentially admissible gray error.
-The remaining hard-label selected current and its connection to a paid actual
-history remain open. The current index records exact audit statuses. No target
-regularity range is enlarged by this milestone.
+The single surviving kernel/potential current is multiplied by the order-one
+observation loss. It has not become a paid cap-contrast product. The exact gate,
+and the retained reserves which might pay it, are displayed in WCC37 and QRC37.
+These are audited reductions, not a closed propagation or regularity theorem.
 
 ---
 
