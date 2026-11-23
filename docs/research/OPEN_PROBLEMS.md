@@ -1,26 +1,21 @@
-# Active obligations — filtered-overlap milestone, 23 November 2026
+# Active obligations — complete hinge and optimizer milestone, 23 November 2026
 
-The unrestricted target is **OPEN**. The fixed window ends at
-2026-11-23 17:25:45 UTC. The next executable obligations are:
+**OPEN_TARGET; ACTIVE_RESEARCH.** The fixed deadline is 17:25:45 UTC.
 
-1. On HSL37's actual joint-hinge optimizer, compare the COMPLETE physical
-   receiving, height-source and literal capped-copy current. Retain the
-   localized cross and every physical tail needed for the copy.
-2. Use the native common-velocity receiving barrier to price the remaining
-   spatially close opposite-color copy channel; keep all actual posterior
-   weights and the source reserve ratio.
-3. Establish an Osgood lower current with exponent below one and errors
-   satisfying FOC37, or another explicitly closing current criterion.
-4. Pass the positive-age/finite-stage estimates uniformly through the native
-   contradiction. Actual-law construction alone supplies no such uniform bound.
+1. Pay HCR37 C13's negative-height-curvature material price and literal
+   removed copy together using the retained source, joint floor, positive
+   receiving credits and actual raw optimizer gain on the NATIVE history.
+2. Alternatively, exclude a first zero of LGR37's signed gauge before HSC37
+   source coercivity activates. The positive hinge clock cannot be relabeled
+   as the signed gauge; a naive varying penalty/cutoff is not a cancellation.
+3. Use a genuinely actual-history estimate. LCO37 rules out the proposed
+   universal static copy reserve even with the actual capped covariance law.
+4. Prove a complete Osgood current satisfying FOC37, then pass all finite
+   annular/classical/positive-age stages with their required uniform bounds.
 
-The older WCC/QRC mixed kernel/potential current and paid native-refresh route
-remain alternatives. The generic linear R/H debit does not close. The new
-source-square and copy-square identities are favorable but do not themselves
-prove a complete decision reserve. No toy or sourcewise scalar diagnostic
-refutes the original PDE target.
+Static, scalar and finite-model diagnostics do not refute the original target.
 
-See the [source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
+See the [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
 
 ---
 

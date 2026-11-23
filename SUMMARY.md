@@ -1,16 +1,16 @@
-# Active research summary — filtered-overlap milestone, 23 November 2026
+# Active research summary — complete hinge and optimizer milestone, 23 November 2026
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window 07:25:45–17:25:45 UTC.
 Read the [current window](research/2026-11-23-selected-repair/README.md),
 [exact source/audit index](research/2026-11-23-selected-repair/SOURCE_INDEX.md)
-and [checkpoint](checkpoint.md). FBO/FSL37 supply a positive filtered risk;
-HPE/HSL/HCC37 supply the latest joint hinge, its balanced source pair,
-own actual optimizer, exact current and uniform native endpoints.
-NSC/HEB37 supply native receiving and height-entropy resources. FOA/FOC37
-identify a conditional Osgood closing criterion. The complete mixed
-source/physical/copy comparison remains open; no target regime is enlarged.
-All earlier research and exact preceding navigation bytes remain preserved.
-Earlier deadlines below belong to their own runs. Navigation hashes are current.
+and [checkpoint](checkpoint.md). ACD37 expresses the whole actual copy on the
+old decision. KHG/HNG/HCR37 isolate a single remaining negative-height price
+with genuine optimizer and receiving credits. LGR37 gives a complete signed
+height-gauge current; HSC37 leaves its earlier activation gap. LCO37 rules out
+a static copy reserve based only on the receiving barrier and weighted source.
+Actual native history remains essential. No target parameter range is enlarged.
+All prior research and exact preceding navigation remain preserved. Earlier
+deadlines below belong to their own runs. Navigation hashes are current.
 
 ---
 
@@ -49,27 +49,27 @@ records its original time; the integrated state above governs current navigation
 **OPEN_TARGET; RESEARCH_CHECKPOINT.** Fixed ten-hour window 08:09:04–18:09:04 UTC. The fixed deadline was reached during the observed closing check at 2026-11-22 18:09:10 UTC (36006 seconds, 10.001667 hours, after the recorded start). The boundary reason is exhaustion of the authorized ten-hour research window. The mathematical target remains open. Only final preservation and publication verification follow this boundary. Read README, checkpoint and the current exact source/review index. Historical research and exact preceding navigation remain preserved.
 
 FILE: README.md
-SOURCE_HASH: 91b2d01a94d066169100915afc0c32730c369605
+SOURCE_HASH: 0157b9728db2b380519af7a949b1ba85a204df92
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
 FILE: checkpoint.md
-SOURCE_HASH: 1b0d088a2cf3de9a3705207685916a689cef9b22
+SOURCE_HASH: dadd133ef6db8a581a3dea742c65abbd96c93207
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
 FILE: docs/research/APPROACHES.md
-SOURCE_HASH: 2dc7b4c6b91e208017544fd1e3842d1dcc253d67
+SOURCE_HASH: 40288995669a6572ed80be5b92c8510f30014028
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
 FILE: docs/research/CURRENT_STATE.md
-SOURCE_HASH: b0deee4ebeb0296ba7da05020988d566b540c975
+SOURCE_HASH: 4df0f91cb1b39b35b2a9467d597ac70dbca5cd8a
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
 FILE: docs/research/OPEN_PROBLEMS.md
-SOURCE_HASH: a4b252f22e1a70e932d29581b9ab8803eac75da4
+SOURCE_HASH: a53814cf66d490c900d8aab0dde94f0bbe4d62a5
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 

@@ -10,7 +10,7 @@ The explicit PROJECT_WINDOW_BUDGET=10 hours controls over the later four-hour te
 Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
 Base main: fb881e69d8a65f99c6d090b5c3767608730d6bb9.
 Base tree: 3d3c58ac63e52405448cb83ee15d9c47f0a429c4.
-Task branch: research/2026-11-23-selected-repair (second milestone committed and pushed at 732cb4782fb90175d36a450d123fbe4558fd5196; this continuation is identified by its containing Git commit).
+Task branch: research/2026-11-23-selected-repair (third milestone committed, pushed and fully verified at 3bfb3dcc2e12e5f7da583c1ff01d6f61dbdcdac3; this continuation is identified by its containing Git commit).
 Access: GitHub connector with a selectively materialized local working tree; complete Git inventories preserve untouched objects. GIT_SYNC=COMMIT_AND_PUSH via ordinary non-force GitHub object/ref updates.
 Authoritative target: launch_message.txt, blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50; readable contract docs/research/TARGET.md, blob 7cec0ec9965a2ec783f4c80b2af915ee29632f24. Exact marked block retained below.
 
@@ -26,84 +26,79 @@ GRC36 is CONDITIONAL. New SLC37 relaxes its sufficient error premise to any stri
 
 ## Current concrete research state
 
-Observed milestone preparation: 2026-11-23 09:33:25 UTC, about 128 minutes
-after the fixed start. This is an intermediate research milestone; the
-authorized window remains ACTIVE and its deadline is unchanged.
+Observed milestone preparation: 2026-11-23 10:23:33 UTC, about 178 minutes
+after the fixed start. This is an intermediate milestone. The authorized
+window remains ACTIVE; its fixed deadline is unchanged.
 
-Earlier SLC/ACK/RGC and WCC/QRC current reductions remain valid within their
-stated scopes. Their generic R/H debit and mixed kernel/potential term are
-still unclosed. QKO37 constructs the quadratic objective's actual optimizer;
-SSM37 proves scale stationarity of the zero-cutoff observer mass; PAT37 gives
-relative Poisson risk/envelope comparisons. No completed target regime changed.
+The unrestricted target and its completed parameter ranges are unchanged.
+The joint hinge now has its exact source-matched pair, its own actual raw
+optimizer, and native endpoints. ACD37 expresses the WHOLE averaged literal
+copy on the old decision without transferring between two posterior laws.
+HGA/HLG37 refine the physical amplitude debit by a logarithmic attenuation.
 
-NSC37/NSW37 now price native logarithmic spatial compression by full source
-curvature on the literal posterior, using exact one-slot marginals. GNP37
-identifies the specific Gaussian negative-kernel packet these estimates can
-price. Their threshold and weighted-source limitations are retained.
+KHG37 supplies strict box/curvature headroom and an exact raw L1/multiplier
+gain. HNG37 turns a disjoint part of extra box headroom into literal positive
+receiving credit before output/covariance averaging, at a risk Osgood cost.
+HCR37 proves that all positive-height-curvature completed loss and all
+negative-height-curvature RAW loss have exponent sigma/2<1. Its exact C13
+retains source, full joint floor, whole copy, positive receiving terms,
+optimizer gain, and one explicit negative-curvature material price.
 
-LCF37 gives coarse/fine interfaces for a signed ambiguity-local covariance;
-LPC37 supplies its exact complete current. HEB37 proves a pooled height-entropy
-ledger paying inactive feature births and contrast/feature products by
-O(log(H/L)/H). The covariance's mixed feature term and signed copy remain open.
+LGR37 supplies a near-full finite decision reserve by adding a localized
+quadratic height penalty. Its complete actual current includes the entire
+capped copy and a compact-score positive-hinge clock. The signed gauge is
+F_R=F_hinge-R G; the clock remains F_hinge. HSC37 gives native weighted
+source coercivity and a conditional two-gauge propagation argument, but does
+not exclude a first zero before its fine activation threshold.
 
-A first positive candidate is FBO37 filtered Brier overlap:
-g_i=(1-(f_i+u)/L)_+^2, b_i=k*(g_i mu), F=int b_0 b_1/(b_0+b_1).
-Its complete current has a genuine nonnegative actual copy-adaptation square.
-A fixed large L gives positive coarse risk and fine decay
-C exp[-c_L age^(-1/sigma)], with no active-label approximation error.
-FSL37 constructs its own actual source-feasible optimizer by regularizing
-output arrays, retaining both feature-mass floors, and passing raw value gaps.
-FBO and FSL have independent exact-version audits.
+FRC37 gives a positive common-receiver far-mark current at the actual rate
+|v_0-v_1|^(-sigma), not automatically the inverse observation clock. JBR37
+prices a native ambiguity clock by the true joint floor. LCO37, retaining
+the literal capped observer and real covariance averaging, disproves a
+uniform static copy reserve based only on that floor, the old weighted J
+source and the clipped native receiving barrier. Its test is not an actual
+native profile/history and does not refute the PDE theorem. A successful
+estimate must use additional actual history or the signed height correction.
 
-The latest candidate uses the joint hinge loss
-(1-h_0/L-theta)_+^2+(1-h_1/L+theta)_+^2. HPE37 proves its balanced pair
-representation with EXACT retained source marginals and the same strong
-native endpoints. HSL37 constructs its own actual optimizer, and HCC37 gives
-the complete joint-Bregman/source/decision/copy current. All three have
-independent matching audits. HPS37 gives an all-tail physical amplitude/score
-bound, while HAC37 prices the corresponding native aligned-receiver clocks
-with explicit score-dependent tail exponents. HFC37 proves a separated-copy
-fine-band bound; its restricted near pair is bounded by, not equal to, the
-full source reserve. No complete nearby-source physical/copy comparison exists.
-
-FOA37 proves that a displayed old-loss Gaussian-score bound averages under
-the actual observer with Osgood exponent sigma/2, without an extra inverse
-covariance logarithm. FOC37 proves a conditional closing criterion with that
-subunit exponent and polynomial small H errors, using age=(log H)^(-k).
-PFV37 calibrates the exact sourcewise paired completion and its reserve-ratio
-limitation. None of these statements bounds the complete remaining current.
+FOC37 remains the closing criterion for a COMPLETE subcritical Osgood lower
+current with polynomial small H errors. That complete premise remains open.
+All new positive/negative results retain the exact source, observer, tail,
+annular-stage and audit qualifications in their notes.
 
 ## Next executable action and ownership
 
-Combine native receiving geometry, the exact source-constrained optimizer,
-and the literal physical/copy balance before estimating away incoming mass.
-For the latest hinge, joint convexity does not by itself give a pure decision
-reserve. Its source-dependent linear decision term and the actual removed
-copy remain to be paid together. A finite-copy square does not allow the
-entire removed copy to be discarded. The spatially
-separated copy channel and the nearby opposite-color receiving channel are
-being investigated separately within that exact identity.
+1. Pay HCR37 C13's negative-height-curvature material price and literal
+   removed copy together using the retained source, joint floor, positive
+   receiving credits and actual raw optimizer gain on the NATIVE history.
+2. Alternatively, exclude a first zero of LGR37's signed gauge before HSC37
+   source coercivity activates. The positive hinge clock cannot be relabeled
+   as the signed gauge; a naive varying penalty/cutoff is not a cancellation.
+3. Use a genuinely actual-history estimate. LCO37 rules out the proposed
+   universal static copy reserve even with the actual capped covariance law.
+4. Prove a complete Osgood current satisfying FOC37, then pass all finite
+   annular/classical/positive-age stages with their required uniform bounds.
 
-Root owns current synthesis, conditional closing arguments, independent audits
-and publication. The repair worker develops full source/decision completion;
-the potential worker develops exact observer/physical comparisons; the
-challenge worker audits and tests proposed estimates against native geometry.
-All continue substantive research after this intermediate publication.
+Root owns current synthesis, common-receiver calculations, independent audits
+and publication. The repair worker develops the exact remaining price and
+optimizer credit; the potential worker tests actual-history copy/source
+comparisons; the challenge worker audits and investigates an honest amplitude
+boundary/occupation interface. All continue after this intermediate push.
 
 ## Preservation and publication
 
 M1: ae4528f43475e42e975f07793c50fbf9eeff7039, pushed normally.
-M2: 732cb4782fb90175d36a450d123fbe4558fd5196, tree
-d80713158a2fc44a4b4cc3fedaa473005927072d, pushed at 08:33:37 UTC.
-Its complete remote inventory, exact source preservation, target, imported
-indexes and ancestry were verified. Main remains the original integrated
-fb881e69d8a65f99c6d090b5c3767608730d6bb9.
+M2: 732cb4782fb90175d36a450d123fbe4558fd5196, pushed at 08:33:37 UTC.
+M3: 3bfb3dcc2e12e5f7da583c1ff01d6f61dbdcdac3, tree
+d73c14eba20d6c9a372e0e1143e9c61992510c56, pushed at 09:43:18 UTC.
+The full remote M3 inventory (11,540 files), preservation/catalog/recovery
+checks, target, and 13 ancestry comparisons passed. The 11 layout tests passed.
+Main remains fb881e69d8a65f99c6d090b5c3767608730d6bb9.
 
-This milestone preserves exact M2 navigation under
-docs/research/archive/2026-11-23-selected-repair-milestone-732cb478/ and extends
-the hash-specific preservation manifest. All inherited objects and frozen
-mathematical versions remain intact. The containing Git history records this
-milestone's commit; subsequent work may continue locally before the next push.
+This milestone preserves exact M3 navigation under
+docs/research/archive/2026-11-23-selected-repair-milestone-3bfb3dcc/ and extends
+the hash-specific manifest. All inherited objects and superseded mathematical
+bytes remain available. Its containing Git commit identifies this snapshot;
+later local research may continue before the next publication.
 
 ## Exact authoritative target
 

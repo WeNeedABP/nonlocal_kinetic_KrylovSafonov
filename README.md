@@ -11,7 +11,7 @@ The new authorized ten-hour window is **07:25:45–17:25:45 UTC**
 (08:25:45–18:25:45 CET), fixed across resumptions. The explicit ten-hour budget
 controls over later four-hour template wording. Work is on
 `research/2026-11-23-selected-repair`. The preceding published milestone is
-`732cb4782fb90175d36a450d123fbe4558fd5196`; this continuation remains active.
+`3bfb3dcc2e12e5f7da583c1ff01d6f61dbdcdac3`; this continuation remains active.
 
 - [Current window and next gate](research/2026-11-23-selected-repair/README.md),
   [exact source/audit index](research/2026-11-23-selected-repair/SOURCE_INDEX.md),
@@ -36,26 +36,30 @@ and their matched audits in the result ledger.
 
 ## Current mathematical frontier
 
-| New established resource | Exact scope |
+The current positive candidate is the observed joint hinge loss
+`(1-h_0/L-theta)_+^2+(1-h_1/L+theta)_+^2`. HPE/HSL/HCC37 supply its
+exact source-matched pair, its own actual optimizer, complete current, and
+fixed-L positive coarse/superalgebraically small fine endpoints.
+
+| New resource | Exact scope |
 |---|---|
-| NSC37/NSW37 | Native logarithmic spatial compression priced by full source curvature on the literal posterior |
-| HEB37 | Height-entropy budget pays inactive feature births and full contrast/feature products by O(log(H/L)/H) |
-| FBO37/FSL37 | Positive filtered Brier risk; its own actual source-feasible optimizer, complete current and favorable finite-copy adaptation |
-| FBO37 endpoints | Fixed large height cutoff gives a positive coarse value and a superalgebraically small native fine value, with no phase-label error |
-| FOA37/FOC37 | Correct actual-observer Osgood noise averaging; a conditional complete-current criterion that tolerates polynomial small H errors |
-| HPE37/HSL37/HCC37 | Joint hinge risk, exact balanced source-pair weights, its own actual optimizer and complete current |
-| HPS37/HAC37 | Full physical amplitude bound and aligned native receiving-clock payment, with explicit noise-tail exponents |
+| ACD37 | Whole averaged literal copy expressed using the current old decision and its exact dilation energy |
+| KHG37/HNG37 | Strict reference headroom gives a quantitative raw-value gain and positive receiving credit before observer averaging |
+| HOC37/HCR37 | Complete positive-height-curvature loss and raw negative-height-curvature loss have a subcritical risk Osgood bound; the remaining first-power price is explicit |
+| LGR37 | A localized quadratic height penalty supplies a genuine finite decision reserve and a complete signed-gauge current including the actual copy |
+| HSC37 | Native source coercivity pays that gauge's risk clock after fine activation, conditional on a propagation lower bound |
+| FRC37/JBR37 | Actual common-receiver geometry supplies precisely scoped far-mark and joint-floor payments |
+| LCO37 | A literal capped-copy static obstruction proves that the receiving barrier alone cannot supply the missing native-history estimate |
 
-The latest candidate minimizes the observed joint hinge loss
-`(1-h_0/L-theta)_+^2+(1-h_1/L+theta)_+^2`. Its balanced opposite-color
-pair has exactly the retained height-source marginals. The next gate is a
-COMPLETE source/physical/copy comparison, including the source-dependent
-decision term and the actual removed copy. A full Osgood lower current would
-suffice; it has not been proved. The separated copy channel has a proved
-fine-band estimate; the nearby channel remains open.
+Two precise gates remain. In the positive hinge route, pay the negative-height
+curvature price and the whole copy by the retained source, receiving credits,
+joint floor and optimizer gain on the actual native history. In the signed
+LGR route, prevent a first zero before native source coercivity activates.
+Its clock is the positive hinge risk, not the signed gauge. FOC37 proves that
+a complete subcritical Osgood current would close the native contradiction.
 
-The signed local covariance, earlier corrected-kernel current and all earlier
-conditional reductions remain available in the exact index. The generic R/H
-debit still does not close. Scalar and finite-state diagnostics are not native
-counterexamples. Written audits are scoped reconstructions, not formal proof
-verification, and every claim retains its exact hypotheses and full tails.
+Earlier filtered Brier, height-entropy, corrected-kernel and refresh results
+remain in the exact index. Static/finite-model obstructions do not refute the
+PDE target. Written audits reconstruct specific versions and do not constitute
+formal proof verification. Full physical tails and actual-law identity remain
+part of every open obligation.

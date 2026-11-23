@@ -1,37 +1,44 @@
-# Active continuation — filtered-overlap milestone, 23 November 2026
+# Active continuation — complete hinge and optimizer milestone, 23 November 2026
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window: 07:25:45–17:25:45 UTC.
-Preceding published milestone: 732cb4782fb90175d36a450d123fbe4558fd5196.
-Read the [current window](../../research/2026-11-23-selected-repair/README.md)
-and [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
+Preceding verified publication: 3bfb3dcc2e12e5f7da583c1ff01d6f61dbdcdac3.
 
-The completed target parameter ranges are unchanged. NSC37 now gives a native
-common-velocity receiving barrier and an actual-posterior compression estimate
-using original one-source curvature. HEB37 supplies an exact pooled height-entropy
-ledger, including inactive births. The local signed covariance has audited
-coarse/fine interfaces but retains signed-copy and mixed-feature obligations.
+The unrestricted target and its completed parameter ranges are unchanged.
+The joint hinge now has its exact source-matched pair, its own actual raw
+optimizer, and native endpoints. ACD37 expresses the WHOLE averaged literal
+copy on the old decision without transferring between two posterior laws.
+HGA/HLG37 refine the physical amplitude debit by a logarithmic attenuation.
 
-The new FBO37 candidate is positive filtered Brier overlap. It has a favorable
-actual finite-copy adaptation square, a complete physical/source identity, a
-fixed-L positive coarse face, and a superalgebraic fine face without an H^-1
-label-replacement error. FSL37 constructs its own actual optimizer through a
-positive-mass-band regularization. FOA37 preserves the Osgood exponent sigma/2
-under actual covariance averaging. FOC37 gives a conditional closing argument
-at a logarithmic fine age, even with polynomial small H errors.
+KHG37 supplies strict box/curvature headroom and an exact raw L1/multiplier
+gain. HNG37 turns a disjoint part of extra box headroom into literal positive
+receiving credit before output/covariance averaging, at a risk Osgood cost.
+HCR37 proves that all positive-height-curvature completed loss and all
+negative-height-curvature RAW loss have exponent sigma/2<1. Its exact C13
+retains source, full joint floor, whole copy, positive receiving terms,
+optimizer gain, and one explicit negative-curvature material price.
 
-HPE/HSL/HCC37 then replace the product loss by a jointly convex hinge loss.
-Its exact balanced pair has the same first-power weights as the retained
-height source. Its own actual law, native endpoints and complete current are
-established. HPS37 bounds the full physical current by a source-matched
-amplitude/score clock; HAC37 gives its aligned native receiving payment with
-the exact tail exponent. HFC37 pays the spatially separated copy on a fine band.
+LGR37 supplies a near-full finite decision reserve by adding a localized
+quadratic height penalty. Its complete actual current includes the entire
+capped copy and a compact-score positive-hinge clock. The signed gauge is
+F_R=F_hinge-R G; the clock remains F_hinge. HSC37 gives native weighted
+source coercivity and a conditional two-gauge propagation argument, but does
+not exclude a first zero before its fine activation threshold.
 
-The missing estimate is still the COMPLETE source/physical/copy comparison.
-The localized feature/kernel cross cannot be dropped; physical incoming mass
-spent in a scalar completion cannot simultaneously pay the removed copy.
-Native receiving geometry and the source-constrained repair are being tested
-together. These are new proved interfaces and a sharper open gate, not a full
-propagation theorem or an enlarged target regime.
+FRC37 gives a positive common-receiver far-mark current at the actual rate
+|v_0-v_1|^(-sigma), not automatically the inverse observation clock. JBR37
+prices a native ambiguity clock by the true joint floor. LCO37, retaining
+the literal capped observer and real covariance averaging, disproves a
+uniform static copy reserve based only on that floor, the old weighted J
+source and the clipped native receiving barrier. Its test is not an actual
+native profile/history and does not refute the PDE theorem. A successful
+estimate must use additional actual history or the signed height correction.
+
+FOC37 remains the closing criterion for a COMPLETE subcritical Osgood lower
+current with polynomial small H errors. That complete premise remains open.
+All new positive/negative results retain the exact source, observer, tail,
+annular-stage and audit qualifications in their notes.
+
+See the [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
 
 ---
 
