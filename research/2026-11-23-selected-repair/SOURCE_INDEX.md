@@ -1,20 +1,16 @@
-# Exact source and review index — selected repair, 23 November 2026
+# Exact source and review index — quadratic-envelope milestone
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** Exact bytes in the containing commit.
-Authoritative launch target: 524f80602f92cc3a7529e4dff5a6d3a849de0c50;
-readable TARGET.md: 7cec0ec9965a2ec783f4c80b2af915ee29632f24.
-Fixed window: 07:25:45–17:25:45 UTC. Audits govern named versions only.
-BRH proves the general finite-p relaxed reserve. VSL/NPR/NEL establish the
-new actual-law and native parameter interfaces. NPP/NBO/NWC/GCT/MDI/ACT prove
-the polynomial price and all-order weighted contact/source transfer. GMC
-and actual raw optimality localize the remaining signed selected current;
-the posterior-row source-feasibility comparison remains open. A complete
-transferred current cannot reuse receiver or copy resources independently.
-Static/Gaussian candidates retain their stated restrictions. Numerical
-tests are diagnostic. No completed regularity sector is enlarged.
+**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window
+07:25:45–17:25:45 UTC, 23 November 2026.
+Preceding fully verified publication: ec7d93fdb444ed2d8a2d597f71f5418d5dcb804c.
+This is an intermediate snapshot; research continues within the same deadline.
+
+The full selected current remains open. Exact recovery and reconstruction status
+are recorded in provenance/executor_loss_recovery.json. New proofs and probes
+retain their stated scopes; only named exact-version audits apply.
 
 FILE: research/2026-11-23-selected-repair/README.md
-SOURCE_HASH: 523812dcc50e81e68629b42dbfadc5c9073a7a12
+SOURCE_HASH: e77fa5dbc147d2b6c654efa18c533edc2a30cc03
 SUMMARY: Selected source-constraint repair — 23 November 2026
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
@@ -594,7 +590,7 @@ SUMMARY: Independent audit of the subcritical diameter and high-shadow clock
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/checkpoint.md
-SOURCE_HASH: 3250954fbf1f96a103c797c63b24c3e44eaa6d53
+SOURCE_HASH: 7dfb94d6c30d4ecfe4e627c6639566a4538f914c
 SUMMARY: Selected-repair research checkpoint — 23 November 2026
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
@@ -1579,7 +1575,7 @@ SUMMARY: milestone7_snapshot.json
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
 FILE: research/2026-11-23-selected-repair/provenance/preservation.json
-SOURCE_HASH: 57ba8c588a8f9ee6f8b2e3b863c4890dba4167d8
+SOURCE_HASH: 0dc163da0bb9a32f80317e8fcc4c0e564180414f
 SUMMARY: preservation.json
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
@@ -1838,3 +1834,208 @@ SOURCE_HASH: 27af2ef8a55ee32308d07bd69ef0a3201626f37e
 SUMMARY: window.json
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses, same actual law, full tails, parameter order and version-specific audit govern. Unrestricted target OPEN.
 
+
+FILE: research/2026-11-23-selected-repair/notes/root_quadratic_regularized_receiver_hessian_and_response_ratio.md
+SOURCE_HASH: 862284cea9f73b665837f936cc8092a7d61199ae
+SUMMARY: root_quadratic_regularized_receiver_hessian_and_response_ratio.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/root_audit_price_transport_pooled_action_v2.md
+SOURCE_HASH: de7cc332e05bdbdac8e7b266088a6aa610947289
+SUMMARY: root_audit_price_transport_pooled_action_v2.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/root_squared_feature_cap_and_lost_mean_reserve.md
+SOURCE_HASH: c3768604851df590da87f7874eefc0bb63339417
+SUMMARY: root_squared_feature_cap_and_lost_mean_reserve.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/root_audit_capped_price_variational_current.md
+SOURCE_HASH: 7a9ae9465b7660d0b5077076bc0502be70ffcbfc
+SUMMARY: root_audit_capped_price_variational_current.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/challenge_quadratic_envelope_euler_relative_entropy.md
+SOURCE_HASH: ea9beca66786d691b30a2857554ed377b1b197bb
+SUMMARY: challenge_quadratic_envelope_euler_relative_entropy.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/challenge_audit_quadratic_source_envelope.md
+SOURCE_HASH: acedf701458ca6b2e507e97d2d191b135dff147d
+SUMMARY: challenge_audit_quadratic_source_envelope.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/potential_quadratic_source_envelope_relative_gap_and_current.md
+SOURCE_HASH: ffc8eb9089f566b50757e9585d72eb0c371b3139
+SUMMARY: potential_quadratic_source_envelope_relative_gap_and_current.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/root_audit_capped_price_actual_law.md
+SOURCE_HASH: 9ea35ebab174bc08565946be300bc60db42ee76a
+SUMMARY: root_audit_capped_price_actual_law.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/root_audit_quadratic_source_envelope.md
+SOURCE_HASH: b94b7ab12602bb7eb92b33a6bbb5edaee28f4014
+SUMMARY: root_audit_quadratic_source_envelope.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/root_audit_quadratic_entropy_and_conditional_window.md
+SOURCE_HASH: cac3e43374c8c7c997742ec0bfbb2503fff0a047
+SUMMARY: root_audit_quadratic_entropy_and_conditional_window.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/challenge_price_transport_and_pooled_native_action.md
+SOURCE_HASH: 9d9658fc62b7ef59c2feadd6a1236d3d38b14f60
+SUMMARY: challenge_price_transport_and_pooled_native_action.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/repair_capped_price_actual_source_law_and_bounded_euler.md
+SOURCE_HASH: 85772f26a5e0c1988dc2b70e5715fa7600918e92
+SUMMARY: repair_capped_price_actual_source_law_and_bounded_euler.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/repair_quadratic_source_envelope_actual_law.md
+SOURCE_HASH: 6a6785bc7c7751d3f270abc2f932e53d56fc5a68
+SUMMARY: repair_quadratic_source_envelope_actual_law.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/repair_quadratic_receiving_regularization_and_native_energy.md
+SOURCE_HASH: e978ef57c3ccae83717a14998134b4a37c7ddf36
+SUMMARY: repair_quadratic_receiving_regularization_and_native_energy.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/repair_moreau_weighted_contact_and_actual_price_triple.md
+SOURCE_HASH: 72ed19561763ce80ec94f08ae2715f0d2d899b37
+SUMMARY: repair_moreau_weighted_contact_and_actual_price_triple.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/potential_quadratic_envelope_normalization_and_parameter_window.md
+SOURCE_HASH: c337495c490be8db08d030dac395896bb9bb237f
+SUMMARY: potential_quadratic_envelope_normalization_and_parameter_window.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/potential_capped_material_price_variational_current_and_endpoints.md
+SOURCE_HASH: 417c2c8b4157595e6605f38bdbcd1c632be91165
+SUMMARY: potential_capped_material_price_variational_current_and_endpoints.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/potential_audit_quadratic_envelope_euler_relative_entropy.md
+SOURCE_HASH: 15eb22316b4773e4b0518f1087fcd6fcf2f932ba
+SUMMARY: potential_audit_quadratic_envelope_euler_relative_entropy.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/challenge_progressive_kinetic_occupation_recovery.md
+SOURCE_HASH: 50569eda2bada30715f5c25ad8406aa0612a0013
+SUMMARY: challenge_progressive_kinetic_occupation_recovery.md; current provenance/navigation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/versions/repair_quadratic_receiving_regularization_c923c698.md
+SOURCE_HASH: c923c698fbefd64fefff4700846ca58af9be53ed
+SUMMARY: repair_quadratic_receiving_regularization_c923c698.md; exact recovered bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/repair_buffered_own_output_posterior_row_comparison_rescue.md
+SOURCE_HASH: 041b00e5ee488db0b1b169e44e0d96a6cf3a37a8
+SUMMARY: repair_buffered_own_output_posterior_row_comparison_rescue.md; reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/potential_rescue_price_weighted_contact_map.md
+SOURCE_HASH: f34efa37ad174477c5aa6f02e7545e2893fe80c9
+SUMMARY: potential_rescue_price_weighted_contact_map.md; reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/potential_rescue_native_euler_cost_gap.md
+SOURCE_HASH: ca00802957a147a43638bb60b9bf23f58e3e6a36
+SUMMARY: potential_rescue_native_euler_cost_gap.md; reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/potential_rescue_material_price_cost_and_noise.md
+SOURCE_HASH: 319c3d3d8b21f0cf336b89b42110ced91e93659f
+SUMMARY: potential_rescue_material_price_cost_and_noise.md; reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/challenge_polynomial_tail_and_growing_collar_recovery.md
+SOURCE_HASH: 00bc05c18ffa273331f8b0e6e6336ecdc2aef915
+SUMMARY: challenge_polynomial_tail_and_growing_collar_recovery.md; reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/challenge_quadratic_envelope_two_slot_partition_defect.md
+SOURCE_HASH: 940bf9fad8c1fad7d2a9632a85a98dfc6236024e
+SUMMARY: challenge_quadratic_envelope_two_slot_partition_defect.md; new.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/challenge_quadratic_envelope_growing_penalty_entropy_and_receiver.md
+SOURCE_HASH: e56ecee1e646895e9147c9474556c259ebbe94ff
+SUMMARY: challenge_quadratic_envelope_growing_penalty_entropy_and_receiver.md; new.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/potential_moreau_rare_sheet_and_complementary_credit.md
+SOURCE_HASH: 63f163affbac696f8a199e5fdafab0bc5359dc3a
+SUMMARY: potential_moreau_rare_sheet_and_complementary_credit.md; new.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/repair_audit_price_transport_and_pooled_action_rescue.md
+SOURCE_HASH: 7e769c261278004c6640fd27b1201b0a4b187c27
+SUMMARY: repair_audit_price_transport_and_pooled_action_rescue.md; new_audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/repair_author_check_quadratic_receiving_correction.md
+SOURCE_HASH: a4d6caa15db08d603b833d689b2678ea005fc9cf
+SUMMARY: repair_author_check_quadratic_receiving_correction.md; author_check.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/repair_author_verification_contact_map_rescue.md
+SOURCE_HASH: d5e19b96d6cbab9c58f3969ed12171e9c595e02e
+SUMMARY: repair_author_verification_contact_map_rescue.md; author_check.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/root_audit_reconstructed_bpr_ctp_ecr_pec.md
+SOURCE_HASH: b3243b9b6c4737c55ae17c1638b210e837b3357d
+SUMMARY: root_audit_reconstructed_bpr_ctp_ecr_pec.md; new_independent_audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/root_audit_moreau_contact_and_corrected_receiver.md
+SOURCE_HASH: 0e68037ba4fe4f8ced97e293a9a2b7ace680d49f
+SUMMARY: root_audit_moreau_contact_and_corrected_receiver.md; new_independent_audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/challenge_quadratic_envelope_response_tails_and_total_slot.md
+SOURCE_HASH: 01e4659df3a61311d5660120188aa93a86cf54b1
+SUMMARY: challenge_quadratic_envelope_response_tails_and_total_slot.md; new.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/versions/root_audit_moreau_contact_f6b377af.md
+SOURCE_HASH: f6b377afcdd5206c1f02ef798e4fc3c04a0744e8
+SUMMARY: root_audit_moreau_contact_f6b377af.md; preserved_earlier_audit_draft.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/audits/root_audit_quadratic_partition_and_growing_k.md
+SOURCE_HASH: 30c4a6b3caeb81a6f2e7550cc97da97abe2f9f27
+SUMMARY: root_audit_quadratic_partition_and_growing_k.md; new_independent_audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/code/repair_moreau_two_slot_regularized_receiver_probe.mjs
+SOURCE_HASH: 8d721d97957ca060a4dc26eaec6d7819b9a93c24
+SUMMARY: repair_moreau_two_slot_regularized_receiver_probe.mjs; diagnostic_code_or_data.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/data/repair_moreau_two_slot_regularized_receiver_probe.json
+SOURCE_HASH: 7cc885a899fb8c7633dabd76aa26d567c5d950f2
+SUMMARY: repair_moreau_two_slot_regularized_receiver_probe.json; diagnostic_code_or_data.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/notes/potential_moreau_rare_pair_small_gaussian_credit.md
+SOURCE_HASH: 1c9ab550fb44ec6a7dcb3c9937390c460f2f4ed1
+SUMMARY: potential_moreau_rare_pair_small_gaussian_credit.md; new_proof_pending_independent_review.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/provenance/executor_loss_recovery.json
+SOURCE_HASH: 343ca05d33f79b1f7e24965db8fadc491074e33d
+SUMMARY: executor_loss_recovery.json; current provenance/navigation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.
+
+FILE: research/2026-11-23-selected-repair/provenance/milestone_ec7d93fd_remote_verification.json
+SOURCE_HASH: d3c6e023be55058036dfef509a355a42b9652ee5
+SUMMARY: milestone_ec7d93fd_remote_verification.json; current provenance/navigation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and version-specific audit govern. Reconstructions do not inherit old byte-specific audits. Unrestricted target OPEN.

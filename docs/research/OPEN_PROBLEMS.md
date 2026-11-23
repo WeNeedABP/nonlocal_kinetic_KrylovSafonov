@@ -1,24 +1,24 @@
-# Open obligations — native all-order contact-transfer milestone
+# Open obligations — full two-slot enhanced current
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window 07:25:45–17:25:45 UTC.
-Preceding verified publication: f1d93db71e6fc05b45e246c2c188a7a75be23702.
+**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window
+07:25:45–17:25:45 UTC, 23 November 2026.
+Preceding fully verified publication: ec7d93fdb444ed2d8a2d597f71f5418d5dcb804c.
+This is an intermediate snapshot; research continues within the same deadline.
 
-1. Pay the actual selected rough current on the compact active-source,
-   true mean-increasing branch. Keep the signed source capacity and slack,
-   one raw multiplier per source, full J_v and chain birth. A posterior row
-   in the same ellipticity box is not automatically feasible there.
-2. Use GMC's exact critical mark window and preserve the entire BRH constant
-   floor for the literal DGI copy. A vanishing normalized defect suffices.
-   The now-proved contact/material transfer is an available interface, not
-   a substitute for the missing sign of S_q.
-3. If combining ACT's complete transferred-current identity with original
-   RCD receiver resources, declare a convex allocation. Do not add the
-   same true receiving surplus or covariance correction a second time.
-4. Keep native restrictions when testing candidates: continuously evolved
-   positive-time law, fixed field stage before p, fixed exterior, original
-   prior and full tails, alpha chosen after fixed structural constants.
-   Gaussian or rare static models do not settle the target. Audit any
-   complete candidate before invoking DGO or claiming a new regularity sector.
+1. Prove or sharply delimit the proposed full two-slot enhanced reserve.
+   Split by chi/k only with the actual Euler weight. A small unweighted
+   base defect does not control a large Fisher/current weight.
+2. Retain the opposite native slot when testing rare-sheet mechanisms.
+   Extract its literal quadratic receiving penalty at the relevant marks;
+   the full stable tails remain. Static probes are not native histories.
+3. Pay the exact raw shadow-multiplier feasibility debit or find a
+   genuinely source-feasible comparison under the same QSL selector.
+   Bounded material price does not bound that multiplier.
+4. Keep the literal deterministic covariance copy once. If combining
+   transferred-current identities with receiver resources, specify a
+   convex allocation and do not double spend either term.
+5. Audit a complete candidate, including uniform parameter order, before
+   claiming a new regularity sector or invoking the contradiction closure.
 
 See the [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
 

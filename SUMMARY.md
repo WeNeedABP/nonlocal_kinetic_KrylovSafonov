@@ -1,18 +1,22 @@
-# Active research summary — native all-order source/contact transfer
+# Active research summary — bounded-price quadratic-envelope route
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window 07:25:45–17:25:45 UTC.
-Read the [current window](research/2026-11-23-selected-repair/README.md),
-[exact source/audit index](research/2026-11-23-selected-repair/SOURCE_INDEX.md)
-and [checkpoint](checkpoint.md). BRH proves the general-prior relaxed
-Gaussian/Fisher reserve. The native polynomial price, bounded obstacle,
-all-order physical contact and exact material/source transfer are now proved
-on a consistent actual-law parameter order. The initial calendar layer is
-paid. The actual selected rough mean is still open on compact active sources
-with true mean increase, in GMC's critical mark window. Neither a posterior
-row's box bounds nor the source transfer imply its source feasibility.
-All full tails, prior versions and failed approaches remain preserved.
-No completed target parameter sector is enlarged. Older deadlines belong
-to their runs.
+**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window
+07:25:45–17:25:45 UTC, 23 November 2026.
+Preceding fully verified publication: ec7d93fdb444ed2d8a2d597f71f5418d5dcb804c.
+This is an intermediate snapshot; research continues within the same deadline.
+
+Read the [current window](research/2026-11-23-selected-repair/README.md), [exact source/audit index](research/2026-11-23-selected-repair/SOURCE_INDEX.md)
+and [checkpoint](checkpoint.md). BRH's general relaxed reserve and the
+original native all-order contact/material transfer are proved. The new
+QSE/QSL envelope now has bounded material prices, its own actual law,
+exact relative gap and receiving-square identities, growing-k entropy,
+and two-slot mass control. The enhanced full two-slot stable reserve and
+raw shadow-price feasibility debit remain open. Its conditional parameter
+window is nonempty; this does not prove its missing premise.
+No completed regularity sector is enlarged.
+Exact published history is preserved. Executor loss at 15:34:52 UTC led
+to continued GitHub/JavaScript research; the recovery record distinguishes
+exact matching blobs from freshly reviewed reconstructed proofs.
 
 ---
 
@@ -51,27 +55,27 @@ records its original time; the integrated state above governs current navigation
 **OPEN_TARGET; RESEARCH_CHECKPOINT.** Fixed ten-hour window 08:09:04–18:09:04 UTC. The fixed deadline was reached during the observed closing check at 2026-11-22 18:09:10 UTC (36006 seconds, 10.001667 hours, after the recorded start). The boundary reason is exhaustion of the authorized ten-hour research window. The mathematical target remains open. Only final preservation and publication verification follow this boundary. Read README, checkpoint and the current exact source/review index. Historical research and exact preceding navigation remain preserved.
 
 FILE: README.md
-SOURCE_HASH: 53af636194abce570c5bda8efeca97dbb8abd99f
+SOURCE_HASH: 9ff8844355ea1cc2aad0b40e9d92e067d3fa6fa9
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
 FILE: checkpoint.md
-SOURCE_HASH: 3250954fbf1f96a103c797c63b24c3e44eaa6d53
+SOURCE_HASH: 7dfb94d6c30d4ecfe4e627c6639566a4538f914c
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
 FILE: docs/research/APPROACHES.md
-SOURCE_HASH: 65895f905140f01c2317164c7a641c5f91d22eb1
+SOURCE_HASH: 48ab4c3b2fe5d4d328d58b5757967ed49613b57f
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
 FILE: docs/research/CURRENT_STATE.md
-SOURCE_HASH: 536879cd8805bbeefc716581413657df79471a8f
+SOURCE_HASH: 87990dddfd0c5265b83d6be4805678acc7d1ad29
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
 FILE: docs/research/OPEN_PROBLEMS.md
-SOURCE_HASH: 5e17a54e353e7f8956f5376e9f721442e39bb3ea
+SOURCE_HASH: 93f394088d9a917408e4b515908a31b2d3a21ba7
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
