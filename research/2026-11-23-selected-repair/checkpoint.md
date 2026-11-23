@@ -10,7 +10,7 @@ The explicit PROJECT_WINDOW_BUDGET=10 hours controls over the later four-hour te
 Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
 Base main: fb881e69d8a65f99c6d090b5c3767608730d6bb9.
 Base tree: 3d3c58ac63e52405448cb83ee15d9c47f0a429c4.
-Task branch: research/2026-11-23-selected-repair (first milestone committed and pushed at ae4528f43475e42e975f07793c50fbf9eeff7039; this new milestone is identified by its containing Git commit).
+Task branch: research/2026-11-23-selected-repair (second milestone committed and pushed at 732cb4782fb90175d36a450d123fbe4558fd5196; this continuation is identified by its containing Git commit).
 Access: GitHub connector with a selectively materialized local working tree; complete Git inventories preserve untouched objects. GIT_SYNC=COMMIT_AND_PUSH via ordinary non-force GitHub object/ref updates.
 Authoritative target: launch_message.txt, blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50; readable contract docs/research/TARGET.md, blob 7cec0ec9965a2ec783f4c80b2af915ee29632f24. Exact marked block retained below.
 
@@ -26,61 +26,84 @@ GRC36 is CONDITIONAL. New SLC37 relaxes its sufficient error premise to any stri
 
 ## Current concrete research state
 
-Observed milestone preparation: 2026-11-23 08:27:09 UTC, about 61 minutes after
-the fixed start. The window remains ACTIVE and its deadline is unchanged.
+Observed milestone preparation: 2026-11-23 09:33:25 UTC, about 128 minutes
+after the fixed start. This is an intermediate research milestone; the
+authorized window remains ACTIVE and its deadline is unchanged.
 
-SLC37 supplies the conditional closing parameter criterion. ACK37/RGC37 retain
-a complete source-completed baseline current and decision reserve, but the
-generic R/H debit does not close. PGR37 isolates a genuinely R-independent gray
-remainder. ACP37 constructs the affine cap contrast with actual O(1/H) action.
-PMI37 proves its full physical weighted-kernel products are small, including
-every receiving factor and tail.
+Earlier SLC/ACK/RGC and WCC/QRC current reductions remain valid within their
+stated scopes. Their generic R/H debit and mixed kernel/potential term are
+still unclosed. QKO37 constructs the quadratic objective's actual optimizer;
+SSM37 proves scale stationarity of the zero-cutoff observer mass; PAT37 gives
+relative Poisson risk/envelope comparisons. No completed target regime changed.
 
-GSC37/CPC37 control the complete negative Gaussian/capped-copy kernel by a
-score clock at fixed small positive observer intensity. USP37 constructs a
-universal translated superpotential. EAM37 proves all fixed exponential
-amplitude moments, honest inverse normalizing mass moments, and normalized
-physical product bounds. These results have version-specific independent audits.
+NSC37/NSW37 now price native logarithmic spatial compression by full source
+curvature on the literal posterior, using exact one-slot marginals. GNP37
+identifies the specific Gaussian negative-kernel packet these estimates can
+price. Their threshold and weighted-source limitations are retained.
 
-WCC37 is the audited exact corrected entropy lower-current reduction. QRC37 is
-the independently audited quadratic-risk version with the actual finite-copy
-adaptation square, O(1/H) field source debit, O(1/(R age)) mixed field debit,
-and a near-full constant-floor decision reserve with explicit allocations.
-The remaining signed term is observation loss times
-`K B_q(w)+Gamma_q(K,w)`. It is not yet a paid cap-contrast product. No closed
-propagation theorem or new target parameter range is claimed.
+LCF37 gives coarse/fine interfaces for a signed ambiguity-local covariance;
+LPC37 supplies its exact complete current. HEB37 proves a pooled height-entropy
+ledger paying inactive feature births and contrast/feature products by
+O(log(H/L)/H). The covariance's mixed feature term and signed copy remain open.
 
-NPG37 gives native fixed-positive-age overlap and a quantitative upper bound
-on a possible zero age. It excludes the finite-state RBD/RBF example as a
-fixed-age native example, but does not improve the needed lower age floor.
-RSP37 proves a paid paired velocity-refresh construction and a spatial purity
-budget; general position-dependent native overlap remains to be established.
-NKM37 narrowly excludes universally nonnegative normalized kernel operators.
+A first positive candidate is FBO37 filtered Brier overlap:
+g_i=(1-(f_i+u)/L)_+^2, b_i=k*(g_i mu), F=int b_0 b_1/(b_0+b_1).
+Its complete current has a genuine nonnegative actual copy-adaptation square.
+A fixed large L gives positive coarse risk and fine decay
+C exp[-c_L age^(-1/sigma)], with no active-label approximation error.
+FSL37 constructs its own actual source-feasible optimizer by regularizing
+output arrays, retaining both feature-mass floors, and passing raw value gaps.
+FBO and FSL have independent exact-version audits.
+
+The latest candidate uses the joint hinge loss
+(1-h_0/L-theta)_+^2+(1-h_1/L+theta)_+^2. HPE37 proves its balanced pair
+representation with EXACT retained source marginals and the same strong
+native endpoints. HSL37 constructs its own actual optimizer, and HCC37 gives
+the complete joint-Bregman/source/decision/copy current. All three have
+independent matching audits. HPS37 gives an all-tail physical amplitude/score
+bound, while HAC37 prices the corresponding native aligned-receiver clocks
+with explicit score-dependent tail exponents. HFC37 proves a separated-copy
+fine-band bound; its restricted near pair is bounded by, not equal to, the
+full source reserve. No complete nearby-source physical/copy comparison exists.
+
+FOA37 proves that a displayed old-loss Gaussian-score bound averages under
+the actual observer with Osgood exponent sigma/2, without an extra inverse
+covariance logarithm. FOC37 proves a conditional closing criterion with that
+subunit exponent and polynomial small H errors, using age=(log H)^(-k).
+PFV37 calibrates the exact sourcewise paired completion and its reserve-ratio
+limitation. None of these statements bounds the complete remaining current.
 
 ## Next executable action and ownership
 
-Root integrates exact current identities, independently audits source and
-receiving algebra, and owns navigation/checkpoint/publication. Established-results
-worker tests centered quadratic loss against the actual copy/decision reserve.
-Potential worker tests exact mass and output cancellation with all covariance
-correlations retained. Challenge worker tests native spatial overlap from the
-paid velocity-refresh budget, while providing independent version-specific audits.
+Combine native receiving geometry, the exact source-constrained optimizer,
+and the literal physical/copy balance before estimating away incoming mass.
+For the latest hinge, joint convexity does not by itself give a pure decision
+reserve. Its source-dependent linear decision term and the actual removed
+copy remain to be paid together. A finite-copy square does not allow the
+entire removed copy to be discarded. The spatially
+separated copy channel and the nearby opposite-color receiving channel are
+being investigated separately within that exact identity.
 
-To close the route, pay the WCC/QRC mixed kernel term with the honest reserves
-and an error satisfying SLC37; or prove the native overlap gate directly. Any
-use of changed-objective optimizer optimality needs that objective's own SLO law.
-Keep the complete original sources, full tails and fixed terminal observer.
+Root owns current synthesis, conditional closing arguments, independent audits
+and publication. The repair worker develops full source/decision completion;
+the potential worker develops exact observer/physical comparisons; the
+challenge worker audits and tests proposed estimates against native geometry.
+All continue substantive research after this intermediate publication.
 
 ## Preservation and publication
 
-The first 36-path research milestone was committed and pushed normally to the
-task branch at ae4528f43475e42e975f07793c50fbf9eeff7039. It preserved every parent
-research object and passed complete tree, source, target and ancestry checks.
-This second milestone archives exact first-milestone navigation bytes under
-docs/research/archive/2026-11-23-selected-repair-milestone-ae4528f4/ and adds
-hash-specific preservation records. Frozen proof versions remain intact;
-the QRC initial one-word formula correction has its exact preceding version.
-The containing Git history records this milestone's publication status.
+M1: ae4528f43475e42e975f07793c50fbf9eeff7039, pushed normally.
+M2: 732cb4782fb90175d36a450d123fbe4558fd5196, tree
+d80713158a2fc44a4b4cc3fedaa473005927072d, pushed at 08:33:37 UTC.
+Its complete remote inventory, exact source preservation, target, imported
+indexes and ancestry were verified. Main remains the original integrated
+fb881e69d8a65f99c6d090b5c3767608730d6bb9.
+
+This milestone preserves exact M2 navigation under
+docs/research/archive/2026-11-23-selected-repair-milestone-732cb478/ and extends
+the hash-specific preservation manifest. All inherited objects and frozen
+mathematical versions remain intact. The containing Git history records this
+milestone's commit; subsequent work may continue locally before the next push.
 
 ## Exact authoritative target
 

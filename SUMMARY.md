@@ -1,14 +1,16 @@
-# Active research summary — corrected-current milestone, 23 November 2026
+# Active research summary — filtered-overlap milestone, 23 November 2026
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window 07:25:45–17:25:45 UTC.
 Read the [current window](research/2026-11-23-selected-repair/README.md),
 [exact source/audit index](research/2026-11-23-selected-repair/SOURCE_INDEX.md)
-and [checkpoint](checkpoint.md). WCC37/QRC37 now isolate the exact remaining
-mixed receiving current after the actual source, capped copy and field products
-are accounted for. EAM37 closes normalization integrability. No unrestricted
-propagation theorem or enlarged target regime is claimed. Historical research
-and preceding navigation bytes remain preserved; earlier deadlines below refer
-to their own runs. Current navigation hash records are refreshed.
+and [checkpoint](checkpoint.md). FBO/FSL37 supply a positive filtered risk;
+HPE/HSL/HCC37 supply the latest joint hinge, its balanced source pair,
+own actual optimizer, exact current and uniform native endpoints.
+NSC/HEB37 supply native receiving and height-entropy resources. FOA/FOC37
+identify a conditional Osgood closing criterion. The complete mixed
+source/physical/copy comparison remains open; no target regime is enlarged.
+All earlier research and exact preceding navigation bytes remain preserved.
+Earlier deadlines below belong to their own runs. Navigation hashes are current.
 
 ---
 
@@ -47,27 +49,27 @@ records its original time; the integrated state above governs current navigation
 **OPEN_TARGET; RESEARCH_CHECKPOINT.** Fixed ten-hour window 08:09:04–18:09:04 UTC. The fixed deadline was reached during the observed closing check at 2026-11-22 18:09:10 UTC (36006 seconds, 10.001667 hours, after the recorded start). The boundary reason is exhaustion of the authorized ten-hour research window. The mathematical target remains open. Only final preservation and publication verification follow this boundary. Read README, checkpoint and the current exact source/review index. Historical research and exact preceding navigation remain preserved.
 
 FILE: README.md
-SOURCE_HASH: 62c6c3437c6f2c41632e199df5578faa506ed3a7
+SOURCE_HASH: 91b2d01a94d066169100915afc0c32730c369605
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
 FILE: checkpoint.md
-SOURCE_HASH: 3e209613411dda8d4a24e3c397a7cde7fdb948d7
+SOURCE_HASH: 1b0d088a2cf3de9a3705207685916a689cef9b22
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
 FILE: docs/research/APPROACHES.md
-SOURCE_HASH: 8c5ced1952dd520c693c8d2ba1eb29ee64855b3b
+SOURCE_HASH: 2dc7b4c6b91e208017544fd1e3842d1dcc253d67
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
 FILE: docs/research/CURRENT_STATE.md
-SOURCE_HASH: caae6082d156b923ce727bcb98144a785bfcb37e
+SOURCE_HASH: b0deee4ebeb0296ba7da05020988d566b540c975
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 
 FILE: docs/research/OPEN_PROBLEMS.md
-SOURCE_HASH: c5e7a6ae30e4c2ed73ceed5d2cd5ff0def4ff9d8
+SOURCE_HASH: a4b252f22e1a70e932d29581b9ab8803eac75da4
 SUMMARY: Integrated 23 November navigation; both research continuations, unchanged target, scoped results and precise remaining obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target OPEN. Exact preceding navigation is archived; proof and audit versions govern.
 

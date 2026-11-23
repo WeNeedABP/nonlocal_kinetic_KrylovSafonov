@@ -1,53 +1,60 @@
 # Selected source-constraint repair — 23 November 2026
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed new ten-hour window:
+**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed authorized ten-hour window:
 2026-11-23 **07:25:45–17:25:45 UTC** (08:25:45–18:25:45 CET).
 The explicit ten-hour budget controls over later four-hour template wording.
-Base main is fb881e69d8a65f99c6d090b5c3767608730d6bb9; the task branch is
-`research/2026-11-23-selected-repair`, first pushed at ae4528f43475e42e975f07793c50fbf9eeff7039.
-The [complete target](../../docs/research/TARGET.md) and literal block in the
-[checkpoint](checkpoint.md) are unchanged. This window remains in progress.
+Task branch: `research/2026-11-23-selected-repair`; preceding published
+milestone: 732cb4782fb90175d36a450d123fbe4558fd5196. The
+[complete target](../../docs/research/TARGET.md) and literal block in the
+[checkpoint](checkpoint.md) are unchanged. This is an intermediate milestone.
 
-## Current strongest new results
+## Most recent established resources
 
 The [exact source and audit index](SOURCE_INDEX.md) identifies every version.
-SLC37 gives the conditional closing criterion. ACK37/RGC37 give the complete
-source-completed baseline and retained reserve, whose generic debit is R/H.
-GWC/GTC/CTC37 provide honest stopped occupation clocks. PGR37 separates an
-R-independent posterior gray remainder; LCR/ITC/ACP37 identify genuine
-low-gray comparators, immutable tags and affine cap-contrast action.
+NSC37/NSW37 prove native spatial compression estimates on the actual posterior
+using full one-source curvature. GNP37 identifies the Gaussian negative-kernel
+packet they price. HEB37 supplies a pooled height-entropy ledger including
+inactive births. LCF/LPC37 give the endpoints and complete current of the
+signed local covariance, retaining its unresolved signed copy.
 
-GSC/CPC37 prove a full negative Gaussian score majorant including the literal
-capped observer copy at a fixed small positive observer intensity. USP37 builds
-a universal translated Student-barrier superpotential. PMI37 controls its full
-physical mark increments; EAM37 upgrades its amplitude to all fixed exponential
-moments, making inverse mass normalization and the normalized xi products legal.
+FBO37 replaces that covariance with positive filtered Brier overlap:
+g_i=(1-(f_i+u)/L)_+^2, b_i=k*(g_i mu), F=int b_0 b_1/(b_0+b_1).
+It has a positive coarse value at fixed sufficiently large L, a uniform
+superalgebraic native fine bound, an exact complete current, and a favorable
+actual finite-copy adaptation square. FSL37 constructs this objective's own
+actual optimizer on the positive feature-mass band. Both have matching audits.
 
-WCC37 now supplies a complete corrected-entropy current. QRC37 supplies the
-quadratic-risk analogue, including actual finite-copy adaptation, small field
-source/receiving errors and an explicitly allocated floor decision reserve.
-Both reductions have independent exact-version audits. Their common remaining
-term is observation loss times `K B_q(w)+Gamma_q(K,w)`. It has no established
-closing lower bound. A small xi energy cannot pay a term without xi increments.
+FOA37 preserves the Osgood power sigma/2 under actual covariance averaging.
+FOC37 shows conditionally that a complete Osgood current, even with polynomial
+small H errors, would close at a logarithmic terminal age. PFV37 records the
+exact paired scalar completion and why its source reserve ratio matters.
 
-NPG37 proves native positive-age overlap, excluding a fixed-age native version
-of the RBD/RBF finite-state diagnostic. RSP37 records paid paired velocity
-refresh and spatial purity, leaving rough position-dependent overlap open.
-NKM37 excludes an overly strong universal normalized-kernel positivity claim.
-None of these statements enlarges the completed target regimes.
+The latest joint hinge candidate removes the product loss's nonconvexity.
+HPE37 gives an exact balanced pair whose marginals match the retained height
+source; HSL37 gives its own actual law; HCC37 gives its complete current.
+HPS37 retains the full physical source with an explicit amplitude/score debit.
+HAC37 pays specified native ambiguity clocks, with exact tail exponents.
+HFC37 pays the separated copy on a fine band. These remain auxiliary results.
 
-## Immediate action
+## Current gate
 
-Use the actual decision/source/copy reserves to control the one explicit
-remaining mixed kernel current, retaining covariance correlations and all
-receiving values. In parallel test native overlap from the paid refresh budget.
-If a changed functional's raw optimality becomes necessary, build its own
-source-feasible averaged selector rather than reuse an old optimality claim.
+The complete joint-hinge physical/source/copy current is not yet paid.
+Joint height/decision convexity does not imply a pure decision reserve.
+The physical incoming mass used for a scalar lower bound cannot also be spent
+to pay the actual removed copy. The next calculation combines the actual
+source-constrained repair, native opposite-color receiving geometry and
+physical/copy balance. Spatially separated and spatially close copy channels
+are being tested with their literal posterior weights.
+
+Earlier WCC/QRC corrected currents, SLC37 parameter criteria, QKO37 actual
+quadratic selector, SSM37 observer mass stationarity, PAT37 relative observer
+localization, and the paid refresh route remain available. The linear R/H
+debit remains insufficient. No completed target parameter range is enlarged.
 
 ## Layout and preservation
 
-`notes/` holds derivations and finite probes, `audits/` exact-version reviews,
-`versions/` superseded mathematical bytes, `source_checks/` literature checks,
-and `provenance/preservation.json` exact preceding navigation objects.
-`window.json` fixes the start/deadline. Publication retains the complete parent
-inventory. Written audits are scoped reconstructions, not formal verification.
+`notes/` contains proofs and precisely scoped probes; `audits/` contains
+exact-version independent reviews; `versions/` retains superseded mathematical
+bytes; `source_checks/` records literature scope. The preservation manifest
+archives exact preceding navigation objects, and `window.json` fixes the
+unchanged start/deadline. Written audits are not formal verification.

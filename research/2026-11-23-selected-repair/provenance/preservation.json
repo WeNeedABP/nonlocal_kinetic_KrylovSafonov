@@ -172,6 +172,106 @@
       "object_type": "blob",
       "size_bytes": 3469,
       "reason": "Exact first published milestone version before the audited corrected-current milestone"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-732cb478/README.md",
+      "source_commit": "732cb4782fb90175d36a450d123fbe4558fd5196",
+      "git_blob_sha": "62c6c3437c6f2c41632e199df5578faa506ed3a7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3736,
+      "reason": "Exact second published milestone navigation before the filtered-overlap continuation"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-732cb478/SUMMARY.md",
+      "source_commit": "732cb4782fb90175d36a450d123fbe4558fd5196",
+      "git_blob_sha": "475d6175f9cae05284a07464ef9be4841eeb91ca",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 167596,
+      "reason": "Exact second published milestone navigation before the filtered-overlap continuation"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-732cb478/checkpoint.md",
+      "source_commit": "732cb4782fb90175d36a450d123fbe4558fd5196",
+      "git_blob_sha": "3e209613411dda8d4a24e3c397a7cde7fdb948d7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7671,
+      "reason": "Exact second published milestone navigation before the filtered-overlap continuation"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-732cb478/docs/research/CURRENT_STATE.md",
+      "source_commit": "732cb4782fb90175d36a450d123fbe4558fd5196",
+      "git_blob_sha": "caae6082d156b923ce727bcb98144a785bfcb37e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 192106,
+      "reason": "Exact second published milestone navigation before the filtered-overlap continuation"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-732cb478/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "732cb4782fb90175d36a450d123fbe4558fd5196",
+      "git_blob_sha": "c5e7a6ae30e4c2ed73ceed5d2cd5ff0def4ff9d8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 111613,
+      "reason": "Exact second published milestone navigation before the filtered-overlap continuation"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-732cb478/docs/research/APPROACHES.md",
+      "source_commit": "732cb4782fb90175d36a450d123fbe4558fd5196",
+      "git_blob_sha": "8c5ced1952dd520c693c8d2ba1eb29ee64855b3b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 110747,
+      "reason": "Exact second published milestone navigation before the filtered-overlap continuation"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-732cb478/research/2026-11-23-selected-repair/README.md",
+      "source_commit": "732cb4782fb90175d36a450d123fbe4558fd5196",
+      "git_blob_sha": "effea55cb18d0a8449969e95e14615b09831fb47",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3123,
+      "reason": "Exact second published milestone navigation before the filtered-overlap continuation"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-732cb478/research/2026-11-23-selected-repair/checkpoint.md",
+      "source_commit": "732cb4782fb90175d36a450d123fbe4558fd5196",
+      "git_blob_sha": "3e209613411dda8d4a24e3c397a7cde7fdb948d7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7671,
+      "reason": "Exact second published milestone navigation before the filtered-overlap continuation"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-732cb478/research/2026-11-23-selected-repair/SOURCE_INDEX.md",
+      "source_commit": "732cb4782fb90175d36a450d123fbe4558fd5196",
+      "git_blob_sha": "d5cd086610ba3aac40749a11c89f68b4961388aa",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 19672,
+      "reason": "Exact second published milestone navigation before the filtered-overlap continuation"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-732cb478/research/2026-11-23-selected-repair/provenance/preservation.json",
+      "source_commit": "732cb4782fb90175d36a450d123fbe4558fd5196",
+      "git_blob_sha": "ee873c7f8914655ea69387099beaa7b49a091b63",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8663,
+      "reason": "Exact second published milestone navigation before the filtered-overlap continuation"
     }
   ]
 }

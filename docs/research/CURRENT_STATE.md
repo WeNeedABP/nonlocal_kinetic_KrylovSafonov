@@ -1,24 +1,37 @@
-# Active continuation — corrected-current milestone, 23 November 2026
+# Active continuation — filtered-overlap milestone, 23 November 2026
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window: 07:25:45–17:25:45 UTC.
-The first milestone is pushed at ae4528f43475e42e975f07793c50fbf9eeff7039.
+Preceding published milestone: 732cb4782fb90175d36a450d123fbe4558fd5196.
 Read the [current window](../../research/2026-11-23-selected-repair/README.md)
-and its [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
+and [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
 
-The original unrestricted target and completed parameter ranges are unchanged.
-WCC37 now gives a complete corrected entropy-current reduction: the actual
-capped observer and adverse Gaussian kernel current have a universal negative
-score majorant, paid by a translated potential, while favorable source and
-decision reserves remain. EAM37 proves all fixed exponential amplitude moments;
-normalization factors and actual physical increments are quantitatively legal.
-QRC37 independently reformulates the calculation as quadratic posterior risk:
-its true finite copy has a favorable adaptation square, and all actual field
-source and mixed cap-contrast terms have O(1/H)+O(1/(R age)) debits.
+The completed target parameter ranges are unchanged. NSC37 now gives a native
+common-velocity receiving barrier and an actual-posterior compression estimate
+using original one-source curvature. HEB37 supplies an exact pooled height-entropy
+ledger, including inactive births. The local signed covariance has audited
+coarse/fine interfaces but retains signed-copy and mixed-feature obligations.
 
-The single surviving kernel/potential current is multiplied by the order-one
-observation loss. It has not become a paid cap-contrast product. The exact gate,
-and the retained reserves which might pay it, are displayed in WCC37 and QRC37.
-These are audited reductions, not a closed propagation or regularity theorem.
+The new FBO37 candidate is positive filtered Brier overlap. It has a favorable
+actual finite-copy adaptation square, a complete physical/source identity, a
+fixed-L positive coarse face, and a superalgebraic fine face without an H^-1
+label-replacement error. FSL37 constructs its own actual optimizer through a
+positive-mass-band regularization. FOA37 preserves the Osgood exponent sigma/2
+under actual covariance averaging. FOC37 gives a conditional closing argument
+at a logarithmic fine age, even with polynomial small H errors.
+
+HPE/HSL/HCC37 then replace the product loss by a jointly convex hinge loss.
+Its exact balanced pair has the same first-power weights as the retained
+height source. Its own actual law, native endpoints and complete current are
+established. HPS37 bounds the full physical current by a source-matched
+amplitude/score clock; HAC37 gives its aligned native receiving payment with
+the exact tail exponent. HFC37 pays the spatially separated copy on a fine band.
+
+The missing estimate is still the COMPLETE source/physical/copy comparison.
+The localized feature/kernel cross cannot be dropped; physical incoming mass
+spent in a scalar completion cannot simultaneously pay the removed copy.
+Native receiving geometry and the source-constrained repair are being tested
+together. These are new proved interfaces and a sharper open gate, not a full
+propagation theorem or an enlarged target regime.
 
 ---
 

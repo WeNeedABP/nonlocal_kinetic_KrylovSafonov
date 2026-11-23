@@ -1,24 +1,31 @@
-# Active approach — corrected actual-history current, 23 November 2026
+# Active approach — positive filtered overlap, 23 November 2026
 
-Continue the same source-feasible native-history route. The independently
-revealed capped future covariance remains genuine, and observer averages are
-taken before any feedback optimization. Preserve a constant-floor decision
-reserve and use the common future cap buffer before differentiating.
+Continue the same source-feasible native-history route, with the observer
+revealed independently after selecting one common actual law. The first
+positive candidate filters each cap by `g_i=(1-(f_i+u)/L)_+^2` and observes
+its Brier overlap. The latest candidate instead minimizes the joint hinge
+loss `(1-h_0/L-theta)_+^2+(1-h_1/L+theta)_+^2`.
 
-The current concrete candidate weights the observation kernel by exp(-gamma P),
-where P is a universal translated Student-barrier potential for the complete
-negative Gaussian/capped-copy score clock. Keep the gray penalty unweighted.
-WCC37 gives its exact lower current. QRC37 gives a parallel quadratic-risk
-calculation with the actual finite copy adaptation square and paid field terms.
-The only unclosed kernel term is written explicitly; it must be controlled by
-the actual retained reserves rather than dropped or renamed a small product.
+This localizes the height charge to the relevant populations and supplies a
+genuine nonnegative finite-copy adaptation square. A fixed sufficiently large
+L already gives positive coarse risk and superalgebraic native fine decay.
+FSL37 and HSL37 provide each objective's own actual optimizer, rather than
+transferring an older law's optimality. The hinge pair also matches the retained
+height-source weights exactly. FOA37 shows that an old-loss Gaussian-score bound
+averages with the correct Osgood exponent. FOC37 shows that this weaker current
+would still close, including polynomial H errors at a logarithmic terminal age.
 
-The auxiliary occupation clocks and affine cap contrast remain useful. EAM37
-now permits normalized kernels with all required fixed inverse-mass moments,
-but normalization has a signed actual-copy defect. A universal nonnegative
-normalized-kernel operator is too strong. The native velocity-refresh/overlap
-route is being investigated independently as a possible way to use the same
-height and curvature budgets without that kernel comparison.
+The concrete calculation still has the full mixed filter/kernel receiving
+term. Retain the exact convex height remainder and source reserve, the actual
+posterior decisions, and the physical incoming mass required by the copy.
+NSC37 supplies genuinely native same-velocity receiving geometry; generic
+sourcewise minima miss the opposite-color constraint. No complete comparison
+has yet paid all these terms together.
+
+Earlier signed covariance and corrected-kernel approaches remain documented,
+with their exact unresolved terms. Generic normalized-kernel positivity and
+unweighted gray R/H estimates remain insufficient. A finite scalar or process
+diagnostic is not a native-history or target counterexample.
 
 See the [window](../../research/2026-11-23-selected-repair/README.md) and
 [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).

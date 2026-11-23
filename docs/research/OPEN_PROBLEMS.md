@@ -1,23 +1,24 @@
-# Active obligations — corrected-current milestone, 23 November 2026
+# Active obligations — filtered-overlap milestone, 23 November 2026
 
-The unrestricted target is **OPEN**. The new fixed window ends at
+The unrestricted target is **OPEN**. The fixed window ends at
 2026-11-23 17:25:45 UTC. The next executable obligations are:
 
-1. Bound the actual order-one loss-weighted mixed receiving term
-   `K B_q(w)+Gamma_q(K,w)` using the retained decision, copy-adaptation or
-   source reserves and a quantitatively closing error.
-2. Alternatively obtain genuinely native spatial overlap from the paid paired
-   velocity-refresh construction despite position-dependent rough rows.
-3. If optimality of a changed corrected/quadratic objective is used, build its
-   own covariance-averaged source-feasible selector and actual SLO history.
-4. Track all terminal cutoffs, full receiving tails, uniform classical-stage
-   constants and parameter choices through SLC37 and the native contradiction.
+1. On HSL37's actual joint-hinge optimizer, compare the COMPLETE physical
+   receiving, height-source and literal capped-copy current. Retain the
+   localized cross and every physical tail needed for the copy.
+2. Use the native common-velocity receiving barrier to price the remaining
+   spatially close opposite-color copy channel; keep all actual posterior
+   weights and the source reserve ratio.
+3. Establish an Osgood lower current with exponent below one and errors
+   satisfying FOC37, or another explicitly closing current criterion.
+4. Pass the positive-age/finite-stage estimates uniformly through the native
+   contradiction. Actual-law construction alone supplies no such uniform bound.
 
-The normalizing inverse-mass integrability gap is closed by EAM37. The actual
-copy and mixed receiving sign are still separate obligations. Generic pointwise
-positivity of a normalized universal kernel is impossible; a signed current
-argument with actual geometry is necessary. The original R/H estimate remains
-too weak. No finite-state diagnostic is a counterexample to the PDE target.
+The older WCC/QRC mixed kernel/potential current and paid native-refresh route
+remain alternatives. The generic linear R/H debit does not close. The new
+source-square and copy-square identities are favorable but do not themselves
+prove a complete decision reserve. No toy or sourcewise scalar diagnostic
+refutes the original PDE target.
 
 See the [source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
 
