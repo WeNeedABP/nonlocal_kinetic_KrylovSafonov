@@ -1,20 +1,21 @@
-# Open obligations — positive-gap power milestone, 23 November 2026
+# Open obligations — actual-current and defective-Gaussian milestone
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window 07:25:45–17:25:45 UTC.
-Preceding verified publication: 1fdccff9ebb5fcd34945b4aeabead4a911d222dc.
+Preceding verified publication: 1167b977edcd02f63f907fb6f924f6995c399bb1.
 
-1. Prove a COMPLETE high-feature receiving/passive-base/literal-copy
-   comparison for the unweighted power sum, on its own actual law. Retain
-   all source-dependent rows, mean branches, caps and full tails.
-2. Combine the low-feature current and optimized-copy localization with
-   that comparison. Track constants in c,H,p and any intrinsic floor.
-   A frozen positive Euler tail may be infinite; do not subtract infinities.
-3. Use exact source-constraint headroom if a bound fails on arbitrary rows.
-   An added fixed-power baseline contributes BOTH its convex births and
-   its full paired delta J price; its complete derivative is paid once.
-4. Audit the resulting complete premise before invoking IPS/UPF's stopped
-   contradiction. Restricted examples, local Schur factors and floating-point
-   tests alone do not establish it. Continue the original exact target.
+1. Prove or falsify a DEFECTIVE Gaussian/Fisher comparison on one actual
+   prior, retaining the true receiving surplus where necessary. The fully
+   relaxed UNDEFECTIVE G21 in GBF has been ruled out by GRD; do not reuse it.
+2. Complete the selected rough-row allocation: original full raw coefficient,
+   signed material price and slack, near-level harmonic term, negative raw
+   repair, full curvature source, and literal copy. RME provides a concrete
+   one-multiplier scalar problem; an arbitrary-row replacement is insufficient.
+3. Audit every complete candidate and its actual-law/parameter order before
+   applying DGI or IPS/UPF. In particular, intrinsic-floor constants cannot
+   create a circular floor/coarse-gap choice. Preserve every physical tail.
+4. Keep the native low-feature budget and source baseline on the same actual
+   law. Scoped Gaussian models and floating-point stress tests guide the next
+   proof but do not enlarge the target's established parameter range.
 
 See the [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
 

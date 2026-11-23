@@ -12,7 +12,7 @@ Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
 Main: fb881e69d8a65f99c6d090b5c3767608730d6bb9, unchanged this research run.
 Main tree: 3d3c58ac63e52405448cb83ee15d9c47f0a429c4.
 Task branch: research/2026-11-23-selected-repair.
-Preceding verified milestone M4: 1fdccff9ebb5fcd34945b4aeabead4a911d222dc.
+Preceding verified milestone M5: 1167b977edcd02f63f907fb6f924f6995c399bb1.
 Access: GitHub connector, selective local materialization and complete Git
 inventories. Ordinary task-owned commits/pushes authorized; no force update.
 Authoritative target: launch_message.txt, blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50.
@@ -21,94 +21,119 @@ The complete exact marked target is retained below, without alteration.
 
 ## Current concrete research state
 
-Observed milestone preparation: 2026-11-23 12:00:06 UTC, approximately
-274 minutes after the fixed start. This is an INTERMEDIATE publication.
-The authorized window remains open; research continues after this push.
+Observed intermediate snapshot preparation: 2026-11-23 13:03:17 UTC.
+This is an INTERMEDIATE publication. The authorized window remains open;
+research continues after this push. Compaction is not an execution boundary.
 
-The unrestricted target is OPEN. No completed parameter range is enlarged.
-The active route now uses a positive power Jensen gap with a fixed-power
-baseline, so its baseline/source ledger is O(c/H) on the same actual law.
-IPJ37 proves the positive-gap old-Euler loss and a uniform negative leading
-clock relative to Z. IPG37 gives the separate absolute Cp leading clock.
-These are frozen-height estimates, not a complete live current theorem.
+The unrestricted target remains OPEN. No completed regularity sector is
+enlarged. The inherited small-order, near-local, small-contrast and structured
+results retain their original hypotheses and audits.
 
-IPC/IPS37 give a genuine scaled future-mark observer: intensity c_*p^(sigma/2)
-and cap A p(T-s)^(2/sigma), with Gamma_p=p Gamma_* exactly. Its literal
-boundary copy has no hidden dilation derivative. Coarse Gaussian overlap
-stays positive, and its native fine floor has logarithmic age O(H log H)
-uniform in p. A COMPLETE Cp kappa^sigma clock plus O(1/H) measure would close
-the stopped contradiction, since its averaged coefficient is p^(1-sigma/2).
+The active objective is the unweighted positive power gap Z=N-U_c, with
+P=K mu, a_i=K(u_i^k mu), k=c/p, and N=sum int P^(1-p)a_i^p.
+Its actual-law/source and full baseline ledgers cost O(c/H). UPF/IPS give
+positive coarse and native fine faces with the honest scaled observer.
+LFC/LCP localize the complete colored current and literal optimized copy
+on low cap features. LFB proves a uniform large-c native budget:
+H=c^m, 1<m<1/(sigma/2), is compatible with all recorded low-feature costs.
+These resources do not yet pay the high-feature/current/copy comparison.
 
-UPF37 recovers the same native fine floor for the simpler UNWEIGHTED PNS
-sum N=int P^(1-p)(a_0^p+a_1^p), k=c/p, Z=N-U_c. Its base has no live height
-cross. The proof partitions the actual active sets and plateau, paying bad
-opposite-base mass by the native D/H ledger; it is not a stage-Lipschitz
-argument or a substitution of immutable cohort labels. The condition
-p log H<=1 is explicit. Its own actual optimizer is required.
+DGI gives an independently audited deterministic Gaussian alternative:
+Gamma=p A integral_(t,T) (T-s)^(2/sigma-1)L_s L_s^T ds, with exact kappa and
+the actual half-Fisher covariance debit. A COMPLETE selected bound
+J>=C_res p^(sigma/2)kappa^(sigma-2)V-C_err p kappa^sigma would close
+its native contradiction after the stated parameter order. This remains
+a conditional criterion, not a proved current estimate.
 
-LFC37 controls the FULL low-feature colored receiving/tangent current,
-including every mean-changing branch and tail: on u<=theta<1 its adverse
-size is at most C(kp)^(1-sigma/2)theta^(kp-1)p^(sigma/2)kappa^sigma.
-The original positive delta J source remains unspent. This is an
-exponentially small coefficient in the fixed power c after scaled-observer
-averaging. Constants and the high-feature/copy allocation remain to be proved.
+GBF absorbs both the fixed power and intrinsic floor into an effective
+height Z_eff=(u^k+e)^(p/2). Its joint loss has constant conditional decision
+metric 4(1-p)/p. The exact Gaussian bridge identifies initial copy Fisher,
+terminal backprojected score and a nonnegative Hessian-square ledger.
+GTE rewrites the sourcewise relaxed current as a positive ratio endpoint
+plus its full Gaussian gradient energy, without a global floor-ratio loss.
+Both identities have independent exact-version root audits.
 
-IFL/RFL37 introduce an intrinsic posterior floor exp(-L0/p), with a convex
-source baseline of uniformly bounded slope. It supplies bounded Euler tests
-and an actual unfloored-RTO law; endpoint errors exp(-L0) are retained.
-RFL's global unweighted base requires tight occupation tails in its law
-continuity argument; its corrected version preserves the earlier bytes.
-IFG extends the absolute Cp leading clock with its exact added baseline mass.
+GRD proves that an UNDEFECTIVE prior-uniform Fisher bound for the independently
+relaxed receiver is false at high observed frequencies. The same exact
+family has Fisher O(p), so DGI's permitted Cp defect covers it. The defective
+relaxed bound and the full true-receiver comparison remain live. GMS retains
+the exact missing receiver Bregman square, Gaussian covariance sharpening
+with its determinant factor, and terminal score/entropy bounds. RPS gives a
+strictly scoped critical rare-pair limiting reserve; it is not a uniform
+finite-p or arbitrary-prior theorem. GGR proves a uniform finite-parameter
+fractional Fisher reserve for centered Gaussian priors and dominated centered
+Gaussian feature measures, including noncommuting covariances; its exact
+stable and broad-Gaussian bounds have a separate root audit. Arbitrary mixtures
+and the selected rough row are not covered. GSH supplies a uniform Gaussian-averaged
+shifted negative-Hessian budget, with no lower-floor constant; a broad Taylor
+remainder can still be order one and is not declared paid.
 
-PCD37 keeps all scalar mean branches and the true cap. FPG/CGT37 establish
-strictly scoped positive nonlocal mechanisms, including the literal copy,
-in realizable sinusoidal or critical two-atom Gaussian models. CME37 gives
-an exact central finite-k midpoint identity. None is a prior-uniform native
-current theorem. Rare-gray far-branch tests and numerical multi-sheet probes
-keep the genuine posterior and source price; diagnostics are not proofs.
+Actual raw optimization is essential. PHR separates the colored Cp clock
+from the passive-base p^(sigma/2) clock and retains the signed material price.
+SPS proves the actual completed excess is nonnegative on nonnegative height
+curvature, keeping the exact material slack. NLC reduces near-level down
+capacity to a capped harmonic Gaussian term plus a logarithmic passive-base
+term whose FULL stable clock is Cp. The harmonic term and negative raw repair
+remain unpaid. RME gives an exact finite-annulus receiving-mean envelope with
+one common dual multiplier per source, true caps and explicit exterior terms.
 
-Earlier exact hinge, forced-dual and spatial-trace progress is preserved.
-HDL/LGI/LSI localize the hinge repair and improve its honest positive-risk
-clock; APR gives a finite decision reserve at every penalty. OPR retains
-the corrected full-floor exponential remainder and actual forced dual.
-SOT/FRT reduce native spatial overlap to an exact signed free-flight trace
-defect, with spatial mollification required before the forecast generator.
-Those routes retain their signed-gauge or actual-history gates.
+URC is an independently audited static obstruction to an ARBITRARY-row Cp
+estimate: at sigma=1 its full physical/curvature expression has a negative
+p log(1/p) term. The actual optimizer excludes its adverse marks. It is not
+a target or native-history counterexample, and even that logarithmic clock
+would vanish under the stated scaled observer.
+
+Current numerical work uses actual finite Gaussian priors and full raw scalar
+knapsacks. Independent direct minimization/linear programming checks agree
+with the scalar algorithms. Fixed-separation level tests have small Cp-sized
+losses. Wide-separation derivative quadrature required further boundary-layer
+resolution: older values and failed precision checks are preserved, and no
+unrefined positive value is treated as a theorem. All numerical outputs are
+explicitly diagnostic, with core/tail approximation and history limitations.
+
+Earlier hinge, weighted-base, spatial-trace, forced-dual, and fixed-stage
+results remain available with their original signed-price, actual-history,
+same-law, and covariance-transfer obligations. No history is exchanged for
+an analytic posterior or a convenient source weighting.
 
 ## Next executable action and ownership
 
-1. Prove a COMPLETE high-feature receiving/passive-base/literal-copy
-   comparison for the unweighted power sum, on its own actual law. Retain
-   all source-dependent rows, mean branches, caps and full tails.
-2. Combine the low-feature current and optimized-copy localization with
-   that comparison. Track constants in c,H,p and any intrinsic floor.
-   A frozen positive Euler tail may be infinite; do not subtract infinities.
-3. Use exact source-constraint headroom if a bound fails on arbitrary rows.
-   An added fixed-power baseline contributes BOTH its convex births and
-   its full paired delta J price; its complete derivative is paid once.
-4. Audit the resulting complete premise before invoking IPS/UPF's stopped
-   contradiction. Restricted examples, local Schur factors and floating-point
-   tests alone do not establish it. Continue the original exact target.
+1. Prove or falsify a DEFECTIVE Gaussian/Fisher comparison on one actual
+   prior, retaining the true receiving surplus where necessary. The fully
+   relaxed UNDEFECTIVE G21 in GBF has been ruled out by GRD; do not reuse it.
+2. Complete the selected rough-row allocation: original full raw coefficient,
+   signed material price and slack, near-level harmonic term, negative raw
+   repair, full curvature source, and literal copy. RME provides a concrete
+   one-multiplier scalar problem; an arbitrary-row replacement is insufficient.
+3. Audit every complete candidate and its actual-law/parameter order before
+   applying DGI or IPS/UPF. In particular, intrinsic-floor constants cannot
+   create a circular floor/coarse-gap choice. Preserve every physical tail.
+4. Keep the native low-feature budget and source baseline on the same actual
+   law. Scoped Gaussian models and floating-point stress tests guide the next
+   proof but do not enlarge the target's established parameter range.
 
-Root owns audits, synthesis, actual-prior numerical stress tests and publication.
-The repair worker develops source repair, low-feature current and exact copy
-localization. The challenge worker develops the complete central/high-feature
-comparison and audits candidate interfaces. The potential worker develops the
-intrinsic floor, actual-law and finite-copy interfaces. All continue.
+Root owns independent audits, synthesis, static actual-prior numerical stress
+tests and publication. The repair worker develops the exact selected raw
+envelope and remaining source-price allocation. The challenge worker targets
+the defective relaxed Gaussian/Fisher comparison. The potential worker
+retains the true receiving surplus and develops Gaussian/rare-pair estimates.
 
 ## Preservation and publication
 
 M1 ae4528f43475e42e975f07793c50fbf9eeff7039; M2 732cb4782fb90175d36a450d123fbe4558fd5196;
-M3 3bfb3dcc2e12e5f7da583c1ff01d6f61dbdcdac3; M4 1fdccff9ebb5fcd34945b4aeabead4a911d222dc.
-M4 was pushed at 10:32:40 UTC; tree bd1f75c990c4436284548506db0a4b0239b4d316.
-Its full 11,584-file remote inventory, all eight preservation checks, 11 layout
-tests and 14 ancestry comparisons passed. Main remains unchanged.
+M3 3bfb3dcc2e12e5f7da583c1ff01d6f61dbdcdac3; M4 1fdccff9ebb5fcd34945b4aeabead4a911d222dc;
+M5 1167b977edcd02f63f907fb6f924f6995c399bb1.
+M5 was pushed at 12:11:59 UTC; tree 4c566ad50210832f6b582f9c28a8027997267a8c.
+Its complete 11,667-file remote inventory, all eight preservation checks,
+11 layout tests and 15 ancestry comparisons passed. Main remains unchanged.
 
-This milestone preserves exact M4 navigation under
-docs/research/archive/2026-11-23-selected-repair-milestone-1fdccff9/ and extends
-the hash-specific preservation manifest. Its containing Git commit identifies
-this snapshot. New local research after the immutable snapshot belongs to a
-later milestone. Mathematical audits govern only their named exact versions.
+This milestone preserves exact M5 navigation and every changed published
+task-source version under
+docs/research/archive/2026-11-23-selected-repair-milestone-1167b977/.
+The preservation manifest records the source commit, exact Git hash, mode,
+type and destination. Its containing Git commit identifies this snapshot.
+New local research after the immutable snapshot belongs to a later milestone.
+Mathematical audits govern only their named exact versions and scopes.
 
 ## Exact authoritative target
 

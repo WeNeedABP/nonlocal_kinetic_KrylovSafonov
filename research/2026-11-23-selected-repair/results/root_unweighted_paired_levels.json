@@ -1,0 +1,2789 @@
+{
+  "status": "floating_point_paired_level_same_prior_diagnostic_not_history_or_proof",
+  "quadrature": {
+    "boundary_layer_gaussian_order": 32,
+    "marks": 600
+  },
+  "identities": [
+    {
+      "p": 0.02,
+      "D": 1.0,
+      "N": 1.970996213065199,
+      "colored_sum": 0.039419924261304015,
+      "relative_error": 8.801252201692708e-16
+    },
+    {
+      "p": 0.02,
+      "D": 7.0710678118654755,
+      "N": 1.6469067281844838,
+      "colored_sum": 0.03293813456368971,
+      "relative_error": 8.426577881015183e-16
+    },
+    {
+      "p": 0.0002,
+      "D": 1.0,
+      "N": 1.999707516869892,
+      "colored_sum": 0.00039994150337398,
+      "relative_error": 3.9308077227332524e-15
+    },
+    {
+      "p": 0.0002,
+      "D": 70.71067811865476,
+      "N": 1.610013339630994,
+      "colored_sum": 0.00032200266792550754,
+      "relative_error": 2.1466688444536743e-12
+    },
+    {
+      "p": 2e-05,
+      "D": 1.0,
+      "N": 1.999970749449172,
+      "colored_sum": 3.9999414988983316e-05,
+      "relative_error": 3.2187722749973577e-15
+    },
+    {
+      "p": 2e-05,
+      "D": 223.60679774997894,
+      "N": 1.607618852197843,
+      "colored_sum": 3.215237703008031e-05,
+      "relative_error": 4.315869937892451e-10
+    }
+  ],
+  "rows": [
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "sigma": 0.6,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.970996213065199,
+      "fisher_over_Uc_kappa_squared": 0.0031812158149077093,
+      "complete_selected_over_Uc_kappa_sigma": 0.05360712142456164,
+      "adverse_row_over_Uc_kappa_sigma": 0.16701674590802185,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 54.490445143127566,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.9713553601240112,
+          "J_full_estimate": 0.0007971641397242014,
+          "negative_capacity": 0.000796766993632013,
+          "source_level": -0.002350442773909829,
+          "optimizer": {
+            "value": -0.05707246280546241,
+            "used": -0.002350442773909829,
+            "slack": 0.0,
+            "dual": 238.42808752380378,
+            "duality_error": 1.1102230246251565e-16
+          },
+          "background_completed": -0.026675363969289177,
+          "source_curvature_reserve": 0.00015714937997439508,
+          "material_capacity_price": -0.004633557961011891,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -0.0617060207664743,
+          "material_slack": 0.0,
+          "complete_selected": -0.08822423535578908,
+          "current_identity_error": 0.0,
+          "adverse_row_current": -0.026518214589314783
+        },
+        {
+          "source": 1,
+          "price": 3.9412741320127807,
+          "J_full_estimate": 0.05075727652714939,
+          "negative_capacity": 0.0,
+          "source_level": 0.00253786382635747,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 0.00253786382635747,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.20004834098787339,
+          "source_curvature_reserve": 0.020004834098787342,
+          "material_capacity_price": 0.010002417049393671,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.010002417049393671,
+          "complete_selected": 0.2300555921360544,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.22005317508666072
+        },
+        {
+          "source": 2,
+          "price": 1.9713553601240112,
+          "J_full_estimate": 0.0007971641397294465,
+          "negative_capacity": 0.000796766993637258,
+          "source_level": -0.0023504427739253018,
+          "optimizer": {
+            "value": -0.05707246280533716,
+            "used": -0.0023504427739253005,
+            "slack": -1.3010426069826053e-18,
+            "dual": 238.42808752380384,
+            "duality_error": 3.469446951953614e-16
+          },
+          "background_completed": -0.026675363969299544,
+          "source_curvature_reserve": 0.00015714937997542906,
+          "material_capacity_price": -0.004633557961042393,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -0.06170602076637955,
+          "material_slack": -2.5648173170248762e-18,
+          "complete_selected": -0.08822423535570367,
+          "current_identity_error": 0.0,
+          "adverse_row_current": -0.026518214589324116
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.4683333333333333,
+        1.0,
+        0.4683333333333333
+      ]
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "sigma": 1.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.970996213065199,
+      "fisher_over_Uc_kappa_squared": 0.0031812158149077093,
+      "complete_selected_over_Uc_kappa_sigma": 0.0031194516812951857,
+      "adverse_row_over_Uc_kappa_sigma": 0.03123838216233108,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 6.933781188597527,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.9713553601240112,
+          "J_full_estimate": 0.0007538367914219702,
+          "negative_capacity": 0.0007538346672318722,
+          "source_level": -0.0022238121621245177,
+          "optimizer": {
+            "value": -0.010770622607900515,
+            "used": -0.002223812162124517,
+            "slack": -8.673617379884035e-19,
+            "dual": 76.32357458714317,
+            "duality_error": 5.551115123125783e-17
+          },
+          "background_completed": -0.008621207583093305,
+          "source_curvature_reserve": 0.00014860801994283872,
+          "material_capacity_price": -0.004383924025713135,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -0.015154546633613647,
+          "material_slack": -1.7098782113499176e-18,
+          "complete_selected": -0.023627146196764117,
+          "current_identity_error": 3.469446951953614e-18,
+          "adverse_row_current": -0.008472599563150466
+        },
+        {
+          "source": 1,
+          "price": 3.9412741320127807,
+          "J_full_estimate": 0.01111398351143395,
+          "negative_capacity": 0.0,
+          "source_level": 0.0005556991755716975,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 0.0005556991755716975,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.0438032557172312,
+          "source_curvature_reserve": 0.00438032557172312,
+          "material_capacity_price": 0.0021901627858615597,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.0021901627858615597,
+          "complete_selected": 0.050373744074815874,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.048183581288954315
+        },
+        {
+          "source": 2,
+          "price": 1.9713553601240112,
+          "J_full_estimate": 0.000753836791603616,
+          "negative_capacity": 0.000753834667413518,
+          "source_level": -0.0022238121626603734,
+          "optimizer": {
+            "value": -0.010770622606514312,
+            "used": -0.0022238121626603742,
+            "slack": 8.673617379884035e-19,
+            "dual": 76.32357458714323,
+            "duality_error": 4.85722573273506e-17
+          },
+          "background_completed": -0.008621207583451411,
+          "source_curvature_reserve": 0.00014860801997864759,
+          "material_capacity_price": -0.004383924026769496,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -0.015154546633283809,
+          "material_slack": 1.7098782113499176e-18,
+          "complete_selected": -0.02362714619675657,
+          "current_identity_error": 0.0,
+          "adverse_row_current": -0.008472599563472764
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.4683333333333333,
+        1.0,
+        0.4683333333333333
+      ]
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "sigma": 1.4,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.970996213065199,
+      "fisher_over_Uc_kappa_squared": 0.0031812158149077093,
+      "complete_selected_over_Uc_kappa_sigma": -0.003347493186578043,
+      "adverse_row_over_Uc_kappa_sigma": 0.009224281353820071,
+      "selected_negative_over_pN": 0.08491881324754505,
+      "selected_over_power_fisher": -16.270675061506,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.9713553601240112,
+          "J_full_estimate": 0.0007391487430335238,
+          "negative_capacity": 0.0007391487332080095,
+          "source_level": -0.0021804887624723526,
+          "optimizer": {
+            "value": -0.002353373405858098,
+            "used": -0.002180488762472352,
+            "slack": -4.336808689942018e-19,
+            "dual": 20.465242674536363,
+            "duality_error": 2.168404344971009e-18
+          },
+          "background_completed": -0.003585667615326913,
+          "source_curvature_reserve": 0.00014571248365080627,
+          "material_capacity_price": -0.004298518209590044,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -0.006651891615448141,
+          "material_slack": -8.549391056749588e-19,
+          "complete_selected": -0.01009184674712425,
+          "current_identity_error": 1.734723475976807e-18,
+          "adverse_row_current": -0.003439955131676107
+        },
+        {
+          "source": 1,
+          "price": 3.9412741320127807,
+          "J_full_estimate": 0.003714579020775896,
+          "negative_capacity": 0.0,
+          "source_level": 0.00018572895103879483,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 0.00018572895103879483,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.014640174205901404,
+          "source_curvature_reserve": 0.0014640174205901406,
+          "material_capacity_price": 0.0007320087102950703,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.0007320087102950703,
+          "complete_selected": 0.016836200336786615,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.016104191626491543
+        },
+        {
+          "source": 2,
+          "price": 1.9713553601240112,
+          "J_full_estimate": 0.0007391487482861138,
+          "negative_capacity": 0.0007391487384605994,
+          "source_level": -0.002180488777967493,
+          "optimizer": {
+            "value": -0.0023533733951085723,
+            "used": -0.002180488777967493,
+            "slack": 0.0,
+            "dual": 20.46524267453642,
+            "duality_error": 4.336808689942018e-18
+          },
+          "background_completed": -0.0035856676256816426,
+          "source_curvature_reserve": 0.0001457124846862784,
+          "material_capacity_price": -0.004298518240136472,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -0.006651891635245043,
+          "material_slack": 0.0,
+          "complete_selected": -0.010091846776240409,
+          "current_identity_error": 1.734723475976807e-18,
+          "adverse_row_current": -0.0034399551409953644
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.4683333333333333,
+        1.0,
+        0.4683333333333333
+      ]
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "sigma": 1.8,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.970996213065199,
+      "fisher_over_Uc_kappa_squared": 0.0031812158149077093,
+      "complete_selected_over_Uc_kappa_sigma": -0.00404590783381166,
+      "adverse_row_over_Uc_kappa_sigma": 0.004446411157171714,
+      "selected_negative_over_pN": 0.10263611383402045,
+      "selected_over_power_fisher": -43.00271306919477,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.9713553601240112,
+          "J_full_estimate": 0.0007356384026353617,
+          "negative_capacity": 0.0007356384026099749,
+          "source_level": -0.0021701332876981564,
+          "optimizer": {
+            "value": -0.00014724752358827764,
+            "used": -0.0021701332876981573,
+            "slack": 8.673617379884035e-19,
+            "dual": 3.3332605827480717,
+            "duality_error": 1.951563910473908e-18
+          },
+          "background_completed": -0.0018640419893469595,
+          "source_curvature_reserve": 0.0001450204708148286,
+          "material_capacity_price": -0.004278103888887303,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -0.0044253514124755824,
+          "material_slack": 1.7098782113499176e-18,
+          "complete_selected": -0.006144372931007711,
+          "current_identity_error": 0.0,
+          "adverse_row_current": -0.001719021518532131
+        },
+        {
+          "source": 1,
+          "price": 3.9412741320127807,
+          "J_full_estimate": 0.0018186214723195694,
+          "negative_capacity": 0.0,
+          "source_level": 9.093107361597848e-05,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 9.093107361597848e-05,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.0071676857647761175,
+          "source_curvature_reserve": 0.0007167685764776116,
+          "material_capacity_price": 0.0003583842882388058,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.0003583842882388058,
+          "complete_selected": 0.008242838629492535,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.00788445434125373
+        },
+        {
+          "source": 2,
+          "price": 1.9713553601240112,
+          "J_full_estimate": 0.0007356384854986852,
+          "negative_capacity": 0.0007356384854732984,
+          "source_level": -0.0021701335321449608,
+          "optimizer": {
+            "value": -0.00014724749596777784,
+            "used": -0.002170133532144961,
+            "slack": 4.336808689942018e-19,
+            "dual": 3.333260582748127,
+            "duality_error": 1.7889335846010823e-18
+          },
+          "background_completed": -0.001864042152700019,
+          "source_curvature_reserve": 0.0001450204871501343,
+          "material_capacity_price": -0.004278104370778821,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -0.0044253518667466,
+          "material_slack": 8.549391056749588e-19,
+          "complete_selected": -0.006144373532296484,
+          "current_identity_error": 0.0,
+          "adverse_row_current": -0.0017190216655498848
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.4683333333333333,
+        1.0,
+        0.4683333333333333
+      ]
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "sigma": 0.6,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.6469067281844838,
+      "fisher_over_Uc_kappa_squared": 0.38406072368993577,
+      "complete_selected_over_Uc_kappa_sigma": 2.367341682600967,
+      "adverse_row_over_Uc_kappa_sigma": 2.262147931763736,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 19.932053780776233,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.672668358976306,
+          "J_full_estimate": 0.020819341616717144,
+          "negative_capacity": 0.00013832587541681514,
+          "source_level": 0.0006259894545854117,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 0.0006259894545854117,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.015233948588090105,
+          "source_curvature_reserve": 0.003482385397700138,
+          "material_capacity_price": 0.0010470727537378534,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.0010470727537378534,
+          "complete_selected": 0.019763406739528096,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.018716333985790243
+        },
+        {
+          "source": 1,
+          "price": 3.2422901947853293,
+          "J_full_estimate": 0.6185023035662698,
+          "negative_capacity": 0.0,
+          "source_level": 0.030925115178313492,
+          "optimizer": {
+            "value": 0.0028314076145022436,
+            "used": 0.03092511517831312,
+            "slack": 3.712308238590367e-16,
+            "dual": 0.09155689795095179,
+            "duality_error": 3.5128150388530344e-17
+          },
+          "background_completed": 2.0241788683616484,
+          "source_curvature_reserve": 0.20053639543050558,
+          "material_capacity_price": 0.10026819771525279,
+          "selected_up_excess": 0.10309960532975383,
+          "selected_down_excess": 0.0,
+          "material_slack": 1.2036380602002345e-15,
+          "complete_selected": 2.327814869121909,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 2.224715263792154
+        },
+        {
+          "source": 2,
+          "price": 1.672668358976306,
+          "J_full_estimate": 0.02081934161671794,
+          "negative_capacity": 0.00013832587541681514,
+          "source_level": 0.0006259894545854516,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 0.0006259894545854516,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.01523394858809143,
+          "source_curvature_reserve": 0.003482385397700271,
+          "material_capacity_price": 0.0010470727537379202,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.0010470727537379202,
+          "complete_selected": 0.01976340673952962,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.0187163339857917
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.5916666666666667,
+        0.9433333333333334,
+        0.5916666666666667
+      ]
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "sigma": 1.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.6469067281844838,
+      "fisher_over_Uc_kappa_squared": 0.38406072368993577,
+      "complete_selected_over_Uc_kappa_sigma": 2.060896988116516,
+      "adverse_row_over_Uc_kappa_sigma": 1.96961332710036,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 37.94384965020852,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.672668358976306,
+          "J_full_estimate": 0.0221949212818205,
+          "negative_capacity": 3.7176957619582086e-05,
+          "source_level": 0.0009982151912322787,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 0.0009982151912322787,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.03223192186725691,
+          "source_curvature_reserve": 0.003712474255807099,
+          "material_capacity_price": 0.001669682965823715,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.001669682965823715,
+          "complete_selected": 0.037614079088887725,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.03594439612306401
+        },
+        {
+          "source": 1,
+          "price": 3.2422901947853293,
+          "J_full_estimate": 0.5275880634762411,
+          "negative_capacity": 0.0,
+          "source_level": 0.026379403173812058,
+          "optimizer": {
+            "value": 0.002414614829763421,
+            "used": 0.026379403173811815,
+            "slack": 2.42861286636753e-16,
+            "dual": 0.09134299442118454,
+            "duality_error": 2.168404344971009e-17
+          },
+          "background_completed": 1.726665174344643,
+          "source_curvature_reserve": 0.17105936050947965,
+          "material_capacity_price": 0.08552968025473984,
+          "selected_up_excess": 0.08794429508450245,
+          "selected_down_excess": 0.0,
+          "material_slack": 7.874267683552936e-16,
+          "complete_selected": 1.985668829938626,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 1.8977245348541227
+        },
+        {
+          "source": 2,
+          "price": 1.672668358976306,
+          "J_full_estimate": 0.022194921281879856,
+          "negative_capacity": 3.7176957619582086e-05,
+          "source_level": 0.0009982151912352466,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 0.0009982151912352466,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.03223192186735619,
+          "source_curvature_reserve": 0.003712474255817027,
+          "material_capacity_price": 0.0016696829658286794,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.0016696829658286794,
+          "complete_selected": 0.0376140790890019,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.03594439612317322
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.5916666666666667,
+        0.9433333333333334,
+        0.5916666666666667
+      ]
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "sigma": 1.4,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.6469067281844838,
+      "fisher_over_Uc_kappa_squared": 0.38406072368993577,
+      "complete_selected_over_Uc_kappa_sigma": 1.5657312683218436,
+      "adverse_row_over_Uc_kappa_sigma": 1.4963713409669366,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 63.03711545008718,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.672668358976306,
+          "J_full_estimate": 0.023597471487125384,
+          "negative_capacity": 8.567921743428585e-06,
+          "source_level": 0.0011541698091259835,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 0.0011541698091259835,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.03840491512092695,
+          "source_curvature_reserve": 0.003947074390836019,
+          "material_capacity_price": 0.0019305433206107552,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.0019305433206107552,
+          "complete_selected": 0.04428253283237372,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.042351989511762965
+        },
+        {
+          "source": 1,
+          "price": 3.2422901947853293,
+          "J_full_estimate": 0.392941243658359,
+          "negative_capacity": 0.0,
+          "source_level": 0.01964706218291795,
+          "optimizer": {
+            "value": 0.001797363641391705,
+            "used": 0.019647062182917584,
+            "slack": 3.677613769070831e-16,
+            "dual": 0.09134299442118454,
+            "duality_error": 3.361026734705064e-17
+          },
+          "background_completed": 1.284264407793195,
+          "source_curvature_reserve": 0.12740295414402503,
+          "material_capacity_price": 0.06370147707201253,
+          "selected_up_excess": 0.06549884071340305,
+          "selected_down_excess": 0.0,
+          "material_slack": 1.1923891063665873e-15,
+          "complete_selected": 1.4771662026506245,
+          "current_identity_error": 2.220446049250313e-16,
+          "adverse_row_current": 1.4116673619372202
+        },
+        {
+          "source": 2,
+          "price": 1.672668358976306,
+          "J_full_estimate": 0.023597471490489824,
+          "negative_capacity": 8.567921743428585e-06,
+          "source_level": 0.0011541698092942055,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 0.0011541698092942055,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.038404915126554535,
+          "source_curvature_reserve": 0.003947074391398778,
+          "material_capacity_price": 0.0019305433208921348,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.0019305433208921348,
+          "complete_selected": 0.044282532838845444,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.04235198951795331
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.5916666666666667,
+        0.9433333333333334,
+        0.5916666666666667
+      ]
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "sigma": 1.8,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.6469067281844838,
+      "fisher_over_Uc_kappa_squared": 0.38406072368993577,
+      "complete_selected_over_Uc_kappa_sigma": 0.8277584883339335,
+      "adverse_row_over_Uc_kappa_sigma": 0.7910769568781968,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 72.87469513548913,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.672668358976306,
+          "J_full_estimate": 0.027099786019956294,
+          "negative_capacity": 1.1025279972492946e-06,
+          "source_level": 0.001351681717006067,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 0.001351681717006067,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.045198337930014175,
+          "source_curvature_reserve": 0.004532895461060934,
+          "material_capacity_price": 0.0022609152394428137,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.0022609152394428137,
+          "complete_selected": 0.051992148630517925,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.04973123339107511
+        },
+        {
+          "source": 1,
+          "price": 3.2422901947853293,
+          "J_full_estimate": 0.19295594881776165,
+          "negative_capacity": 0.0,
+          "source_level": 0.009647797440888083,
+          "optimizer": {
+            "value": 0.0008787419245782027,
+            "used": 0.009647797440888015,
+            "slack": 6.765421556309548e-17,
+            "dual": 0.0897863030080035,
+            "duality_error": 5.854691731421724e-18
+          },
+          "background_completed": 0.6290525718233702,
+          "source_curvature_reserve": 0.06256191808773284,
+          "material_capacity_price": 0.03128095904386642,
+          "selected_up_excess": 0.03215970096844441,
+          "selected_down_excess": 0.0,
+          "material_slack": 2.193545997561175e-16,
+          "complete_selected": 0.7237741908795475,
+          "current_identity_error": 1.1102230246251565e-16,
+          "adverse_row_current": 0.691614489911103
+        },
+        {
+          "source": 2,
+          "price": 1.672668358976306,
+          "J_full_estimate": 0.027099786120472643,
+          "negative_capacity": 1.1025279972492946e-06,
+          "source_level": 0.0013516817220318843,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 0.0013516817220318843,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.0451983380981447,
+          "source_curvature_reserve": 0.0045328954778739855,
+          "material_capacity_price": 0.0022609152478493396,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.0022609152478493396,
+          "complete_selected": 0.051992148823868024,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.049731233576018684
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.5916666666666667,
+        0.9433333333333334,
+        0.5916666666666667
+      ]
+    },
+    {
+      "p": 0.0002,
+      "c": 4.0,
+      "k": 20000.0,
+      "sigma": 0.6,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.999707516869892,
+      "fisher_over_Uc_kappa_squared": 3.3079157665828655e-05,
+      "complete_selected_over_Uc_kappa_sigma": 0.01660530647427845,
+      "adverse_row_over_Uc_kappa_sigma": 0.01646761755511901,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 6462.245529287787,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.9997112886504151,
+          "J_full_estimate": 5.2512564457179424e-05,
+          "negative_capacity": 5.250190169252596e-05,
+          "source_level": -0.00015488007685471889,
+          "optimizer": {
+            "value": 0.0,
+            "used": -0.00015488007685471886,
+            "slack": -2.710505431213761e-20,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -0.00010500996794100424,
+          "source_curvature_reserve": 1.0500996794100426e-05,
+          "material_capacity_price": -0.00030971543807342526,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -0.00030971543807342526,
+          "material_slack": -5.4202283087464194e-20,
+          "complete_selected": -0.0004042244092203291,
+          "current_identity_error": 5.421010862427522e-20,
+          "adverse_row_current": -9.450897114690382e-05
+        },
+        {
+          "source": 1,
+          "price": 3.9994074901787693,
+          "J_full_estimate": 0.0037861598109050635,
+          "negative_capacity": 0.0,
+          "source_level": 0.00018930799054525318,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 0.00018930799054525318,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.015142395906747546,
+          "source_curvature_reserve": 0.0015142395906747545,
+          "material_capacity_price": 0.0007571197953373772,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.0007571197953373772,
+          "complete_selected": 0.017413755292759677,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.0166566354974223
+        },
+        {
+          "source": 2,
+          "price": 1.9997112886504151,
+          "J_full_estimate": 5.251256446244895e-05,
+          "negative_capacity": 5.250190169779549e-05,
+          "source_level": -0.00015488007687026401,
+          "optimizer": {
+            "value": 0.0,
+            "used": -0.00015488007687026393,
+            "slack": -8.131516293641283e-20,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -0.00010500996795154179,
+          "source_curvature_reserve": 1.050099679515418e-05,
+          "material_capacity_price": -0.000309715438104511,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -0.0003097154381045108,
+          "material_slack": -1.6260684926239258e-19,
+          "complete_selected": -0.0004042244092608986,
+          "current_identity_error": 5.421010862427522e-20,
+          "adverse_row_current": -9.45089711563876e-05
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p": 0.0002,
+      "c": 4.0,
+      "k": 20000.0,
+      "sigma": 1.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.999707516869892,
+      "fisher_over_Uc_kappa_squared": 3.3079157665828655e-05,
+      "complete_selected_over_Uc_kappa_sigma": 0.0006658071264795431,
+      "adverse_row_over_Uc_kappa_sigma": 0.0009109529341936536,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 1423.2428130488809,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.9997112886504151,
+          "J_full_estimate": 2.4629192337085563e-05,
+          "negative_capacity": 2.4629183298241166e-05,
+          "source_level": -7.265609027786922e-05,
+          "optimizer": {
+            "value": 0.0,
+            "used": -7.265609027786913e-05,
+            "slack": -9.486769009248164e-20,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -4.9251273946812304e-05,
+          "source_curvature_reserve": 4.925127394681231e-06,
+          "material_capacity_price": -0.00014529120391785876,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -0.0001452912039178586,
+          "material_slack": -1.8970799080612468e-19,
+          "complete_selected": -0.00018961735046998983,
+          "current_identity_error": 2.710505431213761e-20,
+          "adverse_row_current": -4.4326146552131076e-05
+        },
+        {
+          "source": 1,
+          "price": 3.9994074901787693,
+          "J_full_estimate": 0.00022721666330890544,
+          "negative_capacity": 0.0,
+          "source_level": 1.1360833165445272e-05,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 1.1360833165445272e-05,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.0009087320251310641,
+          "source_curvature_reserve": 9.08732025131064e-05,
+          "material_capacity_price": 4.5436601256553195e-05,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 4.5436601256553195e-05,
+          "complete_selected": 0.0010450418289007237,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.0009996052276441704
+        },
+        {
+          "source": 2,
+          "price": 1.9997112886504151,
+          "J_full_estimate": 2.4629192529477096e-05,
+          "negative_capacity": 2.46291834906327e-05,
+          "source_level": -7.265609084542423e-05,
+          "optimizer": {
+            "value": 0.0,
+            "used": -7.265609084542415e-05,
+            "slack": -8.131516293641283e-20,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -4.925127433153981e-05,
+          "source_curvature_reserve": 4.9251274331539825e-06,
+          "material_capacity_price": -0.00014529120505280492,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -0.00014529120505280476,
+          "material_slack": -1.6260684926239258e-19,
+          "complete_selected": -0.00018961735195119074,
+          "current_identity_error": 0.0,
+          "adverse_row_current": -4.4326146898385826e-05
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p": 0.0002,
+      "c": 4.0,
+      "k": 20000.0,
+      "sigma": 1.4,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.999707516869892,
+      "fisher_over_Uc_kappa_squared": 3.3079157665828655e-05,
+      "complete_selected_over_Uc_kappa_sigma": -1.7864676654552963e-05,
+      "adverse_row_over_Uc_kappa_sigma": 0.00014030459728418295,
+      "selected_negative_over_pN": 0.0446682239873665,
+      "selected_over_power_fisher": -209.75857355778413,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.9997112886504151,
+          "J_full_estimate": 1.4142775452699333e-05,
+          "negative_capacity": 1.4142775446072976e-05,
+          "source_level": -4.172118756558396e-05,
+          "optimizer": {
+            "value": 0.0,
+            "used": -4.172118756558395e-05,
+            "slack": -6.776263578034403e-21,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -2.828146772561084e-05,
+          "source_curvature_reserve": 2.8281467725610843e-06,
+          "material_capacity_price": -8.343032975079957e-05,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -8.343032975079956e-05,
+          "material_slack": -1.3550570771866048e-20,
+          "complete_selected": -0.00010888365070384933,
+          "current_identity_error": 0.0,
+          "adverse_row_current": -2.5453320953049753e-05
+        },
+        {
+          "source": 1,
+          "price": 3.9994074901787693,
+          "J_full_estimate": 4.3463540378381494e-05,
+          "negative_capacity": 0.0,
+          "source_level": 2.173177018919075e-06,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 2.173177018919075e-06,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.00017382840893898633,
+          "source_curvature_reserve": 1.7382840893898635e-05,
+          "material_capacity_price": 8.691420446949317e-06,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 8.691420446949317e-06,
+          "complete_selected": 0.00019990267027983428,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.00019121124983288495
+        },
+        {
+          "source": 2,
+          "price": 1.9997112886504151,
+          "J_full_estimate": 1.4142781366109924e-05,
+          "negative_capacity": 1.4142781359483567e-05,
+          "source_level": -4.172120501014521e-05,
+          "optimizer": {
+            "value": 0.0,
+            "used": -4.1721205010145215e-05,
+            "slack": 6.776263578034403e-21,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -2.8281479550724752e-05,
+          "source_curvature_reserve": 2.828147955072476e-06,
+          "material_capacity_price": -8.343036463488563e-05,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -8.343036463488566e-05,
+          "material_slack": 1.3550570771866048e-20,
+          "complete_selected": -0.00010888369623053791,
+          "current_identity_error": 1.3552527156068805e-20,
+          "adverse_row_current": -2.5453331595652275e-05
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p": 0.0002,
+      "c": 4.0,
+      "k": 20000.0,
+      "sigma": 1.8,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.999707516869892,
+      "fisher_over_Uc_kappa_squared": 3.3079157665828655e-05,
+      "complete_selected_over_Uc_kappa_sigma": -5.364352230270734e-05,
+      "adverse_row_over_Uc_kappa_sigma": 5.0247502596504124e-05,
+      "selected_negative_over_pN": 0.13412842090696,
+      "selected_over_power_fisher": -3459.6793413531163,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.9997112886504151,
+          "J_full_estimate": 9.125682153822212e-06,
+          "negative_capacity": 9.125682153819498e-06,
+          "source_level": -2.692076235376738e-05,
+          "optimizer": {
+            "value": 0.0,
+            "used": -2.6920762353767384e-05,
+            "slack": 3.3881317890172014e-21,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -1.824872961963391e-05,
+          "source_curvature_reserve": 1.8248729619633913e-06,
+          "material_capacity_price": -5.383375237790375e-05,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -5.3833752377903765e-05,
+          "material_slack": 6.775285385933024e-21,
+          "complete_selected": -7.025760903557427e-05,
+          "current_identity_error": 1.3552527156068805e-20,
+          "adverse_row_current": -1.642385665767052e-05
+        },
+        {
+          "source": 1,
+          "price": 3.9994074901787693,
+          "J_full_estimate": 1.8888114650624914e-05,
+          "negative_capacity": 0.0,
+          "source_level": 9.444057325312458e-07,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 9.444057325312458e-07,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 7.554126720906462e-05,
+          "source_curvature_reserve": 7.554126720906463e-06,
+          "material_capacity_price": 3.777063360453232e-06,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 3.777063360453232e-06,
+          "complete_selected": 8.687245729042432e-05,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 8.309539392997108e-05
+        },
+        {
+          "source": 2,
+          "price": 1.9997112886504151,
+          "J_full_estimate": 9.125781067059744e-06,
+          "negative_capacity": 9.12578106705703e-06,
+          "source_level": -2.69210541478181e-05,
+          "optimizer": {
+            "value": 0.0,
+            "used": -2.69210541478181e-05,
+            "slack": 0.0,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -1.8248927417551605e-05,
+          "source_curvature_reserve": 1.8248927417551603e-06,
+          "material_capacity_price": -5.383433588176094e-05,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -5.3834335881760935e-05,
+          "material_slack": 0.0,
+          "complete_selected": -7.02583705575574e-05,
+          "current_identity_error": 1.3552527156068805e-20,
+          "adverse_row_current": -1.6424034675796445e-05
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p": 0.0002,
+      "c": 4.0,
+      "k": 20000.0,
+      "sigma": 0.6,
+      "centers": [
+        -70.71067811865476,
+        0.0,
+        70.71067811865476
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.610013339630994,
+      "fisher_over_Uc_kappa_squared": 0.38814087039275985,
+      "complete_selected_over_Uc_kappa_sigma": 6.2246674110560525,
+      "adverse_row_over_Uc_kappa_sigma": 5.943803977708465,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 206.4513739918661,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.6133512662024567,
+          "J_full_estimate": 0.3416649552240733,
+          "negative_capacity": 1.3411004381247492e-05,
+          "source_level": 0.01704301474805992,
+          "optimizer": {
+            "value": 0.00029712130055841975,
+            "used": 0.01704301474806002,
+            "slack": -9.71445146547012e-17,
+            "dual": 0.016924570378510084,
+            "duality_error": 1.7889335846010823e-18
+          },
+          "background_completed": 0.5518813390678864,
+          "source_curvature_reserve": 0.05512255881277644,
+          "material_capacity_price": 0.027496369423689618,
+          "selected_up_excess": 0.02785948253999178,
+          "selected_down_excess": -6.599181574357363e-05,
+          "material_slack": -1.5672822572278528e-16,
+          "complete_selected": 0.6347973886049108,
+          "current_identity_error": 1.1102230246251565e-16,
+          "adverse_row_current": 0.6070038978806628
+        },
+        {
+          "source": 1,
+          "price": 3.2133508261052373,
+          "J_full_estimate": 1.3335511141796952,
+          "negative_capacity": 0.0,
+          "source_level": 0.06667755570898476,
+          "optimizer": {
+            "value": 0.011018073178947336,
+            "used": 0.06667755570898401,
+            "slack": 7.494005416219807e-16,
+            "dual": 0.14086409327049199,
+            "duality_error": 1.0928757898653885e-16
+          },
+          "background_completed": 4.301279424506858,
+          "source_curvature_reserve": 0.42851675744028833,
+          "material_capacity_price": 0.21425837872014417,
+          "selected_up_excess": 0.22527645189908907,
+          "selected_down_excess": 0.0,
+          "material_slack": 2.4080868495047036e-15,
+          "complete_selected": 4.955072633846238,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 4.729796181947147
+        },
+        {
+          "source": 2,
+          "price": 1.6133512662024567,
+          "J_full_estimate": 0.3416649552240696,
+          "negative_capacity": 1.3411004381247492e-05,
+          "source_level": 0.017043014748059738,
+          "optimizer": {
+            "value": 0.0002971213005584155,
+            "used": 0.017043014748059797,
+            "slack": -5.898059818321144e-17,
+            "dual": 0.016924570378510084,
+            "duality_error": 1.2468324983583301e-18
+          },
+          "background_completed": 0.5518813390678803,
+          "source_curvature_reserve": 0.05512255881277584,
+          "material_capacity_price": 0.027496369423689323,
+          "selected_up_excess": 0.027859482539991418,
+          "selected_down_excess": -6.599181574357363e-05,
+          "material_slack": -9.51564227602625e-17,
+          "complete_selected": 0.6347973886049038,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.6070038978806561
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.9266666666666666,
+        0.8666666666666667,
+        0.9266666666666666
+      ]
+    },
+    {
+      "p": 0.0002,
+      "c": 4.0,
+      "k": 20000.0,
+      "sigma": 1.0,
+      "centers": [
+        -70.71067811865476,
+        0.0,
+        70.71067811865476
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.610013339630994,
+      "fisher_over_Uc_kappa_squared": 0.38814087039275985,
+      "complete_selected_over_Uc_kappa_sigma": 6.872325584574402,
+      "adverse_row_over_Uc_kappa_sigma": 6.564790500675691,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 1251.9856562533769,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.6133512662024567,
+          "J_full_estimate": 0.21406099254654512,
+          "negative_capacity": 1.40377548040783e-06,
+          "source_level": 0.010698838300886034,
+          "optimizer": {
+            "value": 0.00017130436748447633,
+            "used": 0.010698838300885225,
+            "slack": 8.083811398051921e-16,
+            "dual": 0.013252972257035422,
+            "duality_error": 1.0733601507606494e-17
+          },
+          "background_completed": 0.34561890774170534,
+          "source_curvature_reserve": 0.03453555733695232,
+          "material_capacity_price": 0.017260984319629823,
+          "selected_up_excess": 0.017439196275106778,
+          "selected_down_excess": -6.907587993778799e-06,
+          "material_slack": 1.3042027354788919e-15,
+          "complete_selected": 0.39758675376577196,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.3801544650786577
+        },
+        {
+          "source": 1,
+          "price": 3.2133508261052373,
+          "J_full_estimate": 1.639918758938683,
+          "negative_capacity": 0.0,
+          "source_level": 0.08199593794693416,
+          "optimizer": {
+            "value": 0.009188791585510923,
+            "used": 0.08199593794693409,
+            "slack": 6.938893903907228e-17,
+            "dual": 0.06266329340522936,
+            "duality_error": 1.734723475976807e-18
+          },
+          "background_completed": 5.277518140642048,
+          "source_curvature_reserve": 0.5269634298781093,
+          "material_capacity_price": 0.26348171493905465,
+          "selected_up_excess": 0.2726705065245653,
+          "selected_down_excess": 0.0,
+          "material_slack": 2.2297100458376885e-16,
+          "complete_selected": 6.0771520770447225,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 5.804481570520157
+        },
+        {
+          "source": 2,
+          "price": 1.6133512662024567,
+          "J_full_estimate": 0.21406099254554087,
+          "negative_capacity": 1.40377548040783e-06,
+          "source_level": 0.01069883830083582,
+          "optimizer": {
+            "value": 0.00017130436748381112,
+            "used": 0.010698838300835043,
+            "slack": 7.771561172376096e-16,
+            "dual": 0.013252972257035422,
+            "duality_error": 1.032702569292443e-17
+          },
+          "background_completed": 0.34561890774008514,
+          "source_curvature_reserve": 0.034535557336790305,
+          "material_capacity_price": 0.01726098431954881,
+          "selected_up_excess": 0.017439196275025153,
+          "selected_down_excess": -6.907587993778799e-06,
+          "material_slack": 1.2538258057822823e-15,
+          "complete_selected": 0.39758675376390806,
+          "current_identity_error": 5.551115123125783e-17,
+          "adverse_row_current": 0.38015446507687545
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.9266666666666666,
+        0.8666666666666667,
+        0.9266666666666666
+      ]
+    },
+    {
+      "p": 0.0002,
+      "c": 4.0,
+      "k": 20000.0,
+      "sigma": 1.4,
+      "centers": [
+        -70.71067811865476,
+        0.0,
+        70.71067811865476
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.610013339630994,
+      "fisher_over_Uc_kappa_squared": 0.38814087039275985,
+      "complete_selected_over_Uc_kappa_sigma": 6.809685539029678,
+      "adverse_row_over_Uc_kappa_sigma": 6.509236019871142,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 6814.228380088417,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.6133512662024567,
+          "J_full_estimate": 0.11056148080357782,
+          "negative_capacity": 1.2612944024661043e-07,
+          "source_level": 0.005527695651858152,
+          "optimizer": {
+            "value": 7.409310694917514e-05,
+            "used": 0.005527695651858098,
+            "slack": 5.377642775528102e-17,
+            "dual": 0.008625549979404179,
+            "duality_error": 4.607859233063394e-19
+          },
+          "background_completed": 0.17845322006793948,
+          "source_curvature_reserve": 0.01783745050476709,
+          "material_capacity_price": 0.008918114779107164,
+          "selected_up_excess": 0.008992828533887241,
+          "selected_down_excess": -6.206478309881918e-07,
+          "material_slack": 8.676026781082757e-17,
+          "complete_selected": 0.20528287845876292,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.19629067057270658
+        },
+        {
+          "source": 1,
+          "price": 3.2133508261052373,
+          "J_full_estimate": 1.7294773865630682,
+          "negative_capacity": 0.0,
+          "source_level": 0.08647386932815342,
+          "optimizer": {
+            "value": 0.004594223960673202,
+            "used": 0.08647386932815171,
+            "slack": 1.7069679003611782e-15,
+            "dual": 0.022320606748434724,
+            "duality_error": 4.0766001685454967e-17
+          },
+          "background_completed": 5.560912920200054,
+          "source_curvature_reserve": 0.5557417588842762,
+          "material_capacity_price": 0.2778708794421381,
+          "selected_up_excess": 0.28246510340280584,
+          "selected_down_excess": 0.0,
+          "material_slack": 5.485086712760714e-15,
+          "complete_selected": 6.3991197824871415,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 6.116654679084331
+        },
+        {
+          "source": 2,
+          "price": 1.6133512662024567,
+          "J_full_estimate": 0.11056148060151248,
+          "negative_capacity": 1.2612944024661043e-07,
+          "source_level": 0.0055276956417548845,
+          "optimizer": {
+            "value": 7.409310686202853e-05,
+            "used": 0.005527695641754791,
+            "slack": 9.367506770274758e-17,
+            "dual": 0.008625549979404179,
+            "duality_error": 8.131516293641283e-19
+          },
+          "background_completed": 0.17845321974193712,
+          "source_curvature_reserve": 0.017837450472166852,
+          "material_capacity_price": 0.008918114762807045,
+          "selected_up_excess": 0.008992828517499912,
+          "selected_down_excess": -6.206478309881918e-07,
+          "material_slack": 1.5113078908982866e-16,
+          "complete_selected": 0.20528287808377302,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.19629067021410396
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.9266666666666666,
+        0.8666666666666667,
+        0.9266666666666666
+      ]
+    },
+    {
+      "p": 0.0002,
+      "c": 4.0,
+      "k": 20000.0,
+      "sigma": 1.8,
+      "centers": [
+        -70.71067811865476,
+        0.0,
+        70.71067811865476
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.610013339630994,
+      "fisher_over_Uc_kappa_squared": 0.38814087039275985,
+      "complete_selected_over_Uc_kappa_sigma": 4.0267644512154055,
+      "adverse_row_over_Uc_kappa_sigma": 3.8505032278147873,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 22132.978107110484,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.6133512662024567,
+          "J_full_estimate": 0.04827044570636569,
+          "negative_capacity": 6.334311240002247e-09,
+          "source_level": 0.0024135032823845645,
+          "optimizer": {
+            "value": 1.831767710755358e-05,
+            "used": 0.0024135032823846036,
+            "slack": -3.903127820947816e-17,
+            "dual": 0.0033182855983912574,
+            "duality_error": 1.2536087619363645e-19
+          },
+          "background_completed": 0.07789006015643335,
+          "source_curvature_reserve": 0.007787718470052204,
+          "material_capacity_price": 0.0038938285766189225,
+          "selected_up_excess": 0.003912177423107172,
+          "selected_down_excess": -3.116938063171315e-08,
+          "material_slack": -6.297116212076195e-17,
+          "complete_selected": 0.08958992488021203,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.08567777862648555
+        },
+        {
+          "source": 1,
+          "price": 3.2133508261052373,
+          "J_full_estimate": 1.040583516877714,
+          "negative_capacity": 0.0,
+          "source_level": 0.0520291758438857,
+          "optimizer": {
+            "value": 0.0012489374089544906,
+            "used": 0.052029175843886374,
+            "slack": -6.730727086790012e-16,
+            "dual": 0.009226360416168644,
+            "duality_error": 5.854691731421724e-18
+          },
+          "background_completed": 3.344771717423121,
+          "source_curvature_reserve": 0.3343759903590495,
+          "material_capacity_price": 0.16718799517952476,
+          "selected_up_excess": 0.16843693258848144,
+          "selected_down_excess": 0.0,
+          "material_slack": -2.162818744462558e-15,
+          "complete_selected": 3.8475846403706497,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 3.6791477077821706
+        },
+        {
+          "source": 2,
+          "price": 1.6133512662024567,
+          "J_full_estimate": 0.048270424733446324,
+          "negative_capacity": 6.334311240002247e-09,
+          "source_level": 0.0024135022337385963,
+          "optimizer": {
+            "value": 1.8317673627846752e-05,
+            "used": 0.002413502233738628,
+            "slack": -3.165870343657673e-17,
+            "dual": 0.0033182855983912574,
+            "duality_error": 1.0503208545953324e-19
+          },
+          "background_completed": 0.07789002631974734,
+          "source_curvature_reserve": 0.007787715086383601,
+          "material_capacity_price": 0.003893826884784622,
+          "selected_up_excess": 0.0039121757277931525,
+          "selected_down_excess": -3.116938063171315e-08,
+          "material_slack": -5.1076609275729136e-17,
+          "complete_selected": 0.08958988596454341,
+          "current_identity_error": 1.3877787807814457e-17,
+          "adverse_row_current": 0.08567774140613094
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.9266666666666666,
+        0.8666666666666667,
+        0.9266666666666666
+      ]
+    },
+    {
+      "p": 2e-05,
+      "c": 4.0,
+      "k": 199999.99999999997,
+      "sigma": 0.6,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.999970749449172,
+      "fisher_over_Uc_kappa_squared": 3.3090855682750692e-06,
+      "complete_selected_over_Uc_kappa_sigma": 0.004377896917119031,
+      "adverse_row_over_Uc_kappa_sigma": 0.00424641268836837,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 33981.96866748906,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.9999711267944462,
+          "J_full_estimate": 5.2885508187194085e-06,
+          "negative_capacity": 5.2882106334721814e-06,
+          "source_level": -1.5600204359480574e-05,
+          "optimizer": {
+            "value": 0.0,
+            "used": -1.5600204359480567e-05,
+            "slack": -6.776263578034403e-21,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -1.0576948940023943e-05,
+          "source_curvature_reserve": 1.0576948940023947e-06,
+          "material_capacity_price": -3.1199958291053997e-05,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -3.1199958291053976e-05,
+          "material_slack": -1.355233150361763e-20,
+          "complete_selected": -4.071921233707554e-05,
+          "current_identity_error": 6.776263578034403e-21,
+          "adverse_row_current": -9.519254046021548e-06
+        },
+        {
+          "source": 1,
+          "price": 3.9999407442077697,
+          "J_full_estimate": 0.0009694350876265583,
+          "negative_capacity": 0.0,
+          "source_level": 4.847175438132792e-05,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 4.847175438132792e-05,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.0038776829058621014,
+          "source_curvature_reserve": 0.00038776829058621,
+          "material_capacity_price": 0.000193884145293105,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 0.000193884145293105,
+          "complete_selected": 0.0044593353417414165,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.004265451196448312
+        },
+        {
+          "source": 2,
+          "price": 1.9999711267944462,
+          "J_full_estimate": 5.2885508119965275e-06,
+          "negative_capacity": 5.2882106267493004e-06,
+          "source_level": -1.5600204339648077e-05,
+          "optimizer": {
+            "value": 0.0,
+            "used": -1.5600204339648073e-05,
+            "slack": -3.3881317890172014e-21,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -1.0576948926578375e-05,
+          "source_curvature_reserve": 1.057694892657838e-06,
+          "material_capacity_price": -3.119995825138957e-05,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -3.1199958251389565e-05,
+          "material_slack": -6.776165751808815e-21,
+          "complete_selected": -4.0719212285310107e-05,
+          "current_identity_error": 0.0,
+          "adverse_row_current": -9.519254033920537e-06
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p": 2e-05,
+      "c": 4.0,
+      "k": 199999.99999999997,
+      "sigma": 1.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.999970749449172,
+      "fisher_over_Uc_kappa_squared": 3.3090855682750692e-06,
+      "complete_selected_over_Uc_kappa_sigma": 9.350592538056194e-05,
+      "adverse_row_over_Uc_kappa_sigma": 0.00011687897857396457,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 6318.531241818255,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.9999711267944462,
+          "J_full_estimate": 2.465216095064025e-06,
+          "negative_capacity": 2.4652159802596174e-06,
+          "source_level": -7.272387136025651e-06,
+          "optimizer": {
+            "value": 0.0,
+            "used": -7.272387136025651e-06,
+            "slack": 0.0,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -4.930361011437001e-06,
+          "source_curvature_reserve": 4.930361011437003e-07,
+          "material_capacity_price": -1.4544564294922657e-05,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -1.4544564294922657e-05,
+          "material_slack": 0.0,
+          "complete_selected": -1.8981889205215956e-05,
+          "current_identity_error": 0.0,
+          "adverse_row_current": -4.4373249102933e-06
+        },
+        {
+          "source": 1,
+          "price": 3.9999407442077697,
+          "J_full_estimate": 2.8580793387133014e-05,
+          "negative_capacity": 0.0,
+          "source_level": 1.4290396693566509e-06,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 1.4290396693566509e-06,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 0.00011432147997097736,
+          "source_curvature_reserve": 1.1432147997097735e-05,
+          "material_capacity_price": 5.716073998548867e-06,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 5.716073998548867e-06,
+          "complete_selected": 0.00013146970196662396,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.0001257536279680751
+        },
+        {
+          "source": 2,
+          "price": 1.9999711267944462,
+          "J_full_estimate": 2.4652158581294498e-06,
+          "negative_capacity": 2.4652157433250423e-06,
+          "source_level": -7.2723864370686536e-06,
+          "optimizer": {
+            "value": 0.0,
+            "used": -7.272386437068655e-06,
+            "slack": 1.6940658945086007e-21,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -4.930360537574693e-06,
+          "source_curvature_reserve": 4.930360537574694e-07,
+          "material_capacity_price": -1.4544562897028842e-05,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -1.4544562897028847e-05,
+          "material_slack": 3.3880828759044076e-21,
+          "complete_selected": -1.8981887380846064e-05,
+          "current_identity_error": 3.3881317890172014e-21,
+          "adverse_row_current": -4.437324483817223e-06
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p": 2e-05,
+      "c": 4.0,
+      "k": 199999.99999999997,
+      "sigma": 1.4,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.999970749449172,
+      "fisher_over_Uc_kappa_squared": 3.3090855682750692e-06,
+      "complete_selected_over_Uc_kappa_sigma": -1.4673428102131639e-06,
+      "adverse_row_over_Uc_kappa_sigma": 1.4343749816923318e-05,
+      "selected_negative_over_pN": 0.03668410677049393,
+      "selected_over_power_fisher": -863.1824342931947,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.9999711267944462,
+          "J_full_estimate": 1.4148199652600113e-06,
+          "negative_capacity": 1.4148199652265054e-06,
+          "source_level": -4.1737188974165155e-06,
+          "optimizer": {
+            "value": 0.0,
+            "used": -4.173718897416517e-06,
+            "slack": 1.6940658945086007e-21,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -2.8295990801323443e-06,
+          "source_curvature_reserve": 2.8295990801323444e-07,
+          "material_capacity_price": -8.347317286189382e-06,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -8.347317286189387e-06,
+          "material_slack": 3.3880828759044076e-21,
+          "complete_selected": -1.0893956458308492e-05,
+          "current_identity_error": 1.6940658945086007e-21,
+          "adverse_row_current": -2.54663917211911e-06
+        },
+        {
+          "source": 1,
+          "price": 3.9999407442077697,
+          "J_full_estimate": 4.4175689826303e-06,
+          "negative_capacity": 0.0,
+          "source_level": 2.2087844913151504e-07,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 2.2087844913151504e-07,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 1.7670014163971403e-05,
+          "source_curvature_reserve": 1.7670014163971405e-06,
+          "material_capacity_price": 8.835007081985703e-07,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 8.835007081985703e-07,
+          "complete_selected": 2.0320516288567113e-05,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 1.9437015580368542e-05
+        },
+        {
+          "source": 2,
+          "price": 1.9999711267944462,
+          "J_full_estimate": 1.4148129758296653e-06,
+          "negative_capacity": 1.4148129757961595e-06,
+          "source_level": -4.173698278596995e-06,
+          "optimizer": {
+            "value": 0.0,
+            "used": -4.173698278596993e-06,
+            "slack": -1.6940658945086007e-21,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -2.8295851014734597e-06,
+          "source_curvature_reserve": 2.8295851014734597e-07,
+          "material_capacity_price": -8.347276049145673e-06,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -8.347276049145668e-06,
+          "material_slack": -3.3880828759044076e-21,
+          "complete_selected": -1.0893902640471786e-05,
+          "current_identity_error": 0.0,
+          "adverse_row_current": -2.5466265913261135e-06
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p": 2e-05,
+      "c": 4.0,
+      "k": 199999.99999999997,
+      "sigma": 1.8,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.999970749449172,
+      "fisher_over_Uc_kappa_squared": 3.3090855682750692e-06,
+      "complete_selected_over_Uc_kappa_sigma": -5.365053150737655e-06,
+      "adverse_row_over_Uc_kappa_sigma": 5.029411045770209e-06,
+      "selected_negative_over_pN": 0.13412829043162972,
+      "selected_over_power_fisher": -27475.084398154904,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.9999711267944462,
+          "J_full_estimate": 9.129906377767181e-07,
+          "negative_capacity": 9.129906377767126e-07,
+          "source_level": -2.693322381441302e-06,
+          "optimizer": {
+            "value": 0.0,
+            "used": -2.6933223814413007e-06,
+            "slack": -1.2705494208814505e-21,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -1.825954914587083e-06,
+          "source_curvature_reserve": 1.8259549145870832e-07,
+          "material_capacity_price": -5.386566998031862e-06,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -5.38656699803186e-06,
+          "material_slack": -2.5410621569283056e-21,
+          "complete_selected": -7.029926421160237e-06,
+          "current_identity_error": 0.0,
+          "adverse_row_current": -1.6433594231283747e-06
+        },
+        {
+          "source": 1,
+          "price": 3.9999407442077697,
+          "J_full_estimate": 1.8900108392942187e-06,
+          "negative_capacity": 0.0,
+          "source_level": 9.450054196471094e-08,
+          "optimizer": {
+            "value": 0.0,
+            "used": 0.0,
+            "slack": 9.450054196471094e-08,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": 7.559931363087268e-06,
+          "source_curvature_reserve": 7.559931363087269e-07,
+          "material_capacity_price": 3.7799656815436346e-07,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": 0.0,
+          "material_slack": 3.7799656815436346e-07,
+          "complete_selected": 8.693921067550358e-06,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 8.315924499395994e-06
+        },
+        {
+          "source": 2,
+          "price": 1.9999711267944462,
+          "J_full_estimate": 9.12876529112174e-07,
+          "negative_capacity": 9.128765291121685e-07,
+          "source_level": -2.692985760880897e-06,
+          "optimizer": {
+            "value": 0.0,
+            "used": -2.692985760880893e-06,
+            "slack": -3.8116482626443515e-21,
+            "dual": 0.0,
+            "duality_error": 0.0
+          },
+          "background_completed": -1.825726700552678e-06,
+          "source_curvature_reserve": 1.8257267005526779e-07,
+          "material_capacity_price": -5.385893766630366e-06,
+          "selected_up_excess": 0.0,
+          "selected_down_excess": -5.3858937666303585e-06,
+          "material_slack": -7.623186470784917e-21,
+          "complete_selected": -7.029047797127776e-06,
+          "current_identity_error": 0.0,
+          "adverse_row_current": -1.6431540304974103e-06
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p": 2e-05,
+      "c": 4.0,
+      "k": 199999.99999999997,
+      "sigma": 0.6,
+      "centers": [
+        -223.60679774997894,
+        0.0,
+        223.60679774997894
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.607618852197843,
+      "fisher_over_Uc_kappa_squared": 0.3881757446201317,
+      "complete_selected_over_Uc_kappa_sigma": 8.50400936565065,
+      "adverse_row_over_Uc_kappa_sigma": 8.12233785021104,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 562.7122068418884,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.6086925695155796,
+          "J_full_estimate": 0.3824586333561267,
+          "negative_capacity": 9.699046860631396e-07,
+          "source_level": 0.019120021953748144,
+          "optimizer": {
+            "value": 0.0003072653742120744,
+            "used": 0.019120021953747582,
+            "slack": 5.620504062164855e-16,
+            "dual": 0.014052843983007601,
+            "duality_error": 8.185726402265558e-18
+          },
+          "background_completed": 0.6156234341526973,
+          "source_curvature_reserve": 0.06152583616270844,
+          "material_capacity_price": 0.030758237245969395,
+          "selected_up_excess": 0.031070261469488464,
+          "selected_down_excess": -4.758849307904747e-06,
+          "material_slack": 9.041663121736734e-16,
+          "complete_selected": 0.7082147729355872,
+          "current_identity_error": 1.1102230246251565e-16,
+          "adverse_row_current": 0.6771492703154057
+        },
+        {
+          "source": 1,
+          "price": 3.2130902669849024,
+          "J_full_estimate": 1.9122890981716156,
+          "negative_capacity": 0.0,
+          "source_level": 0.09561445490858078,
+          "optimizer": {
+            "value": 0.01232263574941821,
+            "used": 0.09561445490857971,
+            "slack": 1.0685896612017132e-15,
+            "dual": 0.08207188718330638,
+            "duality_error": 8.673617379884035e-17
+          },
+          "background_completed": 6.15360356068058,
+          "source_curvature_reserve": 0.6144357488996555,
+          "material_capacity_price": 0.30721787444982773,
+          "selected_up_excess": 0.31954051019924246,
+          "selected_down_excess": 0.0,
+          "material_slack": 3.433475039807919e-15,
+          "complete_selected": 7.0875798197794815,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 6.768039309580235
+        },
+        {
+          "source": 2,
+          "price": 1.6086925695155796,
+          "J_full_estimate": 0.382458633356123,
+          "negative_capacity": 9.699046860631396e-07,
+          "source_level": 0.019120021953747963,
+          "optimizer": {
+            "value": 0.0003072653742120713,
+            "used": 0.01912002195374736,
+            "slack": 6.036837696399289e-16,
+            "dual": 0.014052843983007601,
+            "duality_error": 8.72782748850831e-18
+          },
+          "background_completed": 0.6156234341526915,
+          "source_curvature_reserve": 0.06152583616270785,
+          "material_capacity_price": 0.030758237245969103,
+          "selected_up_excess": 0.031070261469488103,
+          "selected_down_excess": -4.758849307904747e-06,
+          "material_slack": 9.711415945569084e-16,
+          "complete_selected": 0.7082147729355807,
+          "current_identity_error": 1.1102230246251565e-16,
+          "adverse_row_current": 0.6771492703153994
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.905,
+        0.8366666666666667,
+        0.905
+      ]
+    },
+    {
+      "p": 2e-05,
+      "c": 4.0,
+      "k": 199999.99999999997,
+      "sigma": 1.0,
+      "centers": [
+        -223.60679774997894,
+        0.0,
+        223.60679774997894
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.607618852197843,
+      "fisher_over_Uc_kappa_squared": 0.3881757446201317,
+      "complete_selected_over_Uc_kappa_sigma": 11.72772290704787,
+      "adverse_row_over_Uc_kappa_sigma": 11.21177283826757,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 6755.699191638891,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.6086925695155796,
+          "J_full_estimate": 0.22735570656816648,
+          "negative_capacity": 6.941918884572247e-08,
+          "source_level": 0.011367577070841788,
+          "optimizer": {
+            "value": 0.00013281048978269874,
+            "used": 0.011367577070841796,
+            "slack": -8.673617379884035e-18,
+            "dual": 0.006871554115085776,
+            "duality_error": 5.421010862427522e-20
+          },
+          "background_completed": 0.3658376224692933,
+          "source_curvature_reserve": 0.03657454357931739,
+          "material_capacity_price": 0.01828693676725886,
+          "selected_up_excess": 0.01842008786314807,
+          "selected_down_excess": -3.4060610649763317e-07,
+          "material_slack": -1.3953183829840637e-17,
+          "complete_selected": 0.4208319133056522,
+          "current_identity_error": 5.551115123125783e-17,
+          "adverse_row_current": 0.4024121660486107
+        },
+        {
+          "source": 1,
+          "price": 3.2130902669849024,
+          "J_full_estimate": 2.9435242170902804,
+          "negative_capacity": 0.0,
+          "source_level": 0.14717621085451402,
+          "optimizer": {
+            "value": 0.0062201236379760575,
+            "used": 0.14717621085451177,
+            "slack": 2.248201624865942e-15,
+            "dual": 0.013043799890416485,
+            "duality_error": 2.862293735361732e-17
+          },
+          "background_completed": 9.461167604916202,
+          "source_curvature_reserve": 0.9457809012567135,
+          "material_capacity_price": 0.4728904506283567,
+          "selected_up_excess": 0.4791105742663256,
+          "selected_down_excess": 0.0,
+          "material_slack": 7.223674759076401e-15,
+          "complete_selected": 10.886059080439248,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 10.406948506172915
+        },
+        {
+          "source": 2,
+          "price": 1.6086925695155796,
+          "J_full_estimate": 0.22735570656671608,
+          "negative_capacity": 6.941918884572247e-08,
+          "source_level": 0.011367577070769267,
+          "optimizer": {
+            "value": 0.00013281048978220058,
+            "used": 0.011367577070769299,
+            "slack": -3.122502256758253e-17,
+            "dual": 0.006871554115085776,
+            "duality_error": 2.168404344971009e-19
+          },
+          "background_completed": 0.36583762246696017,
+          "source_curvature_reserve": 0.03657454357908406,
+          "material_capacity_price": 0.018286936767142197,
+          "selected_up_excess": 0.018420087863030944,
+          "selected_down_excess": -3.4060610649763317e-07,
+          "material_slack": -5.0231461787426296e-17,
+          "complete_selected": 0.42083191330296865,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.40241216604604424
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.905,
+        0.8366666666666667,
+        0.905
+      ]
+    },
+    {
+      "p": 2e-05,
+      "c": 4.0,
+      "k": 199999.99999999997,
+      "sigma": 1.4,
+      "centers": [
+        -223.60679774997894,
+        0.0,
+        223.60679774997894
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.607618852197843,
+      "fisher_over_Uc_kappa_squared": 0.3881757446201317,
+      "complete_selected_over_Uc_kappa_sigma": 14.846551715420672,
+      "adverse_row_over_Uc_kappa_sigma": 14.198852913907048,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 74451.97171534835,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.6086925695155796,
+          "J_full_estimate": 0.11343722626079643,
+          "negative_capacity": 4.2860518997163386e-09,
+          "source_level": 0.005671848454884123,
+          "optimizer": {
+            "value": 3.395900942926559e-05,
+            "used": 0.005671848454884341,
+            "slack": -2.185751579730777e-16,
+            "dual": 0.0018779482875808662,
+            "duality_error": 4.336808689942018e-19
+          },
+          "background_completed": 0.18250418589760742,
+          "source_curvature_reserve": 0.01824856229922008,
+          "material_capacity_price": 0.009124260464790509,
+          "selected_up_excess": 0.009158240503786651,
+          "selected_down_excess": -2.102956652307702e-08,
+          "material_slack": -3.5162023251198407e-16,
+          "complete_selected": 0.20991096767104728,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.2007527481968275
+        },
+        {
+          "source": 1,
+          "price": 3.2130902669849024,
+          "J_full_estimate": 3.9033668187192756,
+          "negative_capacity": 0.0,
+          "source_level": 0.1951683409359638,
+          "optimizer": {
+            "value": 0.002288865918418138,
+            "used": 0.19516834093596253,
+            "slack": 1.27675647831893e-15,
+            "dual": 0.003477260826449835,
+            "duality_error": 4.7704895589362195e-18
+          },
+          "background_completed": 12.543160424982357,
+          "source_curvature_reserve": 1.2541869933698728,
+          "material_capacity_price": 0.6270934966849364,
+          "selected_up_excess": 0.6293823626033505,
+          "selected_down_excess": 0.0,
+          "material_slack": 4.102333813796475e-15,
+          "complete_selected": 14.426729780955585,
+          "current_identity_error": 1.7763568394002505e-15,
+          "adverse_row_current": 13.79734741835223
+        },
+        {
+          "source": 2,
+          "price": 1.6086925695155796,
+          "J_full_estimate": 0.11343722578676084,
+          "negative_capacity": 4.2860518997163386e-09,
+          "source_level": 0.0056718484311823435,
+          "optimizer": {
+            "value": 3.39590093847549e-05,
+            "used": 0.0056718484311825785,
+            "slack": -2.3505503099485736e-16,
+            "dual": 0.0018779482875808662,
+            "duality_error": 4.607859233063394e-19
+          },
+          "background_completed": 0.18250418513502992,
+          "source_curvature_reserve": 0.018248562222962325,
+          "material_capacity_price": 0.009124260426661633,
+          "selected_up_excess": 0.009158240465613289,
+          "selected_down_excess": -2.102956652307702e-08,
+          "material_slack": -3.7813128178868127e-16,
+          "complete_selected": 0.20991096679403864,
+          "current_identity_error": 2.7755575615628914e-17,
+          "adverse_row_current": 0.20075274735799226
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.905,
+        0.8366666666666667,
+        0.905
+      ]
+    },
+    {
+      "p": 2e-05,
+      "c": 4.0,
+      "k": 199999.99999999997,
+      "sigma": 1.8,
+      "centers": [
+        -223.60679774997894,
+        0.0,
+        223.60679774997894
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "delta": 0.1,
+      "kappa_headroom": 0.025,
+      "reference_excess": 3.0,
+      "selected_excess_upper": 3.05,
+      "N_over_Uc": 1.607618852197843,
+      "fisher_over_Uc_kappa_squared": 0.3881757446201317,
+      "complete_selected_over_Uc_kappa_sigma": 10.925485426289686,
+      "adverse_row_over_Uc_kappa_sigma": 10.449909900235477,
+      "selected_negative_over_pN": 0.0,
+      "selected_over_power_fisher": 476963.72579814534,
+      "sources": [
+        {
+          "source": 0,
+          "price": 1.6086925695155796,
+          "J_full_estimate": 0.04618510930268904,
+          "negative_capacity": 1.4845922226667918e-10,
+          "source_level": 0.0023092550197567857,
+          "optimizer": {
+            "value": 4.4126596981564786e-06,
+            "used": 0.0023092550197567536,
+            "slack": 3.209238430557093e-17,
+            "dual": 0.00043244366440692295,
+            "duality_error": 1.3552527156068805e-20
+          },
+          "background_completed": 0.07429983559833662,
+          "source_curvature_reserve": 0.007429764215750073,
+          "material_capacity_price": 0.0037148813913992942,
+          "selected_up_excess": 0.003719294779514404,
+          "selected_down_excess": -7.284170055962293e-10,
+          "material_slack": 5.162678017041036e-17,
+          "complete_selected": 0.08544889386518414,
+          "current_identity_error": 1.3877787807814457e-17,
+          "adverse_row_current": 0.0817295998140867
+        },
+        {
+          "source": 1,
+          "price": 3.2130902669849024,
+          "J_full_estimate": 2.9102743973359164,
+          "negative_capacity": 0.0,
+          "source_level": 0.14551371986679582,
+          "optimizer": {
+            "value": 0.0005882270998022355,
+            "used": 0.14551371986679645,
+            "slack": -6.38378239159465e-16,
+            "dual": 0.0012753722422721436,
+            "duality_error": 7.589415207398531e-19
+          },
+          "background_completed": 9.351353402157557,
+          "source_curvature_reserve": 0.9350974340335386,
+          "material_capacity_price": 0.46754871701676926,
+          "selected_up_excess": 0.46813694411657353,
+          "selected_down_excess": 0.0,
+          "material_slack": -2.0511669068982375e-15,
+          "complete_selected": 10.754587780307666,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 10.286450836191095
+        },
+        {
+          "source": 2,
+          "price": 1.6086925695155796,
+          "J_full_estimate": 0.04618503268270882,
+          "negative_capacity": 1.4845922226667918e-10,
+          "source_level": 0.0023092511887577746,
+          "optimizer": {
+            "value": 4.412658041465239e-06,
+            "used": 0.0023092511887577356,
+            "slack": 3.903127820947816e-17,
+            "dual": 0.00043244366440692295,
+            "duality_error": 1.5246593050577406e-20
+          },
+          "background_completed": 0.07429971234034377,
+          "source_curvature_reserve": 0.007429751889950788,
+          "material_capacity_price": 0.0037148752284996514,
+          "selected_up_excess": 0.0037192886149580587,
+          "selected_down_excess": -7.284170055962293e-10,
+          "material_slack": 6.278932723428287e-17,
+          "complete_selected": 0.08544875211683568,
+          "current_identity_error": 0.0,
+          "adverse_row_current": 0.08172946423029456
+        }
+      ],
+      "receivers": "paired_full_Euler_level_maximum_mean_with_true_caps",
+      "core_control_scope": "aggregate_quadratic_core_node_included_in_finite_knapsack",
+      "level_interior_fractions": [
+        0.905,
+        0.8366666666666667,
+        0.905
+      ]
+    }
+  ]
+}

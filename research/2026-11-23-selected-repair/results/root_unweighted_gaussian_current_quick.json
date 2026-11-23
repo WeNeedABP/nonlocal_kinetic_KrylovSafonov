@@ -1,0 +1,3198 @@
+{
+  "status": "floating_point_diagnostic_not_proof",
+  "base": "unweighted_P_equals_Kmu",
+  "quadrature": {
+    "split_gauss_legendre": 40,
+    "gaussian_radius": 12.0,
+    "logarithmic_mark_order": 240
+  },
+  "identities": [
+    {
+      "p": 0.02,
+      "separation": 1.0,
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "N": 1.9709962130652001,
+      "base_sum": 1.9315762888038959,
+      "colored_sum": 0.039419924261304015,
+      "base_relative_error": 1.1495513079761897e-16,
+      "colored_relative_error": 3.520500880677081e-16,
+      "fisher": 0.0031812158149077093,
+      "twice_covariance_derivative": 0.0031812158907129624,
+      "fisher_relative_error": 2.3829019326025196e-08
+    },
+    {
+      "p": 0.02,
+      "separation": 1.0,
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "N": 1.9713373606902918,
+      "base_sum": 1.9319106134764858,
+      "colored_sum": 0.03942674721380583,
+      "base_relative_error": 0.0,
+      "colored_relative_error": 1.759945822128962e-16,
+      "fisher": 0.00228088562858432,
+      "twice_covariance_derivative": 0.0022808857691458684,
+      "fisher_relative_error": 6.162586442309343e-08
+    },
+    {
+      "p": 0.02,
+      "separation": 1.0,
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "N": 2.5968314107003625,
+      "base_sum": 2.544894782486355,
+      "colored_sum": 0.051936628214007255,
+      "base_relative_error": 0.0,
+      "colored_relative_error": 1.3360308788847823e-16,
+      "fisher": 0.021218508838770002,
+      "twice_covariance_derivative": 0.021218508816644995,
+      "fisher_relative_error": 1.0427220336723242e-09
+    },
+    {
+      "p": 0.02,
+      "separation": 7.0710678118654755,
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "N": 1.646906728184485,
+      "base_sum": 1.613968593620795,
+      "colored_sum": 0.03293813456368977,
+      "base_relative_error": 1.3757678173086005e-16,
+      "colored_relative_error": 2.1066444702537945e-15,
+      "fisher": 0.3840607236898633,
+      "twice_covariance_derivative": 0.3840607235572335,
+      "fisher_relative_error": 3.453356288859423e-10
+    },
+    {
+      "p": 0.02,
+      "separation": 7.0710678118654755,
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "N": 1.6713772589810962,
+      "base_sum": 1.637949713801474,
+      "colored_sum": 0.033427545179622056,
+      "base_relative_error": 1.3556252860150013e-16,
+      "colored_relative_error": 3.9440223164998945e-15,
+      "fisher": 0.37906411340458535,
+      "twice_covariance_derivative": 0.37906411318733285,
+      "fisher_relative_error": 5.731286241301641e-10
+    },
+    {
+      "p": 0.02,
+      "separation": 7.0710678118654755,
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "N": 1.8637669128261447,
+      "base_sum": 1.826491574569622,
+      "colored_sum": 0.037275338256522905,
+      "base_relative_error": 1.2156891825649507e-16,
+      "colored_relative_error": 1.8615240608025805e-16,
+      "fisher": 0.6298215965198404,
+      "twice_covariance_derivative": 0.6298215964539722,
+      "fisher_relative_error": 1.0458231370175957e-10
+    },
+    {
+      "p": 0.002,
+      "separation": 1.0,
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "N": 1.9970774050360176,
+      "base_sum": 1.9930832502259455,
+      "colored_sum": 0.0039941548100720335,
+      "base_relative_error": 0.0,
+      "colored_relative_error": 4.343155331892409e-16,
+      "fisher": 0.00032962357458891624,
+      "twice_covariance_derivative": 0.000329623595085593,
+      "fisher_relative_error": 6.218207180654268e-08
+    },
+    {
+      "p": 0.002,
+      "separation": 1.0,
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "N": 1.9971130739937455,
+      "base_sum": 1.993118847845758,
+      "colored_sum": 0.003994226147987494,
+      "base_relative_error": 0.0,
+      "colored_relative_error": 6.514616643016778e-16,
+      "fisher": 0.00023521942201033122,
+      "twice_covariance_derivative": 0.00023521942171811358,
+      "fisher_relative_error": 1.2423193479423244e-09
+    },
+    {
+      "p": 0.002,
+      "separation": 1.0,
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "N": 2.659461553107533,
+      "base_sum": 2.654142630001318,
+      "colored_sum": 0.005318923106215066,
+      "base_relative_error": 0.0,
+      "colored_relative_error": 0.0,
+      "fisher": 0.002264549511465501,
+      "twice_covariance_derivative": 0.0022645497033124684,
+      "fisher_relative_error": 8.471749749531991e-08
+    },
+    {
+      "p": 0.002,
+      "separation": 22.360679774997898,
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "N": 1.6179604485933867,
+      "base_sum": 1.6147245276962,
+      "colored_sum": 0.003235920897966933,
+      "base_relative_error": 0.0,
+      "colored_relative_error": 2.410934574864438e-10,
+      "fisher": 0.38779337118012286,
+      "twice_covariance_derivative": 0.3877933836493596,
+      "fisher_relative_error": 3.215433187085228e-08
+    },
+    {
+      "p": 0.002,
+      "separation": 22.360679774997898,
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "N": 1.6274409440721083,
+      "base_sum": 1.6241860621839637,
+      "colored_sum": 0.003254881889665437,
+      "base_relative_error": 2.734226208374904e-16,
+      "colored_relative_error": 4.67365852809736e-10,
+      "fisher": 0.3872847527077829,
+      "twice_covariance_derivative": 0.38728477731453376,
+      "fisher_relative_error": 6.353658564426288e-08
+    },
+    {
+      "p": 0.002,
+      "separation": 22.360679774997898,
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "N": 1.8547479328365906,
+      "base_sum": 1.8510384369709172,
+      "colored_sum": 0.0037094958656731973,
+      "base_relative_error": 1.199567769583382e-16,
+      "colored_relative_error": 4.3257069784800745e-15,
+      "fisher": 0.6327508805292993,
+      "twice_covariance_derivative": 0.632750880336097,
+      "fisher_relative_error": 3.0533696267476105e-10
+    }
+  ],
+  "rows": [
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9709962130652001,
+      "Z_over_Uc": 0.9709962130652001,
+      "fisher_over_Uc_kappa_squared": 0.0031812158149077093,
+      "physical_min_over_Uc_kappa_sigma": 0.022153469996953994,
+      "physical_over_power_fisher": 49.24176721444266,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.482769310480952,
+          "colored": 0.009856776800620056,
+          "colored_logderivative": 0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174893,
+          "core": -0.001446623489582789
+        },
+        {
+          "base": 0.9660376678419919,
+          "colored": 0.019706370660063904,
+          "colored_logderivative": 4.336808689942018e-19,
+          "colored_second_ratio": 0.4858942311750698,
+          "core": 0.005599439803419822
+        },
+        {
+          "base": 0.482769310480952,
+          "colored": 0.009856776800620056,
+          "colored_logderivative": -0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174894,
+          "core": -0.0014466234895827892
+        }
+      ],
+      "core": 0.0027061928242542435,
+      "tail": 6.706137180791557,
+      "w_core": 0.0001,
+      "w_tail": 300000.0
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9709962130652001,
+      "Z_over_Uc": 0.9709962130652001,
+      "fisher_over_Uc_kappa_squared": 0.0031812158149077093,
+      "physical_min_over_Uc_kappa_sigma": 0.0034398276513952497,
+      "physical_over_power_fisher": 36.56087275746824,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.482769310480952,
+          "colored": 0.009856776800620056,
+          "colored_logderivative": 0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174893,
+          "core": -0.001446623489582789
+        },
+        {
+          "base": 0.9660376678419919,
+          "colored": 0.019706370660063904,
+          "colored_logderivative": 4.336808689942018e-19,
+          "colored_second_ratio": 0.4858942311750698,
+          "core": 0.005599439803419822
+        },
+        {
+          "base": 0.482769310480952,
+          "colored": 0.009856776800620056,
+          "colored_logderivative": -0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174894,
+          "core": -0.0014466234895827892
+        }
+      ],
+      "core": 0.0027061928242542435,
+      "tail": 6.706137180791557,
+      "w_core": 0.0001,
+      "w_tail": 300000.0
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9709962130652001,
+      "Z_over_Uc": 0.9709962130652001,
+      "fisher_over_Uc_kappa_squared": 0.0031812158149077093,
+      "physical_min_over_Uc_kappa_sigma": -0.02977200123852764,
+      "physical_over_power_fisher": -66.17590628904858,
+      "negative_physical_over_pN": 0.7552526240582582,
+      "source_tests": [
+        {
+          "base": 0.482769310480952,
+          "colored": 0.009856776800620056,
+          "colored_logderivative": 0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174893,
+          "core": -0.001446623489582789
+        },
+        {
+          "base": 0.9660376678419919,
+          "colored": 0.019706370660063904,
+          "colored_logderivative": 4.336808689942018e-19,
+          "colored_second_ratio": 0.4858942311750698,
+          "core": 0.005599439803419822
+        },
+        {
+          "base": 0.482769310480952,
+          "colored": 0.009856776800620056,
+          "colored_logderivative": -0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174894,
+          "core": -0.0014466234895827892
+        }
+      ],
+      "core": -0.0059735481132424904,
+      "tail": 3.7842356883242156,
+      "w_core": 0.0001,
+      "w_tail": 300000.0
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9709962130652001,
+      "Z_over_Uc": 0.9709962130652001,
+      "fisher_over_Uc_kappa_squared": 0.0031812158149077093,
+      "physical_min_over_Uc_kappa_sigma": -0.007805321398414722,
+      "physical_over_power_fisher": -82.96036644825338,
+      "negative_physical_over_pN": 0.1980044747593973,
+      "source_tests": [
+        {
+          "base": 0.482769310480952,
+          "colored": 0.009856776800620056,
+          "colored_logderivative": 0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174893,
+          "core": -0.001446623489582789
+        },
+        {
+          "base": 0.9660376678419919,
+          "colored": 0.019706370660063904,
+          "colored_logderivative": 4.336808689942018e-19,
+          "colored_second_ratio": 0.4858942311750698,
+          "core": 0.005599439803419822
+        },
+        {
+          "base": 0.482769310480952,
+          "colored": 0.009856776800620056,
+          "colored_logderivative": -0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174894,
+          "core": -0.0014466234895827892
+        }
+      ],
+      "core": -0.0059735481132424904,
+      "tail": 3.7842356883242156,
+      "w_core": 0.0001,
+      "w_tail": 300000.0
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9713373606902918,
+      "Z_over_Uc": 0.9713373606902918,
+      "fisher_over_Uc_kappa_squared": 0.00228088562858432,
+      "physical_min_over_Uc_kappa_sigma": 0.0032813403202282395,
+      "physical_over_power_fisher": 10.172618752718185,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.48351297386974423,
+          "colored": 0.01921955985593396,
+          "colored_logderivative": 0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174893,
+          "core": -0.0009865406059510113
+        },
+        {
+          "base": 0.9648846657369976,
+          "colored": 0.000987627501937916,
+          "colored_logderivative": -4.336808689942018e-19,
+          "colored_second_ratio": 0.48589423117506914,
+          "core": 0.0033277276665167337
+        },
+        {
+          "base": 0.48351297386974423,
+          "colored": 0.01921955985593396,
+          "colored_logderivative": -0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174894,
+          "core": -0.0009865406059510117
+        }
+      ],
+      "core": 0.0013546464546147106,
+      "tail": 0.3474364059477005,
+      "w_core": 0.0001,
+      "w_tail": 300000.0
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9713373606902918,
+      "Z_over_Uc": 0.9713373606902918,
+      "fisher_over_Uc_kappa_squared": 0.00228088562858432,
+      "physical_min_over_Uc_kappa_sigma": 0.001525080012265232,
+      "physical_over_power_fisher": 22.60799894986269,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.48351297386974423,
+          "colored": 0.01921955985593396,
+          "colored_logderivative": 0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174893,
+          "core": -0.0009865406059510113
+        },
+        {
+          "base": 0.9648846657369976,
+          "colored": 0.000987627501937916,
+          "colored_logderivative": -4.336808689942018e-19,
+          "colored_second_ratio": 0.48589423117506914,
+          "core": 0.0033277276665167337
+        },
+        {
+          "base": 0.48351297386974423,
+          "colored": 0.01921955985593396,
+          "colored_logderivative": -0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174894,
+          "core": -0.0009865406059510117
+        }
+      ],
+      "core": 0.0013546464546147106,
+      "tail": 0.3474364059477005,
+      "w_core": 0.0001,
+      "w_tail": 300000.0
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9713373606902918,
+      "Z_over_Uc": 0.9713373606902918,
+      "fisher_over_Uc_kappa_squared": 0.00228088562858432,
+      "physical_min_over_Uc_kappa_sigma": -0.00890893013172958,
+      "physical_over_power_fisher": -27.618942529674783,
+      "negative_physical_over_pN": 0.22596158093939817,
+      "source_tests": [
+        {
+          "base": 0.48351297386974423,
+          "colored": 0.01921955985593396,
+          "colored_logderivative": 0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174893,
+          "core": -0.0009865406059510113
+        },
+        {
+          "base": 0.9648846657369976,
+          "colored": 0.000987627501937916,
+          "colored_logderivative": -4.336808689942018e-19,
+          "colored_second_ratio": 0.48589423117506914,
+          "core": 0.0033277276665167337
+        },
+        {
+          "base": 0.48351297386974423,
+          "colored": 0.01921955985593396,
+          "colored_logderivative": -0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174894,
+          "core": -0.0009865406059510117
+        }
+      ],
+      "core": -0.004564597181091359,
+      "tail": 0.144038244553757,
+      "w_core": 0.0001,
+      "w_tail": 300000.0
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9713373606902918,
+      "Z_over_Uc": 0.9713373606902918,
+      "fisher_over_Uc_kappa_squared": 0.00228088562858432,
+      "physical_min_over_Uc_kappa_sigma": -0.004969651836695043,
+      "physical_over_power_fisher": -73.67081241744376,
+      "negative_physical_over_pN": 0.1260477261729278,
+      "source_tests": [
+        {
+          "base": 0.48351297386974423,
+          "colored": 0.01921955985593396,
+          "colored_logderivative": 0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174893,
+          "core": -0.0009865406059510113
+        },
+        {
+          "base": 0.9648846657369976,
+          "colored": 0.000987627501937916,
+          "colored_logderivative": -4.336808689942018e-19,
+          "colored_second_ratio": 0.48589423117506914,
+          "core": 0.0033277276665167337
+        },
+        {
+          "base": 0.48351297386974423,
+          "colored": 0.01921955985593396,
+          "colored_logderivative": -0.19355144105628352,
+          "colored_second_ratio": -0.10408886957174894,
+          "core": -0.0009865406059510117
+        }
+      ],
+      "core": -0.004564597181091359,
+      "tail": 0.144038244553757,
+      "w_core": 0.0001,
+      "w_tail": 300000.0
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 2.5968314107003625,
+      "Z_over_Uc": 1.5968314107003625,
+      "fisher_over_Uc_kappa_squared": 0.021218508838770002,
+      "physical_min_over_Uc_kappa_sigma": 0.05780723727355537,
+      "physical_over_power_fisher": 19.264261116739366,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.6414089874678844,
+          "colored": 0.02566234665532053,
+          "colored_logderivative": 0.9702824320327883,
+          "colored_second_ratio": 1.4272947318722664,
+          "core": 0.0053632420879197625
+        },
+        {
+          "base": 1.274545587441647,
+          "colored": 0.026274281558686725,
+          "colored_logderivative": 4.336808689942018e-19,
+          "colored_second_ratio": 0.4858942311750698,
+          "core": 0.002709342617482396
+        },
+        {
+          "base": 0.6289402075768236,
+          "colored": 5.105351264792226e-201,
+          "colored_logderivative": 1.719338348209263,
+          "colored_second_ratio": 3.1662644592277562,
+          "core": -0.0023940251364123677
+        }
+      ],
+      "core": 0.00567855956898979,
+      "tail": 12.735581654052938,
+      "w_core": 0.0001,
+      "w_tail": 300000.0
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 2.5968314107003625,
+      "Z_over_Uc": 1.5968314107003625,
+      "fisher_over_Uc_kappa_squared": 0.021218508838770002,
+      "physical_min_over_Uc_kappa_sigma": 0.008683403265494273,
+      "physical_over_power_fisher": 13.83719669557104,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.6414089874678844,
+          "colored": 0.02566234665532053,
+          "colored_logderivative": 0.9702824320327883,
+          "colored_second_ratio": 1.4272947318722664,
+          "core": 0.0053632420879197625
+        },
+        {
+          "base": 1.274545587441647,
+          "colored": 0.026274281558686725,
+          "colored_logderivative": 4.336808689942018e-19,
+          "colored_second_ratio": 0.4858942311750698,
+          "core": 0.002709342617482396
+        },
+        {
+          "base": 0.6289402075768236,
+          "colored": 5.105351264792226e-201,
+          "colored_logderivative": 1.719338348209263,
+          "colored_second_ratio": 3.1662644592277562,
+          "core": -0.0023940251364123677
+        }
+      ],
+      "core": 0.00567855956898979,
+      "tail": 12.735581654052938,
+      "w_core": 0.0001,
+      "w_tail": 300000.0
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 2.5968314107003625,
+      "Z_over_Uc": 1.5968314107003625,
+      "fisher_over_Uc_kappa_squared": 0.021218508838770002,
+      "physical_min_over_Uc_kappa_sigma": 0.004041775372625,
+      "physical_over_power_fisher": 1.346921593657848,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.6414089874678844,
+          "colored": 0.02566234665532053,
+          "colored_logderivative": 0.9702824320327883,
+          "colored_second_ratio": 1.4272947318722664,
+          "core": 0.0053632420879197625
+        },
+        {
+          "base": 1.274545587441647,
+          "colored": 0.026274281558686725,
+          "colored_logderivative": 4.336808689942018e-19,
+          "colored_second_ratio": 0.4858942311750698,
+          "core": 0.002709342617482396
+        },
+        {
+          "base": 0.6289402075768236,
+          "colored": 5.105351264792226e-201,
+          "colored_logderivative": 1.719338348209263,
+          "colored_second_ratio": 3.1662644592277562,
+          "core": -0.0023940251364123677
+        }
+      ],
+      "core": -0.001503515840247313,
+      "tail": 9.942006001765929,
+      "w_core": 0.0001,
+      "w_tail": 300000.0
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 2.5968314107003625,
+      "Z_over_Uc": 1.5968314107003625,
+      "fisher_over_Uc_kappa_squared": 0.021218508838770002,
+      "physical_min_over_Uc_kappa_sigma": -0.0013088636029652894,
+      "physical_over_power_fisher": -2.085703331765463,
+      "negative_physical_over_pN": 0.02520116626693703,
+      "source_tests": [
+        {
+          "base": 0.6414089874678844,
+          "colored": 0.02566234665532053,
+          "colored_logderivative": 0.9702824320327883,
+          "colored_second_ratio": 1.4272947318722664,
+          "core": 0.0053632420879197625
+        },
+        {
+          "base": 1.274545587441647,
+          "colored": 0.026274281558686725,
+          "colored_logderivative": 4.336808689942018e-19,
+          "colored_second_ratio": 0.4858942311750698,
+          "core": 0.002709342617482396
+        },
+        {
+          "base": 0.6289402075768236,
+          "colored": 5.105351264792226e-201,
+          "colored_logderivative": 1.719338348209263,
+          "colored_second_ratio": 3.1662644592277562,
+          "core": -0.0023940251364123677
+        }
+      ],
+      "core": -0.001503515840247313,
+      "tail": 9.942006001765929,
+      "w_core": 0.0001,
+      "w_tail": 300000.0
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.646906728184485,
+      "Z_over_Uc": 0.6469067281844849,
+      "fisher_over_Uc_kappa_squared": 0.3840607236898633,
+      "physical_min_over_Uc_kappa_sigma": 0.3775228194195203,
+      "physical_over_power_fisher": 6.950696314361315,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.39718038650890325,
+          "colored": 0.00836334179488156,
+          "colored_logderivative": 2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.05031875653614903
+        },
+        {
+          "base": 0.8196078206029886,
+          "colored": 0.016211450973926646,
+          "colored_logderivative": 8.326672684688674e-17,
+          "colored_second_ratio": 18.399697843535822,
+          "core": 0.2159706016094951
+        },
+        {
+          "base": 0.39718038650890325,
+          "colored": 0.00836334179488156,
+          "colored_logderivative": -2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.05031875653614903
+        }
+      ],
+      "core": 0.3166081146817932,
+      "tail": 5.817627838190788,
+      "w_core": 1.4142135623730951e-05,
+      "w_tail": 42426.40687119285
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.646906728184485,
+      "Z_over_Uc": 0.6469067281844849,
+      "fisher_over_Uc_kappa_squared": 0.3840607236898633,
+      "physical_min_over_Uc_kappa_sigma": 0.3077979246629893,
+      "physical_over_power_fisher": 27.098097137370413,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.39718038650890325,
+          "colored": 0.00836334179488156,
+          "colored_logderivative": 2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.05031875653614903
+        },
+        {
+          "base": 0.8196078206029886,
+          "colored": 0.016211450973926646,
+          "colored_logderivative": 8.326672684688674e-17,
+          "colored_second_ratio": 18.399697843535822,
+          "core": 0.2159706016094951
+        },
+        {
+          "base": 0.39718038650890325,
+          "colored": 0.00836334179488156,
+          "colored_logderivative": -2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.05031875653614903
+        }
+      ],
+      "core": 0.3166081146817932,
+      "tail": 5.817627838190788,
+      "w_core": 1.4142135623730951e-05,
+      "w_tail": 42426.40687119285
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.646906728184485,
+      "Z_over_Uc": 0.6469067281844849,
+      "fisher_over_Uc_kappa_squared": 0.3840607236898633,
+      "physical_min_over_Uc_kappa_sigma": 0.3477750480283408,
+      "physical_over_power_fisher": 6.40300034915566,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.39718038650890325,
+          "colored": 0.00836334179488156,
+          "colored_logderivative": 2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.05031875653614903
+        },
+        {
+          "base": 0.8196078206029886,
+          "colored": 0.016211450973926646,
+          "colored_logderivative": 8.326672684688674e-17,
+          "colored_second_ratio": 18.399697843535822,
+          "core": 0.2159706016094951
+        },
+        {
+          "base": 0.39718038650890325,
+          "colored": 0.00836334179488156,
+          "colored_logderivative": -2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.05031875653614903
+        }
+      ],
+      "core": 0.3166081146817932,
+      "tail": 3.9443024852560375,
+      "w_core": 1.4142135623730951e-05,
+      "w_tail": 42426.40687119285
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.646906728184485,
+      "Z_over_Uc": 0.6469067281844849,
+      "fisher_over_Uc_kappa_squared": 0.3840607236898633,
+      "physical_min_over_Uc_kappa_sigma": 0.30698283560564527,
+      "physical_over_power_fisher": 27.026337841151314,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.39718038650890325,
+          "colored": 0.00836334179488156,
+          "colored_logderivative": 2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.05031875653614903
+        },
+        {
+          "base": 0.8196078206029886,
+          "colored": 0.016211450973926646,
+          "colored_logderivative": 8.326672684688674e-17,
+          "colored_second_ratio": 18.399697843535822,
+          "core": 0.2159706016094951
+        },
+        {
+          "base": 0.39718038650890325,
+          "colored": 0.00836334179488156,
+          "colored_logderivative": -2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.05031875653614903
+        }
+      ],
+      "core": 0.3166081146817932,
+      "tail": 3.9443024852560375,
+      "w_core": 1.4142135623730951e-05,
+      "w_tail": 42426.40687119285
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.6713772589810962,
+      "Z_over_Uc": 0.6713772589810962,
+      "fisher_over_Uc_kappa_squared": 0.37906411340458535,
+      "physical_min_over_Uc_kappa_sigma": 0.25185774865770155,
+      "physical_over_power_fisher": 4.698158323949734,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.4853403865175204,
+          "colored": 0.016307536578514054,
+          "colored_logderivative": 2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.0944806615031201
+        },
+        {
+          "base": 0.6672689407664334,
+          "colored": 0.000812472022593946,
+          "colored_logderivative": -6.938893903907228e-18,
+          "colored_second_ratio": 18.39969784353581,
+          "core": 0.05857810616404693
+        },
+        {
+          "base": 0.4853403865175204,
+          "colored": 0.016307536578514054,
+          "colored_logderivative": -2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.0944806615031201
+        }
+      ],
+      "core": 0.24753942917028712,
+      "tail": 0.8723869539397957,
+      "w_core": 1.4142135623730951e-05,
+      "w_tail": 42426.40687119285
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.6713772589810962,
+      "Z_over_Uc": 0.6713772589810962,
+      "fisher_over_Uc_kappa_squared": 0.37906411340458535,
+      "physical_min_over_Uc_kappa_sigma": 0.2392560067960252,
+      "physical_over_power_fisher": 21.34141361638848,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.4853403865175204,
+          "colored": 0.016307536578514054,
+          "colored_logderivative": 2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.0944806615031201
+        },
+        {
+          "base": 0.6672689407664334,
+          "colored": 0.000812472022593946,
+          "colored_logderivative": -6.938893903907228e-18,
+          "colored_second_ratio": 18.39969784353581,
+          "core": 0.05857810616404693
+        },
+        {
+          "base": 0.4853403865175204,
+          "colored": 0.016307536578514054,
+          "colored_logderivative": -2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.0944806615031201
+        }
+      ],
+      "core": 0.24753942917028712,
+      "tail": 0.8723869539397957,
+      "w_core": 1.4142135623730951e-05,
+      "w_tail": 42426.40687119285
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.6713772589810962,
+      "Z_over_Uc": 0.6713772589810962,
+      "fisher_over_Uc_kappa_squared": 0.37906411340458535,
+      "physical_min_over_Uc_kappa_sigma": 0.2487375528388485,
+      "physical_over_power_fisher": 4.639954143070547,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.4853403865175204,
+          "colored": 0.016307536578514054,
+          "colored_logderivative": 2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.0944806615031201
+        },
+        {
+          "base": 0.6672689407664334,
+          "colored": 0.000812472022593946,
+          "colored_logderivative": -6.938893903907228e-18,
+          "colored_second_ratio": 18.39969784353581,
+          "core": 0.05857810616404693
+        },
+        {
+          "base": 0.4853403865175204,
+          "colored": 0.016307536578514054,
+          "colored_logderivative": -2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.0944806615031201
+        }
+      ],
+      "core": 0.24753942917028712,
+      "tail": 0.688999971728482,
+      "w_core": 1.4142135623730951e-05,
+      "w_tail": 42426.40687119285
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.6713772589810962,
+      "Z_over_Uc": 0.6713772589810962,
+      "fisher_over_Uc_kappa_squared": 0.37906411340458535,
+      "physical_min_over_Uc_kappa_sigma": 0.23916778604894412,
+      "physical_over_power_fisher": 21.333544407676783,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.4853403865175204,
+          "colored": 0.016307536578514054,
+          "colored_logderivative": 2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.0944806615031201
+        },
+        {
+          "base": 0.6672689407664334,
+          "colored": 0.000812472022593946,
+          "colored_logderivative": -6.938893903907228e-18,
+          "colored_second_ratio": 18.39969784353581,
+          "core": 0.05857810616404693
+        },
+        {
+          "base": 0.4853403865175204,
+          "colored": 0.016307536578514054,
+          "colored_logderivative": -2.503894399590698,
+          "colored_second_ratio": 15.350584739695481,
+          "core": 0.0944806615031201
+        }
+      ],
+      "core": 0.24753942917028712,
+      "tail": 0.688999971728482,
+      "w_core": 1.4142135623730951e-05,
+      "w_tail": 42426.40687119285
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.8637669128261447,
+      "Z_over_Uc": 0.8637669128261447,
+      "fisher_over_Uc_kappa_squared": 0.6298215965198404,
+      "physical_min_over_Uc_kappa_sigma": 0.5835251954872124,
+      "physical_over_power_fisher": 6.551293652078119,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.5295561260233052,
+          "colored": 0.01566079366526564,
+          "colored_logderivative": 4.395387048885574,
+          "colored_second_ratio": 36.217041420546366,
+          "core": 0.17089737924854273
+        },
+        {
+          "base": 1.0480194939880314,
+          "colored": 0.02161454459125726,
+          "colored_logderivative": 8.326672684688674e-17,
+          "colored_second_ratio": 18.399697843535822,
+          "core": 0.25942479981736377
+        },
+        {
+          "base": 0.2489159545582854,
+          "colored": 1.518091085305139e-118,
+          "colored_logderivative": 13.85929291125625,
+          "colored_second_ratio": 192.0799999999989,
+          "core": 0.0048895265109945825
+        }
+      ],
+      "core": 0.4352117055769011,
+      "tail": 10.182716406368455,
+      "w_core": 1.4142135623730951e-05,
+      "w_tail": 42426.40687119285
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.8637669128261447,
+      "Z_over_Uc": 0.8637669128261447,
+      "fisher_over_Uc_kappa_squared": 0.6298215965198404,
+      "physical_min_over_Uc_kappa_sigma": 0.434098278956137,
+      "physical_over_power_fisher": 23.304700149957107,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.5295561260233052,
+          "colored": 0.01566079366526564,
+          "colored_logderivative": 4.395387048885574,
+          "colored_second_ratio": 36.217041420546366,
+          "core": 0.17089737924854273
+        },
+        {
+          "base": 1.0480194939880314,
+          "colored": 0.02161454459125726,
+          "colored_logderivative": 8.326672684688674e-17,
+          "colored_second_ratio": 18.399697843535822,
+          "core": 0.25942479981736377
+        },
+        {
+          "base": 0.2489159545582854,
+          "colored": 1.518091085305139e-118,
+          "colored_logderivative": 13.85929291125625,
+          "colored_second_ratio": 192.0799999999989,
+          "core": 0.0048895265109945825
+        }
+      ],
+      "core": 0.4352117055769011,
+      "tail": 10.182716406368455,
+      "w_core": 1.4142135623730951e-05,
+      "w_tail": 42426.40687119285
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.8637669128261447,
+      "Z_over_Uc": 0.8637669128261447,
+      "fisher_over_Uc_kappa_squared": 0.6298215965198404,
+      "physical_min_over_Uc_kappa_sigma": 0.5775261214795339,
+      "physical_over_power_fisher": 6.4839414695694675,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.5295561260233052,
+          "colored": 0.01566079366526564,
+          "colored_logderivative": 4.395387048885574,
+          "colored_second_ratio": 36.217041420546366,
+          "core": 0.17089737924854273
+        },
+        {
+          "base": 1.0480194939880314,
+          "colored": 0.02161454459125726,
+          "colored_logderivative": 8.326672684688674e-17,
+          "colored_second_ratio": 18.399697843535822,
+          "core": 0.25942479981736377
+        },
+        {
+          "base": 0.2489159545582854,
+          "colored": 1.518091085305139e-118,
+          "colored_logderivative": 13.85929291125625,
+          "colored_second_ratio": 192.0799999999989,
+          "core": 0.0048895265109945825
+        }
+      ],
+      "core": 0.4352117055769011,
+      "tail": 9.669286272192675,
+      "w_core": 1.4142135623730951e-05,
+      "w_tail": 42426.40687119285
+    },
+    {
+      "p": 0.02,
+      "c": 4.0,
+      "k": 200.0,
+      "centers": [
+        -7.0710678118654755,
+        0.0,
+        7.0710678118654755
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.8637669128261447,
+      "Z_over_Uc": 0.8637669128261447,
+      "fisher_over_Uc_kappa_squared": 0.6298215965198404,
+      "physical_min_over_Uc_kappa_sigma": 0.4339708187682178,
+      "physical_over_power_fisher": 23.297857410410533,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.5295561260233052,
+          "colored": 0.01566079366526564,
+          "colored_logderivative": 4.395387048885574,
+          "colored_second_ratio": 36.217041420546366,
+          "core": 0.17089737924854273
+        },
+        {
+          "base": 1.0480194939880314,
+          "colored": 0.02161454459125726,
+          "colored_logderivative": 8.326672684688674e-17,
+          "colored_second_ratio": 18.399697843535822,
+          "core": 0.25942479981736377
+        },
+        {
+          "base": 0.2489159545582854,
+          "colored": 1.518091085305139e-118,
+          "colored_logderivative": 13.85929291125625,
+          "colored_second_ratio": 192.0799999999989,
+          "core": 0.0048895265109945825
+        }
+      ],
+      "core": 0.4352117055769011,
+      "tail": 9.669286272192675,
+      "w_core": 1.4142135623730951e-05,
+      "w_tail": 42426.40687119285
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9970774050360176,
+      "Z_over_Uc": 0.9970774050360176,
+      "fisher_over_Uc_kappa_squared": 0.00032962357458891624,
+      "physical_min_over_Uc_kappa_sigma": 0.0025714940812329506,
+      "physical_over_power_fisher": 174.44248569133111,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.4982576395642471,
+          "colored": 0.000998557477969334,
+          "colored_logderivative": 0.1967883278092691,
+          "colored_second_ratio": -0.10554468514558607,
+          "core": -0.0001506746879775479
+        },
+        {
+          "base": 0.9965679710974513,
+          "colored": 0.001997039854133366,
+          "colored_logderivative": 3.469446951953614e-18,
+          "colored_second_ratio": 0.4985791600337821,
+          "core": 0.000581450866795556
+        },
+        {
+          "base": 0.4982576395642471,
+          "colored": 0.000998557477969334,
+          "colored_logderivative": -0.19678832780926908,
+          "colored_second_ratio": -0.10554468514558604,
+          "core": -0.00015067468797754787
+        }
+      ],
+      "core": 0.0002801014908404602,
+      "tail": 6.790307255573671,
+      "w_core": 0.0001,
+      "w_tail": 3000000.0
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9970774050360176,
+      "Z_over_Uc": 0.9970774050360176,
+      "fisher_over_Uc_kappa_squared": 0.00032962357458891624,
+      "physical_min_over_Uc_kappa_sigma": 0.00034258638455524553,
+      "physical_over_power_fisher": 279.1417763848432,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.4982576395642471,
+          "colored": 0.000998557477969334,
+          "colored_logderivative": 0.1967883278092691,
+          "colored_second_ratio": -0.10554468514558607,
+          "core": -0.0001506746879775479
+        },
+        {
+          "base": 0.9965679710974513,
+          "colored": 0.001997039854133366,
+          "colored_logderivative": 3.469446951953614e-18,
+          "colored_second_ratio": 0.4985791600337821,
+          "core": 0.000581450866795556
+        },
+        {
+          "base": 0.4982576395642471,
+          "colored": 0.000998557477969334,
+          "colored_logderivative": -0.19678832780926908,
+          "colored_second_ratio": -0.10554468514558604,
+          "core": -0.00015067468797754787
+        }
+      ],
+      "core": 0.0002801014908404602,
+      "tail": 6.790307255573671,
+      "w_core": 0.0001,
+      "w_tail": 3000000.0
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9970774050360176,
+      "Z_over_Uc": 0.9970774050360176,
+      "fisher_over_Uc_kappa_squared": 0.00032962357458891624,
+      "physical_min_over_Uc_kappa_sigma": -0.006225645943237484,
+      "physical_over_power_fisher": -422.32924481466716,
+      "negative_physical_over_pN": 1.558689194404361,
+      "source_tests": [
+        {
+          "base": 0.4982576395642471,
+          "colored": 0.000998557477969334,
+          "colored_logderivative": 0.1967883278092691,
+          "colored_second_ratio": -0.10554468514558607,
+          "core": -0.0001506746879775479
+        },
+        {
+          "base": 0.9965679710974513,
+          "colored": 0.001997039854133366,
+          "colored_logderivative": 3.469446951953614e-18,
+          "colored_second_ratio": 0.4985791600337821,
+          "core": 0.000581450866795556
+        },
+        {
+          "base": 0.4982576395642471,
+          "colored": 0.000998557477969334,
+          "colored_logderivative": -0.19678832780926908,
+          "colored_second_ratio": -0.10554468514558604,
+          "core": -0.00015067468797754787
+        }
+      ],
+      "core": -0.0006239466370248271,
+      "tail": 3.7969413283995053,
+      "w_core": 0.0001,
+      "w_tail": 3000000.0
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9970774050360176,
+      "Z_over_Uc": 0.9970774050360176,
+      "fisher_over_Uc_kappa_squared": 0.00032962357458891624,
+      "physical_min_over_Uc_kappa_sigma": -0.0008716986317358754,
+      "physical_over_power_fisher": -710.2661270408732,
+      "negative_physical_over_pN": 0.21824357672309505,
+      "source_tests": [
+        {
+          "base": 0.4982576395642471,
+          "colored": 0.000998557477969334,
+          "colored_logderivative": 0.1967883278092691,
+          "colored_second_ratio": -0.10554468514558607,
+          "core": -0.0001506746879775479
+        },
+        {
+          "base": 0.9965679710974513,
+          "colored": 0.001997039854133366,
+          "colored_logderivative": 3.469446951953614e-18,
+          "colored_second_ratio": 0.4985791600337821,
+          "core": 0.000581450866795556
+        },
+        {
+          "base": 0.4982576395642471,
+          "colored": 0.000998557477969334,
+          "colored_logderivative": -0.19678832780926908,
+          "colored_second_ratio": -0.10554468514558604,
+          "core": -0.00015067468797754787
+        }
+      ],
+      "core": -0.0006239466370248271,
+      "tail": 3.7969413283995053,
+      "w_core": 0.0001,
+      "w_tail": 3000000.0
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9971130739937455,
+      "Z_over_Uc": 0.9971130739937455,
+      "fisher_over_Uc_kappa_squared": 0.00023521942201033122,
+      "physical_min_over_Uc_kappa_sigma": 0.0003169951748909246,
+      "physical_over_power_fisher": 30.13453368508019,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.4983348176036386,
+          "colored": 0.0019470700824040974,
+          "colored_logderivative": 0.1967883278092691,
+          "colored_second_ratio": -0.10554468514558607,
+          "core": -0.00010218568707035798
+        },
+        {
+          "base": 0.9964492126384807,
+          "colored": 0.00010008598317929902,
+          "colored_logderivative": -2.6020852139652106e-18,
+          "colored_second_ratio": 0.49857916003379843,
+          "core": 0.00034302853527747924
+        },
+        {
+          "base": 0.4983348176036386,
+          "colored": 0.0019470700824040974,
+          "colored_logderivative": -0.19678832780926908,
+          "colored_second_ratio": -0.10554468514558604,
+          "core": -0.00010218568707035794
+        }
+      ],
+      "core": 0.0001386571611367633,
+      "tail": 0.34101721471643637,
+      "w_core": 0.0001,
+      "w_tail": 3000000.0
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9971130739937455,
+      "Z_over_Uc": 0.9971130739937455,
+      "fisher_over_Uc_kappa_squared": 0.00023521942201033122,
+      "physical_min_over_Uc_kappa_sigma": 0.00015201307224923323,
+      "physical_over_power_fisher": 173.57243727758734,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.4983348176036386,
+          "colored": 0.0019470700824040974,
+          "colored_logderivative": 0.1967883278092691,
+          "colored_second_ratio": -0.10554468514558607,
+          "core": -0.00010218568707035798
+        },
+        {
+          "base": 0.9964492126384807,
+          "colored": 0.00010008598317929902,
+          "colored_logderivative": -2.6020852139652106e-18,
+          "colored_second_ratio": 0.49857916003379843,
+          "core": 0.00034302853527747924
+        },
+        {
+          "base": 0.4983348176036386,
+          "colored": 0.0019470700824040974,
+          "colored_logderivative": -0.19678832780926908,
+          "colored_second_ratio": -0.10554468514558604,
+          "core": -0.00010218568707035794
+        }
+      ],
+      "core": 0.0001386571611367633,
+      "tail": 0.34101721471643637,
+      "w_core": 0.0001,
+      "w_tail": 3000000.0
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9971130739937455,
+      "Z_over_Uc": 0.9971130739937455,
+      "fisher_over_Uc_kappa_squared": 0.00023521942201033122,
+      "physical_min_over_Uc_kappa_sigma": -0.0013067331132147013,
+      "physical_over_power_fisher": -124.2220580522328,
+      "negative_physical_over_pN": 0.3271555151861155,
+      "source_tests": [
+        {
+          "base": 0.4983348176036386,
+          "colored": 0.0019470700824040974,
+          "colored_logderivative": 0.1967883278092691,
+          "colored_second_ratio": -0.10554468514558607,
+          "core": -0.00010218568707035798
+        },
+        {
+          "base": 0.9964492126384807,
+          "colored": 0.00010008598317929902,
+          "colored_logderivative": -2.6020852139652106e-18,
+          "colored_second_ratio": 0.49857916003379843,
+          "core": 0.00034302853527747924
+        },
+        {
+          "base": 0.4983348176036386,
+          "colored": 0.0019470700824040974,
+          "colored_logderivative": -0.19678832780926908,
+          "colored_second_ratio": -0.10554468514558604,
+          "core": -0.00010218568707035794
+        }
+      ],
+      "core": -0.0004744569612853844,
+      "tail": 0.18281477781806826,
+      "w_core": 0.0001,
+      "w_tail": 3000000.0
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.9971130739937455,
+      "Z_over_Uc": 0.9971130739937455,
+      "fisher_over_Uc_kappa_squared": 0.00023521942201033122,
+      "physical_min_over_Uc_kappa_sigma": -0.0005449133260517823,
+      "physical_over_power_fisher": -622.1960566178976,
+      "negative_physical_over_pN": 0.13642525632314018,
+      "source_tests": [
+        {
+          "base": 0.4983348176036386,
+          "colored": 0.0019470700824040974,
+          "colored_logderivative": 0.1967883278092691,
+          "colored_second_ratio": -0.10554468514558607,
+          "core": -0.00010218568707035798
+        },
+        {
+          "base": 0.9964492126384807,
+          "colored": 0.00010008598317929902,
+          "colored_logderivative": -2.6020852139652106e-18,
+          "colored_second_ratio": 0.49857916003379843,
+          "core": 0.00034302853527747924
+        },
+        {
+          "base": 0.4983348176036386,
+          "colored": 0.0019470700824040974,
+          "colored_logderivative": -0.19678832780926908,
+          "colored_second_ratio": -0.10554468514558604,
+          "core": -0.00010218568707035794
+        }
+      ],
+      "core": -0.0004744569612853844,
+      "tail": 0.18281477781806826,
+      "w_core": 0.0001,
+      "w_tail": 3000000.0
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 2.659461553107533,
+      "Z_over_Uc": 1.659461553107533,
+      "fisher_over_Uc_kappa_squared": 0.002264549511465501,
+      "physical_min_over_Uc_kappa_sigma": 0.006446271460924179,
+      "physical_over_power_fisher": 63.65195865695665,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.6640849075425559,
+          "colored": 0.0026562924109671663,
+          "colored_logderivative": 0.9970028420115645,
+          "colored_second_ratio": 1.492593329564958,
+          "core": 0.0005781767700457589
+        },
+        {
+          "base": 1.3272971865148142,
+          "colored": 0.0026626306952479,
+          "colored_logderivative": 3.469446951953614e-18,
+          "colored_second_ratio": 0.4985791600337821,
+          "core": 0.0002626756089631627
+        },
+        {
+          "base": 0.6627605359439477,
+          "colored": 0.0,
+          "colored_logderivative": 1.7573610728790428,
+          "colored_second_ratio": 3.298330017960648,
+          "core": -0.00026700013059845754
+        }
+      ],
+      "core": 0.0005738522484104642,
+      "tail": 12.982719758651207,
+      "w_core": 0.0001,
+      "w_tail": 3000000.0
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 2.659461553107533,
+      "Z_over_Uc": 1.659461553107533,
+      "fisher_over_Uc_kappa_squared": 0.002264549511465501,
+      "physical_min_over_Uc_kappa_sigma": 0.0007295649539378331,
+      "physical_over_power_fisher": 86.52769746669645,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.6640849075425559,
+          "colored": 0.0026562924109671663,
+          "colored_logderivative": 0.9970028420115645,
+          "colored_second_ratio": 1.492593329564958,
+          "core": 0.0005781767700457589
+        },
+        {
+          "base": 1.3272971865148142,
+          "colored": 0.0026626306952479,
+          "colored_logderivative": 3.469446951953614e-18,
+          "colored_second_ratio": 0.4985791600337821,
+          "core": 0.0002626756089631627
+        },
+        {
+          "base": 0.6627605359439477,
+          "colored": 0.0,
+          "colored_logderivative": 1.7573610728790428,
+          "colored_second_ratio": 3.298330017960648,
+          "core": -0.00026700013059845754
+        }
+      ],
+      "core": 0.0005738522484104642,
+      "tail": 12.982719758651207,
+      "w_core": 0.0001,
+      "w_tail": 3000000.0
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 2.659461553107533,
+      "Z_over_Uc": 1.659461553107533,
+      "fisher_over_Uc_kappa_squared": 0.002264549511465501,
+      "physical_min_over_Uc_kappa_sigma": -0.0037144663515609384,
+      "physical_over_power_fisher": -36.67749024772173,
+      "negative_physical_over_pN": 0.6983493232343688,
+      "source_tests": [
+        {
+          "base": 0.6640849075425559,
+          "colored": 0.0026562924109671663,
+          "colored_logderivative": 0.9970028420115645,
+          "colored_second_ratio": 1.492593329564958,
+          "core": 0.0005781767700457589
+        },
+        {
+          "base": 1.3272971865148142,
+          "colored": 0.0026626306952479,
+          "colored_logderivative": 3.469446951953614e-18,
+          "colored_second_ratio": 0.4985791600337821,
+          "core": 0.0002626756089631627
+        },
+        {
+          "base": 0.6627605359439477,
+          "colored": 0.0,
+          "colored_logderivative": 1.7573610728790428,
+          "colored_second_ratio": 3.298330017960648,
+          "core": -0.00026700013059845754
+        }
+      ],
+      "core": -0.00022714814338490848,
+      "tail": 10.004223340458132,
+      "w_core": 0.0001,
+      "w_tail": 3000000.0
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 2.659461553107533,
+      "Z_over_Uc": 1.659461553107533,
+      "fisher_over_Uc_kappa_squared": 0.002264549511465501,
+      "physical_min_over_Uc_kappa_sigma": -0.00043123489638356927,
+      "physical_over_power_fisher": -51.145223533502154,
+      "negative_physical_over_pN": 0.08107560266845727,
+      "source_tests": [
+        {
+          "base": 0.6640849075425559,
+          "colored": 0.0026562924109671663,
+          "colored_logderivative": 0.9970028420115645,
+          "colored_second_ratio": 1.492593329564958,
+          "core": 0.0005781767700457589
+        },
+        {
+          "base": 1.3272971865148142,
+          "colored": 0.0026626306952479,
+          "colored_logderivative": 3.469446951953614e-18,
+          "colored_second_ratio": 0.4985791600337821,
+          "core": 0.0002626756089631627
+        },
+        {
+          "base": 0.6627605359439477,
+          "colored": 0.0,
+          "colored_logderivative": 1.7573610728790428,
+          "colored_second_ratio": 3.298330017960648,
+          "core": -0.00026700013059845754
+        }
+      ],
+      "core": -0.00022714814338490848,
+      "tail": 10.004223340458132,
+      "w_core": 0.0001,
+      "w_tail": 3000000.0
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -22.360679774997898,
+        0.0,
+        22.360679774997898
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.6179604485933867,
+      "Z_over_Uc": 0.6179604485933867,
+      "fisher_over_Uc_kappa_squared": 0.38779337118012286,
+      "physical_min_over_Uc_kappa_sigma": 0.19911349381118057,
+      "physical_over_power_fisher": 11.481147964039893,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.40119094729928906,
+          "colored": 0.0008139705746361934,
+          "colored_logderivative": 8.311255781463931,
+          "colored_second_ratio": 178.84115448486926,
+          "core": 0.057356843948672985
+        },
+        {
+          "base": 0.8123426330976217,
+          "colored": 0.0016079797486945459,
+          "colored_logderivative": 2.2801229326778285e-17,
+          "colored_second_ratio": 188.29536320665267,
+          "core": 0.20107366818072367
+        },
+        {
+          "base": 0.4011909472992891,
+          "colored": 0.0008139705746361934,
+          "colored_logderivative": -8.31125578146393,
+          "colored_second_ratio": 178.84115448486924,
+          "core": 0.057356843948672985
+        }
+      ],
+      "core": 0.3157873560780696,
+      "tail": 5.837000941736953,
+      "w_core": 4.472135954999579e-06,
+      "w_tail": 134164.07864998738
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -22.360679774997898,
+        0.0,
+        22.360679774997898
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.6179604485933867,
+      "Z_over_Uc": 0.6179604485933867,
+      "fisher_over_Uc_kappa_squared": 0.38779337118012286,
+      "physical_min_over_Uc_kappa_sigma": 0.24844145659906935,
+      "physical_over_power_fisher": 172.0666445310914,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.40119094729928906,
+          "colored": 0.0008139705746361934,
+          "colored_logderivative": 8.311255781463931,
+          "colored_second_ratio": 178.84115448486926,
+          "core": 0.057356843948672985
+        },
+        {
+          "base": 0.8123426330976217,
+          "colored": 0.0016079797486945459,
+          "colored_logderivative": 2.2801229326778285e-17,
+          "colored_second_ratio": 188.29536320665267,
+          "core": 0.20107366818072367
+        },
+        {
+          "base": 0.4011909472992891,
+          "colored": 0.0008139705746361934,
+          "colored_logderivative": -8.31125578146393,
+          "colored_second_ratio": 178.84115448486924,
+          "core": 0.057356843948672985
+        }
+      ],
+      "core": 0.3157873560780696,
+      "tail": 5.837000941736953,
+      "w_core": 4.472135954999579e-06,
+      "w_tail": 134164.07864998738
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -22.360679774997898,
+        0.0,
+        22.360679774997898
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.6179604485933867,
+      "Z_over_Uc": 0.6179604485933867,
+      "fisher_over_Uc_kappa_squared": 0.38779337118012286,
+      "physical_min_over_Uc_kappa_sigma": 0.1900379372017438,
+      "physical_over_power_fisher": 10.957839340929826,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.40119094729928906,
+          "colored": 0.0008139705746361934,
+          "colored_logderivative": 8.311255781463931,
+          "colored_second_ratio": 178.84115448486926,
+          "core": 0.057356843948672985
+        },
+        {
+          "base": 0.8123426330976217,
+          "colored": 0.0016079797486945459,
+          "colored_logderivative": 2.2801229326778285e-17,
+          "colored_second_ratio": 188.29536320665267,
+          "core": 0.20107366818072367
+        },
+        {
+          "base": 0.4011909472992891,
+          "colored": 0.0008139705746361934,
+          "colored_logderivative": -8.31125578146393,
+          "colored_second_ratio": 178.84115448486924,
+          "core": 0.057356843948672985
+        }
+      ],
+      "core": 0.3157873560780696,
+      "tail": 4.011961818896694,
+      "w_core": 4.472135954999579e-06,
+      "w_tail": 134164.07864998738
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -22.360679774997898,
+        0.0,
+        22.360679774997898
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.6179604485933867,
+      "Z_over_Uc": 0.6179604485933867,
+      "fisher_over_Uc_kappa_squared": 0.38779337118012286,
+      "physical_min_over_Uc_kappa_sigma": 0.24834328323697713,
+      "physical_over_power_fisher": 171.99865120490188,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.40119094729928906,
+          "colored": 0.0008139705746361934,
+          "colored_logderivative": 8.311255781463931,
+          "colored_second_ratio": 178.84115448486926,
+          "core": 0.057356843948672985
+        },
+        {
+          "base": 0.8123426330976217,
+          "colored": 0.0016079797486945459,
+          "colored_logderivative": 2.2801229326778285e-17,
+          "colored_second_ratio": 188.29536320665267,
+          "core": 0.20107366818072367
+        },
+        {
+          "base": 0.4011909472992891,
+          "colored": 0.0008139705746361934,
+          "colored_logderivative": -8.31125578146393,
+          "colored_second_ratio": 178.84115448486924,
+          "core": 0.057356843948672985
+        }
+      ],
+      "core": 0.3157873560780696,
+      "tail": 4.011961818896694,
+      "w_core": 4.472135954999579e-06,
+      "w_tail": 134164.07864998738
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -22.360679774997898,
+        0.0,
+        22.360679774997898
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.6274409440721083,
+      "Z_over_Uc": 0.6274409440721083,
+      "fisher_over_Uc_kappa_squared": 0.3872847527077829,
+      "physical_min_over_Uc_kappa_sigma": 0.1460853956563071,
+      "physical_over_power_fisher": 8.434540036073324,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.4940980872098649,
+          "colored": 0.0015871472487035694,
+          "colored_logderivative": 8.311255781463931,
+          "colored_second_ratio": 178.84115448486926,
+          "core": 0.11147025839181632
+        },
+        {
+          "base": 0.635989887764234,
+          "colored": 8.058739225829843e-05,
+          "colored_logderivative": 2.515450895899785e-18,
+          "colored_second_ratio": 188.29536320664772,
+          "core": 0.023940943323048365
+        },
+        {
+          "base": 0.4940980872098649,
+          "colored": 0.0015871472487035694,
+          "colored_logderivative": -8.31125578146393,
+          "colored_second_ratio": 178.84115448486924,
+          "core": 0.11147025839181632
+        }
+      ],
+      "core": 0.246881460106681,
+      "tail": 0.9951998990740862,
+      "w_core": 4.472135954999579e-06,
+      "w_tail": 134164.07864998738
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -22.360679774997898,
+        0.0,
+        22.360679774997898
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.6274409440721083,
+      "Z_over_Uc": 0.6274409440721083,
+      "fisher_over_Uc_kappa_squared": 0.3872847527077829,
+      "physical_min_over_Uc_kappa_sigma": 0.19151252312018818,
+      "physical_over_power_fisher": 132.8127541039517,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.4940980872098649,
+          "colored": 0.0015871472487035694,
+          "colored_logderivative": 8.311255781463931,
+          "colored_second_ratio": 178.84115448486926,
+          "core": 0.11147025839181632
+        },
+        {
+          "base": 0.635989887764234,
+          "colored": 8.058739225829843e-05,
+          "colored_logderivative": 2.515450895899785e-18,
+          "colored_second_ratio": 188.29536320664772,
+          "core": 0.023940943323048365
+        },
+        {
+          "base": 0.4940980872098649,
+          "colored": 0.0015871472487035694,
+          "colored_logderivative": -8.31125578146393,
+          "colored_second_ratio": 178.84115448486924,
+          "core": 0.11147025839181632
+        }
+      ],
+      "core": 0.246881460106681,
+      "tail": 0.9951998990740862,
+      "w_core": 4.472135954999579e-06,
+      "w_tail": 134164.07864998738
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -22.360679774997898,
+        0.0,
+        22.360679774997898
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.6274409440721083,
+      "Z_over_Uc": 0.6274409440721083,
+      "fisher_over_Uc_kappa_squared": 0.3872847527077829,
+      "physical_min_over_Uc_kappa_sigma": 0.14560469917718846,
+      "physical_over_power_fisher": 8.406786038624706,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.4940980872098649,
+          "colored": 0.0015871472487035694,
+          "colored_logderivative": 8.311255781463931,
+          "colored_second_ratio": 178.84115448486926,
+          "core": 0.11147025839181632
+        },
+        {
+          "base": 0.635989887764234,
+          "colored": 8.058739225829843e-05,
+          "colored_logderivative": 2.515450895899785e-18,
+          "colored_second_ratio": 188.29536320664772,
+          "core": 0.023940943323048365
+        },
+        {
+          "base": 0.4940980872098649,
+          "colored": 0.0015871472487035694,
+          "colored_logderivative": -8.31125578146393,
+          "colored_second_ratio": 178.84115448486924,
+          "core": 0.11147025839181632
+        }
+      ],
+      "core": 0.246881460106681,
+      "tail": 0.894714483157178,
+      "w_core": 4.472135954999579e-06,
+      "w_tail": 134164.07864998738
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -22.360679774997898,
+        0.0,
+        22.360679774997898
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.4,
+        0.999
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.6274409440721083,
+      "Z_over_Uc": 0.6274409440721083,
+      "fisher_over_Uc_kappa_squared": 0.3872847527077829,
+      "physical_min_over_Uc_kappa_sigma": 0.19150755572989273,
+      "physical_over_power_fisher": 132.80930924940589,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.4940980872098649,
+          "colored": 0.0015871472487035694,
+          "colored_logderivative": 8.311255781463931,
+          "colored_second_ratio": 178.84115448486926,
+          "core": 0.11147025839181632
+        },
+        {
+          "base": 0.635989887764234,
+          "colored": 8.058739225829843e-05,
+          "colored_logderivative": 2.515450895899785e-18,
+          "colored_second_ratio": 188.29536320664772,
+          "core": 0.023940943323048365
+        },
+        {
+          "base": 0.4940980872098649,
+          "colored": 0.0015871472487035694,
+          "colored_logderivative": -8.31125578146393,
+          "colored_second_ratio": 178.84115448486924,
+          "core": 0.11147025839181632
+        }
+      ],
+      "core": 0.246881460106681,
+      "tail": 0.894714483157178,
+      "w_core": 4.472135954999579e-06,
+      "w_tail": 134164.07864998738
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -22.360679774997898,
+        0.0,
+        22.360679774997898
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.8547479328365906,
+      "Z_over_Uc": 0.8547479328365906,
+      "fisher_over_Uc_kappa_squared": 0.6327508805292993,
+      "physical_min_over_Uc_kappa_sigma": 0.29115877380297306,
+      "physical_over_power_fisher": 10.289212239804794,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.5349033614545636,
+          "colored": 0.0015655946173583108,
+          "colored_logderivative": 14.10477715448735,
+          "colored_second_ratio": 372.3883779560216,
+          "core": 0.17394631204455174
+        },
+        {
+          "base": 1.0686867761097525,
+          "colored": 0.0021439012483148866,
+          "colored_logderivative": 2.2801229326778285e-17,
+          "colored_second_ratio": 188.29536320665267,
+          "core": 0.25887578601480477
+        },
+        {
+          "base": 0.24744829940660115,
+          "colored": 0.0,
+          "colored_logderivative": 44.63191683089267,
+          "colored_second_ratio": 1992.0079999998602,
+          "core": 0.0004903036343216773
+        }
+      ],
+      "core": 0.4333124016936782,
+      "tail": 10.152861058116828,
+      "w_core": 4.472135954999579e-06,
+      "w_tail": 134164.07864998738
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -22.360679774997898,
+        0.0,
+        22.360679774997898
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.8547479328365906,
+      "Z_over_Uc": 0.8547479328365906,
+      "fisher_over_Uc_kappa_squared": 0.6327508805292993,
+      "physical_min_over_Uc_kappa_sigma": 0.3457551780801475,
+      "physical_over_power_fisher": 146.7604175153055,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.5349033614545636,
+          "colored": 0.0015655946173583108,
+          "colored_logderivative": 14.10477715448735,
+          "colored_second_ratio": 372.3883779560216,
+          "core": 0.17394631204455174
+        },
+        {
+          "base": 1.0686867761097525,
+          "colored": 0.0021439012483148866,
+          "colored_logderivative": 2.2801229326778285e-17,
+          "colored_second_ratio": 188.29536320665267,
+          "core": 0.25887578601480477
+        },
+        {
+          "base": 0.24744829940660115,
+          "colored": 0.0,
+          "colored_logderivative": 44.63191683089267,
+          "colored_second_ratio": 1992.0079999998602,
+          "core": 0.0004903036343216773
+        }
+      ],
+      "core": 0.4333124016936782,
+      "tail": 10.152861058116828,
+      "w_core": 4.472135954999579e-06,
+      "w_tail": 134164.07864998738
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -22.360679774997898,
+        0.0,
+        22.360679774997898
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.0,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.8547479328365906,
+      "Z_over_Uc": 0.8547479328365906,
+      "fisher_over_Uc_kappa_squared": 0.6327508805292993,
+      "physical_min_over_Uc_kappa_sigma": 0.2893881715233557,
+      "physical_over_power_fisher": 10.226641215722953,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.5349033614545636,
+          "colored": 0.0015655946173583108,
+          "colored_logderivative": 14.10477715448735,
+          "colored_second_ratio": 372.3883779560216,
+          "core": 0.17394631204455174
+        },
+        {
+          "base": 1.0686867761097525,
+          "colored": 0.0021439012483148866,
+          "colored_logderivative": 2.2801229326778285e-17,
+          "colored_second_ratio": 188.29536320665267,
+          "core": 0.25887578601480477
+        },
+        {
+          "base": 0.24744829940660115,
+          "colored": 0.0,
+          "colored_logderivative": 44.63191683089267,
+          "colored_second_ratio": 1992.0079999998602,
+          "core": 0.0004903036343216773
+        }
+      ],
+      "core": 0.4333124016936782,
+      "tail": 9.666238059147833,
+      "w_core": 4.472135954999579e-06,
+      "w_tail": 134164.07864998738
+    },
+    {
+      "p": 0.002,
+      "c": 4.0,
+      "k": 2000.0,
+      "centers": [
+        -22.360679774997898,
+        0.0,
+        22.360679774997898
+      ],
+      "masses": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "heights": [
+        0.999,
+        0.999,
+        0.1
+      ],
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "rho": 0.8,
+      "sigma": 1.8,
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "N_over_Uc": 1.8547479328365906,
+      "Z_over_Uc": 0.8547479328365906,
+      "fisher_over_Uc_kappa_squared": 0.6327508805292993,
+      "physical_min_over_Uc_kappa_sigma": 0.345740396083798,
+      "physical_over_power_fisher": 146.75414309891642,
+      "negative_physical_over_pN": 0.0,
+      "source_tests": [
+        {
+          "base": 0.5349033614545636,
+          "colored": 0.0015655946173583108,
+          "colored_logderivative": 14.10477715448735,
+          "colored_second_ratio": 372.3883779560216,
+          "core": 0.17394631204455174
+        },
+        {
+          "base": 1.0686867761097525,
+          "colored": 0.0021439012483148866,
+          "colored_logderivative": 2.2801229326778285e-17,
+          "colored_second_ratio": 188.29536320665267,
+          "core": 0.25887578601480477
+        },
+        {
+          "base": 0.24744829940660115,
+          "colored": 0.0,
+          "colored_logderivative": 44.63191683089267,
+          "colored_second_ratio": 1992.0079999998602,
+          "core": 0.0004903036343216773
+        }
+      ],
+      "core": 0.4333124016936782,
+      "tail": 9.666238059147833,
+      "w_core": 4.472135954999579e-06,
+      "w_tail": 134164.07864998738
+    }
+  ],
+  "max_euler_relative_error": 4.67365852809736e-10,
+  "max_fisher_relative_error": 8.471749749531991e-08,
+  "minimum_physical_over_power_fisher": -710.2661270408732,
+  "max_negative_physical_over_pN": 1.558689194404361,
+  "source_git_blob": "18b134adde77ba58aa8e94cf53efc9bf70a40b39"
+}

@@ -1,57 +1,78 @@
-# Active approach — positive-gap power milestone, 23 November 2026
+# Active approach — actual-current and defective-Gaussian milestone
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window 07:25:45–17:25:45 UTC.
-Preceding verified publication: 1fdccff9ebb5fcd34945b4aeabead4a911d222dc.
+Preceding verified publication: 1167b977edcd02f63f907fb6f924f6995c399bb1.
 
-The unrestricted target is OPEN. No completed parameter range is enlarged.
-The active route now uses a positive power Jensen gap with a fixed-power
-baseline, so its baseline/source ledger is O(c/H) on the same actual law.
-IPJ37 proves the positive-gap old-Euler loss and a uniform negative leading
-clock relative to Z. IPG37 gives the separate absolute Cp leading clock.
-These are frozen-height estimates, not a complete live current theorem.
+The unrestricted target remains OPEN. No completed regularity sector is
+enlarged. The inherited small-order, near-local, small-contrast and structured
+results retain their original hypotheses and audits.
 
-IPC/IPS37 give a genuine scaled future-mark observer: intensity c_*p^(sigma/2)
-and cap A p(T-s)^(2/sigma), with Gamma_p=p Gamma_* exactly. Its literal
-boundary copy has no hidden dilation derivative. Coarse Gaussian overlap
-stays positive, and its native fine floor has logarithmic age O(H log H)
-uniform in p. A COMPLETE Cp kappa^sigma clock plus O(1/H) measure would close
-the stopped contradiction, since its averaged coefficient is p^(1-sigma/2).
+The active objective is the unweighted positive power gap Z=N-U_c, with
+P=K mu, a_i=K(u_i^k mu), k=c/p, and N=sum int P^(1-p)a_i^p.
+Its actual-law/source and full baseline ledgers cost O(c/H). UPF/IPS give
+positive coarse and native fine faces with the honest scaled observer.
+LFC/LCP localize the complete colored current and literal optimized copy
+on low cap features. LFB proves a uniform large-c native budget:
+H=c^m, 1<m<1/(sigma/2), is compatible with all recorded low-feature costs.
+These resources do not yet pay the high-feature/current/copy comparison.
 
-UPF37 recovers the same native fine floor for the simpler UNWEIGHTED PNS
-sum N=int P^(1-p)(a_0^p+a_1^p), k=c/p, Z=N-U_c. Its base has no live height
-cross. The proof partitions the actual active sets and plateau, paying bad
-opposite-base mass by the native D/H ledger; it is not a stage-Lipschitz
-argument or a substitution of immutable cohort labels. The condition
-p log H<=1 is explicit. Its own actual optimizer is required.
+DGI gives an independently audited deterministic Gaussian alternative:
+Gamma=p A integral_(t,T) (T-s)^(2/sigma-1)L_s L_s^T ds, with exact kappa and
+the actual half-Fisher covariance debit. A COMPLETE selected bound
+J>=C_res p^(sigma/2)kappa^(sigma-2)V-C_err p kappa^sigma would close
+its native contradiction after the stated parameter order. This remains
+a conditional criterion, not a proved current estimate.
 
-LFC37 controls the FULL low-feature colored receiving/tangent current,
-including every mean-changing branch and tail: on u<=theta<1 its adverse
-size is at most C(kp)^(1-sigma/2)theta^(kp-1)p^(sigma/2)kappa^sigma.
-The original positive delta J source remains unspent. This is an
-exponentially small coefficient in the fixed power c after scaled-observer
-averaging. Constants and the high-feature/copy allocation remain to be proved.
+GBF absorbs both the fixed power and intrinsic floor into an effective
+height Z_eff=(u^k+e)^(p/2). Its joint loss has constant conditional decision
+metric 4(1-p)/p. The exact Gaussian bridge identifies initial copy Fisher,
+terminal backprojected score and a nonnegative Hessian-square ledger.
+GTE rewrites the sourcewise relaxed current as a positive ratio endpoint
+plus its full Gaussian gradient energy, without a global floor-ratio loss.
+Both identities have independent exact-version root audits.
 
-IFL/RFL37 introduce an intrinsic posterior floor exp(-L0/p), with a convex
-source baseline of uniformly bounded slope. It supplies bounded Euler tests
-and an actual unfloored-RTO law; endpoint errors exp(-L0) are retained.
-RFL's global unweighted base requires tight occupation tails in its law
-continuity argument; its corrected version preserves the earlier bytes.
-IFG extends the absolute Cp leading clock with its exact added baseline mass.
+GRD proves that an UNDEFECTIVE prior-uniform Fisher bound for the independently
+relaxed receiver is false at high observed frequencies. The same exact
+family has Fisher O(p), so DGI's permitted Cp defect covers it. The defective
+relaxed bound and the full true-receiver comparison remain live. GMS retains
+the exact missing receiver Bregman square, Gaussian covariance sharpening
+with its determinant factor, and terminal score/entropy bounds. RPS gives a
+strictly scoped critical rare-pair limiting reserve; it is not a uniform
+finite-p or arbitrary-prior theorem. GGR proves a uniform finite-parameter
+fractional Fisher reserve for centered Gaussian priors and dominated centered
+Gaussian feature measures, including noncommuting covariances; its exact
+stable and broad-Gaussian bounds have a separate root audit. Arbitrary mixtures
+and the selected rough row are not covered. GSH supplies a uniform Gaussian-averaged
+shifted negative-Hessian budget, with no lower-floor constant; a broad Taylor
+remainder can still be order one and is not declared paid.
 
-PCD37 keeps all scalar mean branches and the true cap. FPG/CGT37 establish
-strictly scoped positive nonlocal mechanisms, including the literal copy,
-in realizable sinusoidal or critical two-atom Gaussian models. CME37 gives
-an exact central finite-k midpoint identity. None is a prior-uniform native
-current theorem. Rare-gray far-branch tests and numerical multi-sheet probes
-keep the genuine posterior and source price; diagnostics are not proofs.
+Actual raw optimization is essential. PHR separates the colored Cp clock
+from the passive-base p^(sigma/2) clock and retains the signed material price.
+SPS proves the actual completed excess is nonnegative on nonnegative height
+curvature, keeping the exact material slack. NLC reduces near-level down
+capacity to a capped harmonic Gaussian term plus a logarithmic passive-base
+term whose FULL stable clock is Cp. The harmonic term and negative raw repair
+remain unpaid. RME gives an exact finite-annulus receiving-mean envelope with
+one common dual multiplier per source, true caps and explicit exterior terms.
 
-Earlier exact hinge, forced-dual and spatial-trace progress is preserved.
-HDL/LGI/LSI localize the hinge repair and improve its honest positive-risk
-clock; APR gives a finite decision reserve at every penalty. OPR retains
-the corrected full-floor exponential remainder and actual forced dual.
-SOT/FRT reduce native spatial overlap to an exact signed free-flight trace
-defect, with spatial mollification required before the forecast generator.
-Those routes retain their signed-gauge or actual-history gates.
+URC is an independently audited static obstruction to an ARBITRARY-row Cp
+estimate: at sigma=1 its full physical/curvature expression has a negative
+p log(1/p) term. The actual optimizer excludes its adverse marks. It is not
+a target or native-history counterexample, and even that logarithmic clock
+would vanish under the stated scaled observer.
+
+Current numerical work uses actual finite Gaussian priors and full raw scalar
+knapsacks. Independent direct minimization/linear programming checks agree
+with the scalar algorithms. Fixed-separation level tests have small Cp-sized
+losses. Wide-separation derivative quadrature required further boundary-layer
+resolution: older values and failed precision checks are preserved, and no
+unrefined positive value is treated as a theorem. All numerical outputs are
+explicitly diagnostic, with core/tail approximation and history limitations.
+
+Earlier hinge, weighted-base, spatial-trace, forced-dual, and fixed-stage
+results remain available with their original signed-price, actual-history,
+same-law, and covariance-transfer obligations. No history is exchanged for
+an analytic posterior or a convenient source weighting.
 
 See the [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
 
