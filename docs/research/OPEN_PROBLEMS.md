@@ -1,19 +1,20 @@
-# Active obligations — complete hinge and optimizer milestone, 23 November 2026
+# Open obligations — positive-gap power milestone, 23 November 2026
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** The fixed deadline is 17:25:45 UTC.
+**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window 07:25:45–17:25:45 UTC.
+Preceding verified publication: 1fdccff9ebb5fcd34945b4aeabead4a911d222dc.
 
-1. Pay HCR37 C13's negative-height-curvature material price and literal
-   removed copy together using the retained source, joint floor, positive
-   receiving credits and actual raw optimizer gain on the NATIVE history.
-2. Alternatively, exclude a first zero of LGR37's signed gauge before HSC37
-   source coercivity activates. The positive hinge clock cannot be relabeled
-   as the signed gauge; a naive varying penalty/cutoff is not a cancellation.
-3. Use a genuinely actual-history estimate. LCO37 rules out the proposed
-   universal static copy reserve even with the actual capped covariance law.
-4. Prove a complete Osgood current satisfying FOC37, then pass all finite
-   annular/classical/positive-age stages with their required uniform bounds.
-
-Static, scalar and finite-model diagnostics do not refute the original target.
+1. Prove a COMPLETE high-feature receiving/passive-base/literal-copy
+   comparison for the unweighted power sum, on its own actual law. Retain
+   all source-dependent rows, mean branches, caps and full tails.
+2. Combine the low-feature current and optimized-copy localization with
+   that comparison. Track constants in c,H,p and any intrinsic floor.
+   A frozen positive Euler tail may be infinite; do not subtract infinities.
+3. Use exact source-constraint headroom if a bound fails on arbitrary rows.
+   An added fixed-power baseline contributes BOTH its convex births and
+   its full paired delta J price; its complete derivative is paid once.
+4. Audit the resulting complete premise before invoking IPS/UPF's stopped
+   contradiction. Restricted examples, local Schur factors and floating-point
+   tests alone do not establish it. Continue the original exact target.
 
 See the [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
 

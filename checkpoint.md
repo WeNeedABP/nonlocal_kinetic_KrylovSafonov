@@ -3,102 +3,112 @@
 **OPEN_TARGET; ACTIVE_RESEARCH.** New user-authorized ten-hour window.
 Observed start: 2026-11-23 07:25:45 UTC (08:25:45 CET).
 Fixed deadline: 2026-11-23 17:25:45 UTC (18:25:45 CET).
-The explicit PROJECT_WINDOW_BUDGET=10 hours controls over the later four-hour template references. The deadline remains fixed across resumptions.
+The explicit PROJECT_WINDOW_BUDGET=10 hours controls over the later four-hour
+template references. This deadline remains fixed across resumptions.
 
 ## Repository and exact target
 
 Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
-Base main: fb881e69d8a65f99c6d090b5c3767608730d6bb9.
-Base tree: 3d3c58ac63e52405448cb83ee15d9c47f0a429c4.
-Task branch: research/2026-11-23-selected-repair (third milestone committed, pushed and fully verified at 3bfb3dcc2e12e5f7da583c1ff01d6f61dbdcdac3; this continuation is identified by its containing Git commit).
-Access: GitHub connector with a selectively materialized local working tree; complete Git inventories preserve untouched objects. GIT_SYNC=COMMIT_AND_PUSH via ordinary non-force GitHub object/ref updates.
-Authoritative target: launch_message.txt, blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50; readable contract docs/research/TARGET.md, blob 7cec0ec9965a2ec783f4c80b2af915ee29632f24. Exact marked block retained below.
-
-## Compact contract
-
-Prove for every fixed (d,s,lambda,Lambda) some positive Euclidean interior exponent and finite constant uniform over all stated measurable increment-even stable-comparable kernels and bounded classical solutions; or refute at one fixed tuple for every positive exponent and finite constant. Keep the original domain, full velocity tails, essential source norm, actual classical hypotheses, source-increment evenness without source-receiver symmetry, and all dependencies. Restricted lemmas and process/toy countertests do not resolve the target.
-
-## Recovered frontier
-
-The merged 23 November frontier is the existing synthesis. Full-class small-order and near-local sectors, small contrast, and recorded structured classes retain their scopes. The unrestricted target is open.
-The 22 November SLO/RTO construction supplies one genuine common source-feasible optimized history, an independent revealed capped future covariance, the shifted signed gap and a uniform native negative strip. NCA identifies exact constraint repair; NFR pays the matching constant-floor observer current. PGC pays unscaled pooled native action and O(1/H) unweighted exponential feature action.
-GRC36 is CONDITIONAL. New SLC37 relaxes its sufficient error premise to any strictly sublinear Psi(R)/H at fixed finite relative/inverse-age exponents, with the exact parameter criterion and varying-exponent qualifications in its note. The required complete native current estimate remains unproved.
+Main: fb881e69d8a65f99c6d090b5c3767608730d6bb9, unchanged this research run.
+Main tree: 3d3c58ac63e52405448cb83ee15d9c47f0a429c4.
+Task branch: research/2026-11-23-selected-repair.
+Preceding verified milestone M4: 1fdccff9ebb5fcd34945b4aeabead4a911d222dc.
+Access: GitHub connector, selective local materialization and complete Git
+inventories. Ordinary task-owned commits/pushes authorized; no force update.
+Authoritative target: launch_message.txt, blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50.
+Readable contract: docs/research/TARGET.md, blob 7cec0ec9965a2ec783f4c80b2af915ee29632f24.
+The complete exact marked target is retained below, without alteration.
 
 ## Current concrete research state
 
-Observed milestone preparation: 2026-11-23 10:23:33 UTC, about 178 minutes
-after the fixed start. This is an intermediate milestone. The authorized
-window remains ACTIVE; its fixed deadline is unchanged.
+Observed milestone preparation: 2026-11-23 12:00:06 UTC, approximately
+274 minutes after the fixed start. This is an INTERMEDIATE publication.
+The authorized window remains open; research continues after this push.
 
-The unrestricted target and its completed parameter ranges are unchanged.
-The joint hinge now has its exact source-matched pair, its own actual raw
-optimizer, and native endpoints. ACD37 expresses the WHOLE averaged literal
-copy on the old decision without transferring between two posterior laws.
-HGA/HLG37 refine the physical amplitude debit by a logarithmic attenuation.
+The unrestricted target is OPEN. No completed parameter range is enlarged.
+The active route now uses a positive power Jensen gap with a fixed-power
+baseline, so its baseline/source ledger is O(c/H) on the same actual law.
+IPJ37 proves the positive-gap old-Euler loss and a uniform negative leading
+clock relative to Z. IPG37 gives the separate absolute Cp leading clock.
+These are frozen-height estimates, not a complete live current theorem.
 
-KHG37 supplies strict box/curvature headroom and an exact raw L1/multiplier
-gain. HNG37 turns a disjoint part of extra box headroom into literal positive
-receiving credit before output/covariance averaging, at a risk Osgood cost.
-HCR37 proves that all positive-height-curvature completed loss and all
-negative-height-curvature RAW loss have exponent sigma/2<1. Its exact C13
-retains source, full joint floor, whole copy, positive receiving terms,
-optimizer gain, and one explicit negative-curvature material price.
+IPC/IPS37 give a genuine scaled future-mark observer: intensity c_*p^(sigma/2)
+and cap A p(T-s)^(2/sigma), with Gamma_p=p Gamma_* exactly. Its literal
+boundary copy has no hidden dilation derivative. Coarse Gaussian overlap
+stays positive, and its native fine floor has logarithmic age O(H log H)
+uniform in p. A COMPLETE Cp kappa^sigma clock plus O(1/H) measure would close
+the stopped contradiction, since its averaged coefficient is p^(1-sigma/2).
 
-LGR37 supplies a near-full finite decision reserve by adding a localized
-quadratic height penalty. Its complete actual current includes the entire
-capped copy and a compact-score positive-hinge clock. The signed gauge is
-F_R=F_hinge-R G; the clock remains F_hinge. HSC37 gives native weighted
-source coercivity and a conditional two-gauge propagation argument, but does
-not exclude a first zero before its fine activation threshold.
+UPF37 recovers the same native fine floor for the simpler UNWEIGHTED PNS
+sum N=int P^(1-p)(a_0^p+a_1^p), k=c/p, Z=N-U_c. Its base has no live height
+cross. The proof partitions the actual active sets and plateau, paying bad
+opposite-base mass by the native D/H ledger; it is not a stage-Lipschitz
+argument or a substitution of immutable cohort labels. The condition
+p log H<=1 is explicit. Its own actual optimizer is required.
 
-FRC37 gives a positive common-receiver far-mark current at the actual rate
-|v_0-v_1|^(-sigma), not automatically the inverse observation clock. JBR37
-prices a native ambiguity clock by the true joint floor. LCO37, retaining
-the literal capped observer and real covariance averaging, disproves a
-uniform static copy reserve based only on that floor, the old weighted J
-source and the clipped native receiving barrier. Its test is not an actual
-native profile/history and does not refute the PDE theorem. A successful
-estimate must use additional actual history or the signed height correction.
+LFC37 controls the FULL low-feature colored receiving/tangent current,
+including every mean-changing branch and tail: on u<=theta<1 its adverse
+size is at most C(kp)^(1-sigma/2)theta^(kp-1)p^(sigma/2)kappa^sigma.
+The original positive delta J source remains unspent. This is an
+exponentially small coefficient in the fixed power c after scaled-observer
+averaging. Constants and the high-feature/copy allocation remain to be proved.
 
-FOC37 remains the closing criterion for a COMPLETE subcritical Osgood lower
-current with polynomial small H errors. That complete premise remains open.
-All new positive/negative results retain the exact source, observer, tail,
-annular-stage and audit qualifications in their notes.
+IFL/RFL37 introduce an intrinsic posterior floor exp(-L0/p), with a convex
+source baseline of uniformly bounded slope. It supplies bounded Euler tests
+and an actual unfloored-RTO law; endpoint errors exp(-L0) are retained.
+RFL's global unweighted base requires tight occupation tails in its law
+continuity argument; its corrected version preserves the earlier bytes.
+IFG extends the absolute Cp leading clock with its exact added baseline mass.
+
+PCD37 keeps all scalar mean branches and the true cap. FPG/CGT37 establish
+strictly scoped positive nonlocal mechanisms, including the literal copy,
+in realizable sinusoidal or critical two-atom Gaussian models. CME37 gives
+an exact central finite-k midpoint identity. None is a prior-uniform native
+current theorem. Rare-gray far-branch tests and numerical multi-sheet probes
+keep the genuine posterior and source price; diagnostics are not proofs.
+
+Earlier exact hinge, forced-dual and spatial-trace progress is preserved.
+HDL/LGI/LSI localize the hinge repair and improve its honest positive-risk
+clock; APR gives a finite decision reserve at every penalty. OPR retains
+the corrected full-floor exponential remainder and actual forced dual.
+SOT/FRT reduce native spatial overlap to an exact signed free-flight trace
+defect, with spatial mollification required before the forecast generator.
+Those routes retain their signed-gauge or actual-history gates.
 
 ## Next executable action and ownership
 
-1. Pay HCR37 C13's negative-height-curvature material price and literal
-   removed copy together using the retained source, joint floor, positive
-   receiving credits and actual raw optimizer gain on the NATIVE history.
-2. Alternatively, exclude a first zero of LGR37's signed gauge before HSC37
-   source coercivity activates. The positive hinge clock cannot be relabeled
-   as the signed gauge; a naive varying penalty/cutoff is not a cancellation.
-3. Use a genuinely actual-history estimate. LCO37 rules out the proposed
-   universal static copy reserve even with the actual capped covariance law.
-4. Prove a complete Osgood current satisfying FOC37, then pass all finite
-   annular/classical/positive-age stages with their required uniform bounds.
+1. Prove a COMPLETE high-feature receiving/passive-base/literal-copy
+   comparison for the unweighted power sum, on its own actual law. Retain
+   all source-dependent rows, mean branches, caps and full tails.
+2. Combine the low-feature current and optimized-copy localization with
+   that comparison. Track constants in c,H,p and any intrinsic floor.
+   A frozen positive Euler tail may be infinite; do not subtract infinities.
+3. Use exact source-constraint headroom if a bound fails on arbitrary rows.
+   An added fixed-power baseline contributes BOTH its convex births and
+   its full paired delta J price; its complete derivative is paid once.
+4. Audit the resulting complete premise before invoking IPS/UPF's stopped
+   contradiction. Restricted examples, local Schur factors and floating-point
+   tests alone do not establish it. Continue the original exact target.
 
-Root owns current synthesis, common-receiver calculations, independent audits
-and publication. The repair worker develops the exact remaining price and
-optimizer credit; the potential worker tests actual-history copy/source
-comparisons; the challenge worker audits and investigates an honest amplitude
-boundary/occupation interface. All continue after this intermediate push.
+Root owns audits, synthesis, actual-prior numerical stress tests and publication.
+The repair worker develops source repair, low-feature current and exact copy
+localization. The challenge worker develops the complete central/high-feature
+comparison and audits candidate interfaces. The potential worker develops the
+intrinsic floor, actual-law and finite-copy interfaces. All continue.
 
 ## Preservation and publication
 
-M1: ae4528f43475e42e975f07793c50fbf9eeff7039, pushed normally.
-M2: 732cb4782fb90175d36a450d123fbe4558fd5196, pushed at 08:33:37 UTC.
-M3: 3bfb3dcc2e12e5f7da583c1ff01d6f61dbdcdac3, tree
-d73c14eba20d6c9a372e0e1143e9c61992510c56, pushed at 09:43:18 UTC.
-The full remote M3 inventory (11,540 files), preservation/catalog/recovery
-checks, target, and 13 ancestry comparisons passed. The 11 layout tests passed.
-Main remains fb881e69d8a65f99c6d090b5c3767608730d6bb9.
+M1 ae4528f43475e42e975f07793c50fbf9eeff7039; M2 732cb4782fb90175d36a450d123fbe4558fd5196;
+M3 3bfb3dcc2e12e5f7da583c1ff01d6f61dbdcdac3; M4 1fdccff9ebb5fcd34945b4aeabead4a911d222dc.
+M4 was pushed at 10:32:40 UTC; tree bd1f75c990c4436284548506db0a4b0239b4d316.
+Its full 11,584-file remote inventory, all eight preservation checks, 11 layout
+tests and 14 ancestry comparisons passed. Main remains unchanged.
 
-This milestone preserves exact M3 navigation under
-docs/research/archive/2026-11-23-selected-repair-milestone-3bfb3dcc/ and extends
-the hash-specific manifest. All inherited objects and superseded mathematical
-bytes remain available. Its containing Git commit identifies this snapshot;
-later local research may continue before the next publication.
+This milestone preserves exact M4 navigation under
+docs/research/archive/2026-11-23-selected-repair-milestone-1fdccff9/ and extends
+the hash-specific preservation manifest. Its containing Git commit identifies
+this snapshot. New local research after the immutable snapshot belongs to a
+later milestone. Mathematical audits govern only their named exact versions.
 
 ## Exact authoritative target
 

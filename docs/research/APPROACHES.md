@@ -1,49 +1,57 @@
-# Active approach — exact selected hinge current, 23 November 2026
+# Active approach — positive-gap power milestone, 23 November 2026
 
-Keep one genuine source-feasible history and optimize the RAW observer-averaged
-test before revealing the independent covariance. The current two interfaces
-are HCR37's positive hinge current and LGR37's signed quadratic-height gauge.
+**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window 07:25:45–17:25:45 UTC.
+Preceding verified publication: 1fdccff9ebb5fcd34945b4aeabead4a911d222dc.
 
-The unrestricted target and its completed parameter ranges are unchanged.
-The joint hinge now has its exact source-matched pair, its own actual raw
-optimizer, and native endpoints. ACD37 expresses the WHOLE averaged literal
-copy on the old decision without transferring between two posterior laws.
-HGA/HLG37 refine the physical amplitude debit by a logarithmic attenuation.
+The unrestricted target is OPEN. No completed parameter range is enlarged.
+The active route now uses a positive power Jensen gap with a fixed-power
+baseline, so its baseline/source ledger is O(c/H) on the same actual law.
+IPJ37 proves the positive-gap old-Euler loss and a uniform negative leading
+clock relative to Z. IPG37 gives the separate absolute Cp leading clock.
+These are frozen-height estimates, not a complete live current theorem.
 
-KHG37 supplies strict box/curvature headroom and an exact raw L1/multiplier
-gain. HNG37 turns a disjoint part of extra box headroom into literal positive
-receiving credit before output/covariance averaging, at a risk Osgood cost.
-HCR37 proves that all positive-height-curvature completed loss and all
-negative-height-curvature RAW loss have exponent sigma/2<1. Its exact C13
-retains source, full joint floor, whole copy, positive receiving terms,
-optimizer gain, and one explicit negative-curvature material price.
+IPC/IPS37 give a genuine scaled future-mark observer: intensity c_*p^(sigma/2)
+and cap A p(T-s)^(2/sigma), with Gamma_p=p Gamma_* exactly. Its literal
+boundary copy has no hidden dilation derivative. Coarse Gaussian overlap
+stays positive, and its native fine floor has logarithmic age O(H log H)
+uniform in p. A COMPLETE Cp kappa^sigma clock plus O(1/H) measure would close
+the stopped contradiction, since its averaged coefficient is p^(1-sigma/2).
 
-LGR37 supplies a near-full finite decision reserve by adding a localized
-quadratic height penalty. Its complete actual current includes the entire
-capped copy and a compact-score positive-hinge clock. The signed gauge is
-F_R=F_hinge-R G; the clock remains F_hinge. HSC37 gives native weighted
-source coercivity and a conditional two-gauge propagation argument, but does
-not exclude a first zero before its fine activation threshold.
+UPF37 recovers the same native fine floor for the simpler UNWEIGHTED PNS
+sum N=int P^(1-p)(a_0^p+a_1^p), k=c/p, Z=N-U_c. Its base has no live height
+cross. The proof partitions the actual active sets and plateau, paying bad
+opposite-base mass by the native D/H ledger; it is not a stage-Lipschitz
+argument or a substitution of immutable cohort labels. The condition
+p log H<=1 is explicit. Its own actual optimizer is required.
 
-FRC37 gives a positive common-receiver far-mark current at the actual rate
-|v_0-v_1|^(-sigma), not automatically the inverse observation clock. JBR37
-prices a native ambiguity clock by the true joint floor. LCO37, retaining
-the literal capped observer and real covariance averaging, disproves a
-uniform static copy reserve based only on that floor, the old weighted J
-source and the clipped native receiving barrier. Its test is not an actual
-native profile/history and does not refute the PDE theorem. A successful
-estimate must use additional actual history or the signed height correction.
+LFC37 controls the FULL low-feature colored receiving/tangent current,
+including every mean-changing branch and tail: on u<=theta<1 its adverse
+size is at most C(kp)^(1-sigma/2)theta^(kp-1)p^(sigma/2)kappa^sigma.
+The original positive delta J source remains unspent. This is an
+exponentially small coefficient in the fixed power c after scaled-observer
+averaging. Constants and the high-feature/copy allocation remain to be proved.
 
-FOC37 remains the closing criterion for a COMPLETE subcritical Osgood lower
-current with polynomial small H errors. That complete premise remains open.
-All new positive/negative results retain the exact source, observer, tail,
-annular-stage and audit qualifications in their notes.
+IFL/RFL37 introduce an intrinsic posterior floor exp(-L0/p), with a convex
+source baseline of uniformly bounded slope. It supplies bounded Euler tests
+and an actual unfloored-RTO law; endpoint errors exp(-L0) are retained.
+RFL's global unweighted base requires tight occupation tails in its law
+continuity argument; its corrected version preserves the earlier bytes.
+IFG extends the absolute Cp leading clock with its exact added baseline mass.
 
-The exact amplitude/de Bruijn boundary identity is being tested as a history
-resource. The local Hao–Zhang density argument has a tunable exponent and a
-finite coefficient-variance budget; neither may be imported for an unrestricted
-nonlocal radial field without proof. An amplitude boundary debt alone is not
-a new occupation estimate.
+PCD37 keeps all scalar mean branches and the true cap. FPG/CGT37 establish
+strictly scoped positive nonlocal mechanisms, including the literal copy,
+in realizable sinusoidal or critical two-atom Gaussian models. CME37 gives
+an exact central finite-k midpoint identity. None is a prior-uniform native
+current theorem. Rare-gray far-branch tests and numerical multi-sheet probes
+keep the genuine posterior and source price; diagnostics are not proofs.
+
+Earlier exact hinge, forced-dual and spatial-trace progress is preserved.
+HDL/LGI/LSI localize the hinge repair and improve its honest positive-risk
+clock; APR gives a finite decision reserve at every penalty. OPR retains
+the corrected full-floor exponential remainder and actual forced dual.
+SOT/FRT reduce native spatial overlap to an exact signed free-flight trace
+defect, with spatial mollification required before the forecast generator.
+Those routes retain their signed-gauge or actual-history gates.
 
 See the [exact source/audit index](../../research/2026-11-23-selected-repair/SOURCE_INDEX.md).
 

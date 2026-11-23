@@ -372,6 +372,106 @@
       "object_type": "blob",
       "size_bytes": 13838,
       "reason": "Exact third published milestone navigation before complete hinge and optimizer refinements"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-1fdccff9/README.md",
+      "source_commit": "1fdccff9ebb5fcd34945b4aeabead4a911d222dc",
+      "git_blob_sha": "0157b9728db2b380519af7a949b1ba85a204df92",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4187,
+      "reason": "Exact fourth published milestone navigation before positive-gap and power-current refinements"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-1fdccff9/SUMMARY.md",
+      "source_commit": "1fdccff9ebb5fcd34945b4aeabead4a911d222dc",
+      "git_blob_sha": "33964ca0c2bdf0d0bab1b1111ddf8d489128e8a5",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 167768,
+      "reason": "Exact fourth published milestone navigation before positive-gap and power-current refinements"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-1fdccff9/checkpoint.md",
+      "source_commit": "1fdccff9ebb5fcd34945b4aeabead4a911d222dc",
+      "git_blob_sha": "dadd133ef6db8a581a3dea742c65abbd96c93207",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8707,
+      "reason": "Exact fourth published milestone navigation before positive-gap and power-current refinements"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-1fdccff9/docs/research/CURRENT_STATE.md",
+      "source_commit": "1fdccff9ebb5fcd34945b4aeabead4a911d222dc",
+      "git_blob_sha": "4df0f91cb1b39b35b2a9467d597ac70dbca5cd8a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 193232,
+      "reason": "Exact fourth published milestone navigation before positive-gap and power-current refinements"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-1fdccff9/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "1fdccff9ebb5fcd34945b4aeabead4a911d222dc",
+      "git_blob_sha": "a53814cf66d490c900d8aab0dde94f0bbe4d62a5",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 111359,
+      "reason": "Exact fourth published milestone navigation before positive-gap and power-current refinements"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-1fdccff9/docs/research/APPROACHES.md",
+      "source_commit": "1fdccff9ebb5fcd34945b4aeabead4a911d222dc",
+      "git_blob_sha": "40288995669a6572ed80be5b92c8510f30014028",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 112169,
+      "reason": "Exact fourth published milestone navigation before positive-gap and power-current refinements"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/README.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-1fdccff9/research/2026-11-23-selected-repair/README.md",
+      "source_commit": "1fdccff9ebb5fcd34945b4aeabead4a911d222dc",
+      "git_blob_sha": "4ffdea48fa1c2f70b07f6716c9a349f5a6e0a5ae",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4275,
+      "reason": "Exact fourth published milestone navigation before positive-gap and power-current refinements"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-1fdccff9/research/2026-11-23-selected-repair/checkpoint.md",
+      "source_commit": "1fdccff9ebb5fcd34945b4aeabead4a911d222dc",
+      "git_blob_sha": "dadd133ef6db8a581a3dea742c65abbd96c93207",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8707,
+      "reason": "Exact fourth published milestone navigation before positive-gap and power-current refinements"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-1fdccff9/research/2026-11-23-selected-repair/SOURCE_INDEX.md",
+      "source_commit": "1fdccff9ebb5fcd34945b4aeabead4a911d222dc",
+      "git_blob_sha": "b5fc5b47f9c31968f039743cc6e02cb35c1867ce",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 50291,
+      "reason": "Exact fourth published milestone navigation before positive-gap and power-current refinements"
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-23-selected-repair-milestone-1fdccff9/research/2026-11-23-selected-repair/provenance/preservation.json",
+      "source_commit": "1fdccff9ebb5fcd34945b4aeabead4a911d222dc",
+      "git_blob_sha": "23d1e77b7811f378e24377d4e72084f2692967c6",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 19074,
+      "reason": "Exact fourth published milestone navigation before positive-gap and power-current refinements"
     }
   ]
 }

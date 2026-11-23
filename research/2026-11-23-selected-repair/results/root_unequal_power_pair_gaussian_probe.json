@@ -1,0 +1,5050 @@
+{
+  "status": "floating_point_diagnostic_not_proof",
+  "quadrature": {
+    "hermite": 160,
+    "truncated_normal": 64,
+    "log_mark": 360
+  },
+  "rows": [
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.3918000254999514,
+      "Z_over_Uc": 0.3918000254999514,
+      "physical_min_over_Uc_kappa_sigma": 0.23221082589241254,
+      "literal_copy_over_Uc_kappa_sigma": 0.025628653386932588,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4111111111111111,
+        0.44166666666666665
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.002739305504675312,
+      "tail_pair_limit": 4.278400670701972
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.3918000254999514,
+      "Z_over_Uc": 0.3918000254999514,
+      "physical_min_over_Uc_kappa_sigma": 0.041564465427682565,
+      "literal_copy_over_Uc_kappa_sigma": 0.07167549237432436,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4111111111111111,
+        0.44166666666666665
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.002739305504675312,
+      "tail_pair_limit": 4.278400670701972
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.3918000254999514,
+      "Z_over_Uc": 0.3918000254999514,
+      "physical_min_over_Uc_kappa_sigma": 0.8451110849788471,
+      "literal_copy_over_Uc_kappa_sigma": 0.025628653386932588,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.4361111111111111
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.005674239321277102,
+      "tail_pair_limit": 18.365292631580665
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.3918000254999514,
+      "Z_over_Uc": 0.3918000254999514,
+      "physical_min_over_Uc_kappa_sigma": 0.10051605236958948,
+      "literal_copy_over_Uc_kappa_sigma": 0.07167549237432436,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.4361111111111111
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.005674239321277102,
+      "tail_pair_limit": 18.365292631580665
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.3918000254999514,
+      "Z_over_Uc": 0.3918000254999514,
+      "physical_min_over_Uc_kappa_sigma": 0.2264520556776137,
+      "literal_copy_over_Uc_kappa_sigma": 0.025628653386932588,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4111111111111111,
+        0.375,
+        0.44166666666666665,
+        0.4166666666666667
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0009220495592713015,
+      "tail_pair_limit": 4.278400670701972
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.3918000254999514,
+      "Z_over_Uc": 0.3918000254999514,
+      "physical_min_over_Uc_kappa_sigma": 0.030478079530959476,
+      "literal_copy_over_Uc_kappa_sigma": 0.07167549237432436,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4111111111111111,
+        0.375,
+        0.44166666666666665,
+        0.4166666666666667
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0009220495592713015,
+      "tail_pair_limit": 4.278400670701972
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.3918000254999514,
+      "Z_over_Uc": 0.3918000254999514,
+      "physical_min_over_Uc_kappa_sigma": 0.8451110849788471,
+      "literal_copy_over_Uc_kappa_sigma": 0.025628653386932588,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.3861111111111111,
+        0.4361111111111111,
+        0.4111111111111111
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.005674239321277102,
+      "tail_pair_limit": 18.365292631580665
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.3918000254999514,
+      "Z_over_Uc": 0.3918000254999514,
+      "physical_min_over_Uc_kappa_sigma": 0.10051605236958948,
+      "literal_copy_over_Uc_kappa_sigma": 0.07167549237432436,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.3861111111111111,
+        0.4361111111111111,
+        0.4111111111111111
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.005674239321277102,
+      "tail_pair_limit": 18.365292631580665
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1787701500051009,
+      "Z_over_Uc": 0.17877015000510088,
+      "physical_min_over_Uc_kappa_sigma": 0.18526683651810905,
+      "literal_copy_over_Uc_kappa_sigma": 0.010729640617849763,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4527777777777778
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0010170082270763926,
+      "tail_pair_limit": 3.782934325570279
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1787701500051009,
+      "Z_over_Uc": 0.17877015000510088,
+      "physical_min_over_Uc_kappa_sigma": 0.021772830686970415,
+      "literal_copy_over_Uc_kappa_sigma": 0.029934591600148858,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4527777777777778
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0010170082270763926,
+      "tail_pair_limit": 3.782934325570279
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1787701500051009,
+      "Z_over_Uc": 0.17877015000510088,
+      "physical_min_over_Uc_kappa_sigma": 0.7496487833923094,
+      "literal_copy_over_Uc_kappa_sigma": 0.010729640617849763,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4444444444444444,
+        0.45
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0018181954443612554,
+      "tail_pair_limit": 17.863915414305925
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1787701500051009,
+      "Z_over_Uc": 0.17877015000510088,
+      "physical_min_over_Uc_kappa_sigma": 0.061927198962278225,
+      "literal_copy_over_Uc_kappa_sigma": 0.029934591600148858,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4444444444444444,
+        0.45
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0018181954443612554,
+      "tail_pair_limit": 17.863915414305925
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1787701500051009,
+      "Z_over_Uc": 0.17877015000510088,
+      "physical_min_over_Uc_kappa_sigma": 0.17746128646879603,
+      "literal_copy_over_Uc_kappa_sigma": 0.010729640617849763,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4222222222222222,
+        0.4527777777777778,
+        0.43333333333333335
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": -0.00026036409702305595,
+      "tail_pair_limit": 3.782934325570279
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1787701500051009,
+      "Z_over_Uc": 0.17877015000510088,
+      "physical_min_over_Uc_kappa_sigma": 0.012877094202563322,
+      "literal_copy_over_Uc_kappa_sigma": 0.029934591600148858,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4222222222222222,
+        0.4527777777777778,
+        0.43333333333333335
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": -0.00026036409702305595,
+      "tail_pair_limit": 3.782934325570279
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1787701500051009,
+      "Z_over_Uc": 0.17877015000510088,
+      "physical_min_over_Uc_kappa_sigma": 0.7496487833923094,
+      "literal_copy_over_Uc_kappa_sigma": 0.010729640617849763,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4444444444444444,
+        0.4222222222222222,
+        0.45,
+        0.425
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0018181954443612554,
+      "tail_pair_limit": 17.863915414305925
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1787701500051009,
+      "Z_over_Uc": 0.17877015000510088,
+      "physical_min_over_Uc_kappa_sigma": 0.061927198962278225,
+      "literal_copy_over_Uc_kappa_sigma": 0.029934591600148858,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4444444444444444,
+        0.4222222222222222,
+        0.45,
+        0.425
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0018181954443612554,
+      "tail_pair_limit": 17.863915414305925
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1886765989267103,
+      "Z_over_Uc": 0.1886765989267103,
+      "physical_min_over_Uc_kappa_sigma": 0.1655066484048962,
+      "literal_copy_over_Uc_kappa_sigma": 0.01857246556911629,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.45,
+        0.46944444444444444
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0006530865844535537,
+      "tail_pair_limit": 3.7941407875210267
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1886765989267103,
+      "Z_over_Uc": 0.1886765989267103,
+      "physical_min_over_Uc_kappa_sigma": 0.015740401026691168,
+      "literal_copy_over_Uc_kappa_sigma": 0.051083483284748654,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.45,
+        0.46944444444444444
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0006530865844535537,
+      "tail_pair_limit": 3.7941407875210267
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1886765989267103,
+      "Z_over_Uc": 0.1886765989267103,
+      "physical_min_over_Uc_kappa_sigma": 0.6739178563620023,
+      "literal_copy_over_Uc_kappa_sigma": 0.01857246556911629,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4527777777777778,
+        0.4666666666666667
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0010998426629543353,
+      "tail_pair_limit": 17.871838505622247
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1886765989267103,
+      "Z_over_Uc": 0.1886765989267103,
+      "physical_min_over_Uc_kappa_sigma": 0.04565385140898431,
+      "literal_copy_over_Uc_kappa_sigma": 0.051083483284748654,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4527777777777778,
+        0.4666666666666667
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0010998426629543353,
+      "tail_pair_limit": 17.871838505622247
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1886765989267103,
+      "Z_over_Uc": 0.1886765989267103,
+      "physical_min_over_Uc_kappa_sigma": 0.16488854408401257,
+      "literal_copy_over_Uc_kappa_sigma": 0.01857246556911629,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.45,
+        0.42777777777777776,
+        0.46944444444444444,
+        0.46111111111111114
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0003486014623180863,
+      "tail_pair_limit": 3.7941407875210267
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1886765989267103,
+      "Z_over_Uc": 0.1886765989267103,
+      "physical_min_over_Uc_kappa_sigma": 0.01401729016214197,
+      "literal_copy_over_Uc_kappa_sigma": 0.051083483284748654,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.45,
+        0.42777777777777776,
+        0.46944444444444444,
+        0.46111111111111114
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0003486014623180863,
+      "tail_pair_limit": 3.7941407875210267
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1886765989267103,
+      "Z_over_Uc": 0.1886765989267103,
+      "physical_min_over_Uc_kappa_sigma": 0.6739178563620023,
+      "literal_copy_over_Uc_kappa_sigma": 0.01857246556911629,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4527777777777778,
+        0.4361111111111111,
+        0.4666666666666667,
+        0.4527777777777778
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0010998426629543353,
+      "tail_pair_limit": 17.871838505622247
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1886765989267103,
+      "Z_over_Uc": 0.1886765989267103,
+      "physical_min_over_Uc_kappa_sigma": 0.04565385140898431,
+      "literal_copy_over_Uc_kappa_sigma": 0.051083483284748654,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4527777777777778,
+        0.4361111111111111,
+        0.4666666666666667,
+        0.4527777777777778
+      ],
+      "w_core": 0.002,
+      "w_tail": 55000.0,
+      "core_coefficient": 0.0010998426629543353,
+      "tail_pair_limit": 17.871838505622247
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873048671638012,
+      "Z_over_Uc": 0.2873048671638012,
+      "physical_min_over_Uc_kappa_sigma": 0.8209401518633603,
+      "literal_copy_over_Uc_kappa_sigma": 0.2923955359967332,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4111111111111111,
+        0.43333333333333335
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.07568956004325578,
+      "tail_pair_limit": 4.051638523666384
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873048671638012,
+      "Z_over_Uc": 0.2873048671638012,
+      "physical_min_over_Uc_kappa_sigma": 0.594547127514908,
+      "literal_copy_over_Uc_kappa_sigma": 0.7922786777210952,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4111111111111111,
+        0.43333333333333335
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.07568956004325578,
+      "tail_pair_limit": 4.051638523666384
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873048671638012,
+      "Z_over_Uc": 0.2873048671638012,
+      "physical_min_over_Uc_kappa_sigma": 2.691309585523096,
+      "literal_copy_over_Uc_kappa_sigma": 0.2923955359967332,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.42777777777777776
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.09755314743568781,
+      "tail_pair_limit": 18.133841516538403
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873048671638012,
+      "Z_over_Uc": 0.2873048671638012,
+      "physical_min_over_Uc_kappa_sigma": 1.0052257849554578,
+      "literal_copy_over_Uc_kappa_sigma": 0.7922786777210952,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.42777777777777776
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.09755314743568781,
+      "tail_pair_limit": 18.133841516538403
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873048671638012,
+      "Z_over_Uc": 0.2873048671638012,
+      "physical_min_over_Uc_kappa_sigma": 0.8209401518633603,
+      "literal_copy_over_Uc_kappa_sigma": 0.2923955359967332,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4111111111111111,
+        0.37777777777777777,
+        0.43333333333333335,
+        0.40555555555555556
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.07568956004325578,
+      "tail_pair_limit": 4.051638523666384
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873048671638012,
+      "Z_over_Uc": 0.2873048671638012,
+      "physical_min_over_Uc_kappa_sigma": 0.594547127514908,
+      "literal_copy_over_Uc_kappa_sigma": 0.7922786777210952,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4111111111111111,
+        0.37777777777777777,
+        0.43333333333333335,
+        0.40555555555555556
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.07568956004325578,
+      "tail_pair_limit": 4.051638523666384
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873048671638012,
+      "Z_over_Uc": 0.2873048671638012,
+      "physical_min_over_Uc_kappa_sigma": 2.691309585523096,
+      "literal_copy_over_Uc_kappa_sigma": 0.2923955359967332,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.3888888888888889,
+        0.42777777777777776,
+        0.4027777777777778
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.09755314743568781,
+      "tail_pair_limit": 18.133841516538403
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873048671638012,
+      "Z_over_Uc": 0.2873048671638012,
+      "physical_min_over_Uc_kappa_sigma": 1.0052257849554578,
+      "literal_copy_over_Uc_kappa_sigma": 0.7922786777210952,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.3888888888888889,
+        0.42777777777777776,
+        0.4027777777777778
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.09755314743568781,
+      "tail_pair_limit": 18.133841516538403
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1336728049210598,
+      "Z_over_Uc": 0.13367280492105982,
+      "physical_min_over_Uc_kappa_sigma": 0.6506682350597072,
+      "literal_copy_over_Uc_kappa_sigma": 0.12941528363831306,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4444444444444444,
+        0.44166666666666665
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.032956346494268575,
+      "tail_pair_limit": 3.69067169009237
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1336728049210598,
+      "Z_over_Uc": 0.13367280492105982,
+      "physical_min_over_Uc_kappa_sigma": 0.3145626804144392,
+      "literal_copy_over_Uc_kappa_sigma": 0.35408754353268773,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4444444444444444,
+        0.44166666666666665
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.032956346494268575,
+      "tail_pair_limit": 3.69067169009237
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1336728049210598,
+      "Z_over_Uc": 0.13367280492105982,
+      "physical_min_over_Uc_kappa_sigma": 2.3790634839680775,
+      "literal_copy_over_Uc_kappa_sigma": 0.12941528363831306,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4444444444444444,
+        0.4388888888888889
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.03968246098182972,
+      "tail_pair_limit": 17.769419658219544
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1336728049210598,
+      "Z_over_Uc": 0.13367280492105982,
+      "physical_min_over_Uc_kappa_sigma": 0.6061607874250152,
+      "literal_copy_over_Uc_kappa_sigma": 0.35408754353268773,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4444444444444444,
+        0.4388888888888889
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.03968246098182972,
+      "tail_pair_limit": 17.769419658219544
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1336728049210598,
+      "Z_over_Uc": 0.13367280492105982,
+      "physical_min_over_Uc_kappa_sigma": 0.6468216224003909,
+      "literal_copy_over_Uc_kappa_sigma": 0.12941528363831306,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4444444444444444,
+        0.4222222222222222,
+        0.44166666666666665,
+        0.41944444444444445
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.028834268364127114,
+      "tail_pair_limit": 3.69067169009237
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1336728049210598,
+      "Z_over_Uc": 0.13367280492105982,
+      "physical_min_over_Uc_kappa_sigma": 0.2948769521111596,
+      "literal_copy_over_Uc_kappa_sigma": 0.35408754353268773,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4444444444444444,
+        0.4222222222222222,
+        0.44166666666666665,
+        0.41944444444444445
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.028834268364127114,
+      "tail_pair_limit": 3.69067169009237
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1336728049210598,
+      "Z_over_Uc": 0.13367280492105982,
+      "physical_min_over_Uc_kappa_sigma": 2.3790634839680775,
+      "literal_copy_over_Uc_kappa_sigma": 0.12941528363831306,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4444444444444444,
+        0.4222222222222222,
+        0.4388888888888889,
+        0.41388888888888886
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.03968246098182972,
+      "tail_pair_limit": 17.769419658219544
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1336728049210598,
+      "Z_over_Uc": 0.13367280492105982,
+      "physical_min_over_Uc_kappa_sigma": 0.6061607874250152,
+      "literal_copy_over_Uc_kappa_sigma": 0.35408754353268773,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4444444444444444,
+        0.4222222222222222,
+        0.4388888888888889,
+        0.41388888888888886
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.03968246098182972,
+      "tail_pair_limit": 17.769419658219544
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1313929863603063,
+      "Z_over_Uc": 0.13139298636030627,
+      "physical_min_over_Uc_kappa_sigma": 0.5632551681381095,
+      "literal_copy_over_Uc_kappa_sigma": 0.14602428175619447,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.45,
+        0.45555555555555555
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.012455844475171429,
+      "tail_pair_limit": 3.6797983591806105
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1313929863603063,
+      "Z_over_Uc": 0.13139298636030627,
+      "physical_min_over_Uc_kappa_sigma": 0.17579217529074836,
+      "literal_copy_over_Uc_kappa_sigma": 0.3865436319451428,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.45,
+        0.45555555555555555
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.012455844475171429,
+      "tail_pair_limit": 3.6797983591806105
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1313929863603063,
+      "Z_over_Uc": 0.13139298636030627,
+      "physical_min_over_Uc_kappa_sigma": 2.128916687561583,
+      "literal_copy_over_Uc_kappa_sigma": 0.14602428175619447,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4527777777777778,
+        0.4527777777777778
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.016546876445954373,
+      "tail_pair_limit": 17.755983503379763
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1313929863603063,
+      "Z_over_Uc": 0.13139298636030627,
+      "physical_min_over_Uc_kappa_sigma": 0.3988968243200061,
+      "literal_copy_over_Uc_kappa_sigma": 0.3865436319451428,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4527777777777778,
+        0.4527777777777778
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.016546876445954373,
+      "tail_pair_limit": 17.755983503379763
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1313929863603063,
+      "Z_over_Uc": 0.13139298636030627,
+      "physical_min_over_Uc_kappa_sigma": 0.5615777123504732,
+      "literal_copy_over_Uc_kappa_sigma": 0.14602428175619447,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.45,
+        0.42777777777777776,
+        0.45555555555555555,
+        0.4388888888888889
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.009521764738744744,
+      "tail_pair_limit": 3.6797983591806105
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1313929863603063,
+      "Z_over_Uc": 0.13139298636030627,
+      "physical_min_over_Uc_kappa_sigma": 0.16286148250765797,
+      "literal_copy_over_Uc_kappa_sigma": 0.3865436319451428,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.45,
+        0.42777777777777776,
+        0.45555555555555555,
+        0.4388888888888889
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.009521764738744744,
+      "tail_pair_limit": 3.6797983591806105
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1313929863603063,
+      "Z_over_Uc": 0.13139298636030627,
+      "physical_min_over_Uc_kappa_sigma": 2.128916687561583,
+      "literal_copy_over_Uc_kappa_sigma": 0.14602428175619447,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4527777777777778,
+        0.4361111111111111,
+        0.4527777777777778,
+        0.4305555555555556
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.016546876445954373,
+      "tail_pair_limit": 17.755983503379763
+    },
+    {
+      "p": 0.1,
+      "k": 22.0,
+      "a": 10.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.9,
+        0.1
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 4.69041575982343,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.9026553964009,
+      "N_over_Uc": 1.1313929863603063,
+      "Z_over_Uc": 0.13139298636030627,
+      "physical_min_over_Uc_kappa_sigma": 0.3988968243200061,
+      "literal_copy_over_Uc_kappa_sigma": 0.3865436319451428,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4527777777777778,
+        0.4361111111111111,
+        0.4527777777777778,
+        0.4305555555555556
+      ],
+      "w_core": 0.0007905694150420947,
+      "w_tail": 17392.527130926082,
+      "core_coefficient": 0.016546876445954373,
+      "tail_pair_limit": 17.755983503379763
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4628515596040907,
+      "Z_over_Uc": 0.46285155960409075,
+      "physical_min_over_Uc_kappa_sigma": 0.03698644334725227,
+      "literal_copy_over_Uc_kappa_sigma": 0.0032698124646585256,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3972222222222222,
+        0.40555555555555556
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 0.0002396731864824098,
+      "tail_pair_limit": 4.5016384323876375
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4628515596040907,
+      "Z_over_Uc": 0.46285155960409075,
+      "physical_min_over_Uc_kappa_sigma": 0.003296025124043162,
+      "literal_copy_over_Uc_kappa_sigma": 0.009185549584657903,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3972222222222222,
+        0.40555555555555556
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 0.0002396731864824098,
+      "tail_pair_limit": 4.5016384323876375
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4628515596040907,
+      "Z_over_Uc": 0.46285155960409075,
+      "physical_min_over_Uc_kappa_sigma": 0.32064260578917736,
+      "literal_copy_over_Uc_kappa_sigma": 0.0032698124646585256,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4,
+        0.40555555555555556
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 0.0004049836485273511,
+      "tail_pair_limit": 47.14035965205662
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4628515596040907,
+      "Z_over_Uc": 0.46285155960409075,
+      "physical_min_over_Uc_kappa_sigma": 0.010890425767259973,
+      "literal_copy_over_Uc_kappa_sigma": 0.009185549584657903,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4,
+        0.40555555555555556
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 0.0004049836485273511,
+      "tail_pair_limit": 47.14035965205662
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4628515596040907,
+      "Z_over_Uc": 0.46285155960409075,
+      "physical_min_over_Uc_kappa_sigma": 0.03661790812627427,
+      "literal_copy_over_Uc_kappa_sigma": 0.0032698124646585256,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3972222222222222,
+        0.38333333333333336,
+        0.40555555555555556,
+        0.38333333333333336
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 0.0001000563630495644,
+      "tail_pair_limit": 4.5016384323876375
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4628515596040907,
+      "Z_over_Uc": 0.46285155960409075,
+      "physical_min_over_Uc_kappa_sigma": 0.0024878541629912566,
+      "literal_copy_over_Uc_kappa_sigma": 0.009185549584657903,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3972222222222222,
+        0.38333333333333336,
+        0.40555555555555556,
+        0.38333333333333336
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 0.0001000563630495644,
+      "tail_pair_limit": 4.5016384323876375
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4628515596040907,
+      "Z_over_Uc": 0.46285155960409075,
+      "physical_min_over_Uc_kappa_sigma": 0.32064260578917736,
+      "literal_copy_over_Uc_kappa_sigma": 0.0032698124646585256,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4,
+        0.38333333333333336,
+        0.40555555555555556,
+        0.38333333333333336
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 0.0004049836485273511,
+      "tail_pair_limit": 47.14035965205662
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4628515596040907,
+      "Z_over_Uc": 0.46285155960409075,
+      "physical_min_over_Uc_kappa_sigma": 0.010890425767259973,
+      "literal_copy_over_Uc_kappa_sigma": 0.009185549584657903,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4,
+        0.38333333333333336,
+        0.40555555555555556,
+        0.38333333333333336
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 0.0004049836485273511,
+      "tail_pair_limit": 47.14035965205662
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2150226626798462,
+      "Z_over_Uc": 0.21502266267984615,
+      "physical_min_over_Uc_kappa_sigma": 0.031135313644588065,
+      "literal_copy_over_Uc_kappa_sigma": 0.0014522445093809047,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.41388888888888886
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 7.721935547183066e-05,
+      "tail_pair_limit": 3.910018775302281
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2150226626798462,
+      "Z_over_Uc": 0.21502266267984615,
+      "physical_min_over_Uc_kappa_sigma": 0.0017976223099235224,
+      "literal_copy_over_Uc_kappa_sigma": 0.004064500342222916,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.41388888888888886
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 7.721935547183066e-05,
+      "tail_pair_limit": 3.910018775302281
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2150226626798462,
+      "Z_over_Uc": 0.21502266267984615,
+      "physical_min_over_Uc_kappa_sigma": 0.3084589636823294,
+      "literal_copy_over_Uc_kappa_sigma": 0.0014522445093809047,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.41388888888888886
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 0.00012086141356915794,
+      "tail_pair_limit": 46.54847289538012
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2150226626798462,
+      "Z_over_Uc": 0.21502266267984615,
+      "physical_min_over_Uc_kappa_sigma": 0.00802383623322548,
+      "literal_copy_over_Uc_kappa_sigma": 0.004064500342222916,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.41388888888888886
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 0.00012086141356915794,
+      "tail_pair_limit": 46.54847289538012
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2150226626798462,
+      "Z_over_Uc": 0.21502266267984615,
+      "physical_min_over_Uc_kappa_sigma": 0.030639460747561836,
+      "literal_copy_over_Uc_kappa_sigma": 0.0014522445093809047,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.39166666666666666,
+        0.41388888888888886,
+        0.39444444444444443
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": -3.2291555918960815e-05,
+      "tail_pair_limit": 3.910018775302281
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2150226626798462,
+      "Z_over_Uc": 0.21502266267984615,
+      "physical_min_over_Uc_kappa_sigma": 0.001087780235356766,
+      "literal_copy_over_Uc_kappa_sigma": 0.004064500342222916,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.39166666666666666,
+        0.41388888888888886,
+        0.39444444444444443
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": -3.2291555918960815e-05,
+      "tail_pair_limit": 3.910018775302281
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2150226626798462,
+      "Z_over_Uc": 0.21502266267984615,
+      "physical_min_over_Uc_kappa_sigma": 0.30839677644273816,
+      "literal_copy_over_Uc_kappa_sigma": 0.0014522445093809047,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.39166666666666666,
+        0.41388888888888886,
+        0.39166666666666666
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 8.587489901420162e-05,
+      "tail_pair_limit": 46.54847289538012
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2150226626798462,
+      "Z_over_Uc": 0.21502266267984615,
+      "physical_min_over_Uc_kappa_sigma": 0.007831660723433876,
+      "literal_copy_over_Uc_kappa_sigma": 0.004064500342222916,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.39166666666666666,
+        0.41388888888888886,
+        0.39166666666666666
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 8.587489901420162e-05,
+      "tail_pair_limit": 46.54847289538012
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.2371110148865319,
+      "Z_over_Uc": 0.23711101488653186,
+      "physical_min_over_Uc_kappa_sigma": 0.02732032070291412,
+      "literal_copy_over_Uc_kappa_sigma": 0.002921919699682726,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.44722222222222224
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 7.64913992256554e-06,
+      "tail_pair_limit": 3.954979536170487
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.2371110148865319,
+      "Z_over_Uc": 0.23711101488653186,
+      "physical_min_over_Uc_kappa_sigma": 0.0007261756637452876,
+      "literal_copy_over_Uc_kappa_sigma": 0.00807139620280384,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.44722222222222224
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 7.64913992256554e-06,
+      "tail_pair_limit": 3.954979536170487
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.2371110148865319,
+      "Z_over_Uc": 0.23711101488653186,
+      "physical_min_over_Uc_kappa_sigma": 0.28398268406277244,
+      "literal_copy_over_Uc_kappa_sigma": 0.002921919699682726,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.44722222222222224
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 9.358464116327805e-06,
+      "tail_pair_limit": 46.59312714436344
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.2371110148865319,
+      "Z_over_Uc": 0.23711101488653186,
+      "physical_min_over_Uc_kappa_sigma": 0.0051256149615302,
+      "literal_copy_over_Uc_kappa_sigma": 0.00807139620280384,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.44722222222222224
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 9.358464116327805e-06,
+      "tail_pair_limit": 46.59312714436344
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.2371110148865319,
+      "Z_over_Uc": 0.23711101488653186,
+      "physical_min_over_Uc_kappa_sigma": 0.027119271689332553,
+      "literal_copy_over_Uc_kappa_sigma": 0.002921919699682726,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4388888888888889,
+        0.44722222222222224,
+        0.4388888888888889
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": -2.68662984296808e-06,
+      "tail_pair_limit": 3.954979536170487
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.2371110148865319,
+      "Z_over_Uc": 0.23711101488653186,
+      "physical_min_over_Uc_kappa_sigma": 0.0006460622749725775,
+      "literal_copy_over_Uc_kappa_sigma": 0.00807139620280384,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4388888888888889,
+        0.44722222222222224,
+        0.4388888888888889
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": -2.68662984296808e-06,
+      "tail_pair_limit": 3.954979536170487
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.2371110148865319,
+      "Z_over_Uc": 0.23711101488653186,
+      "physical_min_over_Uc_kappa_sigma": 0.2839724670733291,
+      "literal_copy_over_Uc_kappa_sigma": 0.002921919699682726,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4388888888888889,
+        0.44722222222222224,
+        0.4388888888888889
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 4.022593813968739e-06,
+      "tail_pair_limit": 46.59312714436344
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.2371110148865319,
+      "Z_over_Uc": 0.23711101488653186,
+      "physical_min_over_Uc_kappa_sigma": 0.005095630175795025,
+      "literal_copy_over_Uc_kappa_sigma": 0.00807139620280384,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4388888888888889,
+        0.44722222222222224,
+        0.4388888888888889
+      ],
+      "w_core": 0.002,
+      "w_tail": 505000.0,
+      "core_coefficient": 4.022593813968739e-06,
+      "tail_pair_limit": 46.59312714436344
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873912123841877,
+      "Z_over_Uc": 0.28739121238418774,
+      "physical_min_over_Uc_kappa_sigma": 0.5636951154774111,
+      "literal_copy_over_Uc_kappa_sigma": 0.3892426193221093,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4,
+        0.3972222222222222
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.10557299805695586,
+      "tail_pair_limit": 4.084971297218221
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873912123841877,
+      "Z_over_Uc": 0.28739121238418774,
+      "physical_min_over_Uc_kappa_sigma": 0.6695193366527392,
+      "literal_copy_over_Uc_kappa_sigma": 1.0075303683373007,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4,
+        0.3972222222222222
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.10557299805695586,
+      "tail_pair_limit": 4.084971297218221
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873912123841877,
+      "Z_over_Uc": 0.28739121238418774,
+      "physical_min_over_Uc_kappa_sigma": 3.3688000295186797,
+      "literal_copy_over_Uc_kappa_sigma": 0.3892426193221093,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4027777777777778,
+        0.3972222222222222
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.11590219669129706,
+      "tail_pair_limit": 46.723477190177505
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873912123841877,
+      "Z_over_Uc": 0.28739121238418774,
+      "physical_min_over_Uc_kappa_sigma": 1.1046341240074402,
+      "literal_copy_over_Uc_kappa_sigma": 1.0075303683373007,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4027777777777778,
+        0.3972222222222222
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.11590219669129706,
+      "tail_pair_limit": 46.723477190177505
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873912123841877,
+      "Z_over_Uc": 0.28739121238418774,
+      "physical_min_over_Uc_kappa_sigma": 0.5636951154774111,
+      "literal_copy_over_Uc_kappa_sigma": 0.3892426193221093,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4,
+        0.38333333333333336,
+        0.3972222222222222,
+        0.37222222222222223
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.10557299805695586,
+      "tail_pair_limit": 4.084971297218221
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873912123841877,
+      "Z_over_Uc": 0.28739121238418774,
+      "physical_min_over_Uc_kappa_sigma": 0.6695193366527392,
+      "literal_copy_over_Uc_kappa_sigma": 1.0075303683373007,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4,
+        0.38333333333333336,
+        0.3972222222222222,
+        0.37222222222222223
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.10557299805695586,
+      "tail_pair_limit": 4.084971297218221
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873912123841877,
+      "Z_over_Uc": 0.28739121238418774,
+      "physical_min_over_Uc_kappa_sigma": 3.3688000295186797,
+      "literal_copy_over_Uc_kappa_sigma": 0.3892426193221093,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4027777777777778,
+        0.38333333333333336,
+        0.3972222222222222,
+        0.37222222222222223
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.11590219669129706,
+      "tail_pair_limit": 46.723477190177505
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2873912123841877,
+      "Z_over_Uc": 0.28739121238418774,
+      "physical_min_over_Uc_kappa_sigma": 1.1046341240074402,
+      "literal_copy_over_Uc_kappa_sigma": 1.0075303683373007,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4027777777777778,
+        0.38333333333333336,
+        0.3972222222222222,
+        0.37222222222222223
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.11590219669129706,
+      "tail_pair_limit": 46.723477190177505
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1338405430159444,
+      "Z_over_Uc": 0.1338405430159444,
+      "physical_min_over_Uc_kappa_sigma": 0.46410208690398475,
+      "literal_copy_over_Uc_kappa_sigma": 0.18126831029134163,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.40555555555555556
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.04664709815942665,
+      "tail_pair_limit": 3.7180102729095568
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1338405430159444,
+      "Z_over_Uc": 0.1338405430159444,
+      "physical_min_over_Uc_kappa_sigma": 0.3720008182090683,
+      "literal_copy_over_Uc_kappa_sigma": 0.4692140060461115,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.40555555555555556
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.04664709815942665,
+      "tail_pair_limit": 3.7180102729095568
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1338405430159444,
+      "Z_over_Uc": 0.1338405430159444,
+      "physical_min_over_Uc_kappa_sigma": 3.208276348722506,
+      "literal_copy_over_Uc_kappa_sigma": 0.18126831029134163,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.4027777777777778
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.04961868614335592,
+      "tail_pair_limit": 46.35632873330083
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1338405430159444,
+      "Z_over_Uc": 0.1338405430159444,
+      "physical_min_over_Uc_kappa_sigma": 0.7419692578702154,
+      "literal_copy_over_Uc_kappa_sigma": 0.4692140060461115,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.4027777777777778
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.04961868614335592,
+      "tail_pair_limit": 46.35632873330083
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1338405430159444,
+      "Z_over_Uc": 0.1338405430159444,
+      "physical_min_over_Uc_kappa_sigma": 0.46410208690398475,
+      "literal_copy_over_Uc_kappa_sigma": 0.18126831029134163,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.39444444444444443,
+        0.40555555555555556,
+        0.38055555555555554
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.04664709815942665,
+      "tail_pair_limit": 3.7180102729095568
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1338405430159444,
+      "Z_over_Uc": 0.1338405430159444,
+      "physical_min_over_Uc_kappa_sigma": 0.3720008182090683,
+      "literal_copy_over_Uc_kappa_sigma": 0.4692140060461115,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.39444444444444443,
+        0.40555555555555556,
+        0.38055555555555554
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.04664709815942665,
+      "tail_pair_limit": 3.7180102729095568
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1338405430159444,
+      "Z_over_Uc": 0.1338405430159444,
+      "physical_min_over_Uc_kappa_sigma": 3.208276348722506,
+      "literal_copy_over_Uc_kappa_sigma": 0.18126831029134163,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.39444444444444443,
+        0.4027777777777778,
+        0.38055555555555554
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.04961868614335592,
+      "tail_pair_limit": 46.35632873330083
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1338405430159444,
+      "Z_over_Uc": 0.1338405430159444,
+      "physical_min_over_Uc_kappa_sigma": 0.7419692578702154,
+      "literal_copy_over_Uc_kappa_sigma": 0.4692140060461115,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.41388888888888886,
+        0.39444444444444443,
+        0.4027777777777778,
+        0.38055555555555554
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.04961868614335592,
+      "tail_pair_limit": 46.35632873330083
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.145380434525442,
+      "Z_over_Uc": 0.14538043452544192,
+      "physical_min_over_Uc_kappa_sigma": 0.36439447015470794,
+      "literal_copy_over_Uc_kappa_sigma": 0.19691938418745555,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4361111111111111
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.00187725685353673,
+      "tail_pair_limit": 3.740998591733015
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.145380434525442,
+      "Z_over_Uc": 0.14538043452544192,
+      "physical_min_over_Uc_kappa_sigma": 0.09563884554292164,
+      "literal_copy_over_Uc_kappa_sigma": 0.5096762978280382,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4361111111111111
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.00187725685353673,
+      "tail_pair_limit": 3.740998591733015
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.145380434525442,
+      "Z_over_Uc": 0.14538043452544192,
+      "physical_min_over_Uc_kappa_sigma": 2.9110286075854845,
+      "literal_copy_over_Uc_kappa_sigma": 0.19691938418745555,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4361111111111111
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.0020449544557798647,
+      "tail_pair_limit": 46.37913808376548
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.145380434525442,
+      "Z_over_Uc": 0.14538043452544192,
+      "physical_min_over_Uc_kappa_sigma": 0.3659240810924024,
+      "literal_copy_over_Uc_kappa_sigma": 0.5096762978280382,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4361111111111111
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.0020449544557798647,
+      "tail_pair_limit": 46.37913808376548
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.145380434525442,
+      "Z_over_Uc": 0.14538043452544192,
+      "physical_min_over_Uc_kappa_sigma": 0.3643771572359619,
+      "literal_copy_over_Uc_kappa_sigma": 0.19691938418745555,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4361111111111111,
+        0.4361111111111111,
+        0.42777777777777776
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.0017150031648246915,
+      "tail_pair_limit": 3.740998591733015
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.145380434525442,
+      "Z_over_Uc": 0.14538043452544192,
+      "physical_min_over_Uc_kappa_sigma": 0.09512745075870925,
+      "literal_copy_over_Uc_kappa_sigma": 0.5096762978280382,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4361111111111111,
+        0.4361111111111111,
+        0.42777777777777776
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.0017150031648246915,
+      "tail_pair_limit": 3.740998591733015
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.145380434525442,
+      "Z_over_Uc": 0.14538043452544192,
+      "physical_min_over_Uc_kappa_sigma": 2.9110286075854845,
+      "literal_copy_over_Uc_kappa_sigma": 0.19691938418745555,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4361111111111111,
+        0.4361111111111111,
+        0.42777777777777776
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.0020449544557798647,
+      "tail_pair_limit": 46.37913808376548
+    },
+    {
+      "p": 0.01,
+      "k": 202.0,
+      "a": 100.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.99,
+        0.01
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 14.212670403551895,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.98667093604099,
+      "N_over_Uc": 1.145380434525442,
+      "Z_over_Uc": 0.14538043452544192,
+      "physical_min_over_Uc_kappa_sigma": 0.3659240810924024,
+      "literal_copy_over_Uc_kappa_sigma": 0.5096762978280382,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.44722222222222224,
+        0.4361111111111111,
+        0.4361111111111111,
+        0.42777777777777776
+      ],
+      "w_core": 0.00025,
+      "w_tail": 50500.0,
+      "core_coefficient": 0.0020449544557798647,
+      "tail_pair_limit": 46.37913808376548
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4705562615334835,
+      "Z_over_Uc": 0.4705562615334835,
+      "physical_min_over_Uc_kappa_sigma": 0.004436462626544342,
+      "literal_copy_over_Uc_kappa_sigma": 0.0003350186318865056,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.38055555555555554
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 2.3430804104232117e-05,
+      "tail_pair_limit": 4.528296611353011
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4705562615334835,
+      "Z_over_Uc": 0.4705562615334835,
+      "physical_min_over_Uc_kappa_sigma": 0.0002854927199370292,
+      "literal_copy_over_Uc_kappa_sigma": 0.0009415872168493173,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.38055555555555554
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 2.3430804104232117e-05,
+      "tail_pair_limit": 4.528296611353011
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4705562615334835,
+      "Z_over_Uc": 0.4705562615334835,
+      "physical_min_over_Uc_kappa_sigma": 0.10194402435526642,
+      "literal_copy_over_Uc_kappa_sigma": 0.0003350186318865056,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.38055555555555554
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 2.9494985582948847e-05,
+      "tail_pair_limit": 138.7594795123316
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4705562615334835,
+      "Z_over_Uc": 0.4705562615334835,
+      "physical_min_over_Uc_kappa_sigma": 0.0008546057929319208,
+      "literal_copy_over_Uc_kappa_sigma": 0.0009415872168493173,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.38055555555555554
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 2.9494985582948847e-05,
+      "tail_pair_limit": 138.7594795123316
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4705562615334835,
+      "Z_over_Uc": 0.4705562615334835,
+      "physical_min_over_Uc_kappa_sigma": 0.0043988627858161594,
+      "literal_copy_over_Uc_kappa_sigma": 0.0003350186318865056,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.35833333333333334,
+        0.38055555555555554,
+        0.35833333333333334
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 1.0015962767825707e-05,
+      "tail_pair_limit": 4.528296611353011
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4705562615334835,
+      "Z_over_Uc": 0.4705562615334835,
+      "physical_min_over_Uc_kappa_sigma": 0.00020782579765738017,
+      "literal_copy_over_Uc_kappa_sigma": 0.0009415872168493173,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.35833333333333334,
+        0.38055555555555554,
+        0.35833333333333334
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 1.0015962767825707e-05,
+      "tail_pair_limit": 4.528296611353011
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4705562615334835,
+      "Z_over_Uc": 0.4705562615334835,
+      "physical_min_over_Uc_kappa_sigma": 0.10194117376153294,
+      "literal_copy_over_Uc_kappa_sigma": 0.0003350186318865056,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.35833333333333334,
+        0.38055555555555554,
+        0.35833333333333334
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 2.5518932900034335e-05,
+      "tail_pair_limit": 138.7594795123316
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.4705562615334835,
+      "Z_over_Uc": 0.4705562615334835,
+      "physical_min_over_Uc_kappa_sigma": 0.0008362711497098372,
+      "literal_copy_over_Uc_kappa_sigma": 0.0009415872168493173,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.35833333333333334,
+        0.38055555555555554,
+        0.35833333333333334
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 2.5518932900034335e-05,
+      "tail_pair_limit": 138.7594795123316
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2190586381302495,
+      "Z_over_Uc": 0.2190586381302495,
+      "physical_min_over_Uc_kappa_sigma": 0.003775793217554783,
+      "literal_copy_over_Uc_kappa_sigma": 0.00014970930797286855,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.3888888888888889
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 7.340802656400551e-06,
+      "tail_pair_limit": 3.9251212121815064
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2190586381302495,
+      "Z_over_Uc": 0.2190586381302495,
+      "physical_min_over_Uc_kappa_sigma": 0.00014676602622946546,
+      "literal_copy_over_Uc_kappa_sigma": 0.0004191598273631616,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.3888888888888889
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 7.340802656400551e-06,
+      "tail_pair_limit": 3.9251212121815064
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2190586381302495,
+      "Z_over_Uc": 0.2190586381302495,
+      "physical_min_over_Uc_kappa_sigma": 0.10087462625374385,
+      "literal_copy_over_Uc_kappa_sigma": 0.00014970930797286855,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.3888888888888889
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 8.92907942061908e-06,
+      "tail_pair_limit": 138.15628082818046
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2190586381302495,
+      "Z_over_Uc": 0.2190586381302495,
+      "physical_min_over_Uc_kappa_sigma": 0.0006620040193124558,
+      "literal_copy_over_Uc_kappa_sigma": 0.0004191598273631616,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.3888888888888889
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 8.92907942061908e-06,
+      "tail_pair_limit": 138.15628082818046
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2190586381302495,
+      "Z_over_Uc": 0.2190586381302495,
+      "physical_min_over_Uc_kappa_sigma": 0.003726821496653758,
+      "literal_copy_over_Uc_kappa_sigma": 0.00014970930797286855,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.36666666666666664,
+        0.3888888888888889,
+        0.36666666666666664
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": -3.3387992592466713e-06,
+      "tail_pair_limit": 3.9251212121815064
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2190586381302495,
+      "Z_over_Uc": 0.2190586381302495,
+      "physical_min_over_Uc_kappa_sigma": 7.795071574102725e-05,
+      "literal_copy_over_Uc_kappa_sigma": 0.0004191598273631616,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.36666666666666664,
+        0.3888888888888889,
+        0.36666666666666664
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": -3.3387992592466713e-06,
+      "tail_pair_limit": 3.9251212121815064
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2190586381302495,
+      "Z_over_Uc": 0.2190586381302495,
+      "physical_min_over_Uc_kappa_sigma": 0.10084879217356124,
+      "literal_copy_over_Uc_kappa_sigma": 0.00014970930797286855,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.36666666666666664,
+        0.3888888888888889,
+        0.36666666666666664
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 7.51601907220414e-07,
+      "tail_pair_limit": 138.15628082818046
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.2190586381302495,
+      "Z_over_Uc": 0.2190586381302495,
+      "physical_min_over_Uc_kappa_sigma": 0.0006120571621683684,
+      "literal_copy_over_Uc_kappa_sigma": 0.0004191598273631616,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.36666666666666664,
+        0.3888888888888889,
+        0.36666666666666664
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 7.51601907220414e-07,
+      "tail_pair_limit": 138.15628082818046
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.2485427014040398,
+      "Z_over_Uc": 0.24854270140403978,
+      "physical_min_over_Uc_kappa_sigma": 0.003430706071492536,
+      "literal_copy_over_Uc_kappa_sigma": 0.0003124749899919939,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4305555555555556,
+        0.42777777777777776
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 7.938739874647924e-08,
+      "tail_pair_limit": 3.9943815362972366
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.2485427014040398,
+      "Z_over_Uc": 0.24854270140403978,
+      "physical_min_over_Uc_kappa_sigma": 3.58028679694196e-05,
+      "literal_copy_over_Uc_kappa_sigma": 0.0008636552353260164,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4305555555555556,
+        0.42777777777777776
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 7.938739874647924e-08,
+      "tail_pair_limit": 3.9943815362972366
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.2485427014040398,
+      "Z_over_Uc": 0.24854270140403978,
+      "physical_min_over_Uc_kappa_sigma": 0.0982361343204513,
+      "literal_copy_over_Uc_kappa_sigma": 0.0003124749899919939,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4305555555555556,
+        0.42777777777777776
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 8.478289190989555e-08,
+      "tail_pair_limit": 138.2255349565231
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.2485427014040398,
+      "Z_over_Uc": 0.24854270140403978,
+      "physical_min_over_Uc_kappa_sigma": 0.0004463870038033877,
+      "literal_copy_over_Uc_kappa_sigma": 0.0008636552353260164,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4305555555555556,
+        0.42777777777777776
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": 8.478289190989555e-08,
+      "tail_pair_limit": 138.2255349565231
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.2485427014040398,
+      "Z_over_Uc": 0.24854270140403978,
+      "physical_min_over_Uc_kappa_sigma": 0.0027927735989955313,
+      "literal_copy_over_Uc_kappa_sigma": 0.0003124749899919939,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4305555555555556,
+        0.425,
+        0.42777777777777776,
+        0.41944444444444445
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": -3.8700350889112043e-08,
+      "tail_pair_limit": 3.9943815362972366
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.2485427014040398,
+      "Z_over_Uc": 0.24854270140403978,
+      "physical_min_over_Uc_kappa_sigma": 4.8235189337992734e-06,
+      "literal_copy_over_Uc_kappa_sigma": 0.0008636552353260164,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4305555555555556,
+        0.425,
+        0.42777777777777776,
+        0.41944444444444445
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": -3.8700350889112043e-08,
+      "tail_pair_limit": 3.9943815362972366
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.2485427014040398,
+      "Z_over_Uc": 0.24854270140403978,
+      "physical_min_over_Uc_kappa_sigma": 0.09823511524371963,
+      "literal_copy_over_Uc_kappa_sigma": 0.0003124749899919939,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4305555555555556,
+        0.425,
+        0.42777777777777776,
+        0.41944444444444445
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": -1.7174522728118475e-08,
+      "tail_pair_limit": 138.2255349565231
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1.0,
+      "scaled_a": 0.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.2485427014040398,
+      "Z_over_Uc": 0.24854270140403978,
+      "physical_min_over_Uc_kappa_sigma": 0.0004456341324269679,
+      "literal_copy_over_Uc_kappa_sigma": 0.0008636552353260164,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.4305555555555556,
+        0.425,
+        0.42777777777777776,
+        0.41944444444444445
+      ],
+      "w_core": 0.002,
+      "w_tail": 5005000.0,
+      "core_coefficient": -1.7174522728118475e-08,
+      "tail_pair_limit": 138.2255349565231
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2860737313996682,
+      "Z_over_Uc": 0.2860737313996682,
+      "physical_min_over_Uc_kappa_sigma": 0.2691624741859303,
+      "literal_copy_over_Uc_kappa_sigma": 0.39132350773242175,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.37222222222222223
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.10611330376840428,
+      "tail_pair_limit": 4.086065259716442
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2860737313996682,
+      "Z_over_Uc": 0.2860737313996682,
+      "physical_min_over_Uc_kappa_sigma": 0.5435472807868033,
+      "literal_copy_over_Uc_kappa_sigma": 1.0122010874563587,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.37222222222222223
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.10611330376840428,
+      "tail_pair_limit": 4.086065259716442
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2860737313996682,
+      "Z_over_Uc": 0.2860737313996682,
+      "physical_min_over_Uc_kappa_sigma": 3.3458417012801926,
+      "literal_copy_over_Uc_kappa_sigma": 0.39132350773242175,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.37222222222222223
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.1098133444182226,
+      "tail_pair_limit": 138.31723345237964
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2860737313996682,
+      "Z_over_Uc": 0.2860737313996682,
+      "physical_min_over_Uc_kappa_sigma": 0.8142679675291533,
+      "literal_copy_over_Uc_kappa_sigma": 1.0122010874563587,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.37222222222222223
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.1098133444182226,
+      "tail_pair_limit": 138.31723345237964
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2860737313996682,
+      "Z_over_Uc": 0.2860737313996682,
+      "physical_min_over_Uc_kappa_sigma": 0.2691624741859303,
+      "literal_copy_over_Uc_kappa_sigma": 0.39132350773242175,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.35833333333333334,
+        0.37222222222222223,
+        0.35
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.10611330376840428,
+      "tail_pair_limit": 4.086065259716442
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2860737313996682,
+      "Z_over_Uc": 0.2860737313996682,
+      "physical_min_over_Uc_kappa_sigma": 0.5435472807868033,
+      "literal_copy_over_Uc_kappa_sigma": 1.0122010874563587,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.35833333333333334,
+        0.37222222222222223,
+        0.35
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.10611330376840428,
+      "tail_pair_limit": 4.086065259716442
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2860737313996682,
+      "Z_over_Uc": 0.2860737313996682,
+      "physical_min_over_Uc_kappa_sigma": 3.3458417012801926,
+      "literal_copy_over_Uc_kappa_sigma": 0.39132350773242175,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.35833333333333334,
+        0.37222222222222223,
+        0.35
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.1098133444182226,
+      "tail_pair_limit": 138.31723345237964
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.5292529980005001,
+      "N_over_Uc": 1.2860737313996682,
+      "Z_over_Uc": 0.2860737313996682,
+      "physical_min_over_Uc_kappa_sigma": 0.8142679675291533,
+      "literal_copy_over_Uc_kappa_sigma": 1.0122010874563587,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.38055555555555554,
+        0.35833333333333334,
+        0.37222222222222223,
+        0.35
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.1098133444182226,
+      "tail_pair_limit": 138.31723345237964
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1332077851552793,
+      "Z_over_Uc": 0.1332077851552793,
+      "physical_min_over_Uc_kappa_sigma": 0.22659343702444837,
+      "literal_copy_over_Uc_kappa_sigma": 0.18221644290493746,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.37777777777777777
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.04652545730311491,
+      "tail_pair_limit": 3.719377885163489
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1332077851552793,
+      "Z_over_Uc": 0.1332077851552793,
+      "physical_min_over_Uc_kappa_sigma": 0.30361863599330036,
+      "literal_copy_over_Uc_kappa_sigma": 0.47132277516887683,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.37777777777777777
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.04652545730311491,
+      "tail_pair_limit": 3.719377885163489
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1332077851552793,
+      "Z_over_Uc": 0.1332077851552793,
+      "physical_min_over_Uc_kappa_sigma": 3.290581552938466,
+      "literal_copy_over_Uc_kappa_sigma": 0.18221644290493746,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.37777777777777777
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.047558221837848955,
+      "tail_pair_limit": 137.95053257743402
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1332077851552793,
+      "Z_over_Uc": 0.1332077851552793,
+      "physical_min_over_Uc_kappa_sigma": 0.5539608659843698,
+      "literal_copy_over_Uc_kappa_sigma": 0.47132277516887683,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.37777777777777777
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.047558221837848955,
+      "tail_pair_limit": 137.95053257743402
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1332077851552793,
+      "Z_over_Uc": 0.1332077851552793,
+      "physical_min_over_Uc_kappa_sigma": 0.22659343702444837,
+      "literal_copy_over_Uc_kappa_sigma": 0.18221644290493746,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.36944444444444446,
+        0.37777777777777777,
+        0.35833333333333334
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.04652545730311491,
+      "tail_pair_limit": 3.719377885163489
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1332077851552793,
+      "Z_over_Uc": 0.1332077851552793,
+      "physical_min_over_Uc_kappa_sigma": 0.30361863599330036,
+      "literal_copy_over_Uc_kappa_sigma": 0.47132277516887683,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.36944444444444446,
+        0.37777777777777777,
+        0.35833333333333334
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.04652545730311491,
+      "tail_pair_limit": 3.719377885163489
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1332077851552793,
+      "Z_over_Uc": 0.1332077851552793,
+      "physical_min_over_Uc_kappa_sigma": 3.290581552938466,
+      "literal_copy_over_Uc_kappa_sigma": 0.18221644290493746,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.36944444444444446,
+        0.37777777777777777,
+        0.35833333333333334
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.047558221837848955,
+      "tail_pair_limit": 137.95053257743402
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.5,
+        0.5
+      ],
+      "heights": [
+        0.75,
+        0.25
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.16015625,
+      "N_over_Uc": 1.1332077851552793,
+      "Z_over_Uc": 0.1332077851552793,
+      "physical_min_over_Uc_kappa_sigma": 0.5539608659843698,
+      "literal_copy_over_Uc_kappa_sigma": 0.47132277516887683,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.3888888888888889,
+        0.36944444444444446,
+        0.37777777777777777,
+        0.35833333333333334
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.047558221837848955,
+      "tail_pair_limit": 137.95053257743402
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.1509011941798848,
+      "Z_over_Uc": 0.1509011941798848,
+      "physical_min_over_Uc_kappa_sigma": 0.18341189280949644,
+      "literal_copy_over_Uc_kappa_sigma": 0.20641945815295973,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.42777777777777776,
+        0.41944444444444445
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.0001862901071393992,
+      "tail_pair_limit": 3.760957804257249
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.1509011941798848,
+      "Z_over_Uc": 0.1509011941798848,
+      "physical_min_over_Uc_kappa_sigma": 0.05832933804751499,
+      "literal_copy_over_Uc_kappa_sigma": 0.5339265233497382,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.42777777777777776,
+        0.41944444444444445
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.0001862901071393992,
+      "tail_pair_limit": 3.760957804257249
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.1509011941798848,
+      "Z_over_Uc": 0.1509011941798848,
+      "physical_min_over_Uc_kappa_sigma": 3.1765172624277773,
+      "literal_copy_over_Uc_kappa_sigma": 0.20641945815295973,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.42777777777777776,
+        0.41944444444444445
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.00019167196846085004,
+      "tail_pair_limit": 137.9921079107866
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 1.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.1509011941798848,
+      "Z_over_Uc": 0.1509011941798848,
+      "physical_min_over_Uc_kappa_sigma": 0.26185904490251355,
+      "literal_copy_over_Uc_kappa_sigma": 0.5339265233497382,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.42777777777777776,
+        0.41944444444444445
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.00019167196846085004,
+      "tail_pair_limit": 137.9921079107866
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.1509011941798848,
+      "Z_over_Uc": 0.1509011941798848,
+      "physical_min_over_Uc_kappa_sigma": 0.1834109291547598,
+      "literal_copy_over_Uc_kappa_sigma": 0.20641945815295973,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.42777777777777776,
+        0.4222222222222222,
+        0.41944444444444445,
+        0.41388888888888886
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.0001622103058689217,
+      "tail_pair_limit": 3.760957804257249
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 0.0,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.1509011941798848,
+      "Z_over_Uc": 0.1509011941798848,
+      "physical_min_over_Uc_kappa_sigma": 0.058266947538174726,
+      "literal_copy_over_Uc_kappa_sigma": 0.5339265233497382,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.42777777777777776,
+        0.4222222222222222,
+        0.41944444444444445,
+        0.41388888888888886
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.0001622103058689217,
+      "tail_pair_limit": 3.760957804257249
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.0,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.1509011941798848,
+      "Z_over_Uc": 0.1509011941798848,
+      "physical_min_over_Uc_kappa_sigma": 3.176517076782353,
+      "literal_copy_over_Uc_kappa_sigma": 0.20641945815295973,
+      "copy_intensity": 0.01,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.42777777777777776,
+        0.4222222222222222,
+        0.41944444444444445,
+        0.41388888888888886
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.00018371683600303188,
+      "tail_pair_limit": 137.9921079107866
+    },
+    {
+      "p": 0.001,
+      "k": 2002.0,
+      "a": 1000.0,
+      "scaled_a": 1.0,
+      "masses": [
+        0.999,
+        0.001
+      ],
+      "heights": [
+        0.999,
+        0.5
+      ],
+      "row_upper": 4.0,
+      "delta": 0.1,
+      "M": 44.74371464239419,
+      "sigma": 1.8,
+      "rho": 0.8,
+      "baseline_mass": 0.995072490004999,
+      "N_over_Uc": 1.1509011941798848,
+      "Z_over_Uc": 0.1509011941798848,
+      "physical_min_over_Uc_kappa_sigma": 0.26184055424140584,
+      "literal_copy_over_Uc_kappa_sigma": 0.5339265233497382,
+      "copy_intensity": 0.0025889887340775175,
+      "adverse_over_pN": 0.0,
+      "central_fractions": [
+        0.42777777777777776,
+        0.4222222222222222,
+        0.41944444444444445,
+        0.41388888888888886
+      ],
+      "w_core": 7.905694150420948e-05,
+      "w_tail": 158271.99689142738,
+      "core_coefficient": 0.00018371683600303188,
+      "tail_pair_limit": 137.9921079107866
+    }
+  ]
+}
