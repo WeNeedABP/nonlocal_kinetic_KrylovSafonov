@@ -1,55 +1,65 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**OPEN_TARGET; ACTIVE_RESEARCH — 24 November 2026.**
-The target is a uniform positive Euclidean interior Hölder estimate for
-bounded classical solutions with arbitrary measurable, increment-even,
-stable-comparable kernels. Its complete authoritative statement is
-[TARGET.md](docs/research/TARGET.md), from [launch_message.txt](launch_message.txt).
-The exact marked text remains in [checkpoint.md](checkpoint.md).
+**The exact target remains open.** This is the 24 November 2026 research
+snapshot after loss of the local execution environment. No new Holder
+parameter sector or classical PDE counterexample is claimed.
 
-Fixed new window: **24 November 16:03:01 UTC to 25 November 02:03:01 UTC**.
-Task branch: `research/2026-11-24-two-slot-reserve`, from saved head `283c0619`.
+The question is uniform interior Euclidean Holder regularity for bounded
+classical kinetic solutions with arbitrary measurable, increment-even,
+uniformly elliptic stable velocity kernels. The complete authoritative
+statement is [TARGET.md](docs/research/TARGET.md); the exact original
+marked text is retained in [checkpoint.md](checkpoint.md).
+The fixed new window began 24 November at 16:03:01 UTC and ends
+25 November at 02:03:01 UTC. It has not been extended or exhausted.
 
-## Research map
+## Main research files
 
-- [Current frontier](docs/research/CURRENT_STATE.md), [open obligations](docs/research/OPEN_PROBLEMS.md)
-  and [approaches](docs/research/APPROACHES.md).
-- [Current proofs and version-specific audits](research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md).
-- [Previous investigation](research/2026-11-23-selected-repair/SOURCE_INDEX.md)
-  and [complete summary index](SUMMARY.md).
+- [Current exact source and audit index](research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md):
+  version-specific claims, supporting proofs and audits.
+- [Current state](docs/research/CURRENT_STATE.md) and
+  [open obligations](docs/research/OPEN_PROBLEMS.md): the live frontier.
+- [23 November integrated frontier](docs/research/integration-2026-11-23/RESEARCH_FRONTIER.md):
+  inherited target results and distinct native/optimizer routes.
+- [Recovery manifest](research/2026-11-24-two-slot-reserve/provenance/execution_outage_recovery.json):
+  exact recovered files, new proofs, and explicitly unrecovered local versions.
 
-## Strongest supported state
+## Strongest new supported results
 
-The inherited target theorems cover small stable order, orders sufficiently
-near two, small contrast and specified structured classes, with their
-original restrictions. No target parameter range has been enlarged here.
+**GEM/GCB/FLI:** the actual one-hot Moreau gap controls the full Gaussian
+Fisher information with no additive mass error. FLI proves the exact
+centered joint-loss matrix identity for every finite tagged prior,
+without density, bounded-support or position-moment assumptions.
+See [FLI proof](research/2026-11-24-two-slot-reserve/notes/root_full_finite_prior_joint_loss_fisher_identity.md)
+and its [independent audit](research/2026-11-24-two-slot-reserve/audits/reserve_audit_full_finite_prior_joint_loss_fisher_identity.md).
 
-New checked auxiliary results give an exact finite-shift receiving square
-(FIR38), a conditional-score Hessian decomposition (SVH38), and a paid
-regularized gray completion (GEL38). NPS38 now excludes the broad
-equal-power static reserve even for exact square partition, small native
-gray mass, two large cohorts and a positive gap. It is not a native-history
-or classical-PDE counterexample.
+**NCB/PKD/LSE:** exact old-source negative curvature, source/noise
+entropy, and signed parameter identities refine that resource.
+[NCB](research/2026-11-24-two-slot-reserve/notes/reserve_canonical_influence_negative_curvature_and_noise_entropy.md)
+does not license integration over shifted priors.
+[LSE](research/2026-11-24-two-slot-reserve/notes/transfer_loss_entropy_retaining_source_information.md)
+retains the covariance cost of changing the power; it is not a closed schedule.
 
-MSB38/MGC38 pay the added gray copy with a different exponent, but a new
-three-source screen defeats the proposed general gray correction. A
-four-source binary screen also challenges enhanced static reserves even
-at zero native gray mass. The exact source/complement lemmas have scoped
-independent reviews; the latest assemblies are recorded with their review
-status in the source index. These remain static method obstructions.
-
-WCM38 places a bounded Moreau objective on the true native color carrier.
-WCF38 pays its entire amplitude cross by a declared constant-floor decision
-reserve and the original native energy. The checked added cost is
-`C k (G0+D)`, with no gray clock or extra copy. A natural-power observer
-is therefore being tested; its constrained source comparison remains open.
+**CPH/BPH/LPH + SPF/BOE + SMH/WCH:** smooth synthetic microscopic
+histories now defeat broad enhanced-pk reserve comparisons on each
+objective's own selected law. The corrected scope is a finite controlled
+annulus with positive source slack and the full outside background.
+[WCH proof](research/2026-11-24-two-slot-reserve/notes/transfer_weighted_carrier_selected_microhistory_current_limit.md)
+and its [audit](research/2026-11-24-two-slot-reserve/audits/challenge_audit_weighted_carrier_selected_microhistory.md)
+retain the actual carrier, receiving weights, material, and single copy.
+The prescribed macroscopic birth and full pre-cap origin remain absent.
 
 ## Bottleneck and next action
 
-Control the remaining signed carrier covariance on its OWN source-feasible
-raw-optimizer law. Bounded material prices do not bound the source-constraint
-dual multiplier. Inspect whether the full native history and rotating
-kinetic directions exclude or pay the static screen configurations.
-The former broad static enhanced-reserve route is parked.
+Transfer the proved gap/entropy resources to the **complete finite
+receiving current** on the actual native history. A stable jump samples
+canonical sources at shifted phases; the old-source curvature bound
+does not pay those shifted measures. Seek a history-integrated
+natural-observer comparison, checking proposed local claims against
+WSC/SCI before reuse. The separate alternative is to use the genuine
+macroscopic birth to exclude replicated or dispersed screening histories.
 
-Historical research and all preceding navigation versions are preserved.
+Static enhanced/gray repairs and unrestricted instantaneous small-coefficient
+claims have explicit obstructions. SKM's stopped-carrier closure remains
+conditional on its missing current/law premises. The inherited restricted
+target theorems retain their original hypotheses. Written NO_GAP_FOUND
+audits are scoped mathematical reviews, not formal verification.

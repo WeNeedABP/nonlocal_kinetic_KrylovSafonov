@@ -1,110 +1,191 @@
 # Research checkpoint — 24 November 2026
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** Authorized new ten-hour window.
+**OUTCOME: RESEARCH CHECKPOINT. OPEN_TARGET.**
+The local execution environment failed during this window. The remaining
+proof audits and recovery were completed through the repository connector;
+this snapshot is the resumable handoff at that actual tool boundary.
 
 ## Fixed execution window and repository
 
-Observed start: 2026-11-24 16:03:01 UTC (17:03:01 Europe/Zurich).
-Fixed deadline: 2026-11-25 02:03:01 UTC (03:03:01 Europe/Zurich).
-PROJECT_WINDOW_BUDGET=10 hours controls over the four-hour template text.
-Keep this deadline fixed across resumptions. Context compaction is not a boundary.
+Observed start: **2026-11-24 16:03:01 UTC** (17:03:01 Europe/Zurich).
+Fixed deadline: **2026-11-25 02:03:01 UTC** (03:03:01 Europe/Zurich).
+The explicit PROJECT_WINDOW_BUDGET=10 hours governs over the template's
+four-hour wording. The deadline is not renewed by a resumption.
+Assembly clock: 2026-11-24 18:15:41 UTC. The budget has NOT expired.
+
 Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
-Saved source branch: research/2026-11-23-selected-repair.
-Immutable base: 283c0619b5784d87797c70af86496948dce2b792.
-Base tree: 9b0e5ea0406963abd868560a4610f5846e4e3f40.
-Task branch: research/2026-11-24-two-slot-reserve, created at the base.
-First research milestone is being checked for non-force publication.
-Direct clone has no credentials; the GitHub connector supplies exact reads/writes.
-The sparse API checkout preserves all 11,914 base file identities and
-hash-checks materialized historical blobs. Missing historical blobs are
-intentional, not deleted. No pre-existing local changes were present.
-Local root: /workspace/scratch/1506fb0c9d15/nonlocal_kinetic_KrylovSafonov.
-Ordinary task-owned commits/pushes are authorized. No merge or force update.
+Task branch/upstream: research/2026-11-24-two-slot-reserve on GitHub.
+Initial source branch: research/2026-11-23-selected-repair.
+Initial immutable commit: 283c0619b5784d87797c70af86496948dce2b792.
+First published milestone: 040da467ecaa0ec4633e5b80ac7c4e722310d154;
+tree 128bdff92d8d6479e60eb3b64a67bac06ffbfcf3.
+Ordinary task-owned commits/non-force pushes are authorized.
 
-## Target identity and strongest established target results
+The sparse checkout had no pre-existing local edits. Its root was
+/workspace/scratch/1506fb0c9d15/nonlocal_kinetic_KrylovSafonov.
+The executor transport disconnected and recovery timed out after 45 seconds;
+the environment was explicitly unavailable by 17:48:49 UTC. No successful
+local process is claimed after that boundary. GitHub and clock tools
+remained available, enabling exact blob recovery, new written lemmas,
+independent reviews and remote tree verification.
 
-Authoritative launch_message.txt blob: 524f80602f92cc3a7529e4dff5a6d3a849de0c50.
-Readable docs/research/TARGET.md blob: 7cec0ec9965a2ec783f4c80b2af915ee29632f24.
-The COMPLETE exact marked statement is retained below.
-Proof must establish a positive Euclidean exponent for every admissible
-kernel/solution at each fixed (d,s,lambda,Lambda). Refutation must defeat
-every positive exponent at one fixed tuple. Increment evenness is not
-source-receiver symmetry; actual classical solutions and full tails remain.
+Publication status at assembly: the first milestone above is verified
+published. This recovery snapshot's actual commit/ref confirmation is
+recorded in provenance/recovery_publication_receipt.json after the
+non-force update. Do not infer a push from an uploaded blob alone.
+No merge or force update is intended. The original fixed deadline remains.
 
+## Mathematical contract and target identity
+
+Authoritative launch_message.txt: 524f80602f92cc3a7529e4dff5a6d3a849de0c50.
+Readable docs/research/TARGET.md: 7cec0ec9965a2ec783f4c80b2af915ee29632f24.
+The COMPLETE exact marked target appears verbatim below.
+
+Prove a uniform positive Euclidean Holder exponent for every admissible
+kernel/solution at each fixed (d,s,lambda,Lambda), or refute EVERY positive
+exponent at ONE fixed tuple using actual bounded classical solutions.
+Increment evenness is not source-receiver symmetry. Full receiving tails,
+true exits, law/profile identity, parameter order and fixed constants remain.
 The inherited small-order, near-local, small-contrast and structured
-results retain their original hypotheses. No target range is enlarged.
+target results retain their original hypotheses. No target sector is enlarged.
 
-## New mathematical state
+## Strongest checked new positive results
 
-FIR38, SVH38, GEL38 and SFR38 provide checked exact response, entropy and
-receiver identities. SGP38/NPC38/FAP38/NPS38 now exclude broad equal-power
-static current estimates. NPS38 includes exact square partition, positive
-gray regularization, small ORIGINAL gray mass, two native cohorts and a
-positive original gap. Its original gray mass is delta^2/k after relabeling.
-The earlier favorable TOTAL-Fisher gray correction is withdrawn.
+The current exact source/audit index is
+research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md. All paths in this
+section are relative to that window.
 
-MSB38 and MGC38 are independently reviewed auxiliary results: use power p
-for original colors and eta=pk for gray. A declared constant gray relaxed
-floor pays gray copy exactly once. All gray receiving Bregman/square terms
-remain available, while the remaining rough-row relaxed term is signed.
-The gray error is O(pk^2 log^2(1/p)) for k=p^(-a), 0<a<1/2; native
-material/energy/endpoints vanish when H=p^(-b), a<b<1-beta+a beta.
-The remaining mixed ORIGINAL-color current has not been established.
+1. **GEM38/GCB38/FLI38.** The nonnegative joint loss ell has total mass
+   Z=Q_car-M. For ANY finite tagged prior at fixed positive Gamma, FLI
+   proves the exact matrix identity
 
-FMF38, independently reviewed, bounds Fisher for finite Gaussian mixtures
-and makes pk-gray Fisher exponentially small in k for fixed separated
-sources. It is not uniform under arbitrary atomic approximation.
-MPP38 supplies a further static original-color obstruction in part of the
-parameter region; avoiding it requires b>=1-beta+a(2beta-1) in that family.
-MQC38 supplies a real complementary k delta^4 receiving credit there.
-Neither calibrating fact proves a general current inequality.
+       M_ell-ZI=c p(1-p) sum_i int P R_i^p
+             (Gamma^(1/2)grad log R_i)^(tensor2)>=0.
 
-The candidate correction p^beta k^(2beta-1) kappa^sigma G has a payable
-k^(beta-1)G/(T-t) clock ONLY as a proposed remaining-original-color bound
-after gray copy is paid; it is unproved. A weighted-carrier one-hot Moreau
-alternative has favorable material sign but an unpaid carrier cross.
+   Hence V_car(L)<=C_n kappa^2 Z log[e(k+2)M/Z], with NO additive pM.
+   FLI proof: notes/root_full_finite_prior_joint_loss_fisher_identity.md,
+   3362ad4e91d028ac7be7b992b7ab5979be2dfb5a.
+   Independent reserve audit:
+   audits/reserve_audit_full_finite_prior_joint_loss_fisher_identity.md,
+   fd1e4d07f2b186541bb0cd2950f4247616365210.
+   GCB's covariance path derivatives retain their positive-band scope;
+   FLI's finite-prior proof uses output stationarity and a CZ/R^2 cutoff.
 
-All static counterexamples leave the original native temporal history,
-source birth and geometric stage order unrealized. They do not refute
-the original Hölder target. Written NO_GAP_FOUND reviews are scoped
-reconstructions, not formal verification or complete target audits.
+2. **NCB38.** The exact canonical-source Schur complement proves the
+   old-source bound sum int(-partial_ee h_i)_+ dnu_i
+   <=kappa_e^2[Z+4t0 p D_noise/(2-p)]<=kappa_e^2[Z+2E].
+   Both Hessian signs are integrable. This does not control shifted priors.
+   Proof: notes/reserve_canonical_influence_negative_curvature_and_noise_entropy.md,
+   5b490cc8c894ce5d35d7b989d4a28ae83e041cd2.
 
-## Latest update after the first preparation pass
+3. **PKD38/LSE38.** Exact source/noise entropy and power/penalty derivatives
+   retain the actual source information. LSE proves
+   D_loss<=Z log[2(k+2)M/Z]+p t0 G, G<=T_source+Z/k.
+   For Gamma=p^r Sigma, fixed r<1, its stated positive-band calculation
+   retains the full power-induced covariance cost and leaves a positive
+   fraction of T_source at a gap-relative logarithmic debit.
+   Proof: notes/transfer_loss_entropy_retaining_source_information.md,
+   4bc6bc1803592b20c33d952bcb3103470cab035e.
+   NCB/LSE independent root audit:
+   audits/root_audit_canonical_negative_curvature_and_retained_loss_entropy.md,
+   fea73146a8d28561c64aa08e08d1527fa9983abb.
+   No native schedule or complete current closure is proved.
 
-The three-source shield SGM38 now excludes the proposed favorable mixed
-static gray correction in its stated ranges. The four-source binary
-screen ZBS38 attacks the enhanced static reserve even at zero source
-native gray mass. Their exact source/complement lemmas and corrected
-versions are independently reviewed; assembly status is in the current index.
+4. **CDF38/SPF38/CRI38/BOE38.** Gaussian conditional entropy controls full
+   observer Fisher. Continuous-prior shrinking-source optimization and
+   the binary-output entropy argument recover the ENTIRE balanced-history
+   Fisher uniformly, including the common slot and far same-color spectator.
+   No source-density/moment bound or finite-p atomic replacement is used.
+   The exact proof and independent root/auditor links are in SOURCE_INDEX.
 
-WCM38/WCF38 are now checked auxiliary results. The weighted carrier has
-its own raw source-feasible law and a positive material price for its gap.
-A declared constant-floor joint Bregman reserve pays the entire amplitude
-cross at history cost Ck(G0+D), with no gray-age debit or extra copy.
-Natural observer scale eta=p remains under investigation. The exact
-remaining obstacle is signed source-carrier covariance under the actual
-constrained optimizer; bounded material price does not bound its multiplier.
+Written NO_GAP_FOUND verdicts are scoped reconstructions, not formal
+verification or whole-target certification.
 
-A large uncompressed snapshot blob upload stalled and did not create the
-expected remote object (404 checked). Execution recovered; mathematical
-work by collaborators continued. The exact base inventory is now preserved
-losslessly as gzip chunks with original and compressed Git hashes. No
-new research commit is yet claimed here; publication is in progress.
+## Strongest checked obstruction and its exact scope
 
-## Next executable research actions
+CPH38 proves target-ball bounds uniformly for bounded predictable even
+rows by proposal subsets. BPH38 constructs smooth global full-J reference
+profiles and literal powered chain births. LPH38 adds the stated
+logarithmic pair-height inequality under its actual coordinate condition.
 
-1. Complete version-specific reviews of SGM38 and ZBS38.
-2. Derive a natural-power constrained carrier comparison, retaining exact
-   raw dual feasibility costs and all unspent receiving terms.
-3. Analyze persistence or necessary action of static screens on the genuine
-   rotating kinetic history, not arbitrary scalar source/time jets.
-4. Assemble only on the original native history before claiming a target
-   theorem. The unrestricted problem remains OPEN.
+SMH38 v2 and WCH38 then realize the enhanced reserve obstruction on the
+respective QSL and WCM objectives' OWN selected microscopic histories.
+Their full original material and energy actions are O(D_*), kD_*->0.
+The value endpoints cancel the entire single covariance copy, leaving
+signed integrated complete current o(1), while the enhanced-pk Fisher
+demand stays uniformly positive.
 
-Root owns navigation, preservation and publication. Three collaborators
-work on finite-shift reserve, current transfer and adversarial examples.
-Current source index: research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md.
-Previous source index: research/2026-11-23-selected-repair/SOURCE_INDEX.md.
+The corrected selector scope is a finite controlled annulus with positive
+finite-stage source slack and the full outside stable background. SMH v1's
+unqualified all-mark wording was narrowed; its exact earlier bytes are
+preserved at versions/challenge_actual_selected_microhistory_current_obstruction_1aa2053a.md.
+Current SMH source: 6d8d1580eebc6440c1e01b2a0b7e0552b7f0ab07;
+independent audit: 5256252b65f725760c3ebff2bda2118b0a05d357.
+WCH source: ad1c03435ef1d850d6547796eb7c445cdefb6581;
+independent audit: f27a60219e551b90a133b44fc68e8fdc32fa267a.
+
+These histories do NOT supply the original macroscopic cohort birth,
+the complete pre-cap/common-classical-solution origin, or an unexamined
+exponentially fine native age. They do not refute the target estimate.
+The natural observer eta=p has structural native activity; the cheap
+shrinking-patch history does not transfer to that scale.
+
+## Conditional and parked branches
+
+WCM/WCF retain the exact carrier/current interface and amplitude-cross
+payment. SKM's stopped carrier has a bounded true-receiver killing price
+and checked native fine-age arithmetic; a suitable actual stopped law and
+complete current estimate remain hypotheses. WSC/WSF/SCI obstruct broad
+instantaneous small-coefficient implications. DLP's logarithmic native
+ledger is not a raw shadow-price bound. Static enhanced/gray repairs are
+not reopened unchanged. A single fixed-mass shrinking packet at positive
+macroscopic age is already restricted by inherited concentration results;
+replicated/dispersed histories remain a distinct open question.
+
+## Preservation, verification and actual worker state
+
+The complete published first-milestone inventory contains 11,994 leaves.
+It was recovered through small GitHub subtree reads and independently
+reconstructed to its exact Git tree hash. Every changed published
+navigation/manifest file has an exact archival destination. Every other
+published leaf is retained at its original path, mode, type and hash.
+New blob identities were recomputed from exact UTF-8 bytes.
+
+The full inherited Python preservation gates passed locally for the
+first milestone before the outage. They were NOT rerun after executor
+loss. The recovery publication uses independent complete-tree hashing,
+overlay preservation checks, exact target retention, source-index checks,
+and an expected-head non-force ref update. See the recovery receipt for
+the actual executed checks and commit/push result.
+
+Most post-milestone proof files were recovered byte-for-byte. Exceptions
+are explicitly listed in provenance/execution_outage_recovery.json:
+original RSH source/audit, earlier WSC/WSF versions, and several local
+maintenance/review drafts. RSH's mathematical argument now has a new,
+self-contained reconstructed proof and a fresh independent audit; this
+does not recreate its old hashes. Published historical content is safe.
+
+All three collaborators completed their assigned proofs/audits and
+uploaded their artifacts. Root owns final navigation, verification and
+publication. No worker is promised to continue after the response ends.
+If the local workspace becomes available, inspect and preserve any
+remaining uncommitted files before checkout/reset; try the known missing
+hashes without overwriting the currently recovered source versions.
+
+## Next executable action
+
+On the literal actual native law, transfer the NCB/FLI gap and
+conditional-noise resources to the full finite stable receiving current.
+Start with the canonical shifted-source remainder in a second difference,
+retain every receiving minimizer/response, and check any proposed
+instantaneous claim against WSC/SCI. The desired result is a
+history-integrated natural-observer comparison, not an unproved change
+from the old source measure to translated measures.
+
+Alternative: analyze replicated/dispersed screening under the prescribed
+macroscopic birth using the inherited concentration/action results.
+A complete candidate must discharge the exact target's classical,
+geometric, law and parameter interfaces before whole-proof audit.
 
 ## Complete authoritative target — verbatim
 

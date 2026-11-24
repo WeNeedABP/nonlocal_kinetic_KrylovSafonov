@@ -1,33 +1,52 @@
-# Approaches and excluded shortcuts — 24 November 2026
+# Active and parked approaches — 24 November 2026
 
-**OPEN_TARGET; ACTIVE_RESEARCH.**
+## Active: natural observer and positive joint loss
 
-Retain the saved QSE/QSL variational framework. FIR38 and SVH38 give exact
-finite-shift and local response identities, but no uniform pk local metric.
-The broad equal-power static reserve is now excluded by NPS38 even after
-gray completion and positive regularization. Its native/gray relabeling
-invalidates the earlier favorable total-Fisher gray correction.
+The WCM objective has its own raw constrained law and exact receiving
+current. WCF pays its native amplitude cross. GEM/GCB/FLI now control
+the entire Gaussian Fisher by the actual gap without an additive
+mass clock. NCB bounds negative canonical curvature on the old sources;
+PKD/LSE retain the actual source/noise entropy and complete parameter
+debits. The earliest unresolved step is a finite stable receiving
+comparison on the genuine native history. A shifted-prior assertion
+cannot be substituted for that proof.
 
-The active mixed-power repair gives gray exponent pk and original colors
-exponent p. MSB38/MGC38 pay the gray copy from a declared constant floor;
-the remaining original-color current is open. FMF38 calibrates the changed
-gray Fisher, MPP38 constrains static parameter choices, and MQC38 identifies
-a true complementary receiving credit in a finite model. No general
-estimate follows from these model calculations.
+## Conditional: stopped populations and parameter changes
 
-A subsequent three-source screen defeats the favorable remaining-gray
-correction, and a four-source binary screen challenges the enhanced static
-reserve even at zero native gray mass. These examples explain why the
-two-source complementary receiving mechanism cannot be extrapolated.
+SKM's stopped measure has a bounded price at the true killing receiver
+and a checked native fine-age calculation. Its closing current/law
+premises are unproved. PKD and LSE provide exact parameter identities,
+including a favorable source-information fraction for Gamma=p^r Sigma,
+r<1, after its covariance debit. The original native scale and all
+remaining currents remain separate; no annealing closure is claimed.
 
-The active carrier formulation weights by v0^2+v1^2 and uses one-hot tags.
-WCF pays its receiving/source cross by a joint constant-floor decision
-reserve and original native energy. Its original physical law is retained.
-The natural-power observer eta=p is being examined with the signed
-constrained-selector covariance kept explicit. Native temporal realization
-of the static screened configurations is a separate research question.
+## Restricted obstruction: enhanced screening histories
 
-Do not drop rough-row covariance, allocate one copy twice, infer Fisher
-from mass alone, replace true far receivers, or turn a static obstruction
-into a classical PDE refutation. All inherited failed routes remain
-documented in [the previous approaches](archive/2026-11-24-before-reserve/docs/research/APPROACHES.md).
+Static NPS/SGM/ZBS already defeated broad enhanced and gray repairs.
+CPH/BPH/LPH and SPF/CRI/BOE now make the continuous-prior analytic
+comparison rigorous. SMH v2/WCH take it to the respective objectives'
+OWN selected microscopic laws, retaining original full source constraints
+and all stable receiving tails. Their law scope is finite controlled
+annuli with positive source slack. Their synthetic microscopic birth
+does not refute an estimate restricted to the full original native stage.
+
+A single fixed-mass shrinking block at positive macroscopic age is
+already restricted by inherited concentration results. Reopen the
+macroscopic obstruction route only by analyzing replicated/dispersed
+blocks or an actual construction satisfying the missing birth/pre-cap
+hypotheses.
+
+## Parked or rejected shortcuts
+
+- A static finite mixture is not an evolved native prior.
+- Bounded material price is not a bound on the raw feasibility multiplier.
+- Original gray mass or a gray copy cannot pay a second original-color copy.
+- A source-weighted insertion bound is not a receiving-weight current bound.
+- NCB's old-source Hessian integral cannot be integrated along stable
+  marks without controlling translated source measures.
+- Varying p at Gamma=p Sigma creates an additional unfavorable
+  covariance term. PKD's fixed-covariance derivative cannot omit it.
+- Corrected SMH does not promote a legal finite-annulus construction
+  to a new unrestricted all-mark selector.
+
+The exact target and inherited restricted target theorems are unchanged.

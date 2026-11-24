@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "kind": "reassembled_observations_not_original_local_receipt_bytes",
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "first_milestone": {
+    "sha": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+    "tree": "128bdff92d8d6479e60eb3b64a67bac06ffbfcf3",
+    "parents": [
+      "283c0619b5784d87797c70af86496948dce2b792"
+    ],
+    "commit_time_utc": "2026-11-24T17:07:57Z",
+    "push_success": true,
+    "branch_ref_verified": true
+  },
+  "historical_ancestry": [
+    {
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "head_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "compare_url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/compare/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7...040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "status": "ahead",
+      "ahead_by": 86,
+      "behind_by": 0,
+      "merge_base_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "ancestor_confirmed": true
+    },
+    {
+      "source_commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+      "head_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "compare_url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/compare/cb6e8a7ba09fe00082f28f9e55929dcd68931331...040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "status": "ahead",
+      "ahead_by": 212,
+      "behind_by": 0,
+      "merge_base_commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+      "ancestor_confirmed": true
+    },
+    {
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "head_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "compare_url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/compare/b84ef4c26ed4f389b0c84f55ad7003303ccbf232...040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "status": "ahead",
+      "ahead_by": 216,
+      "behind_by": 0,
+      "merge_base_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "ancestor_confirmed": true
+    },
+    {
+      "source_commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+      "head_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "compare_url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/compare/58482afd6e5d44c392ac7366aed5ec78f7a97da8...040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "status": "ahead",
+      "ahead_by": 83,
+      "behind_by": 0,
+      "merge_base_commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+      "ancestor_confirmed": true
+    },
+    {
+      "source_commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+      "head_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "compare_url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/compare/393ad2a2350cc0a40926cce1cfc1db86b02f1de3...040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "status": "ahead",
+      "ahead_by": 70,
+      "behind_by": 0,
+      "merge_base_commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+      "ancestor_confirmed": true
+    },
+    {
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "head_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "compare_url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/compare/0a04d2e31ea495a6d9a360483f42154d694d959e...040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "status": "ahead",
+      "ahead_by": 32,
+      "behind_by": 0,
+      "merge_base_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "ancestor_confirmed": true
+    },
+    {
+      "source_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "head_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "compare_url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/compare/a2746f4ec8ccca01bb07594adb5ea683807063c0...040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "status": "ahead",
+      "ahead_by": 26,
+      "behind_by": 0,
+      "merge_base_commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+      "ancestor_confirmed": true
+    },
+    {
+      "source_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "head_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "compare_url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/compare/b85c88e5b674c27b735844ca1719683a597674fc...040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "status": "ahead",
+      "ahead_by": 20,
+      "behind_by": 0,
+      "merge_base_commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+      "ancestor_confirmed": true
+    },
+    {
+      "source_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "head_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "compare_url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/compare/003e48f1d40be17af2b647050ea35fbce0ff05d2...040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "status": "ahead",
+      "ahead_by": 24,
+      "behind_by": 0,
+      "merge_base_commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+      "ancestor_confirmed": true
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "head_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "compare_url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/compare/c747b08b2d998cc936ae8bfee9d74942d7809563...040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "status": "ahead",
+      "ahead_by": 221,
+      "behind_by": 0,
+      "merge_base_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "ancestor_confirmed": true
+    },
+    {
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "head_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "compare_url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/compare/283c0619b5784d87797c70af86496948dce2b792...040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "status": "ahead",
+      "ahead_by": 1,
+      "behind_by": 0,
+      "merge_base_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "ancestor_confirmed": true
+    }
+  ],
+  "recovered_historical_commits": [
+    {
+      "sha": "b93ceaa68b314bea64e36961b26708a4cd81d870",
+      "tree": "b40feea122fa9a91d93693b62d5b2d1225e54994",
+      "parents": [
+        "8a4de38661f3fbb25ac5ae613f63a1bc90751685"
+      ],
+      "commit_time_utc": "2026-11-05T21:10:15Z"
+    },
+    {
+      "sha": "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa",
+      "tree": "1fdf230796e8ba1522b892216e1d6906663da51d",
+      "parents": [
+        "b93ceaa68b314bea64e36961b26708a4cd81d870"
+      ],
+      "commit_time_utc": "2026-11-05T21:44:03Z"
+    },
+    {
+      "sha": "6d33790bb633cf4aac1727c1a0bd931cb95a1c59",
+      "tree": "14111c16e1fa0aca341435e97d3c39ce6f2cbe93",
+      "parents": [
+        "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa"
+      ],
+      "commit_time_utc": "2026-11-05T21:54:53Z"
+    },
+    {
+      "sha": "73db292e6728e12144706dfd6a860388004b0dcb",
+      "tree": "091a01783ac0fce35dba9dacac0c4318e560cc9c",
+      "parents": [
+        "6d33790bb633cf4aac1727c1a0bd931cb95a1c59"
+      ],
+      "commit_time_utc": "2026-11-05T22:53:03Z"
+    },
+    {
+      "sha": "d697a3e7897b687764c903a1d6b32534b49413f1",
+      "tree": "fc37f7496b95cb349df9b3b5ef7d560bcf2f9b95",
+      "parents": [
+        "73db292e6728e12144706dfd6a860388004b0dcb"
+      ],
+      "commit_time_utc": "2026-11-06T00:12:28Z"
+    },
+    {
+      "sha": "52a269c5a20c075b5b29a2b63eb8a947b72d31ec",
+      "tree": "0028b1bb1944e0a5f0306543d16ab1a0fd62adb3",
+      "parents": [
+        "d697a3e7897b687764c903a1d6b32534b49413f1"
+      ],
+      "commit_time_utc": "2026-11-06T00:51:42Z"
+    },
+    {
+      "sha": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "tree": "19c9b61fa905185f1d31214bd4554f08006778cb",
+      "parents": [
+        "52a269c5a20c075b5b29a2b63eb8a947b72d31ec"
+      ],
+      "commit_time_utc": "2026-11-06T01:33:32Z"
+    }
+  ],
+  "local_gate_observation": {
+    "scope": "First published milestone before executor outage",
+    "reported_result": "All required inherited preservation gates passed, including recovery ancestry and integration/layout checks.",
+    "original_stdout_serialization_recovered": false,
+    "rerun_after_outage": false
+  },
+  "note": "This records retained actual API observations and the already observed local verification result. It does not invent exact unavailable local receipt bytes or claim a post-outage shell execution."
+}

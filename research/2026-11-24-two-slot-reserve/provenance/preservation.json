@@ -72,6 +72,106 @@
       "object_type": "blob",
       "size_bytes": 28001,
       "reason": "Exact preceding published version before the 24 November window"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-24-milestone-040da467/README.md",
+      "source_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "git_blob_sha": "e5c9b1a7953179dd1d9047d55f84d670002bcfa7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 2912,
+      "reason": "Exact published navigation/manifest version before executor-loss recovery snapshot"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-24-milestone-040da467/SUMMARY.md",
+      "source_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "git_blob_sha": "9d1e6b2fd360873008f6b38d9dc372f5630990dd",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 186213,
+      "reason": "Exact published navigation/manifest version before executor-loss recovery snapshot"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-24-milestone-040da467/checkpoint.md",
+      "source_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "git_blob_sha": "4a3bfd061b6ecc102dd702936de5041312583c1f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7627,
+      "reason": "Exact published navigation/manifest version before executor-loss recovery snapshot"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-24-milestone-040da467/docs/research/APPROACHES.md",
+      "source_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "git_blob_sha": "a4014eb2afbc675422fab6c2059612dfa41ec687",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 1908,
+      "reason": "Exact published navigation/manifest version before executor-loss recovery snapshot"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-24-milestone-040da467/docs/research/CURRENT_STATE.md",
+      "source_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "git_blob_sha": "8e18fc1307db2089b8f38bf8f3a4aadef070d83a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5267,
+      "reason": "Exact published navigation/manifest version before executor-loss recovery snapshot"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-24-milestone-040da467/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "git_blob_sha": "fbc5e69af83de2bc1fdbfaa693d16d3ef48a1b22",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 1140,
+      "reason": "Exact published navigation/manifest version before executor-loss recovery snapshot"
+    },
+    {
+      "original_path": "research/2026-11-24-two-slot-reserve/README.md",
+      "preserved_path": "docs/research/archive/2026-11-24-milestone-040da467/research/2026-11-24-two-slot-reserve/README.md",
+      "source_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "git_blob_sha": "0ecce268e9ef91bfd8a6136868f7ff585f10b7b5",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 992,
+      "reason": "Exact published navigation/manifest version before executor-loss recovery snapshot"
+    },
+    {
+      "original_path": "research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-24-milestone-040da467/research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md",
+      "source_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "git_blob_sha": "61577acad66de1411064612bcbf9988f6a701961",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 17297,
+      "reason": "Exact published navigation/manifest version before executor-loss recovery snapshot"
+    },
+    {
+      "original_path": "research/2026-11-24-two-slot-reserve/checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-24-milestone-040da467/research/2026-11-24-two-slot-reserve/checkpoint.md",
+      "source_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "git_blob_sha": "4a3bfd061b6ecc102dd702936de5041312583c1f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7627,
+      "reason": "Exact published navigation/manifest version before executor-loss recovery snapshot"
+    },
+    {
+      "original_path": "research/2026-11-24-two-slot-reserve/provenance/preservation.json",
+      "preserved_path": "docs/research/archive/2026-11-24-milestone-040da467/research/2026-11-24-two-slot-reserve/provenance/preservation.json",
+      "source_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+      "git_blob_sha": "5aa79250be5e6e3a5175902a9cd8399ad26c7e56",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3302,
+      "reason": "Exact published navigation/manifest version before executor-loss recovery snapshot"
     }
   ]
 }
