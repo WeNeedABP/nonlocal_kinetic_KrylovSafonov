@@ -1,3 +1,37 @@
+## Current continuation — 24 November 2026
+
+**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed new window: 24 November 16:50:06 UTC
+to 25 November 02:50:06 UTC. Starting head `283c0619b5784d87797c70af86496948dce2b792`;
+continuation branch `research/2026-11-24-two-slot-reserve`.
+
+The [current source index](../../research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md)
+records the new exact proofs and written reviews. GSO38 refutes the blanket
+static two-slot enhanced reserve even with low gray mass and two positive
+cohorts. SPC38 proves a paid third-feature simplex completion on the original
+source-feasible history. FSR38 extracts a one-sided finite-shift receiving
+credit; BHC38 locates high-response binary Euler mass on cross-color triples.
+TAR38 proves the complete enhanced constant-row comparison for ALL complete
+binary two-atom priors, uniformly in weights, separation and covariance.
+SRC38 verifies genuine complementary credit in a soft rare two-atom family.
+
+The general simplex/actual-law reserve, selected rough-row comparison and
+literal covariance-copy closure remain OPEN. The static obstruction is not
+a PDE counterexample. The two-atom theorem is not an evolved-prior theorem.
+RSV38 independently refutes a coefficient-only normalized radial variance
+telescope; the physical signed current requires a different history estimate.
+No completed unrestricted-kernel regularity parameter sector is enlarged.
+
+Next action: charge the actual cross-color Gaussian triple displacement to
+the same-prior complementary finite-shift receiving credit, without refitting
+pair sources or dropping Fisher-weighted tails. Keep the new actual selector,
+native material/energy ledger and fixed parameter order explicit.
+
+The complete preceding navigation is preserved under
+`archive/2026-11-24-before-continuation/`. The older body below retains its
+original historical scope and deadline; it does not authorize this run.
+
+---
+
 # Open obligations — full two-slot enhanced current
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window

@@ -1,3 +1,59 @@
+# Current continuation index — 24 November 2026, M1
+
+**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed new window: 2026-11-24 16:50:06 UTC
+to 2026-11-25 02:50:06 UTC. Read the concise root README, checkpoint and
+[current exact proof/audit index](research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md).
+
+New supported results: static small-gray obstruction (GSO38); paid actual
+simplex completion (SPC38); exact coupled and one-sided receiving credits
+(SCR38/FSR38); actual-triple binary allocation (BHC38); complete binary
+two-atom constant-row enhanced reserve (TAR38); soft complementary calibration
+(SRC38); resonant coefficient-variance telescope obstruction (RSV38).
+The general-prior selected current and target remain OPEN. No regularity
+sector is enlarged. See each exact proof and scoped audit before reuse.
+
+FILE: README.md
+SOURCE_HASH: 5b906b3794177d4809c66fa490fb0cf261eaa4d1
+SUMMARY: Current continuation navigation with scoped results, immutable deadline and precise remaining obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: General native-law reserve and exact original target remain open.
+
+FILE: checkpoint.md
+SOURCE_HASH: 535292ab4cccd506a070568c1b1ccebb6191cf3d
+SUMMARY: Current continuation navigation with scoped results, immutable deadline and precise remaining obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: General native-law reserve and exact original target remain open.
+
+FILE: docs/research/CURRENT_STATE.md
+SOURCE_HASH: 5faf9c89c2eaba3d7a606bf6659ad63cbec66373
+SUMMARY: Current continuation navigation with scoped results, immutable deadline and precise remaining obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: General native-law reserve and exact original target remain open.
+
+FILE: docs/research/OPEN_PROBLEMS.md
+SOURCE_HASH: 3438f706044231e30ec00d2c7c4e987b05916618
+SUMMARY: Current continuation navigation with scoped results, immutable deadline and precise remaining obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: General native-law reserve and exact original target remain open.
+
+FILE: docs/research/APPROACHES.md
+SOURCE_HASH: c83e688ff3f9f550eb999486d268a7dd2650173b
+SUMMARY: Current continuation navigation with scoped results, immutable deadline and precise remaining obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: General native-law reserve and exact original target remain open.
+
+FILE: research/2026-11-24-two-slot-reserve/README.md
+SOURCE_HASH: d12e12d906f90cd02b9ab1b530dc32638bd8ab61
+SUMMARY: Current continuation navigation with scoped results, immutable deadline and precise remaining obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: General native-law reserve and exact original target remain open.
+
+FILE: research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md
+SOURCE_HASH: f610a1d4d8abd4c1eb5b629b7cb5df19861637b3
+SUMMARY: Current continuation navigation with scoped results, immutable deadline and precise remaining obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: General native-law reserve and exact original target remain open.
+
+The complete preceding root summary is archived at
+`docs/research/archive/2026-11-24-before-continuation/SUMMARY.md`.
+The retained historical body below has its original scope; expired ACTIVE
+text and clocks do not authorize this continuation.
+
+---
+
 # Active research summary — bounded-price quadratic-envelope route
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window

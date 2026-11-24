@@ -1,0 +1,53 @@
+{
+  "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+  "entries": [
+    {
+      "original_path": "README.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "sha": "9ff8844355ea1cc2aad0b40e9d92e067d3fa6fa9",
+      "mode": "100644",
+      "type": "blob",
+      "preserved_path": "docs/research/archive/2026-11-24-before-continuation/README.md"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "sha": "0179ebafd5cb17dd28ccf889d91c3aa86a8cdc2f",
+      "mode": "100644",
+      "type": "blob",
+      "preserved_path": "docs/research/archive/2026-11-24-before-continuation/SUMMARY.md"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "sha": "7dfb94d6c30d4ecfe4e627c6639566a4538f914c",
+      "mode": "100644",
+      "type": "blob",
+      "preserved_path": "docs/research/archive/2026-11-24-before-continuation/checkpoint.md"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "sha": "87990dddfd0c5265b83d6be4805678acc7d1ad29",
+      "mode": "100644",
+      "type": "blob",
+      "preserved_path": "docs/research/archive/2026-11-24-before-continuation/docs/research/CURRENT_STATE.md"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "sha": "93f394088d9a917408e4b515908a31b2d3a21ba7",
+      "mode": "100644",
+      "type": "blob",
+      "preserved_path": "docs/research/archive/2026-11-24-before-continuation/docs/research/OPEN_PROBLEMS.md"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "sha": "48ab4c3b2fe5d4d328d58b5757967ed49613b57f",
+      "mode": "100644",
+      "type": "blob",
+      "preserved_path": "docs/research/archive/2026-11-24-before-continuation/docs/research/APPROACHES.md"
+    }
+  ]
+}
