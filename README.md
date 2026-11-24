@@ -1,58 +1,55 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** This is the concise overview. The complete
-authoritative problem is [TARGET.md](docs/research/TARGET.md), preserved from
-[launch_message.txt](launch_message.txt). It asks for uniform positive
-Euclidean interior Holder regularity for every stated measurable,
-increment-even, stable-comparable kinetic kernel, or a refutation at one
-fixed structural tuple. Full velocity tails remain part of the target.
+**OPEN_TARGET; ACTIVE_RESEARCH — 24 November 2026.**
+The target is a uniform positive Euclidean interior Hölder estimate for
+bounded classical solutions with arbitrary measurable, increment-even,
+stable-comparable kernels. Its complete authoritative statement is
+[TARGET.md](docs/research/TARGET.md), from [launch_message.txt](launch_message.txt).
+The exact marked text remains in [checkpoint.md](checkpoint.md).
 
-The active ten-hour window is **07:25:45–17:25:45 UTC, 23 November 2026**.
-Task branch: `research/2026-11-23-selected-repair`.
-Preceding verified publication: `ec7d93fdb444ed2d8a2d597f71f5418d5dcb804c`.
+Fixed new window: **24 November 16:03:01 UTC to 25 November 02:03:01 UTC**.
+Task branch: `research/2026-11-24-two-slot-reserve`, from saved head `283c0619`.
 
 ## Research map
 
-- [Current state](docs/research/CURRENT_STATE.md) and [open obligations](docs/research/OPEN_PROBLEMS.md).
-- [Checkpoint](checkpoint.md), with the complete exact target and fixed clock.
-- [Current window](research/2026-11-23-selected-repair/README.md) and [exact proof/audit index](research/2026-11-23-selected-repair/SOURCE_INDEX.md).
-- [Summary index](SUMMARY.md) for inherited results, failed routes and recoveries.
+- [Current frontier](docs/research/CURRENT_STATE.md), [open obligations](docs/research/OPEN_PROBLEMS.md)
+  and [approaches](docs/research/APPROACHES.md).
+- [Current proofs and version-specific audits](research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md).
+- [Previous investigation](research/2026-11-23-selected-repair/SOURCE_INDEX.md)
+  and [complete summary index](SUMMARY.md).
 
-## Strongest supported results
+## Strongest supported state
 
-**BRH37 proves the general-prior finite-p relaxed Gaussian/Fisher reserve**,
-with rare/nonbinary priors and a full-stable defect of order
-p^(1+sigma/2). Two independent audits support it.
-**The native contact/material interface works for every sigma<2** on
-the original actual powered-cap law. Honest own-output row repair,
-price-weighted contact-phase concentration and full native cost moments
-are now available. They leave the sender commutator explicit.
+The inherited target theorems cover small stable order, orders sufficiently
+near two, small contrast and specified structured classes, with their
+original restrictions. No target parameter range has been enlarged here.
 
-**The new quadratic envelope has its own actual law and bounded material
-prices.** Its exact physical current retains a positive receiving square.
-Its relative gap, entropy, native-energy debit and weighted contact
-identities are proved and audited. Both optimized squared native slots
-nearly partition the original prior; an unbounded current transfer is
-not inferred from that mass estimate.
+New checked auxiliary results give an exact finite-shift receiving square
+(FIR38), a conditional-score Hessian decomposition (SVH38), and a paid
+regularized gray completion (GEL38). NPS38 now excludes the broad
+equal-power static reserve even for exact square partition, small native
+gray mass, two large cohorts and a positive gap. It is not a native-history
+or classical-PDE counterexample.
 
-No completed regularity parameter sector is yet enlarged. The inherited
-small-order, near-local, small-contrast and structured results keep their
-exact hypotheses.
+MSB38/MGC38 pay the added gray copy with a different exponent, but a new
+three-source screen defeats the proposed general gray correction. A
+four-source binary screen also challenges enhanced static reserves even
+at zero native gray mass. The exact source/complement lemmas have scoped
+independent reviews; the latest assemblies are recorded with their review
+status in the source index. These remain static method obstructions.
+
+WCM38 places a bounded Moreau objective on the true native color carrier.
+WCF38 pays its entire amplitude cross by a declared constant-floor decision
+reserve and the original native energy. The checked added cost is
+`C k (G0+D)`, with no gray clock or extra copy. A natural-power observer
+is therefore being tested; its constrained source comparison remains open.
 
 ## Bottleneck and next action
 
-The promising remaining step is an enhanced full two-slot stable reserve
-from the receiving square, with an honest k times native-energy debit.
-Its complete uniform estimate is **unproved**. The precise local obstacle
-is the large response ratio chi=k(v/s-1). A rare slot must be considered
-together with the complementary native slot: static calibrations show
-positive receiving credit that a one-slot test deletes. The next task is
-a multiscale proof using the actual Gaussian triple and all tails.
-The raw selector's shadow-price feasibility term also remains unpaid.
+Control the remaining signed carrier covariance on its OWN source-feasible
+raw-optimizer law. Bounded material prices do not bound the source-constraint
+dual multiplier. Inspect whether the full native history and rotating
+kinetic directions exclude or pay the static screen configurations.
+The former broad static enhanced-reserve route is parked.
 
-The conditional parameter window is nonempty if this stronger estimate
-is proved. Fixed-stage contact estimates alone do not establish it.
-All prior exact published versions are archived. After the executor
-became unavailable at 15:34:52 UTC, research continued through the
-GitHub and JavaScript tools. Exact recoveries and newly reviewed
-reconstructions are distinguished in the recovery record.
+Historical research and all preceding navigation versions are preserved.

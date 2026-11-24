@@ -1,194 +1,112 @@
-# Selected-repair research checkpoint — 23 November 2026
+# Research checkpoint — 24 November 2026
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window
-07:25:45–17:25:45 UTC, 23 November 2026.
-Preceding fully verified publication: ec7d93fdb444ed2d8a2d597f71f5418d5dcb804c.
-This is an intermediate snapshot; research continues within the same deadline.
+**OPEN_TARGET; ACTIVE_RESEARCH.** Authorized new ten-hour window.
 
-Observed start: 2026-11-23 07:25:45 UTC (08:25:45 CET).
-Fixed deadline: 2026-11-23 17:25:45 UTC (18:25:45 CET).
-The explicit PROJECT_WINDOW_BUDGET=10 hours controls over four-hour template
-references. This deadline is fixed across resumptions. Compaction is not
-an execution boundary. Continue while unresolved and tools permit work.
+## Fixed execution window and repository
 
-## Repository and exact target
-
+Observed start: 2026-11-24 16:03:01 UTC (17:03:01 Europe/Zurich).
+Fixed deadline: 2026-11-25 02:03:01 UTC (03:03:01 Europe/Zurich).
+PROJECT_WINDOW_BUDGET=10 hours controls over the four-hour template text.
+Keep this deadline fixed across resumptions. Context compaction is not a boundary.
 Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
-Main: fb881e69d8a65f99c6d090b5c3767608730d6bb9.
-Main tree: 3d3c58ac63e52405448cb83ee15d9c47f0a429c4.
-Task branch: research/2026-11-23-selected-repair.
-Preceding verified milestone M8: ec7d93fdb444ed2d8a2d597f71f5418d5dcb804c.
-M8 tree: 8810839477c60c1a0dc241a7f2bf1f5e727cc181.
-Authoritative target: launch_message.txt, blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50.
-Readable contract: docs/research/TARGET.md, blob 7cec0ec9965a2ec783f4c80b2af915ee29632f24.
-The complete exact marked target is retained below without alteration.
+Saved source branch: research/2026-11-23-selected-repair.
+Immutable base: 283c0619b5784d87797c70af86496948dce2b792.
+Base tree: 9b0e5ea0406963abd868560a4610f5846e4e3f40.
+Task branch: research/2026-11-24-two-slot-reserve, created at the base.
+First research milestone is being checked for non-force publication.
+Direct clone has no credentials; the GitHub connector supplies exact reads/writes.
+The sparse API checkout preserves all 11,914 base file identities and
+hash-checks materialized historical blobs. Missing historical blobs are
+intentional, not deleted. No pre-existing local changes were present.
+Local root: /workspace/scratch/1506fb0c9d15/nonlocal_kinetic_KrylovSafonov.
+Ordinary task-owned commits/pushes are authorized. No merge or force update.
 
-## Current mathematical state
+## Target identity and strongest established target results
 
-Snapshot preparation observed at 2026-11-23 15:53:28 UTC.
+Authoritative launch_message.txt blob: 524f80602f92cc3a7529e4dff5a6d3a849de0c50.
+Readable docs/research/TARGET.md blob: 7cec0ec9965a2ec783f4c80b2af915ee29632f24.
+The COMPLETE exact marked statement is retained below.
+Proof must establish a positive Euclidean exponent for every admissible
+kernel/solution at each fixed (d,s,lambda,Lambda). Refutation must defeat
+every positive exponent at one fixed tuple. Increment evenness is not
+source-receiver symmetry; actual classical solutions and full tails remain.
 
-The unrestricted target remains OPEN. No completed regularity parameter
-sector is enlarged. The exact original increment-even kernel assumptions,
-full velocity tails, bounded classical solution convention and Euclidean
-Holder conclusion are unchanged.
+The inherited small-order, near-local, small-contrast and structured
+results retain their original hypotheses. No target range is enlarged.
 
-## Established analytic core
+## New mathematical state
 
-BRH37 proves the general-prior finite-p relaxed Gaussian/Fisher reserve,
-including rare and nonbinary sources. Its full-stable lower bound is
+FIR38, SVH38, GEL38 and SFR38 provide checked exact response, entropy and
+receiver identities. SGP38/NPC38/FAP38/NPS38 now exclude broad equal-power
+static current estimates. NPS38 includes exact square partition, positive
+gray regularization, small ORIGINAL gray mass, two native cohorts and a
+positive original gap. Its original gray mass is delta^2/k after relabeling.
+The earlier favorable TOTAL-Fisher gray correction is withdrawn.
 
-    int Bcal(Lw)nu_sigma(dw)
-      >=c p^(sigma/2)kappa^(sigma-2)V
-                       -C p^(1+sigma/2)kappa^sigma G_max^p M.
+MSB38 and MGC38 are independently reviewed auxiliary results: use power p
+for original colors and eta=pk for gray. A declared constant gray relaxed
+floor pays gray copy exactly once. All gray receiving Bregman/square terms
+remain available, while the remaining rough-row relaxed term is signed.
+The gray error is O(pk^2 log^2(1/p)) for k=p^(-a), 0<a<1/2; native
+material/energy/endpoints vanish when H=p^(-b), a<b<1-beta+a beta.
+The remaining mixed ORIGINAL-color current has not been established.
 
-The complete exact proof and two independent audits are in the source
-index. This remains the principal unconditional general analytic theorem.
-The original powered-cap actual law VSL retains full curvature and convex
-chain birth. NPR/NEL fix the legal native stage order and initial layer.
-NPP/NBO/NWC/GCT/MDI/ACT prove the polynomial price, bounded obstacle,
-all-order weighted physical contact and exact material/source transfer.
-Those results do not give the sign of the selected rough current.
+FMF38, independently reviewed, bounds Fisher for finite Gaussian mixtures
+and makes pk-gray Fisher exponentially small in k for fixed separated
+sources. It is not uniform under arbitrary atomic approximation.
+MPP38 supplies a further static original-color obstruction in part of the
+parameter region; avoiding it requires b>=1-beta+a(2beta-1) in that family.
+MQC38 supplies a real complementary k delta^4 receiving credit there.
+Neither calibrating fact proves a general current inequality.
 
-The own-output posterior row can now be made exactly source feasible
-by honest reference mixing. BPR keeps signed material capacity and
-mixed slack; its reference debit is uniformly bounded at a fixed native
-stage. CTP proves price-weighted concentration at the actual contact
-phase F=z-(2-p)Sigma grad log v, not at the sender. ECR and PEC prove
-full native cost-gap and noise moments under the old Euler and actual
-price joints. PTO identifies the exact output/base-source margins and
-pays the pooled native action there. The source commutator and raw
-shadow multiplier remain explicit. The four reconstructed BPR/CTP/ECR/PEC
-versions received a fresh independent review after executor loss.
+The candidate correction p^beta k^(2beta-1) kappa^sigma G has a payable
+k^(beta-1)G/(T-t) clock ONLY as a proposed remaining-original-color bound
+after gray copy is paid; it is unproved. A weighted-carrier one-hot Moreau
+alternative has favorable material sign but an unpaid carrier cross.
 
-## New quadratic-envelope route
+All static counterexamples leave the original native temporal history,
+source birth and geometric stage order unrealized. They do not refute
+the original Hölder target. Written NO_GAP_FOUND reviews are scoped
+reconstructions, not formal verification or complete target audits.
 
-QSE/QSL introduce a genuinely new actual law. For v=u^alpha, m=2/p,
-k>=1 and c=(k+1)/k, the same-prior optimized source is
+## Latest update after the first preparation pass
 
-    Q_k(v)=c inf_s>=0 {N_p(s)+k int(v-s)^2dmu},
-    N_p(s)=int P^(1-p)[K(s^m mu)]^p,
-    s+(B/k)s^(m-1)=v.
+The three-source shield SGM38 now excludes the proposed favorable mixed
+static gray correction in its stated ranges. The four-source binary
+screen ZBS38 attacks the enhanced static reserve even at zero source
+native gray mass. Their exact source/complement lemmas and corrected
+versions are independently reviewed; assembly status is in the current index.
 
-The canonical optimum is unique; its actual-law construction, weak-prior
-continuity, zero-slot continuation and coarse positive cohort band are
-proved. Its effective material price is bounded:
-pi_eff=2c k(v-s)<=2(k+1)v, with integral at most 2M per slot.
-The full physical completion is exactly
-c P_power,s+c k[Delta(v-s)]^2; the original covariance term occurs once.
+WCM38/WCF38 are now checked auxiliary results. The weighted carrier has
+its own raw source-feasible law and a positive material price for its gap.
+A declared constant-floor joint Bregman reserve pays the entire amplitude
+cross at history cost Ck(G0+D), with no gray-age debit or extra copy.
+Natural observer scale eta=p remains under investigation. The exact
+remaining obstacle is signed source-carrier covariance under the actual
+constrained optimizer; bounded material price does not bound its multiplier.
 
-Let g0=(1-p)J+pC-s^2 and D=pi_s/2-s. The exact nonnegative gap is
+A large uncompressed snapshot blob upload stalled and did not create the
+expected remote object (404 checked). Execution recovered; mathematical
+work by collaborators continued. The exact base inventory is now preserved
+losslessly as gzip chunks with original and compressed Git hashes. No
+new research commit is yet claimed here; publication is in progress.
 
-    g=Psi-v^2=c g0+D^2/k,     int g=Q_k-int v^2.
+## Next executable research actions
 
-A coefficient typo in the original QRR R1 was corrected and the exact
-old version preserved. The corrected receiving regularization gives
+1. Complete version-specific reviews of SGM38 and ZBS38.
+2. Derive a natural-power constrained carrier comparison, retaining exact
+   raw dual feasibility costs and all unspent receiving terms.
+3. Analyze persistence or necessary action of static screens on the genuine
+   rotating kinetic history, not arbitrary scalar source/time jets.
+4. Assemble only on the original native history before claiming a target
+   theorem. The unrestricted problem remains OPEN.
 
-    P_Q>=-2g-(k+1)|Delta v|^2.
+Root owns navigation, preservation and publication. Three collaborators
+work on finite-shift reserve, current transfer and adversarial examples.
+Current source index: research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md.
+Previous source index: research/2026-11-23-selected-repair/SOURCE_INDEX.md.
 
-The native energy term has an actual QSL history budget. The gap term
-has no small-mark factor and therefore is not by itself a stable-current
-estimate. QER/QGK give uniform growing-k relative Euler entropy, full
-noise second moments and an implicit-source gradient estimate; their
-gray debit is proportional to k times the original native gray defect.
-
-MTC gives weighted contact O(p log(e k)) without native polynomial
-support and an exact source/output/base-source triple. Its output and
-base-source margins are at most 2 times the original Gaussian/base law;
-the sending price is at most 2(k+1)v. Both native action ends can be
-paid on the actual history, with the displayed k factor. Its raw
-comparison still contains the unbounded shadow-price feasibility debit.
-
-QPD proves that the TWO optimized squared slots omit at most
-2G+4M/(k+1) of the actual prior. This yields finite value and bounded-row
-comparisons, not an unbounded current/Fisher transfer. QGK also bounds
-the true receiver overshoot by C p M(1+log k) at every mark, but this
-requires a separate small-mark factor before stable integration.
-
-## Most promising remaining bridge
-
-The candidate is an enhanced reserve for the complete TWO-slot QSL
-current, using the literal positive receiving penalty and allowing an
-honest k times native-energy debit. A sufficient form is
-
-    P_Q(full stable)+C0 k E_native
-      >=a0 (p k)^(sigma/2)kappa^(sigma-2)V_Q
-                                     -C1 p kappa^sigma M.
-
-Uniformity in the native stage, k, all original priors and every physical
-tail is an UNPROVED premise, not an established theorem. QPW proves that
-if this full estimate holds, k=p^(-a), H=p^(-b) can satisfy
-0<a<b<1-sigma/2+a sigma/2. Then k/H and the normalized adverse integral
-vanish, with the observer covariance on the pk scale. The old
-fixed-stage contact estimates cannot justify this uniform premise.
-
-The local regularized receiver Hessian identifies the response ratio
-chi=B s^(m-2)=k(v/s-1): the useful penalty is K/chi, and chi is
-unbounded. Low response is tractable; the chi comparable to or above k
-sector needs a two-slot incoming credit. Discarding the complementary
-color can create a false obstruction. New rigorous static rare/common
-calibrations and converged numerical probes support a positive
-complementary penalty, including at the smaller Gaussian scale.
-Those new calibrations retain their exact static scope and their
-version-specific review status; they are not native histories or a
-general proof.
-
-The next executable action is a multiscale allocation of this exact
-two-slot receiver credit, controlling high response with the original
-source/output/base-source triple. Keep the native gray term, source J,
-actual raw selector, true receiving remainders and full tails.
-
-## Next executable actions
-
-1. Prove or sharply delimit the proposed full two-slot enhanced reserve.
-   Split by chi/k only with the actual Euler weight. A small unweighted
-   base defect does not control a large Fisher/current weight.
-2. Retain the opposite native slot when testing rare-sheet mechanisms.
-   Extract its literal quadratic receiving penalty at the relevant marks;
-   the full stable tails remain. Static probes are not native histories.
-3. Pay the exact raw shadow-multiplier feasibility debit or find a
-   genuinely source-feasible comparison under the same QSL selector.
-   Bounded material price does not bound that multiplier.
-4. Keep the literal deterministic covariance copy once. If combining
-   transferred-current identities with receiver resources, specify a
-   convex allocation and do not double spend either term.
-5. Audit a complete candidate, including uniform parameter order, before
-   claiming a new regularity sector or invoking the contradiction closure.
-
-## Execution and preservation
-
-The local execution environment became unavailable at 15:34:52 UTC,
-reporting "No usable execution environment is available." This did NOT
-end research: the clock, GitHub connector, JavaScript orchestration and
-collaborating analysts remain operational. No idle wait is counted as
-research, and no background continuation after a final response is claimed.
-
-M8 was pushed at 14:46:16 UTC. Its complete 11,863-file published inventory,
-eight preservation checks, eleven layout tests and eighteen ancestry
-comparisons passed. Every remote leaf matched the candidate.
-Those executor tests are historical; they were not rerun after its loss.
-
-This intermediate milestone attaches exact recovered proof/audit blobs and
-clearly labeled reconstructed proofs to a new Git tree based on M8.
-The central QSE/QSL/QER/QPW/MTC/PCM/PTO proofs were recovered with matching
-Git hashes. Several earlier unpublished local source/audit texts are no
-longer accessible; their known hashes and replacement proofs are recorded
-honestly in provenance/executor_loss_recovery.json. They are not presented
-as exact-byte recoveries. Fresh reviews govern reconstructed versions.
-
-Every changed published navigation/source file is preserved under
-docs/research/archive/2026-11-23-selected-repair-milestone-ec7d93fd/.
-The preservation manifest records source commit, mode, type and exact SHA.
-The complete previous inventory is retained without deletions.
-Pure JavaScript Git object hashing was validated against known vectors
-and the complete M8 tree before preparing this snapshot. Publication
-uses a nonforce expected-head update. Its subsequent remote-verification
-receipt will identify the new commit; this text does not claim an
-unperformed executor test or an already completed new push.
-
-The containing Git commit identifies this exact snapshot. The fixed
-deadline remains 17:25:45 UTC. Research remains active.
-
-## Exact authoritative target
+## Complete authoritative target — verbatim
 
 <TARGET_PROBLEM_BEGIN>
 
@@ -242,3 +160,4 @@ the stated hypotheses.
 ```
 
 <TARGET_PROBLEM_END>
+
