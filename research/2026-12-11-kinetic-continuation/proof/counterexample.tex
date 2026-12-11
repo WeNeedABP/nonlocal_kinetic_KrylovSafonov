@@ -1,0 +1,690 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={Failure of a uniform kinetic Holder estimate for increment-even jump kernels}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}Counterexample}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{accent}\small\bfseries ANALYSIS OF PDEs \quad / \quad 11 DECEMBER 2026}\par
+\vspace{7pt}
+\noindent{\color{ink}\LARGE\bfseries Failure of a uniform kinetic H\"older estimate\\[3pt]
+for increment-even jump kernels\par}
+\vspace{9pt}
+\hrule
+\vspace{10pt}
+\noindent\textbf{Abstract.}
+We construct bounded classical solutions with a fixed positive oscillation
+between phase points whose distance tends to zero. Two auxiliary jump
+processes can be distinguished by observations of position and velocity
+at almost every time, with an error small even after multiplication by
+the total rate of the additional jumps. The construction uses two timed
+velocity corrections per coordinate and scale. A finite list of possible
+recent jumps accounts for simultaneous disturbances of many scales.
+A single smooth coefficient field for each solution is then obtained
+by testing the backward equation on the two original processes.
+All kernels have the same positive lower and finite upper ellipticity
+constants, and the source vanishes.
+
+\section{Statement}
+
+Let $B_r$ be the open Euclidean ball in $\R^d$ of radius $r$ centered
+at zero. Write
+\[
+ D=[0,1]\times B_1\times\R^d,\quad Q=(0,1]\times B_1\times B_1,\quad
+ Q_*=(1/2,1)\times B_{1/2}\times B_{1/2}.
+\]
+Put $\sigma=2s$ and $J(\mathrm dw)=|w|^{-d-\sigma}\dd w$. The equation is
+\begin{equation}\label{eq}
+ (\partial_t+v\cdot\nabla_x) f(t,x,v)
+ =\int_{\R^d}\big(f(t,x,v+w)-f(t,x,v)\big) k(t,x,v,w)\,J(\mathrm dw).
+\end{equation}
+The original kernel is $K(t,x,v,v+w)=k(t,x,v,w)|w|^{-d-\sigma}$.
+Here $k$ is even in $w$ at every fixed sender.
+
+\begin{theorem}\label{thm}
+Let $d=64$ and $s=1/20000$. There are constants $0<\lambda<\Lambda<\infty$,
+a sequence of even multipliers $\lambda\le k_n\le\Lambda$, and classical
+solutions $0\le f_n\le1$ of \eqref{eq} on the whole space for $0<t\le1$
+with continuous initial data, such that for some $\delta_n\downarrow0$ and
+$t_n^*\in(1/2,1)$,
+\[
+      |f_n(t_n^*,0,0)-f_n(t_n^*,-\delta_n e_1,0)|\ge 1/2 .
+\]
+One can take $k_n-\lambda$ smooth with compact support away from
+$w=0$ for each $n$. Thus no choice of a positive Euclidean H\"older
+exponent and finite constant works for this fixed tuple in the
+estimate on $Q_*$ with data norms on $D$ and $Q$.
+\end{theorem}
+
+The restriction to $D$ retains the entire velocity exterior. Because
+$\sigma<1$ the integrals for these solutions converge absolutely, hence
+also in principal value. The zero source suffices. All constants used
+to fix the tuple are chosen before $n$ tends to infinity.
+
+\section{How to separate two laws}
+
+We use forward flight $X_t=X_0+\int_0^t V_l\dd l$ for the auxiliary
+processes. The sign conversion to \eqref{eq} is given in
+Section~\ref{sec:transfer}. Write $Z=(X,V)$ and call the index
+$c\in\{0,1\}$ of a law its label. Each process has a common independent
+background of velocity jumps with rate
+\begin{equation}\label{bg}
+             \lambda\ind_{\{|w|\le1\}}J(\mathrm dw)\dd t.
+\end{equation}
+This Poisson sum converges absolutely almost surely since
+$\int_{|w|\le1}|w|\,J(\mathrm dw)<\infty$. The large background jumps will
+be included in the equation, with their full cost.
+
+\begin{lemma}[Separation at a rate faster than the jump rate]\label{code}
+Put $P=10000$, $\sigma=1/P$, $B=10^8$. For a sufficiently large fixed
+integer $b$ let $\lambda=b^{-512B}$ and $t_0=b^{-0.002n}$. For
+each sufficiently large integer $n$, and any two fixed deterministic
+starts, one can add to \eqref{bg} two nonnegative measurable velocity
+jump densities $p_c(t,z,w)\dd w\dd t$, one for each law. They are
+even in $w$ and satisfy, for $w\ne0$,
+\begin{equation}\label{rate}
+ p_c(t,z,w)\le C(b)|w|^{-d-\sigma},\qquad
+ \int p_c(t,z,w)\dd w\le M_n=C(b)b^n.
+\end{equation}
+Their supports are in $|w|\le1$, and the expected total variation of
+velocity on $[0,1]$ is at most $C(b)$ for both laws. There is a common
+Borel function $D_n(t,z)$ taking values $0,1$ with
+\begin{equation}\label{risk}
+ M_n\int_{t_0}^1\Prob_c(D_n(t,Z_t)\ne c)\dd t+
+              \Prob_c(D_n(1,Z_1)\ne c)=o(1)
+\end{equation}
+for $c=0,1$. The constant in \eqref{rate} is independent of $n$, as is
+the variation bound.
+\end{lemma}
+
+The point of \eqref{risk} is that we can select a single coefficient
+using $D_n$ and pay only the time-integrated error times the rate.
+The first part of the proof constructs the two laws independently
+of the rule used to distinguish them.
+
+\para{Idea of the construction}
+At each of $n$ scales prescribe a randomly translated lattice for each
+velocity coordinate and another for the corresponding position along a
+free flight. Short bursts of even jumps place the process close to these
+two lattices. A correct sign can put a coordinate arbitrarily close to a
+lattice point. The opposite sign respects the required symmetry and at
+worst doubles the error. Repeated independent signs suffice.
+
+At the observation time a single recent jump can have disturbed many
+scales. Erasing all those scales would cost too much probability. Instead
+we list possible increments and ages for the few jumps that affect long
+intervals of scales. Each such jump uses $d+1$ real parameters, while
+the two lattice tests supply $2d$ coordinates per scale. This difference
+allows us to distinguish the two labels even after searching the whole
+list. The argument needs a high dimension and a very large but fixed
+ellipticity contrast.
+
+\section{The jump design}\label{sec:design}
+
+Set, for $j=1,\dots,n$,
+\[
+ \tau_j=b^{-j},\qquad r_j=b^{-Pj},\qquad \ell_j=\tau_jr_j,\qquad
+ \rho_j=b^{-P(B+4)}r_j .
+\]
+We also use $\tau_j,r_j$ at $j=0,n+1$ by the same formulas.
+Use natural logarithms and take
+\[
+             \theta=b^{-8000},\qquad \eps=b^{-4},\qquad
+             \zeta=b^{-2P}.
+\]
+Here $\theta$ is a tolerance. Throughout the construction $C$ is
+independent of $b,n$ and may depend on $d,P,B$ and fixed smooth
+bumps. The notation $o_b(1)$ denotes a bound tending to zero as
+$b\to\infty$, uniformly in $n$. A constant written $C(b)$ can be large.
+
+For each level $j$ and axis $h\in\{1,\ldots,d\}$ select a uniform phase
+$\phi_{jh}$ on $[0,\tau_j)$, independently over pairs. These phases
+are shared by the two laws. For each label and pair select independent
+uniform offsets $A_{cjh},D_{cjh}$ on $[0,1)$, independent also of the
+phases. Reuse these offsets in every period. A design consists of these
+phases and offsets. Fix the design for the moment, and abbreviate the
+offsets for a given label and pair by $A,D'$.
+
+For every $u=\phi_{jh}+k\tau_j$, $k\in\mathbb Z$, put $T=u+\eps\tau_j$.
+Use the portions in $[0,1]$ of two pulses
+\[
+           (u,u+\zeta\tau_j),\qquad (T,T+\zeta\tau_j).
+\]
+A pulse starting at $a$ has independent Poisson times with intensity
+\[
+          \frac{40\log b}{\zeta\tau_j}
+             \psi\left(\frac{t-a}{\zeta\tau_j}\right)\dd t ,
+\]
+where $\psi\ge0$ is a fixed smooth function compactly supported in
+$(0,1)$ with integral one. Use independent clocks for different pulses,
+and independently of the background. Each ring makes a jump.
+
+At a ring, with pre-state $(x,v)$, form the indicated pair of numbers
+\[
+ \begin{array}{c|cc}
+   & y & q_* \\ \hline
+ \text{first pulse} & (x_h+(T-t)v_h)/\ell_j-A & \ell_j/(T-t)\\[2pt]
+ \text{second pulse} & v_h/r_j-D' & r_j .
+ \end{array}
+\]
+Choose an integer $k'$ with smooth probabilities $\pi_{k'}(y)$
+supported on $|k'-y|<3/4$. Such a partition follows by translating a
+smooth bump supported in $(-3/4,3/4)$ and positive on $[-1/2,1/2]$,
+then dividing by the sum. Take an independent fair sign $S$ and a fresh
+independent error $\eta$ with a smooth even probability density obtained
+by scaling a fixed bump to the ball of radius $\rho_j$. The jump is
+\begin{equation}\label{jump}
+                 w=S q_*(k'-y)e_h+\eta .
+\end{equation}
+This density is even at the actual sender. Each mark has
+$|w|\le 2b^4 r_j$ since $\eps-\zeta\ge\eps/2$ for large $b$.
+There are finitely many rings almost surely for each fixed $n$.
+Construct the path in order by using the independent background and
+flight between rings, with fresh randomness in \eqref{jump}.
+In particular each law uses only its own offsets. Its predictable
+extra density is the sum over active pulses of the intensities times
+the conditional mark densities.
+
+At any time the extra density of level $j$ is at most
+$C(b)\tau_j^{-1}r_j^{-d}=C(b)r_j^{-d-\sigma}$, even at zero.
+For a given $w\ne0$ sum only over $r_j\ge |w|/(2b^4)$. The geometric
+sum gives \eqref{rate}. The integrated rate follows by summing
+$C(b)b^j$. Also $\sup p_c\le C(b)r_n^{-d-\sigma}$. Each pair has at
+most $b^j+2$ periods meeting the unit interval. Thus
+\begin{equation}\label{tv}
+ \E_c\tv_{[0,1]} V\le
+ \lambda\,\frac{|\mathbb S^{d-1}|}{1-\sigma}
+ +C b^4\log b\sum_{j\ge1}(b^j+2)r_j\le C(b).
+\end{equation}
+Both estimates hold for every design. Only the separation argument
+will require averaging over designs.
+
+\section{Disturbances of the lattice tests}\label{sec:losses}
+
+Fix a deterministic observation time $t\in[t_0,1]$. Probabilities in
+this section include the design and the path under one fixed label.
+Use the levels with $\tau_j\le t$ and the latest start $u\le t$ for
+each axis at that level. Then $u\ge0$. We seek, after explicit corrections,
+\begin{equation}\label{angles}
+             v_h/r_j\equiv D',\qquad
+             (x_h+(T-t)v_h)/\ell_j\equiv A \pmod{1}.
+\end{equation}
+In the absence of jumps both expressions are constant along flight.
+We first count which tests can be lost.
+
+\subsection{Intervals of affected levels}
+
+Put $W_j=[\max(0,t-2\tau_j),t]$. For a pulse jump of level $i$ at
+time $s\le t$ its affected indices are the $j>i$ with $s\in W_j$.
+When nonempty they are $[i+1,e]$ in integer notation, of length
+$m=e-i$. For a background jump with
+$r_{i+1}<|w|\le r_i$, $0\le i\le n$, take the indices
+$j\ge\max(1,i)$ with $s\in W_j$. When nonempty put $m=e-i+1$
+where $e$ is the last index. This overcounts by one if $i=0$.
+All indices $j$ here lie between 1 and $n$. Put $m=0$ for an empty
+interval. Still smaller background jumps will be included in the
+variation estimate below. Call a jump short if $1\le m\le B$, long
+if $m>B$. These definitions depend on the pulse clock and level,
+or on the background time and magnitude. They do not require any
+independence of the realized pulse displacements.
+
+\subsection{Counts}
+
+We discard some axis-level pairs when checking that the true label
+is accepted. The decoder itself will not need to know which pairs
+were discarded. The following bounds all hold outside a set of
+probability at most $b^{-1.05n}$ for $b$ and then $n$ sufficiently large,
+including the exceptional event of Section~\ref{sec:small} below.
+
+\begin{enumerate}[label=\textup{(\alph*)},ref=\alph*]
+\item\label{young}
+Discard pairs with $t-u\le3\tau_{j+1}$. There are at most $2n$.
+The indicators are independent over pairs by the uniform phases, with
+probability at most $3/b$. Their count $K$ satisfies
+$\E b^{0.8 K}\le\exp(o_b(1)n)$. Thus the failure probability is at
+most $b^{-1.6n}\exp(o_b(1)n)$. Every remaining pair has completed
+both pulses by $t-2\tau_{j+1}$ since $\eps+\zeta<1/b$.
+
+\item\label{signs}
+Discard the remaining pairs for which either pulse at that start
+has more than $200\log b$ rings or no positive sign. There are at most
+$n$ such pairs. Given the phases, these complete pulses have independent
+counts with mean $40\log b$. A pulse lacks a positive sign with
+probability $b^{-20}$. Its upper count tail is at most
+$b^{-(200\log 5-160)}$ by the exponential moment at $\log 5$.
+The signs used here are fresh fair coins regardless of the pre-state.
+For the count of discarded pairs use the moment $\E b^{2K}$, again
+at most $\exp(o_b(1)n)$, so failure costs at most
+$b^{-2n}\exp(o_b(1)n)$.
+
+\item\label{shortpulse}
+A short pulse jump erases only the test on its own axis in each
+affected level. At most $2n$ pairs are erased in total.
+For a fixed $(i,h)$ the union of the affected intervals has size
+at most the largest short $m$ for that pair, using zero for no such jump.
+For $a\ge1$ the probability this maximum is at least $a$ is at most
+$160(\log b)b^{-a}$. Indeed it requires a ring in the last
+$2\tau_{i+a}$ units of time. Averaging over the uniform phase gives
+mean intensity $80(\log b)/\tau_i$ for the two pulses together.
+The maxima are independent over $(i,h)$ by construction of the
+clocks. Each has $0.8$ exponential moment in base $b$ at most
+$1+C(\log b)b^{-0.2}$ by summing the tail. The resulting bound
+at $2n$ is $b^{-1.6n}\exp(o_b(1)n)$.
+
+\item\label{shortbase}
+Each short background jump erases all axes in its affected indices.
+At most $n$ pairs are erased. In bin $i$ the rate is at most
+$C\lambda b^{i+1}$ by polar integration. A given positive length
+$a$ requires age at most $2\tau_{i+a-1}$. Hence the mean count of
+that length in bin $i$ is at most $C\lambda b^{2-a}$. For the sum of
+the short background lengths the Poisson exponential formula gives
+\[
+       \log\E b^{2d\sum m}
+           \le C(n+1)\lambda\sum_{a=1}^B b^{2-a+2da}
+           =o_b(1)(n+1).
+\]
+Here $2d=128$ and $\lambda=b^{-512B}$. The number of lost pairs is
+at most $d\sum m$, so failure costs at most $b^{-2n}\exp(o_b(1)(n+1))$.
+
+\item\label{long}
+The sum $L$ of all long lengths, including both kinds of jumps,
+is at most $1.1n$. Even conditionally on the phases, the peak rate
+of all level $i$ pulses is at most $C(\log b)b^{i+2P}$.
+A long pulse mark of length $a$ has age at most $2\tau_{i+a}$.
+The mean count of that length is at most $C(\log b)b^{2P-a}$
+at each level. Combine this with the background estimate in
+\ref{shortbase}. These counts come from Poisson clocks on disjoint
+sets given the phases. The exponential formula yields
+\[
+ \log\E[b^{0.99 L}\mid\text{phases}]
+ \le C(n+1)(\log b)\sum_{a>B} b^{2P-0.01a}=o_b(1)(n+1).
+\]
+Thus the failure bound is $b^{-1.089n}\exp(o_b(1)(n+1))$.
+The slack here will be used against the rate $C(b)b^n$.
+\end{enumerate}
+
+For every long mark erase the last level $e$ on all axes. On every
+remaining affected level $j<e$ its age is at most $2\tau_{j+1}$.
+By \ref{young} it necessarily occurred \emph{after both pulses}
+of each surviving pair there. Thus its effect on \eqref{angles} can
+be subtracted using the actual mark and its time. We never invert
+the action of a state-dependent pulse at which an earlier mark
+changed the sender.
+
+\subsection{Small external variation}\label{sec:small}
+
+For $1\le j\le n$ define $F_j$ to be the following sum restricted
+to $W_j$.
+\begin{equation}\label{small}
+ F_j=
+ \sum_{\text{pulse }i>j}2b^4r_i
+ +\sum_{\text{pulse }i\le j,\ j-i\le B}\rho_i
+ +\sum_{\text{background } |w|\le r_{j+1}}|w|.
+\end{equation}
+Here each pulse sum counts individual rings. Erase all axes of levels
+where $F_j>b^{-9000}r_j$. With failure probability at most $b^{-2n}$
+there are at most $n/d$ such levels.
+
+To prove this assertion put $S_*=\sum_{j=1}^n b^{9000} F_j/r_j$.
+Conditional on the phases this is a Poisson integral with nonnegative
+weights. One pulse ring has total weight across all levels at most
+\[
+ C b^{9004}\sum_{a\ge1}b^{-Pa}
+       + b^{9000-P(B+4)}\sum_{a=0}^{B}b^{Pa}
+        \le C b^{-996}.
+\]
+One background jump has total weight at most $C b^{9000-P}$ by
+geometric summation up to the largest $j$ for which
+$|w|\le r_{j+1}$. This counts the same jump at all relevant levels.
+
+At fixed $j$ the conditional mean count of level $i$ rings in $W_j$
+is bounded by $C(\log b)(1+b^{i-j})$ since there are at most
+$2+2b^i\tau_j$ intersecting periods per axis. The contributions to
+$\E[b^{9000}F_j/r_j\mid\text{phases}]$ from the first two sums
+in \eqref{small} are thus bounded, respectively, by
+\[
+        C(\log b)b^{9004+1-P},\qquad
+        C(\log b)b^{9000-4P}.
+\]
+The third costs at most $C\lambda b^{9000+1-P}$ by the first moment
+integral over $|w|\le r_{j+1}$. Consequently
+$\E[S_*\mid\text{phases}]\le Cn(\log b)b^{-995}$.
+For every possible individual weight $a$, $b^{200a}-1\le400a\log b$
+for sufficiently large $b$. Therefore
+$\E[b^{200 S_*}\mid\text{phases}]\le\exp(o_b(1)n)$.
+This proves the assertion by $200/d>3$. All uses of the Poisson
+formula here follow from $\E e^{uN}=\exp(\mu(e^u-1))$ for a
+Poisson count of mean $\mu$, first for disjoint simple weights and
+then by monotone convergence. The claimed combined failure bound
+now follows by a union bound, without independence between the
+different discard rules.
+
+\section{Decoding from the current phase}
+
+\subsection{The surviving congruences}
+
+Consider a pair $(j,h)$ left after the preceding discards.
+On $[u,t]$ the main impulses of its own two pulses are the only
+such impulses for that pair. Apart from them and the long jumps
+affecting $j$, the absolute variation in that coordinate is bounded
+by $F_j$. In detail, finer pulses are charged in full by \eqref{small}.
+For a coarser pulse at $s\in[u,t]$ we have $s\in W_j$. If it is
+short, then $j-i\le B$ and it must have a different axis by
+\ref{shortpulse}, so only its perturbation $\eta$ can affect this
+coordinate. Other axes of the same level likewise contribute only
+$\eta$. The errors $\eta$ of the two own pulses are included as well.
+Any background mark larger than $r_{j+1}$ in that interval would
+have erased the pair if short. All long marks affecting $j$ are
+after the two pulses and will be corrected in full.
+
+For real $a$ put $\tor{a}=\dist(a,\mathbb Z)$. For the fixed $T$
+of this pair, a velocity jump $w$ at time $s$ changes the first
+pulse variable by $(T-s)w_h/\ell_j$ and the second by $w_h/r_j$.
+This follows by integrating $\dd[X_h+(T-s)V_h]=(T-s)\dd V_h$
+along the finite-variation path. Throughout $[u,t]$ we have
+$|T-s|\le2\tau_j$. In each pulse a positive sign resets its variable
+to an integer apart from the noise, by $y+(k'-y)=k'$.
+A negative sign obeys $\tor{2y-k'}\le2\tor{y}$. Start at the last
+positive sign of that pulse. The at most $200\log b$ subsequent
+doublings and the variation in \eqref{small} give error at most
+\[
+                  2^{200\log b+2} b^{-9000}<\theta/10
+\]
+in the corresponding variable. For the position forecast there is
+also the main impulse of the second pulse. Its total effect is at
+most $200(\log b)\zeta<\theta/10$ since $|T-s|\le\zeta\tau_j$
+on that pulse. The velocity variable uses its last positive sign
+in the second pulse, after all first-pulse impulses.
+
+Consequently each of the following two quantities at the observed
+phase is within $\theta/4$ of an integer:
+\begin{equation}\label{correct}
+   \frac{v_h-\sum w_h}{r_j}-D',\qquad
+   \frac{x_h+(T-t)v_h-\sum(T-s)w_h}{\ell_j}-A .
+\end{equation}
+The sums use all long marks whose affected intervals contain $j$.
+In particular these corrections concern the actual subsequent
+trajectory, even when a mark depends on the earlier history.
+
+\subsection{A finite list of possible corrections}
+
+Let $N$ be the number of long marks. On the length event,
+$N\le1.1n/B$. A list records for each mark its type, initial index
+$i$, length $m$, and rounded values of the velocity increment and
+age $t-s$. Thus $e=i+m$ for pulse marks and $e=i+m-1$ for
+background marks. We need only lists with total length at most
+$1.1n$, each length greater than $B$, and valid index ranges.
+
+For both types $|w|\le2b^4r_i$ and $0\le t-s\le2\tau_e$.
+Use Euclidean nets of respective errors
+\[
+           \frac{\theta r_e}{1000},\qquad
+           \frac{\theta\tau_e r_e}{1000 b^4 r_i}.
+\]
+The number of possible joint mesh values for one mark is at most
+\begin{equation}\label{net}
+              b^{(d+1)(P(e-i)+8000+8)}.
+\end{equation}
+Indeed a ball of radius $R$ admits a mesh of error $q$ with
+$(1+C_d R/q)^d$ points by a regular grid, and the analogous
+one-dimensional bound applies to ages. Take $b$ large enough
+to absorb the fixed constants. The meshes are independent of the
+lattice offsets.
+
+To bound accumulated rounding errors, set
+$H_j=\sum_{\text{marks with } e\ge j}r_e/r_j$ over the long marks.
+We have $\sum_{j=1}^n H_j\le2N$. Discard all axes on levels with
+$H_j>1$. Together with the endpoint deletions this erases at most
+$3dN\le n$ pairs. On any remaining level, per listed mark affecting
+it, the spatial numerator in \eqref{correct} changes by at most
+\[
+      2\tau_j\theta r_e/1000+
+      3b^4r_i\frac{\theta\tau_e r_e}{1000b^4r_i}.
+\]
+Divide by $\ell_j$ and use $\tau_e\le\tau_j$ and $H_j\le1$.
+The total error is less than $\theta/10$, and so is the velocity
+error. This is uniform even if many disturbances overlap.
+
+There are at most $b^{73Pn}$ lists. Order the initial indices
+nondecreasingly. For a given $N$ there are at most $2^{n+N+1}$
+index lists by counting multisets, $2^{\lfloor1.1n\rfloor+1}$
+ordered length lists by compositions, and $2^N$ type lists.
+The order within ties can be arbitrary. Including the sum over $N$,
+these factors cost $2^{O(n)}$. In \eqref{net}, the sum of the base-$b$
+exponents is bounded by
+\[
+      (d+1)\big(1.1Pn+(8000+8)1.1n/B\big)<72Pn .
+\]
+This leaves room for the combinatorial factors uniformly in $n$.
+
+\subsection{Testing both labels}
+
+For a proposed label use its offsets and the latest starts for all
+pairs with $\tau_j\le t$. Accept it if some list makes both quantities
+in \eqref{correct} within $\theta$ of integers at at least $50n$
+distinct pairs. Use only the specified index intervals and rounded
+increments and ages in these tests. The rule knows neither the erased
+pairs nor the actual jumps. It is a finite Borel test. Output the
+unique accepted label if there is one, and zero otherwise.
+
+At most $d(0.002n+1)$ pairs are untested by the time restriction.
+The discards in \ref{young}--\ref{shortbase} cost at most $6n$,
+the small-variation bound costs $n$, and endpoint and rounding
+deletions cost at most $n$. Thus more than $50n$ pairs remain for
+large $n$. The true list, rounded as above, proves acceptance of the
+true label except with probability at most $b^{-1.05n}$.
+
+Condition on the phases, the offsets of the true label, and the
+random inputs of its path. The other label's offsets remain independent
+uniform variables. For a fixed list and a fixed subset of $50n$ tested
+pairs, the probability of passing all tests for that other label is
+at most $(2\theta)^{100n}$. There are two independent offsets per
+pair. The union bound permits selection of the list and subset
+\emph{after} seeing all offsets and the observed phase. False acceptance
+therefore costs at most
+\[
+         b^{73Pn}2^{dn}(2\theta)^{100n}\le b^{-2n}
+\]
+for large $b$, because $100\cdot8000>73P$.
+
+At each deterministic $t\in[t_0,1]$ the total error, averaged over
+designs and the true path, is at most $b^{-1.02n}$. This includes
+$t=1$. The finite-clock construction with independent uniforms and
+the measurable tests give joint measurability in the design and time.
+By Tonelli the expected sum over the two labels in \eqref{risk} is
+at most $2(1+M_n)b^{-1.02n}=o(1)$. Choose one design per $n$ with
+sum at most twice that bound. This proves Lemma~\ref{code}.
+
+\section{One kernel and classical solutions}\label{sec:transfer}
+
+We finish the proof of Theorem~\ref{thm}. Choose $b$ once and for all
+as in Lemma~\ref{code}, large enough also that
+\[
+               c_\lambda=\lambda|\mathbb S^{d-1}|/\sigma<1/8.
+\]
+Fix $\Lambda=\lambda+C(b)$ using the uniform pointwise bound in
+\eqref{rate}. Apply the lemma with initial positions $x_0=0$,
+$x_1=\delta_n e_1$, where $\delta_n=b^{-0.001n}$, and with both
+initial velocities zero. Use the selected design for this $n$.
+
+\subsection{Choice and approximation of the row}
+
+Through time $t_0$, stop each auxiliary path the first time it reaches
+$|X_t-x_c|\ge\delta_n/3$. If there is no such early hit, set the stop
+$T_c=1$. From \eqref{tv} and $V_0=0$,
+\begin{equation}\label{hit}
+        \Prob_c(T_c<1)\le 3 C(b)t_0/\delta_n=o(1).
+\end{equation}
+For $t\le t_0$ replace $D_n$ by the index of the nearer initial
+position, with a fixed tie convention. Until such a stop this is
+correct. The small probability in \eqref{hit} will be paid once.
+
+Use the finite occupation measures
+\[
+ \mu_c(\dd t,\dd z)=
+     \E_c[\ind_{\{t<T_c\}}\delta_{Z_{t-}}(\dd z)]\dd t .
+\]
+The predictable stopped integral uses $t\le T_c$. This has the same
+$\dd t$ integral. Likewise the left and right states agree for almost
+every time. Define the two excess multipliers and a common choice by
+\[
+      a_c(t,z,w)=|w|^{d+\sigma}p_c(t,z,w),\qquad
+      a(t,z,w)=a_{D_n(t,z)}(t,z,w).
+\]
+These are deterministic Borel functions after fixing the design.
+The common choice agrees with the true extra row when the decoder
+is correct. Elsewhere the integral of the absolute difference against
+$J$ is at most $2M_n$. Thus, by \eqref{risk},
+\begin{equation}\label{l1}
+     \int |a-a_c|\dd\mu_c\,J(\mathrm dw)
+        \le 2M_n\int_{t_0}^1\Prob_c(D_n(t,Z_t)\ne c)\dd t=o(1).
+\end{equation}
+This comparison is made on the original auxiliary laws, which are
+unchanged by our selection.
+
+Truncate $a$ to $r_n^2<|w|<1$ only in this approximation step.
+By the bound on $\sup p_c$ in Section~\ref{sec:design}, the discarded
+rate at zero is at most $C(b)r_n^{d-\sigma}=o(1)$, uniformly in the
+base point. There is no extra rate beyond one. On the annulus the
+measure $(\mu_0+\mu_1)J$ is finite. Choose a smooth compactly supported
+$a_n^*$ on the full time, phase and mark space, supported inside
+this mark annulus, even in $w$, and taking values in
+$[0,\Lambda-\lambda]$, approximating the truncated row in that
+$L^1$ norm to within $1/n$. Indeed cut away thin annulus boundaries
+and a remote phase tail, use regularity of finite Borel measures
+to approximate simple functions by continuous ones, clip, mollify
+with a nonnegative kernel and symmetrize. The annulus boundaries
+have zero mark measure. Thus \eqref{l1} still holds with $a_n^*$
+in place of $a$ and integration over all marks.
+
+By the same approximation for the two terminal laws choose a smooth
+compactly supported $g_n$ on phase space with $0\le g_n\le1$ and
+$\E_c|g_n(Z_1)-D_n(1,Z_1)|\le1/n$ for both labels. In particular
+$\E_c|g_n(Z_1)-c|=o(1)$. No uniform derivative bound for either
+approximation is needed.
+
+\subsection{Classical solvability at a fixed stage}
+
+Write $L_s$ for the velocity generator with full multiplier
+$\lambda+a_n^*(s,x,v,w)$. We construct a bounded classical solution
+\begin{equation}\label{back}
+  \partial_s U+v\cdot\nabla_x U+L_s U=0,\qquad U(1)=g_n .
+\end{equation}
+Set $G(s,y,v)=U(s,y+sv,v)$, so a jump has direction
+$D_s w=(-sw,w)$ in the new variables. Denote by $A_s$ the operator
+of the full constant background in these variables, and by $B_s$
+the operator for the smooth extra multiplier $a_n^*(s,y+sv,v,w)$.
+Both use increments of the test in direction $D_s w$.
+
+For $s\le t$ let $P_{s,t}$ act by adding the sum of $D_l w$ over
+Poisson marks of intensity $\lambda J(\mathrm dw)\dd l$ on $(s,t]$ and
+taking expectation. This sum exists by absolute summability of the
+small marks and finiteness of the large count. The operators are
+contractions on each space of functions with bounded uniformly
+continuous spatial derivatives through order $m$, with the usual
+$C^m$ norm. They are strongly continuous there by stochastic
+continuity. $A_s$ is bounded from the space of order $m+1$ to that
+of order $m$ by the integrable first-order increment at zero. It is
+continuous in $s$ on each fixed input in that domain by dominated
+convergence. On such inputs $\partial_s P_{s,t}=-A_sP_{s,t}$.
+Indeed the jump formula on a short interval gives the generator
+by taking its length to zero. Independent increments and commutation
+of translations then give the backward derivative. The formula
+itself follows by truncating small marks and passing to the limit
+using their integrable variation.
+
+Each $B_s$ is bounded on the space of order $m$ uniformly in $s$
+for fixed $n$, by the finite annulus and smoothness. It acts
+continuously in $s$ on each fixed input, using uniform continuity
+of translations and the compact support in $v$ of the multiplier.
+Solve
+\[
+ G(s)=P_{s,1}G(1)+\int_s^1 P_{s,t} B_t G(t)\dd t,\qquad
+ G(1,y,v)=g_n(y+v,v).
+\]
+Successive substitution in each spatial norm converges uniformly
+since the term with $j$ integrations is bounded by
+$\|G(1)\|_{C^m}(\sup_t\|B_t\|_{C^m\to C^m})^j/j!$.
+Differentiate using the next spatial norm to obtain continuously
+$\partial_sG=-(A_s+B_s)G$. Transforming back proves \eqref{back}.
+The process for this particular smooth row is constructed by
+finite-rate thinning on top of the full background. Applying the
+jump formula in the transformed variables gives $U$ as the expected
+terminal payoff from every start. Thus $0\le U\le1$. This requires
+no first moment of the large jumps, whose count is finite and whose
+payoff increments are bounded.
+
+\subsection{The two values}
+
+Apply the stopped jump formula to the same $U$ along each auxiliary
+law up to $T_c$. In transformed variables $G$ and the derivatives
+used in this formula are bounded. Subtract \eqref{back} and take
+expectations. Since $|\Delta_w U|\le1$, the resulting estimate is
+\[
+ |U(0,x_c,0)-\E_c U(T_c,Z_{T_c})|
+ \le\int |a_n^*-a_c|\dd\mu_c\,J(\mathrm dw)
+                +\lambda\int_{|w|>1}J(\mathrm dw)
+ \le o(1)+c_\lambda .
+\]
+The last term is the entire price of using the full stable background
+in \eqref{back}. By \eqref{hit} and the terminal approximation,
+$|U(0,x_c,0)-c|\le c_\lambda+o(1)$. In particular this is a
+comparison of two expectations of a single test function. No estimate
+on the change of a path law under a large perturbation of rates is
+required.
+
+Finally set
+\[
+ f_n(t,x,v)=U(1-t,-x,v),\qquad
+ k_n(t,x,v,w)=\lambda+a_n^*(1-t,-x,v,w).
+\]
+Then $(\partial_t+v\cdot\nabla_x)f_n=-U_s-v\cdot\nabla_xU=L_sU$
+at the indicated arguments, giving \eqref{eq} including the top
+face by the one-sided derivative. The kernel is nonnegative,
+increment-even and within the fixed bounds at every nonzero mark.
+The two values at $t=1$ have gap at least $1-2c_\lambda-o(1)$.
+Continuity from below gives the stated gap inside the open time
+interval. Both phase points belong to the target for large $n$.
+For every fixed $\alpha>0$ we obtain
+\[
+         [f_n]_{C^\alpha(Q_*)}\ \ge\ \tfrac12\delta_n^{-\alpha}
+                 \ \longrightarrow\ \infty ,
+        \qquad \|f_n\|_{L^\infty(D)}\le1,\quad h_n=0 .
+\]
+This proves Theorem~\ref{thm}.\hfill$\square$
+
+\end{document}

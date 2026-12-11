@@ -1,6 +1,6 @@
 # Research checkpoint — December 2026 continuation
 
-**OPEN_TARGET.** AUTO. Observed start 2026-12-11 22:19:42 UTC (23:19:42 CET).
+**DISPROVED.** AUTO. Observed start 2026-12-11 22:19:42 UTC (23:19:42 CET).
 Fixed ten-hour deadline 2026-12-12 08:19:42 UTC (09:19:42 CET), including
 orientation. Never reset this deadline on resumption.
 
@@ -17,47 +17,69 @@ kernel and bounded classical solution. To refute it one fixed tuple must
 defeat every positive exponent and every finite bound. Preserve the
 Euclidean norm, full velocity tails, essential bounds, domain and quantifiers.
 
-## Milestone 1 — active research, not a closeout
+## Resolution and boundary
 
-Launch workspace is inside an unrelated parent checkout, left untouched.
-New work uses the target GitHub branch above. Base tree
-dece9e6ba788d782616ce900b2a9c09cf150296a. Exact archival map under
-research/2026-12-11-kinetic-continuation/provenance/preservation.json.
-Earlier clocks are historical. This new window has not expired.
+The mathematical handoff was prepared at 2026-12-11T22:51:20Z after 31 min 38 s.
+The early boundary is an audited written disproof. The budget was
+not exhausted. All assigned research and audit workers have returned.
+Only preservation checks, synchronization and delivery follow this handoff.
+Historical deadlines and earlier open-status text do not apply here.
 
-See [the dated index](research/2026-12-11-kinetic-continuation/SOURCE_INDEX.md)
-for source hashes and reviews. **KOC39 + PPD39 + BFO39** give the exact
-estimate for 2s ≤ c_d λ/Λ, in every dimension. These are written
-proofs with separate reconstructions. The exponent is existential.
-The absorption coefficient in PPD39 still needs small order relative
-to contrast. No uniform all-order estimate follows.
+**Theorem 1.** See [proof](research/2026-12-11-kinetic-continuation/proof/counterexample.pdf)
+and [LaTeX](research/2026-12-11-kinetic-continuation/proof/counterexample.tex),
+Git blob `3bcc0c4ab59f57c384413d8f1c098ac74f5d81a4`. In dimension 64 take
+s = 1/20000, B = 10^8, a sufficiently large fixed integer b,
+λ = b^(−512B) and Λ = λ + C(b) from the pointwise bound (3).
+For a sequence of kernels with these constants the classical solutions
+are in [0,1], with h = 0. At v = 0 and a common interior time per stage,
+their values at positions 0 and −δₙ e₁ differ by ≥ 1/2 where
+δₙ = b^(−0.001n). The Euclidean seminorm diverges for every α > 0.
+This refutes the requested universal assertion. It leaves open a
+classification of the remaining parameter tuples.
 
-**FRT39/NRT39** transfer Gaussian loss control to the complete stable
-receiving marks of the frozen two-tag optimum, including receiving
-amplitudes for one k-fold energy payment. For Γ=pΣ and k≥1/p the
-coefficient is finite at the Σ scale, with a gap logarithm. **TJV39/UPC39**
-cover power-induced covariance at unit scaling on their stated bands.
-Their separate audits do not establish an integrated comparison.
-The old microscopic selected-history obstructions still lack the
-prescribed birth. Do not infer a vanishing coefficient or spend the
-same copy credit twice.
+**Mechanism and verification.** Lemma 2 distinguishes two auxiliary
+laws by position and velocity lattices. The averaged error b^(−1.02n)
+beats the extra rate C(b)b^n. Removing the last level affected by each
+long jump makes every subtraction follow the relevant resets.
+Section 6 transfers to one smooth excess over the full stable kernel
+by a stopped comparison on the original laws. No earlier research
+theorem or numerical evidence is needed. The [audit](research/2026-12-11-kinetic-continuation/audits/root_resolution.md)
+records self-review and links two separate whole-proof AI reviews of
+each of the [component packet](research/2026-12-11-kinetic-continuation/audit_packet.md)
+and [standalone proof](research/2026-12-11-kinetic-continuation/audit_packet_standalone.md).
+All report NO_GAP_FOUND. These are written reviews, without formal
+verification or external peer review.
 
+**Other results.** [December index](research/2026-12-11-kinetic-continuation/SOURCE_INDEX.md).
+KOC39, PPD39 and BFO39 prove the requested estimate when
+2s ≤ c_d λ/Λ. Their absorption requires small order relative to
+contrast. APO39 gives a separately self-checked annular moment variant.
+FRT39/NRT39 and TJV39/UPC39 control specified receiving and power
+costs on the earlier variational route. They leave an independent
+moving covariance cost. The November microscopic obstructions lack
+the prescribed starting law. Revisit these routes only under extra
+hypotheses or for restricted ranges. They cannot yield the refuted
+general estimate.
 
-## Complete candidate under review
+**Next action.** No unresolved proof obligation for this target.
+For further validation, independently reconstruct the simultaneous
+loss and list size estimates in §§4–5. The decisive tests are a failure
+exponent strictly larger than one and a list exponent below 800000n
+in base b after the subset cost. Alternatively, rederive (12) and
+the stopped comparison for (13) using only the original occupations.
+If a gap is found, isolate the first failed inequality and reopen
+the corresponding step before relying on Theorem 1.
 
-The [frozen audit packet](research/2026-12-11-kinetic-continuation/audit_packet.md) combines two
-multiscale jump laws, a rate-weighted decoder and the smooth common-row
-transfer. It proposes a counterexample in dimension 64 at s=1/20000
-and one fixed large contrast. Check the simultaneous losses across
-all scales, the finite list of possible disturbances, and the full
-classical realization. The candidate is awaiting whole-proof review.
-
-**Next action.** Independently reconstruct all scale counts and the stopped
-transfer, then produce and check a single readable LaTeX argument. The
-coding author and root are checking. Two separate fresh-context referees
-received the exact packet. If the decoder fails, locate its earliest
-invalid cost and test amended pulse geometry or return to the independent
-NRT39 calendar comparison.
+**Preservation.** The milestone commit
+`73f5d9c1b217ffeeedfa904252ee0947fc840ff1` was pushed to the
+branch above. The final proof and reports accompany this checkpoint
+in the following commit. Use the branch head for its Git identity.
+The launch workspace had no target checkout or local upstream. The
+unrelated parent checkout was not used for publication. See the
+[base verification](research/2026-12-11-kinetic-continuation/provenance/input_verification.json),
+[archive map](research/2026-12-11-kinetic-continuation/provenance/preservation.json)
+and [milestone versions](research/2026-12-11-kinetic-continuation/provenance/milestone_1.json).
+Prior source blobs, dated catalogs and snapshots remain historical.
 
 ## Exact target
 
