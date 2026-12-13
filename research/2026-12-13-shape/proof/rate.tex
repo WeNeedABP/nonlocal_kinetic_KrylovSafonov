@@ -1,0 +1,321 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={A logarithmic test for failure}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}Order transfer}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newcommand{\op}{\mathcal A}
+\newcommand{\Om}{\mathcal P}
+\newcommand{\ov}{\operatorname{ov}}
+\newcommand{\Tf}{\mathcal T}
+\newcommand{\bb}{\mathcal B}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries\color{ink}A logarithmic test for failure}\\[5pt]
+{\large Order transfer with a change in ellipticity ratio}\\[5pt]
+{\small 13 December 2026}
+\end{center}
+
+\begin{abstract}
+At bad parameters the optimal terminal common mass on marks
+$1/N\le |w|\le N$ is $O(1/\log N)$. This removes a factor
+$\log\log N$ from the previous bound there. With any fixed positive
+increase in contrast, the full common mass grows at most linearly
+with distance in order from the original failure set. We obtain
+these estimates by using one finite overlap repeatedly at expanding
+scales. No change of contrast is required in the first bound.
+\end{abstract}
+
+\section{Estimates}
+
+Use the notation of [C]. The order is $b=2s$, $0<b<2$.
+Write $K_N=\{1/N\le|w|\le N\}$ and
+$P_N(b,\lambda,\Lambda)=1-D_N(2;0,(e_1,0))$ for the smallest
+terminal phase common mass at time two from positions $0,e_1$
+at rest, with one common Borel even multiplier in
+$[\lambda,\Lambda]$ equal to $\lambda$ off $K_N$.
+Let $P=\inf_N P_N$. The original uniform estimate fails exactly
+when $P=0$ by [O]. Fix $d$ and compact bounds
+\[
+ 0<a\le b,b'\le c<2,\qquad
+ 0<\lambda_-\le\lambda\le\Lambda\le\Lambda_+ .
+\]
+Constants throughout are uniform on such blocks. When writing
+$P_N(b,R)$ or $P(b,R)$ with two arguments we use bounds $1,R$.
+
+\begin{theorem}\label{log}
+If the tuple is bad, then
+\begin{equation}\label{same}
+             P_N(b,\lambda,\Lambda)\le C/\log N
+                \qquad(N\ge2).
+\end{equation}
+For $1\le R<R'\le R_{\max}$ and $P(b,R)=0$ one has
+\begin{equation}\label{slack}
+ P_N(b',R')\le C\left(\frac{1}{\log N}
+                    +\frac{|b'-b|}{\log(R'/R)}\right).
+\end{equation}
+Here the constant may depend on $R_{\max}$, independently of how
+close $R'$ is to $R$. In particular $P(b',R')$ is bounded by the
+second term alone with its constant.
+\end{theorem}
+
+The position-time overlap with the same annulus is at most
+$C/\sqrt{\log N}$ on bad tuples by the square-payoff argument
+[O] \S4 as applied at fixed annulus in [M] \S3. By the finite
+parameter modulus [U] (8), if the distance of a tuple in the
+block from a bad tuple of that block is $\delta\le1/16$, then
+$P\le C/\log(1/\delta)$ for $\delta>0$. Indeed take $N$ of size
+$\delta^{-\varepsilon}$ with sufficiently small fixed
+$\varepsilon>0$ to make the modulus error a positive power of
+$\delta$. This last comparison allows either sign of change in
+each intensity.
+
+\section{Reusing one terminal common mass}
+
+For phase points $z=(x,v)$ and $z'=(x',v')$ put
+$d_b(z,z')=\max(|v-v'|,|x-x'|^{1/(1+b)})$.
+\begin{lemma}\label{chain}
+There are $C_1,C_2>1$, $\kappa>0$ such that for any rule with
+excess in $K_M$, $M\ge2$, any terminal payoff in $[0,1]$ at
+time one, and its backward expectations $u$,
+\[
+ |u(0,z)-u(0,z')|\le
+ C_1\max\{d_b(z,z'), C_2 M/N\}^{\kappa P_N(b,\lambda,\Lambda)}
+ \qquad(N\ge C_2 M).
+\]
+\end{lemma}
+\begin{proof}
+We first give a coupling step. Put $\rho=C_2 M/N$. Given
+$\rho\le r\le1$ and $d_b(z,z')\le r$, compare the laws after
+duration $L r^b$ whenever it fits in the remaining time.
+Here $L>3$ is a large structural constant. Translate the first
+launch and its flight to zero. Use velocity scale $r$, time
+scale $r^b$ and position scale $r^{1+b}$. The second launch in
+these coordinates has both components of norm at most one.
+The multiplier sees marks $r w$. We claim the two laws at the
+end of the step have common mass at least $m_* P_N$ for a
+structural $m_*>0$.
+
+Use [O] \S5.2. During $[2,3]$ flag each background jump from
+velocity $v$ with probability
+$\ind_{\{v+w\in B_1\}} |w|^{d+b}/(1+|v|)^{d+b}$,
+using independent uniform marks. Stop at the first flag or time
+three. For successful flags the joint law of time, position and
+post-velocity is
+\[
+ \lambda\,dt\,\E\big[\ind_{\{\text{no preceding flag}\}}
+    (1+|V_{t-}|)^{-d-b}\delta_{X_t}(dx)\big]\ind_{B_1}(u)\,du .
+\]
+We need a lower \emph{and} upper bound on the spatial separation,
+to keep the annulus under control. For the first launch restrict
+positions to $|X_t|\le1$ and for the second to
+$5\le |X_t|\le50$. For $2\le t\le3$ each restriction together
+with $|V_{t-}|\le30$ has probability bounded below by some
+$p_0>0$ uniformly. Indeed prescribe no large marks from the
+first launch and one background mark within $1/10$ of $12e_1$
+in $[1/4,1/2]$ from the second, excluding all others above
+a small fixed cutoff through time three. This includes excluding
+all excess proposals above the cutoff, with probability bounded
+below even using the entire allowed excess intensity there.
+The deterministic flights satisfy the restrictions with room to
+spare. Conditional on these larger drivers the smaller jumps
+give a martingale whose supremum is below $1/10$ with probability
+at least $1/2$ by choosing the cutoff small, as in [O] \S4.
+The unconditioned probability of a preceding flag by $2+h$ is
+at most $\Lambda_+ |B_1|h$.
+
+Choose $0<h<1$ making this last bound less than $p_0/2$.
+The restricted successful laws therefore have a common positive
+submass in $(t,u)$ on $[2,2+h]\times B_1$. Couple this submass
+with equal times and equal post-velocities, sampling positions
+by disintegration. On it the separation $D$ is in $[4,51]$.
+With $p=1+b$ and $r_1=D^{1/p}$ the two launches at this stop
+are transforms of the prescribed unit experiment by the common
+flight, rotation and dilation $r_1$.
+Use $L\ge 3+2\sup r_1^b$. The pulled-back rule has excess at
+radii between $1/(M r r_1)$ and $M/(r r_1)$, within $K_N$ for
+$C_2\ge51$. This follows from $r\ge C_2 M/N$, $r\le1$ and
+$1\le r_1\le51$. Thus over the next $2r_1^b$ normalized time
+units the common mass is at least $P_N$, and any remaining
+common evolution to $L$ preserves this lower bound.
+One may integrate the bound on differences of arbitrary
+$[0,1]$-valued terminal tests over the coupled stops. This
+avoids any choice of a measurable family of optimal couplings.
+Restarting at a flag uses independent future drivers, valid
+by the stopping-time property of the Poisson inputs. This
+proves the claim, with $m_*$ the matched submass.
+
+Write $p_N=P_N(b,\lambda,\Lambda)$. If it is zero the result
+is immediate. Put $\gamma=\kappa p_N$ and
+\[
+ S=\sup_{0\le t<1,\ z,z'}
+  (1-t)^{\gamma/b}\,
+ \frac{|u(t,z)-u(t,z')|}{\max\{\rho,d_b(z,z')\}^\gamma}.
+\]
+This is finite since $\rho>0$. With $r=\max\{\rho,d_b(z,z')\}$,
+if $1-t\le 2L r^b$ the quotient is at most $(2L)^{\gamma/b}$.
+Otherwise take the step above and couple the two new states
+$Y,Y'$ with equality probability at least $m_*p_N$. For
+$W=\max(1,d_b(Y,Y')/r)$, the uniform excursion estimate in
+the normalized frame up to $L$ gives $\E W^{a/2}\le C$ under
+any coupling. Indeed both normalized positions and velocities
+are controlled by their initial bounds and the suprema of
+velocity excursions. Consequently $\E(W^\gamma-1)\le C\gamma$
+for $\gamma\le a/4$, by integrating the exponent derivative.
+The Markov property bounds the quotient in this case by
+\[
+ S\,2^{\gamma/a}\E[\ind_{Y\ne Y'}W^\gamma]
+ \le S\,2^{\gamma/a}(1-m_*p_N+C\gamma).
+\]
+For sufficiently small structural $\kappa>0$ the last factor
+multiplying $S$ is strictly below one. Taking the supremum
+gives $S\le (2L)^{\gamma/b}$, as required.
+\end{proof}
+
+\section{A fixed gap at polynomial cost}
+
+\begin{lemma}\label{gap}
+There are structural constants $D>1$, $g>0$ such that at a bad
+tuple, for every sufficiently small $l>0$, a rule on $K_{l^{-D}}$
+and a terminal phase test in $[0,1]$ at time one give a difference
+at least $g$ between launches $0,Z'$ with $d_b(0,Z')\le l$.
+The same holds at $(b',1,R')$ if $(b,1,R)$ is bad and
+\begin{equation}\label{window}
+ 1\le R<R'\le R_{\max},\qquad
+ |b'-b|\log(1/l)\le \frac{\log(R'/R)}{2D}.
+\end{equation}
+In this assertion the launch distance is $d_{b'}(0,Z')\le C l$.
+\end{lemma}
+\begin{proof}
+In [C] \S3 use $\gamma=1/\log(1/l)$, small enough that
+$\gamma<q/3$ with $q=\min(1,a)/2$.
+The whole-space quotient bound (the display labeled
+\emph{mod} in the source of [C]) must fail. Otherwise the
+steering argument of [C] \S4 gives $P>0$. This implication
+uses only $\gamma>0$ sufficiently small and $l>0$, without
+rationality restrictions. The resulting rescaled $F$ on
+$[0,1]$ satisfies the hypotheses of [C], Lemma 2, with
+uniform growth constant $B$, equal-time exponent
+$\gamma/(1+c)$, and gap at least $\exp(-1)/2$ at time one
+from zero to a point at $d_b$ distance $l$.
+For \eqref{window} make this construction at the equally
+bad bounds $\lambda_0=\sqrt{R'/R}$, $\Lambda_0=\lambda_0 R$
+by [T]. They lie in a fixed compact range.
+
+Apply [C], Lemma 2 at fixed precision $\eps=\exp(-1)/16$.
+Here the radius $R$ in that lemma (unrelated to contrast),
+the barrier parameters, and the bound on $W$ are uniform in $l$
+since $q-\gamma\ge 2q/3$. Its penalty parameter $k$ may be
+chosen polynomial in $1/l$. Indeed the estimate there first
+gives $|Z-Z'|\le C k^{-1/2}$ at a positive maximum, and then
+$B(C k^{-1/2})^{\gamma/(1+c)}<\delta/8$ follows with
+$k=l^{-D_0}$ for sufficiently large fixed $D_0$.
+The comparison error involving $k$ is bounded by
+$Ck l^{D(2-c)}$ on taking the annulus $K_{l^{-D}}$, so the
+argument works at the same order for all small $l$ once
+$D>D_0/(2-c)$. Real annulus radii work throughout.
+
+For the changed order run the guide equation of [C] with $b'$
+and bounds $1,R'$, leaving $F$ unchanged. On the common annulus
+a multiplier $k_F$ of $F$ at order $b$ is represented exactly
+at order $b'$ by $k_F|y|^{b'-b}$, lying in $[1,R']$ by
+\eqref{window}. Thus simultaneous translations give the same
+comparison on this annulus. For smaller marks the two separate
+bounds on paired differences in [C] cost the barrier integral
+at the new order and at most $C k l^{D(2-c)}$ from the two
+quadratic penalties. For larger marks use directly the uniform
+bound on $W$ and growth of $F$ at the bounded maximizing points
+to get $C l^{D(a-\gamma)}$. The transport and smoothing costs
+are unchanged, using smoothing parameter $(l^D)^{1+b'}$.
+These bounds yield the identical approximation, for either sign.
+
+Time and position reflection and normalization of the bounded
+terminal payoff now give the required positive gap by [C].
+For the changed order the original coordinate bounds $|v'|\le l$,
+$|x'|\le l^{1+b}$ give distance at most
+$l\max(1,l^{(b-b')/(1+b')})\le C l$ by \eqref{window}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{log}]
+Take $l=\exp(-u)$, where in the same-order case
+$u=\log N/(2(D+1))$. In the changed-order case take the smaller
+of this value and $\log(R'/R)/(2D|b'-b|)$, using infinity
+when $b'=b$. It suffices to treat large $u$ since the proposed
+upper bounds otherwise dominate a positive structural constant.
+Then $C_2 l^{-D}/N\le l$. Apply Lemma~\ref{chain} at the target
+tuple to the experiment of Lemma~\ref{gap}. Thus
+$g\le C_1(C l)^{\kappa P_N}$ with the target $P_N$, giving
+$P_N\le C/u$. This gives both conclusions.
+\end{proof}
+
+\section{Consequences for the shape question}
+
+On any compact full-order block $[a,c]$ and for $1<R\le R_{\max}$,
+a positive value $P(b,R)$ gives the following lower bound
+at every $t\in[a,c]$:
+\begin{equation}\label{cone}
+ \log R_c(d,t/2)\ \ge\
+ \log R-C\,\frac{|t-b|}{P(b,R)} .
+\end{equation}
+Indeed this is automatic unless $R_c(d,t/2)<R$. In that
+case apply \eqref{slack} from that bad critical ratio to $R$
+and send $N$ to infinity. Thus the clipped function
+$\min(\log R_c(d,t/2),\log R_{\max})$ is exactly the supremum
+of the right sides and zero, allowing rational good $b,R$
+in the block with $R\le R_{\max}$. For the lower approximation
+take rational $R$ strictly below the clipped threshold in ratio,
+then $b\to t$ using continuity of $P$ by [C].
+Here $a<c$ and a nontrivial ceiling are understood.
+
+If $b_1<b_2<b_3$ and $P(b_1,R)=P(b_3,R)=0$, the same argument
+implies for every $R<R'\le R_{\max}$
+\[
+ P(b_2,R')\,\log(R'/R)\le
+ C\min\{b_2-b_1,b_3-b_2\}.
+\]
+A good middle order at the original ratio would stay good at some
+strictly larger ratio by [T]. Thus the interval conjecture is
+equivalent to vanishing of the left side for all such choices.
+The distance on the right is positive for a fixed triple. The
+estimate controls the size of a possible gap but does not exclude it.
+
+\para{Sources}
+[C] is \texttt{certificate.tex}, Git blob
+\texttt{0015b6a658b8df3c19283cf6ecf53b4b3eb2a5e4}, with
+[O], [T], [M], [U] as identified there. The change of intensity
+in \eqref{window} follows the controlled-profile construction in
+the characterization note \texttt{connected.md}, Theorem 2.
+\end{document}

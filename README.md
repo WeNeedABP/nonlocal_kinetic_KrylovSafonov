@@ -1,50 +1,50 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**13 December 2026 · Failure around $s=1/2$ in every dimension.**
-[Paper and two-page guide](research/2026-12-13-order2/proof/paper.pdf) ·
-[Checkpoint](checkpoint.md) · [Source index](research/2026-12-13-order2/SOURCE_INDEX.md)
+**13 December 2026 · Finite certificates and order dependence**  
+[Guide and four proofs](research/2026-12-13-shape/proof/paper.pdf) ·
+[Checkpoint](checkpoint.md) · [Source index](research/2026-12-13-shape/SOURCE_INDEX.md)
 
-The [exact problem](docs/research/TARGET.md) concerns a uniform interior
+The [exact problem](docs/research/TARGET.md) asks for a uniform interior
 Euclidean Hölder estimate for bounded classical solutions with measurable
-kernels even in the velocity increment at each sender. The unrestricted
-assertion is false. For fixed $d,s$, the [threshold theorem](research/2026-12-13-thresholds/proof/thresholds.tex)
-gives the exact criterion $R=\Lambda/\lambda<R_c(d,s)$. A finite critical
-ratio itself fails.
+kernels even in the velocity increment. The general assertion is false.
+For fixed $d,s$ the [threshold theorem](research/2026-12-13-thresholds/proof/thresholds.tex)
+gives validity exactly at $1\le R=\Lambda/\lambda<R_c(d,s)$.
 
-## Where the critical ratio is finite
+## Computing the criterion
 
-The new [one-dimensional proof](research/2026-12-13-order2/proof/recovery.pdf)
-and [aligned forecasts](research/2026-12-13-order2/proof/forecast.md)
-give failure throughout $0<s<8/(5+\sqrt{89})$ at sufficiently large contrast.
-A single finite ratio suffices on each compact subinterval, simultaneously
-for all $d\ge1$. In particular take $[1/4,11/20]$. The examples have
-zero source and violate every uniform modulus.
+Let $P_d(s,R)$ be the infimum of terminal phase common mass in
+[O](research/2026-12-13-characterization/proof/overlap.tex) at bounds $1,R$.
+Start at rest at $0,e_1$, observe at time two and use one common rule.
+Goodness is equivalent to $P_d>0$. [Part C](research/2026-12-13-shape/proof/certificate.tex)
+gives a finite certificate at every good tuple and computes $P_d$ to
+arbitrary absolute accuracy. Exact zero may remain undecided.
+The increasing computable lower bounds
+$1+\int_1^{j+1}\min(1,jP_d(s,r))\,dr$ tend to $R_c$.
+[Part B](research/2026-12-13-shape/proof/rate.tex) bounds the annular
+overlap on $[1/N,N]$ by $C/\log N$ at failure.
 
-The [higher-dimensional construction](research/2026-12-13-order2/proof/restarts.md)
-gives $0<s<(5d-1)/(6d+2)$ for $d\ge2$, again uniformly on compact
-subintervals at fixed dimension. The upper endpoints start at $9/14$
-and $7/10$ and increase to $5/6$. For absolute $C$ the new upper bounds
-on $\log R_c$ are
-[$Cs^{-4}\log(2/s)$](research/2026-12-13-order2/proof/uniform.md)
-through $11/20$ with the forecast extension and [$Cs^{-2}$](research/2026-12-13-order2/proof/growth.md)
-through $3/5$ in $d\ge2$.
+## Explicit bounds
 
-## Where the estimate holds
+The [improved linear test](research/2026-12-13-shape/proof/addon.md)
+gives validity for $s(2R-3)\le26/25$, including equality.
+All orders work through $R=2.02$ in every dimension, and through
+$2.17830,2.09363,2.06787$ respectively in dimensions $1,2,3$.
+[All finite ratios work](research/2026-12-13-order2/proof/entropy2.md)
+when $d(1-s)\log(\max(32,2d+1))\le1/4000$.
+[Failure at large contrast](research/2026-12-13-order2/proof/paper.pdf)
+holds on compact subintervals of $(0,8/(5+\sqrt{89}))$ in every
+dimension and of $(0,(5d-1)/(6d+2))$ for $d\ge2$.
 
-All finite ratios work for $d(1-s)\log(\max(32,2d+1))\le1/4000$ by
-the [four-level entropy comparison](research/2026-12-13-order2/proof/entropy2.md).
-The [earlier tests](research/2026-12-13-entropy/proof/paper.pdf) include
-$s(2R-3)\le1$ or $R\le2+1/600$ in every dimension. Constants in the
-estimate may depend on the full tuple.
+## What remains
 
-## What remains open
-
-At fixed $d,R$ failure is a compact subset of $(0,1)$. At large $R$
-it has a component containing $1/2$ whose left endpoint tends to zero
-as $R$ increases. The exact numerical threshold, largest all-ratios
-interval and connectedness remain open. [Interpolating a fixed residual](research/2026-12-13-thresholds/notes/interpolation.md)
-does not control separately optimized rules. Next compare the optimal common mass of two position laws at three
-orders, using the [overlap criterion](research/2026-12-13-characterization/proof/overlap.tex).
-The desired implication is that positive overlap at the middle order
-forces it at one of the outer orders. The [audit record](research/2026-12-13-order2/audits/author_review.md)
-gives the scope and the correction for unused clock points.
+Is the compact set of bad orders connected when nonempty?
+[One computable pattern](research/2026-12-13-shape/proof/effective.md)
+detects the full bad set. But [individual patterns](research/2026-12-13-shape/proof/inverse.tex)
+can fail at just two orders. Interpolating arbitrary fixed coefficients
+or [terminal tests](research/2026-12-13-shape/notes/interpolation.md)
+therefore misses the optimization. If $s_1<s_2<s_3$ and the outer orders
+fail at $R$, B bounds $P_d(s_2,R')\log(R'/R)$ for $R'>R$ by
+$C\min(s_2-s_1,s_3-s_2)$. To finish, prove it vanishes or exhibit a
+positive instance. Next test a common intermediate annulus using both
+outer optimized signed occupations in the [defect formula](research/2026-12-13-shape/proof/dual.md),
+charging only disagreement of their conditional actions.
