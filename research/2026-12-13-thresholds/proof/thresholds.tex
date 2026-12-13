@@ -1,0 +1,704 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={Order thresholds for kinetic Holder estimates}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}Order thresholds}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{accent}\small\bfseries ANALYSIS OF PDEs \quad / \quad 13 DECEMBER 2026}\par
+\vspace{7pt}
+\noindent{\color{ink}\LARGE\bfseries Order thresholds for kinetic H\"older estimates\par}
+\vspace{9pt}\hrule\vspace{10pt}
+\noindent\textbf{Abstract.}
+We give a variational formula for the two extreme orders of failure
+of the uniform interior estimate using rational polynomials and
+integrals of their positive and negative second differences.
+We prove local uniformity in both order and contrast wherever
+the estimate holds by comparing rescaled solutions directly to
+a smooth equation at the limiting parameters. Combined with the
+positive endpoint ranges and the preceding counterexamples, this
+rules out a single transition even with the ellipticity bounds fixed.
+The formulas locate the maximal positive intervals adjacent to
+the endpoints. They do not assert connectedness of the failure set.
+
+\section{The problem and the answer}
+
+Set $B_r=\{x\in\R^d:|x|<r\}$, $D=[0,1]\times B_1\times\R^d$,
+$Q=(0,1]\times B_1\times B_1$ and
+$Q_*=(1/2,1)\times B_{1/2}\times B_{1/2}$.
+Write $\sigma=2s\in(0,2)$, $R=\Lambda/\lambda\ge1$ and
+$\TT=\partial_t+v\cdot\nabla_x$. At $z=(t,x,v)$ consider
+\begin{equation}\label{eq}
+ \TT f(z)=\operatorname{P.V.}\int_{\R^d}
+ [f(t,x,v+w)-f(z)] k(z,w)\frac{\dd w}{|w|^{d+\sigma}}+h(z)
+ \quad\text{in }Q .
+\end{equation}
+The measurable $k$ satisfies $k(z,w)=k(z,-w)$ and
+$0<\lambda\le k(z,w)\le\Lambda$ for every $z\in Q$ and $w\ne0$.
+Call the order \emph{good} if all bounded classical solutions satisfy
+\begin{equation}\label{holder}
+ \|f\|_{C^\alpha(Q_*)}\le C(\|f\|_{L^\infty(D)}
+                              +\|h\|_{L^\infty(Q)})
+\end{equation}
+for some $\alpha\in(0,1)$ and $C<\infty$ depending only on the
+tuple. Distances are Euclidean. We use the interior classical
+convention of the previous papers, detailed in Section~\ref{sec:rescale}.
+No regularity is required of $k$ or $h$ beyond the hypotheses, and
+there is no modulus imposed on exterior values.
+
+\begin{theorem}\label{main}
+For fixed $d$ the good parameters depend only on $(s,R)$ and form
+a relatively open subset of $(0,1)\times[1,\infty)$. In a neighborhood
+of each good pair a common exponent and constant work for the
+bounds $[1,R]$ with $R$ varying in that neighborhood.
+At any bad pair there are classical whole-space solutions
+$0\le w_m\le1$, with $h_m=0$ and admissible kernels at the
+prescribed bounds, and pairs in $Q_*$ with distances tending to zero
+and value gaps tending to one.
+At fixed $R$ write $\bad_d(R)$ for the bad orders.
+This set is compact in $(0,1)$, possibly empty.
+If nonempty, put $s_-=\min\bad_d(R)$ and $s_+=\max\bad_d(R)$.
+Then $(0,s_-)$ and $(s_+,1)$ are the maximal good intervals
+adjacent to the endpoints. Both $s_-$ and $s_+$ are bad.
+Section~\ref{sec:formula} gives exact formulas in terms of $d,R$.
+\end{theorem}
+
+\begin{corollary}\label{no}
+For all sufficiently large $d$ and $R$,
+\[
+ \frac1{8192R}<s_-(d,R)\le\tfrac14<\tfrac12<\tfrac23\le s_+(d,R)<1,
+ \qquad [1/4,2/3]\subset\bad_d(R).
+\]
+No single exponent separates validity from failure in general,
+even if it may depend on all of $d,\lambda,\Lambda$.
+For each fixed $d$, a sufficiently small contrast
+$1\le R<1+\eps_d$ gives validity at every order.
+\end{corollary}
+
+Compactness away from the two endpoints uses the positive sectors.
+Nonemptiness for specific ranges uses the counterexamples.
+Openness, the local test criterion and the assertion about moduli
+are independent of these inputs.
+
+\section{A scalar test for the estimate}\label{sec:formula}
+
+\para{Normalization}
+Suppose the estimate holds at $a,aR$ and consider input bounds $b,bR$.
+At the later point $z_0$ of a pair in $Q_*$ put
+\[
+ g(t,x,v)=f(t_0+\ell(t-1),x_0+\ell(t-1)v_0+\ell r x,v_0+rv),
+ \qquad \ell=(a/b)r^\sigma.
+\]
+Choose $r,\ell\le1/8$. This maps $D$ into $D$ and $Q$ into $Q$.
+The multiplier is evaluated at the transformed point and $rw$, then
+multiplied by $\ell r^{-\sigma}=a/b$. The source gains a factor $\ell$.
+The top of the core is allowed by continuity from below, and every
+sufficiently close pair lies in the transformed core including its top.
+The inverse affine map is Lipschitz uniformly in the centers. For larger
+separations use boundedness. This works in both directions, uniformly
+on compact subsets of positive $a,b$ and $0<\sigma<2$. The same
+argument transfers a modulus. We use $1,R$ henceforth.
+
+\para{Tests}
+Let $\chi(v)$ equal one on $|v|\le2$ and zero on $|v|\ge3$.
+On the intervening annulus take $1-10u^3+15u^4-6u^5$ for
+$u=(|v|^2-4)/5$. This gives a $C^2$ cutoff between zero and one.
+Let $\mathcal P$ consist of $\chi(v/L)p(t,x,v)$ with $L$ a positive
+integer and $p$ a polynomial with rational coefficients.
+For $\phi\in\mathcal P$, using $J_\sigma(\dd w)=|w|^{-d-\sigma}\dd w$, put
+\[
+ \Delta_w\phi=\phi(t,x,v+w)+\phi(t,x,v-w)-2\phi(z),\qquad
+ A_\pm=\tfrac12\int(\Delta_w\phi)^\pm J_\sigma(\dd w)
+\]
+with $r^\pm=\max(\pm r,0)$. All operator values at each sender form
+the interval $[A_+-R A_-,R A_+-A_-]$. Each endpoint uses the larger
+coefficient on one sign. Interpolation gives all intermediate values.
+Projecting $\TT\phi$ onto the interval gives the least absolute
+source and a measurable increment-even multiplier. Use the lower
+endpoint when the interval degenerates. The least total data norm is
+\begin{equation}\label{res}
+ F_{s,R}(\phi)=\|\phi\|_{L^\infty(D)}
+ +\max_{\overline Q}\max\{0,\TT\phi+A_--R A_+,A_+-\TT\phi-R A_-\}.
+\end{equation}
+Continuity on the closed box and in $(s,R)$ follows by the quadratic
+increment bound near zero and boundedness in the tail.
+
+For integers $m\ge2$ call $s$ witnessed if for some such $\phi$
+and rational points $z,z'\in Q_*$ with $0<|z-z'|<1$,
+\begin{equation}\label{wit}
+            |\phi(z)-\phi(z')|>m |z-z'|^{1/m} F_{s,R}(\phi).
+\end{equation}
+Write $W_m(d,R)$ for the \emph{rational} orders witnessed this way.
+These sets decrease in $m$. All parts of the test use only the
+parameters and the displayed elementary functions and integrals.
+
+\begin{lemma}[Transfer]\label{transfer}
+If there is no relative neighborhood of $(s,R)$ on which
+\eqref{holder} holds uniformly at bounds $1,R'$ for the varying
+parameters $(s',R')$, then at $(s,R)$ itself there are
+whole-space classical solutions with bounds $1,R$, zero source,
+range in $[0,1]$, and gaps tending to one at distances tending to
+zero in $Q_*$. They can be chosen smooth in phase and continuously
+differentiable in time.
+\end{lemma}
+
+This immediately gives joint openness and local uniformity.
+Moreover every bad order has a strict witness for each $m$.
+Indeed truncate one of the lemma's solutions by $\chi(v/L)$.
+On $Q$ this changes its operator at most by
+$R\int_{|w|>L}J_\sigma(\dd w)$ for $L\ge1$, and does not change the
+transport derivative. Thus \eqref{res} is at most two for sufficiently
+large $L$. We can choose the gap and separation with ample room for
+\eqref{wit}, including rational perturbations of both points.
+
+To obtain polynomial tests, on a rectangular box containing
+$[0,1]\times\overline B_1\times\overline B_{3L}$ approximate the
+untruncated solution together with its first derivatives and second
+velocity derivatives by polynomials. After affine rescaling to a unit
+box the tensor Bernstein polynomials do this. Their differentiated
+sums average scaled first or second grid differences, with prefactors
+tending to one. Integrating derivatives over the grid increments shows
+uniform agreement of these differences with derivative samples up to
+$o(1)$. Uniform continuity and the $O(1/n)$ variance of the scaled
+binomial variables give uniform convergence of the averages. Perturb
+the coefficients of each fixed polynomial to rationals. After
+multiplication by the cutoff the convergence extends over all
+velocities on $D$. In \eqref{res} use the Hessian error for small marks
+and twice the uniform error for each paired half-difference on large
+marks. Thus the strict inequality persists for a polynomial test.
+
+Each strict witness persists at nearby orders. At a good order the
+neighborhood has no witnesses for all sufficiently large $m$ by the
+common estimate and the realizing multiplier. This proves
+\begin{equation}\label{intersection}
+ \boxed{\displaystyle \bad_d(R)=(0,1)\cap\bigcap_{m\ge2}\overline{W_m(d,R)}.}
+\end{equation}
+For $k\ge3$ let $W_{mk}=W_m(d,R)\cap[1/k,1-1/k]$. The extreme orders
+have formulas involving only countable tests,
+\begin{equation}\label{ends}
+ \boxed{\displaystyle
+ s_-=\lim_{k\to\infty}\lim_{m\to\infty}\inf W_{mk},\qquad
+ s_+=\lim_{k\to\infty}\lim_{m\to\infty}\sup W_{mk}.}
+\end{equation}
+Use $1,0$ respectively for the empty infimum and supremum here and as
+the two outputs if all orders are good. Indeed, once the compact bad
+set lies strictly inside the trimmed interval, the decreasing compact
+sets $\overline{W_{mk}}$ intersect in precisely that bad set. Their
+extrema converge to its extrema by compactness, with eventual emptiness
+if the intersection is empty. No endpoint uniformity of the
+unnormalized estimates is needed.
+
+Each inner infimum or supremum can itself be taken as a limit over
+finite lists of certified strict witnesses. For rational data, truncate
+the integrals at radii $\rho,M$, with errors bounded by
+\[
+  \tfrac12|\mathbb S^{d-1}|\|D_v^2\phi\|_\infty
+            \rho^{2-\sigma}/(2-\sigma)
+  +2|\mathbb S^{d-1}|\|\phi\|_\infty M^{-\sigma}/\sigma .
+\]
+Derivative bounds here can use coefficient sums on the support box.
+On the remaining annulus grid quadrature and extrema converge with
+bounds from first derivatives of the polynomial pieces and of the
+weight. Positive parts preserve Lipschitz bounds. Boundary cubes can
+be enclosed in shells of width twice their diagonal, and rational
+grids approximate the compact balls from within. Thus upper bounds
+on \eqref{res} converge to the required number. For a real input $R$
+one can use arbitrarily accurate enclosing intervals for $R$. Dovetail
+test enumeration and precision. The strict comparison eventually
+certifies each witness. These are variational limits without a
+claimed convergence rate or a finite decision procedure.
+
+\section{Rescaling at a large oscillation}\label{sec:rescale}
+
+Fix $0<\sigma_-<\sigma<\sigma_+<2$ and
+$0<\gamma<\gamma_0<\min(1,\sigma_-)/2$. Under the hypothesis of
+Lemma~\ref{transfer}, for each such fixed $\gamma$
+there are parameters $a_j=2s_j\to\sigma$ in this interval,
+$R_j\to R$, and classical solutions $f_j$ with data norm at most one
+and Euclidean seminorms on $Q_*$ tending to infinity at exponent
+$\gamma/(1+\sigma_+)$. We may take the pointwise bound $|f_j|\le1$
+after clipping. This leaves interior values unchanged by continuity.
+It leaves the equation unchanged a.e.\ by Fubini, which suffices below.
+
+For $a=a_j$ use the symmetric distance
+\[
+ d_a(z,z')=\max\{|t-t'|^{1/a},|v-v'|,
+       |x-x'-(t-t')(v+v')/2|^{1/(1+a)}\}.
+\]
+It is invariant under $z_0\circ z=(t_0+t,x_0+x+tv_0,v_0+v)$
+and scales by $r$ under $\delta_r^a z=(r^at,r^{1+a}x,rv)$.
+There is a common quasi-triangle constant $C_0$. Indeed the extra
+spatial terms for concatenated increments are bounded by the time
+length of each times the velocity length of the other. These are
+bounded by twice the sum of distances to the power $1+a$.
+The time powers have a common quasi-triangle constant as well.
+On bounded sets for nearby points $d_a\le C|z-z'|^{1/(1+\sigma_+)}$.
+
+Set $E=(1/4,\infty)\times B_{3/4}\times B_{3/4}$ and
+$b(z)=\min(1,\inf_{z'\notin E} d_a(z,z'))$. On $Q_*$ this is uniformly
+positive. When $d_a(z,z')<b(z)/(2C_0)$ we have
+$b(z')\ge b(z)/(2C_0)$. Cap $E$ at a time $t_j<1$ high enough to
+contain a violating pair. On this capped set the supremum $S_j$
+over distinct pairs of
+\[
+ \min(b(z),b(z'))^\gamma |f_j(z)-f_j(z')|/d_a(z,z')^\gamma
+\]
+is finite at each stage and tends to infinity. The local classical
+uses are finiteness here, continuous transport derivative and continuity
+of paired inner extremal integrals on compact interior sets. Individual
+local first derivative bounds give finiteness since differences are
+$O_j(d_a^{\min(1,\sigma_-)})$ at small distances. Continuous second
+velocity derivatives, or a locally uniform integrable majorant for
+the centered increments, give the required integral continuity.
+No such bounds need be uniform in $j$.
+
+Choose a pair giving at least $(1-\gamma)$ times $S_j$, with later point $z_j$,
+distance $r_j$, lesser weight $b_j$ and value gap $D_j$. We have
+\[
+ L_j=b_j/r_j\to\infty,\qquad D_j\ge\tfrac12 S_j L_j^{-\gamma},
+ \qquad u_j(z)=\frac{f_j(z_j\circ\delta_{r_j}^a z)-f_j(z_j)}{D_j}.
+\]
+For $t,t'\le0$ and $d_a(z,0),d_a(z',0)\le cL_j$ with $c$ small
+enough, the original points have weight at least $b_j/(2C_0)$. Thus
+\begin{equation}\label{growth}
+ |u_j(z)-u_j(z')|\le (2C_0)^\gamma/(1-\gamma) d_a(z,z')^\gamma,\quad
+ u_j(0)=0,\qquad \|\widetilde h_j\|_\infty\le r_j^a/D_j\le2/S_j.
+\end{equation}
+The multiplier bounds remain $1,R_j$. A second point at distance
+one from zero has absolute value one.
+
+Fix $N>1$ large and on $0\le t\le1$ put
+\[
+ U_j(t,x,v)=N^{-\gamma}u_j(N^a(t-1),N^{1+a}x,Nv).
+\]
+Use $Z=(x,v)$ and $\langle Z\rangle=(1+|Z|^2)^{1/2}$.
+On each fixed phase ball these are eventually defined and
+equicontinuous, and
+\begin{equation}\label{strip}
+ |U_j(t,Z)|\le C\langle Z\rangle^\gamma,\qquad
+ U_j(1,0)=0,\qquad |U_j(z'_j)|=N^{-\gamma}
+\end{equation}
+where the second point is within $C N^{-\min(1,\sigma_-)}$ of
+$(1,0,0)$. These constants are uniform also for $\gamma$ in a
+fixed small interval above zero. The new source on compacts tends
+to zero for fixed $N$ by \eqref{growth}.
+
+Write $\MM_{a,R_j}^{\pm,\le K}$ for the two endpoints in
+Section~\ref{sec:formula} with order $a$, upper bound $R_j$ and
+$|w|\le K$. On any fixed compact set of senders in this strip
+and for any fixed $K\ge1$ we have, for all sufficiently large $j$,
+\begin{equation}\label{trim}
+ \MM_{a,R_j}^{-,\le K} U_j-E_{j,K}
+ \le \TT U_j\le
+ \MM_{a,R_j}^{+,\le K} U_j+E_{j,K},\qquad
+ \limsup_j E_{j,K}\le C_{\rm set} K^{\gamma-\sigma_-}.
+\end{equation}
+Indeed up to $|w|=c' L_j/N$ the receiving values obey
+$C_{\rm set}(1+|w|^\gamma)$ by \eqref{growth}. The rest costs at
+most $C N^{a-\gamma}D_j^{-1} L_j^{-a}\to0$.
+All inner receivers are interior for large $j$, so the trimmed
+inequalities extend from a.e.\ to every point by continuity.
+This includes the top by the choice of the original caps.
+Take a locally uniformly convergent subsequence with continuous
+limit $U$ on the closed time strip. Passing also to a limit of
+the anchors in \eqref{strip} preserves their gap.
+
+\section{Comparison with equations at one fixed pair}
+
+We construct classical solutions $w_e$ at $(\sigma,R)$ on the full
+strip, converging to $U$ on compact sets, including the top. Neither
+uniqueness of a limiting measurable equation nor a regularity
+theorem at nearby orders is needed.
+
+Choose smooth $G_e$ compactly supported in phase for each $0<e<1$
+with $G_e\to U$ locally uniformly through the endpoints and
+$|G_e|\le C\langle Z\rangle^\gamma$ uniformly. Extension by endpoint
+values in time followed by large phase cutoffs and mollification gives
+this. Take $b:\mathbb R\to[0,1]$ smooth nondecreasing, zero on
+$(-\infty,0]$, one on $[1,\infty)$, and $p_\eta(q)=q b(q/\eta)$
+with $\eta=e^{\sigma+1}$. Then
+$0\le q^+-p_\eta(q)\le\eta$. Let
+$Lw=\tfrac12\int\Delta_j w\,J_\sigma(\dd j)$ and
+\[
+ P^\pm_e w=Lw\ \pm\ \tfrac{R-1}{2}
+       \int_{|j|>e}p_\eta(\pm\Delta_j w)\,J_\sigma(\dd j).
+\]
+For $\theta=b((G_e-w_e)/e)$ solve
+\begin{equation}
+ \TT w_e=\theta P^+_e w_e+(1-\theta)P^-_e w_e,\qquad
+ w_e(0)=G_e(0).
+ \label{smooth}
+\end{equation}
+
+This is exactly an allowed linear equation at its current argument.
+The multiplier is
+\[
+ 1+(R-1){\bf1}_{|j|>e}
+  \{\theta b(\Delta_j w_e/\eta)+(1-\theta)b(-\Delta_j w_e/\eta)\}.
+\]
+It is even and lies in $[1,R]$ at every sender and every nonzero mark.
+At a positive excess $w_e>G_e$ the lower operator is active and at a
+negative excess $w_e<G_e-e$ the upper operator is active.
+
+\subsection{Existence and growth}
+
+Here are details of solvability, to avoid any assumption about
+regularity for measurable coefficients. Shear by $y=x-tv$, writing
+$W(t,y,v)=w_e(t,y+tv,v)$. The time derivative becomes the transport
+derivative. Jumps become translations by $D_t j=(-tj,j)$. In these
+variables denote the baseline operator by $\mathcal A_t$ and the
+remaining nonlinear part by $N_t(W)$.
+
+The evolution $S(t,r)$ of $\mathcal A_t$ is averaging over translations
+by the sum of $D_l j$ on $r<l\le t$ with Poisson intensity
+$dl\,J_\sigma(\dd j)$, summing small jumps on symmetric annuli. The small
+series converges in $L^2$ by independence, centering and the bound
+$C\int_{|j|\le a}|j|^2 J_\sigma(\dd j)\le C a^{2-\sigma}$. Large jumps have finite
+count. These averages compose by independent increments, contract
+the supremum norm and commute with spatial derivatives. They are
+strongly continuous on the spaces $X^m$ of functions with bounded
+uniformly continuous derivatives through order $m$, in the sum of the
+supremum norms, by continuity of the translation law in probability.
+For $F\in X^{m+2}$,
+\[
+ S(t,r)F-F=\int_r^t\mathcal A_l S(l,r)F\,dl
+\]
+in $X^m$. To see this, first truncate the small jumps. Conditioning
+on zero or one mark over a vanishing time interval gives the formula
+for the bounded finite-rate generator. Then the omitted generator
+on $X^{m+2}$ costs at most $C a^{2-\sigma}$ times the norm by the
+centered difference bound and the averages converge on $X^{m+2}$
+by the variance estimate. Strong continuity of $\mathcal A_l$ on
+fixed inputs from $X^{m+2}$ into $X^m$ follows by dominated convergence.
+
+The remainder uses only the finite measure on $|j|>e$. The sheared
+$G_e$ is time-continuous in all $X^m$ by compact phase support. The
+translations of a fixed input by $D_t j$ are strongly continuous at
+each $j$. Thus $N_t$ acts continuously in time on fixed inputs,
+is locally Lipschitz on $X^m$ uniformly in time for fixed $e$, and
+$\|N_t(W)\|_{X^0}\le C_e\|W\|_{X^0}$, since $0\le\theta\le1$ and
+$|p_\eta(q)|\le |q|$. The integral equation
+\[
+ W(t)=S(t,0)W(0)+\int_0^t S(t,l)N_l(W(l))\,dl
+\]
+has a unique local solution by contraction on bounded balls of
+continuous $X^m$-valued paths. It extends to the whole strip. For
+$m=0$ the stated linear growth and Gronwall give a uniform bound for
+the interval of existence. At each higher order, differentiating the
+integrand by the ordinary chain rule gives a bound
+$C_{e,m}(1+\|W\|_{X^m})$ when the lower norms are bounded, since
+the highest derivative occurs linearly. Gronwall and the local
+lifespan depending only on the norm bound give continuation by
+induction. The solutions agree by uniqueness in $X^0$.
+Differentiating
+the integral equation using the preceding identity with two extra
+derivatives gives the classical equation. In particular after undoing
+the shear $w_e$ is $C^1$ in time and smooth in phase, with continuous
+mixed derivatives using one time derivative on every compact phase set.
+
+For $0<q<\min(1,\sigma)$ put $F_q(Z)=\langle Z\rangle^q$.
+Then
+\[
+ |v\cdot\nabla_x F_q|+\tfrac R2\int|\Delta_j F_q|\,J_\sigma(\dd j)
+ \le C_q F_q .
+\]
+The Hessian is bounded for small increments, and for $|j|>1$ use
+$F_q(Z+(0,j))\le C(F_q(Z)+|j|^q)$. A sufficiently large constant
+times $\exp((C_\gamma+1)t)F_\gamma$ is a strict supersolution for
+every allowed multiplier and dominates the initial values. Its
+negative gives a subsolution. Comparison follows directly by taking
+a positive maximum of the difference on the strip, which is attained
+because each fixed $w_e$ is bounded and the barrier grows at infinity.
+There the transport derivative is nonnegative and the linear jump
+operator on the difference is nonpositive, also allowing the left
+derivative at time one. We have proved $|w_e|\le C\langle Z\rangle^\gamma$ uniformly
+in $N,e$. This is uniform also as $\gamma\downarrow0$ since $C_\gamma$
+above is bounded for $0<\gamma\le\gamma_0<\min(1,\sigma_-)$.
+
+
+\subsection{Doubling only the phase variables}
+
+Suppose $w_e-U$ has a positive excess bounded away from zero on
+some compact set along $e\downarrow0$. Fix
+$\gamma<q<\min(1,\sigma_-)$ and choose
+$\Psi(t,Z)=\delta\exp((C_q+1)t)F_q(Z)$ with $\delta>0$ small.
+Then
+\[
+ \TT\Psi\ge\delta+\tfrac R2\int|\Delta_w\Psi|\,J_\sigma(\dd w).
+\]
+For each such $e$ and all sufficiently large $j$ maximize
+\begin{equation}\label{dbl}
+ w_e(t,Z)-U_j(t,Z')-\Psi(t,Z)-k|Z-Z'|^2/2
+\end{equation}
+on $0\le t\le1$, $Z\in\R^{2d}$, $|Z'|\le H$. Here $H$ is taken
+large, $k\ge1$, and $j$ large depending on $H$. The maximum exceeds
+a common $m_0>0$, by evaluating on the diagonal and using local
+convergence of $U_j$. Every maximizer has $|Z|,|Z'|\le C_\delta$
+independently of $H,k,e,j$, since $q>\gamma$ and
+$\langle Z'\rangle^\gamma\le C(\langle Z\rangle^\gamma+|Z-Z'|^\gamma)$.
+Use \eqref{strip} on the entire fixed ball of radius $H$.
+Take $H>2C_\delta$ so replacing $Z'$ by $Z$ gives
+\[
+ k|Z-Z'|^2/2\le U_j(t,Z)-U_j(t,Z').
+\]
+Fix $k$ so large that by equicontinuity the squared penalty times
+two is less than $\delta/4$ and the right side is less than $m_0/4$.
+For all small $e$ and large $j$ we have $w_e(t,Z)>G_e(t,Z)+m_0/2$
+and $t>0$, using the initial condition. Thus $P^-_e$ is active.
+
+Write $Z'=(x',v')$. At a maximum with common time, differentiation
+along the two flights, also from the left at time one, gives for
+$1<K<H-C_\delta$
+\[
+ \TT\Psi+k(v-v')\cdot(x-x')
+ \le P^-_e w_e(t,Z)-\MM_{a_j,R_j}^{-,\le K}U_j(t,Z')+E_{j,K}.
+\]
+On $|w|\le e$, varying each velocity separately gives
+$\Delta_w w_e\le\Delta_w\Psi+k|w|^2$ and $\Delta_w U_j\ge-k|w|^2$.
+The contribution there is at most the corresponding integral of
+$R|\Delta_w\Psi|/2$ against $J_\sigma$ plus $C k e^{2-\sigma_+}$.
+On $e<|w|\le K$, for fixed $e,K$ we can replace $a_j,R_j$
+in the integral by $\sigma,R$ at a cost $o_j(1)$ since the increments
+are uniformly bounded there. Simultaneous translation gives
+$\Delta_w w_e-\Delta_w U_j\le\Delta_w\Psi$.
+Use that $r\mapsto r^+-Rr^-$ is increasing and $R$-Lipschitz.
+Smoothing the negative part costs at most $C\eta e^{-\sigma}=Ce$.
+The tail of $P^-_e w_e$ beyond $K$ costs at most
+$C_\delta K^{\gamma-\sigma}$ by growth.
+
+Combining and taking $j\to\infty$ gives
+\[
+ 3\delta/4\le C k e^{2-\sigma_+}+Ce+C_\delta K^{\gamma-\sigma_-}.
+\]
+The constants are independent of $H,K$ since the senders remain
+in the same compact ball. Take $K$ arbitrarily large with $H$
+larger still, then $e$ small. This contradicts the inequality.
+For excess of $U-w_e$ apply the argument to the negatives, using
+$w_e<G_e-e$ at the maximizing point and
+$-P^+_e w_e=P^-_e(-w_e)$. Thus $w_e\to U$ locally uniformly.
+
+\subsection{Keeping almost the entire oscillation}
+
+We explain the uniformity needed for gaps tending to one.
+As $\gamma\downarrow0$ take $N=1/\gamma$ at each separate
+blowup. For every fixed radius $D_0\ge2$ the limit $U$ in
+\eqref{strip} has oscillation on $[0,1]\times\{|Z|\le D_0\}$
+at most
+\begin{equation}\label{osc}
+         (2C_0)^\gamma C(D_0)^\gamma/(1-\gamma).
+\end{equation}
+This follows from \eqref{growth} applied to both points, since the
+distances in this fixed region are bounded by $C(D_0)$ before the
+dilation by $N$. On the other hand the two anchors in the closed
+core have gap $\gamma^\gamma\to1$ and separation tending to zero.
+
+Fix $0<\rho<1/10$. In the comparison above, to rule out an error
+larger than $\rho$ on $[0,1]\times\{|Z|\le2\}$ we need only approximate
+$U$ by the guides $G_e$ on a ball of radius $D_0=D_0(\rho)$
+independent of $\gamma$. Indeed take $\gamma_0<q<\min(1,\sigma_-)$
+fixed and $\delta$ making $\Psi<\rho/4$ on this small box. Then one
+can take $m_0=\rho/2$. The growth constants for $w_e,U_j$ are uniform
+and $q-\gamma\ge q-\gamma_0>0$, so choose $D_0>C_\delta+2$
+uniformly. Only the maximizing points and initial data there
+require convergence of $G_e$. The larger ball of radius $H$ in
+\eqref{dbl} is required for $U_j$ and the translations, independently
+of this choice of guide. The choice of $k$ and the necessary smallness
+of $e$ may depend on $\gamma$.
+
+Use the same endpoint extension and mollification with cutoff one
+on the ball of radius $D_0+1$ and zero outside $D_0+2$.
+These guides have the same uniform polynomial growth as before
+and range in the closed interval spanned by $U$ on the box of
+radius $D_0+2$, since $U(1,0)=0$. The solutions remain in that
+interval by comparison with constants. To justify this on the
+unbounded strip add and subtract arbitrarily small positive multiples
+of the strict growing barrier used above, then pass to zero.
+
+First choose $\gamma$ so small that \eqref{osc} with $D_0+2$
+is at most $1+\rho$, that $\gamma^\gamma>1-\rho$, and that
+the two anchors are separated by less than $\rho$. Then choose
+$e$ giving error at most $\rho$ on the small box. The resulting
+classical solution has full range in an interval of length
+at most $1+\rho$ and gap at least $1-3\rho$. A translation and
+division by $1+\rho$ put the range in $[0,1]$ with the same
+homogeneous equation. By continuity one may move times at the
+top strictly inside the core, losing at most another $\rho$ in
+gap and increasing the separation to at most $2\rho$. Sending
+$\rho\downarrow0$ proves Lemma~\ref{transfer}.
+For bounds $\lambda,\lambda R$ dilate both position and velocity
+in the whole-space solution by $\lambda^{-1/\sigma}$. The change of
+variables multiplies the kernel multiplier by $\lambda$. The
+anchors approach $(1,0,0)$ so remain interior after this fixed
+dilation for all sufficiently late stages.\hfill$\square$
+
+\section{Consequences for contrast and order}
+
+\para{The constant multiplier}
+At $R=1$ the solutions constructed in the lemma would be free
+background averages $S(t,0)W(0)$ in the sheared variables, also after
+the affine range normalization. For $t\ge1/2$ this family is
+equicontinuous on the core when the initial values lie in $[0,1]$.
+Indeed the law of the translation up to $1/4$ has characteristic
+function
+\[
+ \exp\left[-c_{d,\sigma}
+    \int_0^{1/4}|\eta-l\xi|^\sigma\dd l\right],\qquad c_{d,\sigma}>0,
+\]
+by the Poisson formula, pairing and scaling the finite positive
+integral of $1-\cos(w_1)$ against $J_\sigma$. The exponent integral
+is bounded below by $c|(\xi,\eta)|^\sigma$ by positivity on the
+unit sphere. Fourier inversion gives an $L^1$ density. Translations
+are continuous in $L^1$, giving a common spatial modulus for the
+averages by independent increments. The extra increment between
+two close times tends uniformly to zero in probability, by the
+small-jump variance and the large-jump rate. Applying the same
+spatial modulus gives time equicontinuity. Undoing the shear on
+the core preserves equicontinuity. This contradicts the lemma's
+gaps, so every order is good at $R=1$.
+
+\para{A critical ratio}
+Goodness is decreasing in $R$ by inclusion. It is decreasing in
+dimension at a given ratio as well. Indeed if a bad pair occurs
+in dimension $d$, lift the lemma's examples to dimension $D'>d$
+by projection $\pi$ onto the first $d$ coordinates, using multiplier
+$k(t,\pi x,\pi v,\pi w)/c$, where
+\[
+ c=\int_{\R^{D'-d}}(1+|y|^2)^{-(D'+\sigma)/2}\dd y .
+\]
+Use $1/c$ where $\pi w=0$. Integration of the stable density in
+passive coordinates gives $c|\pi w|^{-d-\sigma}$ by scaling.
+Fubini applies to the absolutely integrable centered second
+difference. Transport commutes with projection. The same gaps
+persist, and normalization removes the factor $1/c$.
+
+In particular the following extended real function is a critical
+ratio at a given order,
+\[
+ R_c(d,s)=\sup_{m\ge2}
+ \inf\{r\in\mathbb Q\cap[1,\infty):\eqref{wit}
+       \text{ holds at }(s,r)\text{ for some test and pair}\},
+ \qquad \inf\varnothing=\infty .
+\]
+Here $s$ itself may be irrational. For $R<R_c$ some $m$ has no
+strict witness at $R$, by persistence in $r$, so the pair is good.
+For $R>R_c$ every $m$ has a strict witness at some $r<R$ and thus
+at $R$ by monotonicity of \eqref{res}. This precludes any estimate.
+If $R_c$ is finite, equality is bad by joint openness. Hence
+\[
+ \boxed{\quad\bad_d(R)=\{s:R_c(d,s)\le R\},\qquad R_c(d,s)>1.\quad}
+\]
+This function is lower semicontinuous in $s$ and nonincreasing in $d$.
+
+\para{Where the earlier results enter}
+We use three separate inputs, in each case for the equation and
+norms of Section 1. Their full source paths, hypotheses and checks
+are in the accompanying source record.
+\begin{enumerate}
+\item The dimension-independent lower sector [L] gives
+$0<s\le1/(8192R)$ good, with the exponent and constant allowed to
+depend on dimension. Its proof uses the occupation and stopped
+comparison arguments of 11 December.
+\item The near-local argument [U] gives $s$ good on $(b,1)$
+for some $b=b(d,R)<1$. One first uses a prefactor $2-\sigma$
+and then normalizes at each fixed order. No uniform bound at the
+unnormalized endpoint is used.
+\item Theorem 1 of [C] gives, for any compact interval
+$I\subset(0,3/4)$, $I\subset\bad_d(R)$ once $d,R$ are both
+sufficiently large depending on $I$. One choice of parameters
+works across that interval. The examples are homogeneous and
+use the full receiving tail.
+\end{enumerate}
+
+The first two inputs and relative closedness give compactness and
+justify \eqref{ends}, proving Theorem~\ref{main}. Both endpoints,
+when present, fail even the uniform modulus property.
+For $I=[1/4,2/3]$, [C] now gives the first assertion of
+Corollary~\ref{no}. If there is any failure in a fixed dimension
+at a finite ratio $R_0$, then
+\[
+ R_*(d)=\inf_{0<s<1}R_c(d,s)
+       =\min_{s\in\bad_d(R_0)} R_c(d,s)>1
+\]
+by lower semicontinuity, compactness and the constant-multiplier
+case. If no failure occurs, define $R_*(d)=\infty$. This proves the second
+assertion of the corollary. Thus small contrast in a fixed dimension
+gives validity simultaneously in the sense of all orders, with no
+claim of one exponent down to zero.
+
+\para{What the endpoints do and do not determine}
+Where failure occurs, $s_-$ is nonincreasing and $s_+$ is
+nondecreasing in both dimension and ratio. Both are right-continuous
+in $R$. For $R_j\downarrow R$ the nonempty compact sets
+$\bad_d(R_j)$ decrease to $\bad_d(R)$ by the sublevel formula.
+Their extrema therefore converge to those of the intersection.
+
+For the parameters in Corollary~\ref{no}, the connected component
+of $\bad_d(R)$ containing $1/2$ is the closed interval with endpoints
+\[
+ a=\inf\{t\in(0,1/2]:\sup_{t\le s\le1/2}R_c(d,s)\le R\},\qquad
+ b=\sup\{t\in[1/2,1):\sup_{1/2\le s\le t}R_c(d,s)\le R\}.
+\]
+This follows from closedness and the characterization of connected
+sets in the real line. The inner suprema on nondegenerate intervals
+can be taken over rational orders by lower semicontinuity.
+We have $s_-\le a\le1/4$ and $2/3\le b\le s_+$.
+Determining whether every nonempty failure set is itself an interval
+would additionally require, equivalently,
+\[
+ R_c(d,s_2)\le\max\{R_c(d,s_1),R_c(d,s_3)\}
+       \quad(0<s_1<s_2<s_3<1).
+\]
+Indeed this is precisely convexity of every finite sublevel set.
+We leave this inequality open. In particular $3/4$ remains a
+limit of one construction, with no claim of sharpness.
+
+\medskip\noindent\textbf{Source key.}\quad
+[L] \emph{A dimension-free lower positive interval in the order}.
+[U] \emph{The upper positive band and an anchored oscillation argument}.
+[C] \emph{Failure of kinetic H\"older estimates across order one}.
+All three are in the same research repository. The proof above
+also uses the weighted rescaling and value-dependent approximation
+ideas of the October work and the companion critical-ratio note.
+\end{document}

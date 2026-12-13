@@ -38,6 +38,7 @@ PRESERVATION_MANIFESTS = (
     Path("research/2026-11-24-two-slot-reserve/provenance/preservation.json"),
     Path("research/2026-12-11-kinetic-continuation/provenance/preservation.json"),
     Path("research/2026-12-13-order-transition/provenance/preservation.json"),
+    Path("research/2026-12-13-thresholds/provenance/preservation.json"),
 )
 SHA = re.compile(r"[0-9a-f]{40}\Z")
 

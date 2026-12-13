@@ -1,113 +1,107 @@
-# Research checkpoint — order dependence, 13 December 2026
+# Research checkpoint — sharp order boundaries, 13 December 2026
 
-**DISPROVED.** The general estimate fails. The value $s=1/2$ can
-be strictly inside an interval of failure for fixed $d,\lambda,\Lambda$.
+**DISPROVED.** The original general estimate and the follow-up's proposed
+single validity/failure transition are false. Two sharp extreme order
+thresholds admit variational formulas and monotone rational
+approximations. This result does not assume a connected failure set.
 
-## Contract and status
+## Target and logic
 
-The original [launch message](launch_message.txt) has Git blob
-`524f80602f92cc3a7529e4dff5a6d3a849de0c50`. Its marked text is reproduced
-verbatim below, including the encoded spaces. It agrees byte for byte
-with the marked text in [TARGET.md](docs/research/TARGET.md), the
-prior checkpoint and all three versions of this follow-up's review packet.
+Use the complete marked text below. Its source is
+[launch_message.txt](launch_message.txt), Git blob
+`524f80602f92cc3a7529e4dff5a6d3a849de0c50`, matching
+[the saved target](docs/research/TARGET.md) including the encoded
+spaces. Goodness means there is some exponent in $(0,1)$ and a finite
+bound at the given tuple, uniform over all admissible data. Badness
+means every such exponent and bound fail at that same tuple.
+The interior classical convention in §3 of the main paper uses only
+individual local regularity, for instance continuous first derivatives
+in time and position and two in velocity. No uniform derivative
+estimates, kernel regularity or receiving-tail restrictions are added.
 
-The question asks for an exponent in $(0,1)$ and finite bound at each
-fixed tuple, uniform over every admissible kernel, solution and source.
-The negation requires one fixed tuple for which every such exponent
-and bound fail for some admissible data. The original Euclidean norm,
-open interior time interval, exterior velocities, sender-wise evenness,
-pointwise kernel bounds and classical principal value all matter.
+The new question is whether a universal or ellipticity-dependent
+exponent splits $(0,1)$ into one true and one false interval. To rule
+that out even at fixed dimension and bounds, it suffices to find
+a single tuple $d,\lambda,\Lambda$ and three increasing orders with
+success, failure, success. The order remains a variable here.
 
-The [11 December proof](research/2026-12-11-kinetic-continuation/proof/counterexample.pdf)
-resolved the universal problem at $d=64$, $s=1/20000$ and a large fixed
-ratio. That specific tuple is distinct from the choices below.
-The follow-up asks whether $s=1/2$ gives a general change of behavior.
+## Results and proof links
 
-## Stronger result
+* [Order thresholds](research/2026-12-13-thresholds/proof/thresholds.pdf)
+  and [TeX](research/2026-12-13-thresholds/proof/thresholds.tex),
+  blob `50b7746bb5cd83f07008a261c2822928fb35a93c`.
+  For $R=\Lambda/\lambda$ goodness depends only on $(d,s,R)$.
+  It is open in $(s,R)$ at each $d$, with uniform estimates locally
+  in these variables after normalization. Every bad pair admits
+  whole-space classical solutions in $[0,1]$, zero source and
+  gaps tending to one at coalescing points of the original open core.
+  Section 2 gives explicit countable tests in (3)–(6). Section 5
+  gives a lower semicontinuous critical ratio $R_c(d,s)>1$, possibly
+  infinite. Goodness holds exactly for $R<R_c(d,s)$. At fixed $d$
+  sufficiently small contrast works at every order.
+* [Finite certificates](research/2026-12-13-thresholds/proof/finite_tests.pdf)
+  and [TeX](research/2026-12-13-thresholds/proof/finite_tests.tex),
+  blob `b6e4425c43ebe364db69937837d009013ee55337`.
+  The bad orders form a compact subset of $(0,1)$. If nonempty,
+  its extreme orders $s_-,s_+$ are both bad. The maximal good intervals
+  next to the endpoints are $(0,s_-)$ and $(s_+,1)$. For a rational
+  or arbitrarily tightly enclosed ratio the supplement produces
+  nested outer sets $K_n$ by finite rational tests, with $\min K_n$
+  increasing to $s_-$ and $\max K_n$ decreasing to $s_+$. If all
+  orders are good a finite stage is empty. There is no claimed
+  stopping error or numerical computation of these limits.
+* [L](research/2026-12-13-thresholds/notes/uniform_zero.md) gives
+  $0<s\le1/(8192R)$ good in every dimension.
+  [U](research/2026-12-13-thresholds/notes/nearone_new.md) gives a
+  positive interval near one at every fixed $d,R$.
+  [C](research/2026-12-13-order-transition/proof/order_transition.pdf)
+  supplies sufficiently large $d,R$ with the same parameters
+  failing at every $s\in[1/4,2/3]$. Consequently
+  $1/(8192R)<s_-\le1/4<2/3\le s_+<1$ for those choices.
+  The endpoints zero and one are outside the original problem.
 
-[Theorem 1](research/2026-12-13-order-transition/proof/order_transition.pdf)
-and [source](research/2026-12-13-order-transition/proof/order_transition.tex)
-(Git blob `7e6828d4ecdc0f6866e06e81a1bce8cfe9a8d77b`).
-For every compact interval $I\subset(0,3/4)$ there are $d_0(I)$ and
-$R_0(I)<\infty$ such that every $d\ge d_0$, $\Lambda/\lambda\ge R_0$,
-$0<\lambda\le\Lambda$ and $s\in I$ admits classical examples with
-$0\le f_n\le1$, $h_n=0$ and one admissible kernel per stage. At the
-same interior time and zero velocity the two values differ by at least
-$1/2$ while their spatial distance tends to zero. This excludes any
-common modulus. The sequence may depend on $s$. The parameters can be
-held fixed throughout $[1/4,2/3]$, so even orders above $1/2$ can fail.
+## Outstanding question and next test
 
-**Mechanism.** In Lemma 2 the position target shifts each period by
-the velocity offset. A path already on both lattices then follows the
-new targets in free flight. Sections 4–5 control the cost of repeated
-corrections by sign runs, realized squares and a finite iteration on
-one window. For $P=1/(2s)$ this allows a tolerance exponent just
-above $P/2$ and below $\min(P,2P-1)$ with a strict uniform margin.
-One chooses the dimension and base before sending the number of levels
-to infinity. Section 6 beats the extra jump rate in the decoder error.
-Section 7 uses the original stopped occupations to approximate one row
-and one payoff. The classical equation keeps the entire exterior.
-Projection and simultaneous dilation cover higher dimensions and ratios.
+The separate question whether the failure set alone is always
+connected is exactly quasiconvexity of $R_c(d,\cdot)$. A triple
+$s_1<s_2<s_3$ violating
+$R_c(d,s_2)\le\max(R_c(d,s_1),R_c(d,s_3))$ would refute it.
+[Three annuli](research/2026-12-13-thresholds/notes/interpolation.md)
+show why interpolation of the least residual pointwise at one
+sender cannot suffice. Next test whether control of both endpoint
+residuals on the entire cylinder forces a bound for an intermediate
+order after averaging over neighboring senders, first for radial
+velocity profiles. Alternatively try to separate a certified good
+interval from bad intervals on both sides. Neither result is needed
+to reject a single separating exponent. The [selective activation
+route](research/2026-12-13-thresholds/notes/beyond.md) beyond $3/4$
+still needs recovery of information after large jumps at startup.
 
-**Review.** See the [current packet](research/2026-12-13-order-transition/audit_packet.md)
-and [author's verification](research/2026-12-13-order-transition/audits/author_review.md).
-The proof is standalone. No older theorem, numerical experiment or
-claim of priority is required. The version record distinguishes the
-earlier reviews from the written review of the final source.
+## Verification, clock and preservation
 
-## Open order question
+The [source record](research/2026-12-13-thresholds/audits/author_review.md)
+links the two whole-paper reviews of each manuscript, separate reviews
+of the two positive sectors, and the earlier example. All reported
+NO_GAP_FOUND within their identified scopes. These are written AI
+reviews. There is no formal verification or human peer review.
+[Source index](research/2026-12-13-thresholds/SOURCE_INDEX.md).
 
-The [order-set note](research/2026-12-13-order-transition/notes/order_set.md)
-records the source versions and the separate argument from the
-previous positive sectors at fixed parameters. Near zero it uses
-KOC39, PPD39 and BFO39 for $2s\le c_d\lambda/\Lambda$. Near one
-it uses NTC1–3 and its dependencies. With the interval above there
-are at least two distinct boundary points of the failure set, one
-in $(0,1/4]$ and one in $[2/3,1)$. The argument gives no
-connectedness or exact locations. Neither endpoint $0,1$ belongs
-to the original problem. Low dimension and lower contrast require
-separate analysis. There is no general classification here.
+The original AUTO window from 2026-12-11 22:19:42 UTC to 2026-12-12
+08:19:42 UTC closed early on the first disproof. This interactive
+follow-up started 2026-12-13 15:28:24 UTC (16:28:24 CET), without
+renewing that budget. The mathematical handoff was prepared at
+15:57:22 UTC, 28 min 58 s after the observed start. All assigned
+workers have returned. The single-threshold question is resolved.
+Verification of repository preservation and publication follow.
 
-**Next test.** At $P=2/3$ the current list exponent $dP$ per level
-equals the limiting two-test gain $2d(2P-1)$. Try a joint covering of
-the displacement and forecast errors from overlapping long marks.
-For example first partition by the intervals with constant active
-mark set and retain just the sums of $w$ and $(t-s)w$ there. Test
-whether a strict saving survives even for one mark spanning nearly
-all levels. Include the multiplicity and the probability budget
-needed to beat the rate $C(b)b^n$. Alternatively, improve the child
-period square bound in §5.2 and repeat the induction also for the
-levels two or more steps finer. The [capped pulse variant](research/2026-12-13-order-transition/notes/periodic_resets.md)
-is a separate working note reaching the same restriction, without
-its own whole-proof audit. Older variational estimates still need
-a time-dependent covariance bound. No such extension is required
-for Theorem 1.
-
-## Execution and preservation
-
-The original AUTO window started at 2026-12-11 22:19:42 UTC, with
-fixed deadline 2026-12-12 08:19:42 UTC. It closed early on the audited
-disproof. This interactive follow-up began 2026-12-13 14:55:55 UTC
-(15:55:55 CET). It does not renew the old window.
-
-The target repository is
-[lukasniebel/nonlocal_kinetic_KrylovSafonov](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov).
-COMMIT_AND_PUSH via GitHub on `research/2026-12-11-kinetic-continuation`,
-continuing `dd8a69443827e8eb0429bc1eb9a0fbe3cad1bb8a`.
-The workspace has no local checkout of the target. The unrelated parent
-checkout is excluded. Use the commit containing this checkpoint for its
-Git identity. No merge to main. See the [source index](research/2026-12-13-order-transition/SOURCE_INDEX.md)
-and [preservation map](research/2026-12-13-order-transition/provenance/preservation.json)
-for the prior navigation and tool versions.
-
-The mathematical handoff was reached at 2026-12-13 15:23:49 UTC,
-27 min 54 s after this follow-up began. All assigned workers returned.
-The [final whole-proof review](research/2026-12-13-order-transition/audits/order_release.md)
-and the author review both report NO_GAP_FOUND. There is no remaining
-proof obligation for the original universal question or the proposed
-universal transition at one half. Verification is by written AI review,
-without formal verification or external peer review. Preservation checks
-and publication follow the handoff.
+GitHub repository [lukasniebel/nonlocal_kinetic_KrylovSafonov](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov)
+on `research/2026-12-11-kinetic-continuation`, parent
+`9b557aaa38d399566df570f936dc87d4e5db4812`. COMMIT_AND_PUSH via GitHub because
+the target repository has no local checkout in this workspace.
+Use the commit containing this checkpoint for its Git identity.
+The unrelated parent checkout and main branch are untouched.
+The [preservation map](research/2026-12-13-thresholds/provenance/preservation.json)
+retains the preceding checkpoint, navigation and registry versions.
 
 ## Exact target
 

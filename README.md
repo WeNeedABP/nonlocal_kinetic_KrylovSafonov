@@ -1,50 +1,52 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**13 December 2026 · The uniform estimate fails across s = 1/2.**
-For every compact interval inside **0 < s < 3/4**, the failure holds
-throughout that interval in all sufficiently large dimensions and at
-all sufficiently large ellipticity ratios. Both thresholds can be
-chosen once for the interval. See the [new proof](research/2026-12-13-order-transition/proof/order_transition.pdf),
-[LaTeX source](research/2026-12-13-order-transition/proof/order_transition.tex)
-and [order-set consequences](research/2026-12-13-order-transition/notes/order_set.md).
+**13 December 2026 · No single order threshold in general.**
+At fixed dimension $d$ and ellipticity ratio $R=\Lambda/\lambda$,
+the orders where the estimate fails form a compact subset of $(0,1)$.
+When this set is nonempty, its minimum and maximum are sharp endpoints
+for the two intervals of validity next to zero and one. Failure occurs
+at both endpoints. The set need not be assumed connected.
 
-The [original problem](docs/research/TARGET.md) asks for an interior
-Euclidean Hölder bound for bounded classical solutions with measurable
-increment-even stable velocity kernels. The [checkpoint](checkpoint.md)
-preserves the verbatim target. The [summary](SUMMARY.md) and
-[13 December index](research/2026-12-13-order-transition/SOURCE_INDEX.md) track source versions.
+Read the [threshold theorem](research/2026-12-13-thresholds/proof/thresholds.pdf)
+and [finite tests](research/2026-12-13-thresholds/proof/finite_tests.pdf).
+The [original problem](docs/research/TARGET.md) asks for a uniform
+Euclidean interior Hölder estimate for bounded classical solutions
+with measurable increment-even velocity kernels. The [checkpoint](checkpoint.md)
+has the verbatim question. The [summary](SUMMARY.md) and
+[threshold index](research/2026-12-13-thresholds/SOURCE_INDEX.md)
+identify versions and [review evidence](research/2026-12-13-thresholds/audits/author_review.md).
 
-## What the examples show
+## What is known
 
-Take the interval [1/4, 2/3]. At a single fixed dimension and pair of
-bounds, each order in the interval admits a sequence of classical
-solutions between zero and one with zero source. Values differ by at
-least 1/2 at equal interior times and velocities as spatial separation
-tends to zero. Even a uniform modulus fails. The kernel at each stage
-retains its full velocity exterior and evenness at every sender.
+* For every $d$, the estimate holds at
+  [$0<s\le1/(8192R)$](research/2026-12-13-thresholds/notes/uniform_zero.md).
+  At each fixed $d,R$ it also holds
+  [near one](research/2026-12-13-thresholds/notes/nearone_new.md).
+  Neither endpoint is in the original problem.
+* The [counterexample](research/2026-12-13-order-transition/proof/order_transition.pdf)
+  covers every compact subinterval of $(0,3/4)$ if $d$ and $R$ are
+  sufficiently large depending on that interval. In particular one
+  fixed choice gives failure on $[1/4,2/3]$ between two good ranges.
+* At a good pair $(s,R)$ the estimate holds locally uniformly in both
+  variables. At any bad pair one can choose whole-space solutions in
+  $[0,1]$ with zero source and gaps tending to one as interior points
+  coalesce. Theorem 1 gives this dichotomy. Section 5 gives the sharp
+  ratio $R_c(d,s)$. For each fixed $d$ a small enough contrast works at
+  all orders, with exponents allowed to depend on $s$.
 
-The [11 December proof](research/2026-12-11-kinetic-continuation/proof/counterexample.pdf)
-gave a specific example in dimension 64 at s = 1/20000. The new proof
-moves the position targets with the velocity lattice. Trajectories on
-both targets stay on them in free flight, reducing the expected cost
-of repeated corrections. Sections 4–5 control the squared disturbances
-at all relevant scales. Sections 6–7 recover the labels and realize
-the gap for one classical equation per stage. See the
-[review record](research/2026-12-13-order-transition/audits/author_review.md).
+## The remaining order question
 
-## What remains open
+The two exponents have countable formulas in (6) of the main paper
+and monotone rational approximations in the supplement. No useful
+numerical rate is known. The conjecture that the **failure set alone**
+is always a single interval is open. It is equivalent to
+$R_c(d,s_2)\le\max(R_c(d,s_1),R_c(d,s_3))$ whenever $s_1<s_2<s_3$.
+[Three annuli](research/2026-12-13-thresholds/notes/interpolation.md)
+rule out interpolation of the least source at a single sender.
+The next test is to use the residuals at neighboring senders together.
 
-For each fixed tuple the earlier proofs give the estimate
-[near zero](research/2026-12-11-kinetic-continuation/notes/positive_pair_duhamel_linear_sector.md)
-and [near one](research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md).
-Together these results give at least two distinct boundary points for
-the parameters above. Their locations and the shape of the failure set
-remain unknown. Neither endpoint belongs to the original problem.
-
-The new proof needs P/2 < a < min(P, 2P − 1), with P = 1/(2s).
-At s = 3/4 the interval closes. The next test is to reduce the cost of
-recovering long jumps or to improve the square bound for repeated pulses.
-The [alternative periodic reset argument](research/2026-12-13-order-transition/notes/periodic_resets.md)
-encounters the same constraint. Earlier variational work still lacks a
-time-dependent covariance estimate. Its partial estimates and the
-older ledgers are historical resources outside the proof of Theorem 1.
+The older construction stops at $3/4$ because its fluctuation and
+list bounds meet there. [Selective activation](research/2026-12-13-thresholds/notes/beyond.md)
+still requires information after a large jump during initialization.
+The earlier variational route still lacks control of its moving
+covariance term. Neither route is needed for the threshold theorem.
