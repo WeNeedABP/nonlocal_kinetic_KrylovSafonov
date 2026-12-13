@@ -1,0 +1,325 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={A sharp modulus from spatial starts at rest}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}Spatial starts at rest}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+
+\newcommand{\va}{\mathrm{var}}
+\newcommand{\mk}{\mathcal K}
+\newcommand{\ZZ}{\mathcal Z}
+\newcommand{\smo}{\mathsf S}
+\begin{document}
+\begin{center}
+{\color{ink}\LARGE\bfseries A sharp modulus from spatial starts at rest}\\[5pt]
+{\large A supplement to \emph{A two-point test for kinetic H\"older estimates}}\\[7pt]
+{\small 13 December 2026}
+\end{center}
+\begin{abstract}
+One fixed pair of starting points suffices at each scale to recover
+the entire optimal Euclidean modulus. Both particles start at rest
+at the same time. The supremal H\"older exponent follows already from
+terminal laws, subject to the ceiling imposed by bounded forcing.
+The main step converts variation in an initial piece of the jump rule
+into a difference of observations under a single rule.
+\end{abstract}
+
+\section{Result}
+
+Use the notation and hypotheses of the companion paper [O].
+In particular $0<\sigma=2s<2$, $p=1+\sigma$, and
+$\theta=\sigma/p$. In whole phase space let $Z=(X,V)$, $\dot X=V$,
+with velocity jump intensity
+$k(t,X,V,w)|w|^{-d-\sigma}dw\,dt$, even in $w$ with bounds
+$0<\lambda\le k\le\Lambda$. Use the binary rules of [O], finite
+dyadic boxes of excess intensity $\Lambda-\lambda$ with their
+mark reflections, away from $w=0$, over the full lower background.
+As in [O], Lemma 2, each supremum of variation below is unchanged if
+one allows all Borel annular rules, with any fixed finite annulus
+away from zero per rule for the excess. Use the full variation norm,
+with maximum two for probabilities.
+
+For $b>0$ and a common rule $k$, take starts $(0,0)$ and $(be_1,0)$
+at time zero. Write $D_k(b,t)$ for the variation distance of their
+phase laws at time $t$. Put
+\[
+ N(b)=\sup_k\int_0^1 D_k(b,t)\,dt,\qquad
+ F(b)=\sup_k D_k(b,1).
+\]
+There is no optimization over the two starts. Let $\omega(b)$ be the
+worst difference at Euclidean distance at most $b$ on the core
+$Q_*=(1/2,1)\times B_{1/2}\times B_{1/2}$ for the original problem
+with data norm at most one, and $\beta_*$ its supremal exponent,
+zero in the absence of any positive exponent.
+
+\begin{theorem}\label{main}
+With constants depending only on $d,\sigma,\lambda,\Lambda$,
+\[
+ cN(b)\le\omega(b)\le C N(b),\qquad 0<b<1/8 .
+\]
+Moreover
+\[
+ \beta_*=\min\left(\theta,\ \liminf_{b\downarrow0}
+                  \frac{\log F(b)}{\log b}\right).
+\]
+For each $0<\beta<\theta$ the original estimate at exponent $\beta$
+holds if and only if $F(b)=O(b^\beta)$. At $\theta$ the exact test
+is $N(b)=O(b^\theta)$. If the tuple is bad, $F(b)=2$ for every
+$b>0$.
+\end{theorem}
+
+Thus the exponent below the forcing ceiling depends only on a
+terminal observation, which uses both position and velocity.
+The qualitative test with time and position alone in [O] is different.
+A bound $F(b)=O(b^\theta)$ by itself gives the upper bound
+$O(b^\theta(1+|\log b|))$ by the integral below. We do not assert
+that this logarithm is necessary.
+
+\para{Reduction}
+Write $M$ for (1) in [O], which allows offsets in starting time,
+position and velocity of size at most $b$ each. We have
+\begin{equation}\label{sand}
+ F(b)\le N(b)\le M(b),\qquad
+ c b^\theta\le N(b)\le\int_0^1 F(b t^{-1/\theta})\,dt
+ \quad (0<b<1/8).
+\end{equation}
+Indeed variation decreases for a common rule. The lower bound on
+$N$ uses the excursion estimate of [O] up to $c b^\theta$,
+when the positions stay within $b/3$ of the two respective starts
+with probability at least $3/4$ each. The upper bound uses kinetic
+scaling by $t^{1/\sigma}$, preserving the annular class.
+Measurability of $F$ follows using the countable binary class and
+countably many continuous tests as in [O]. It is positive since the
+free terminal probability cannot be invariant under a nonzero
+spatial translation.
+
+Once we prove $M(b)\le C N(b)$, Theorem 1 of [O] and
+\eqref{sand} give all the exponent assertions. Indeed for
+$\beta<\theta$ the integrand is bounded by
+$C b^\beta t^{-\beta/\theta}$ when $F(b)=O(b^\beta)$ near
+zero, using $F\le2$ elsewhere. At equality split the integral at
+$b^\theta$. The liminf formula follows with the ceiling in [O].
+Finally $F(b)=2$ in the bad case follows from $P_{b,1}=0$ at the
+end of [O].
+
+\section{Local variation of the jump rule}
+
+Write $u_k(t,z)=\E_{t,z}^k\int_t^1 q(l,Z_l)\,dl$ for a fixed
+Borel $|q|\le1$ and an annular rule $k$, taking $u_k=0$ at and
+after time one. Use $t\ge0$. By translating in time, moving with
+the starting velocity and rotating, for any unit vector $e$,
+\begin{equation}\label{spatial}
+ |u_k(t,x+be,v)-u_k(t,x,v)|\le N(b).
+\end{equation}
+Indeed the transformed rule stays annular and the observation can
+be extended by zero to the entire unit interval. By subdivision
+the bound for a displacement $m b e$ is $m N(b)$ for positive
+integers $m$.
+
+For $0<\tau\le1$ let $B(\tau)$ be the supremum of
+$|u_k(t,z)-u_{k'}(t,z)|$ over all such starts, common $q$ and
+annular rules agreeing from $t+\tau$ onwards. This is at most two.
+We claim
+\begin{equation}\label{switch}
+ B(\tau)\le 4 m N(b)
+ \quad\text{if }m b\ge K \tau^{1/\theta},\qquad m\in\N,\ m\ge1,
+\end{equation}
+where $K$ is a sufficiently large structural constant.
+
+Fix a choice in the supremum and add a second start displaced by
+$mbe_1$. During the initial interval of length $\tau$ use $k'$
+on the spatial tube of radius $mb/3$ about the second free flight
+$x+mbe_1+l v$, $0\le l\le\tau$, and $k$ elsewhere. After this
+interval take the common rule. The rule $\tilde k$ thus defined is
+annular and even.
+
+From either start couple to its assigned rule by common drivers until
+exit from its own tube of radius $mb/3$. The probability of such an
+exit within $\tau$ is at most
+\[
+ C\tau (mb/(3\tau))^{-\sigma}\le C' K^{-\sigma}\le1/4
+\]
+by the velocity excursion bound, choosing $K$ large. At exit the
+states coincide in each comparison since position is continuous
+and the first boundary contact is predictable from inside (there
+is almost surely no simultaneous jump, by compensation on each
+finite mark annulus). The pre-exit payoffs agree. Conditional on
+exit the remaining expected payoffs differ by at most $B(\tau)$,
+since the horizon of possible disagreement has only shortened.
+This restart follows from independent future Poisson increments
+at a stopping time and the interlaced construction, using time as
+part of the state. Thus replacing the first rule at the first start
+and the second at the second start by $\tilde k$ costs together at
+most $B(\tau)/2$. Compare the two starts under $\tilde k$, then
+translate back under $k'$, each at cost $m N(b)$ by \eqref{spatial}.
+Taking the supremum gives \eqref{switch}.
+
+Let $\smo_\tau$ denote the free phase semigroup with constant
+multiplier $\lambda$. For $u=u_k$ put
+\[
+ R_\tau(t)=u(t,\cdot)-\smo_\tau u(t+\tau,\cdot).
+\]
+Use the free rule on the prefix, paying separately for the initial
+source integral, to obtain
+\begin{equation}\label{free}
+ \|R_\tau(t)\|_\infty\le \tau+
+ 4\lceil K\tau^{1/\theta}/b\rceil N(b),\qquad 0<\tau\le1 .
+\end{equation}
+This holds also when the prefix crosses the final time.
+
+\section{Free estimates and spatial interpolation}
+
+For bounded Borel $\phi$ and $0<r\le1$ the free semigroup has
+\begin{equation}\label{der}
+ \|\nabla_x^i\nabla_v^j\smo_r\phi\|_\infty
+ \le C r^{-i/\theta-j/\sigma}\|\phi\|_\infty,\qquad
+ 1\le i+j\le2.
+\end{equation}
+
+Here is a proof. At time one the noise pair has a Gaussian mixture
+law. Indeed the jump measure $\lambda J$ is the mixture of centered
+Gaussians of covariance $z^2 I$ against $c z^{-1-\sigma}dz$ on
+$(0,\infty)$ by a radial change of variable. Take Poisson scales
+$(l,z)$ with this intensity times $dl$ for $0<l<1$, and independent
+such Gaussian marks. Almost surely $\sum z^2<\infty$ by the finite
+large count and the integrable small squares. Conditional on the
+scales and times the noise pair is centered Gaussian with covariance
+\[
+ \sum_{(l,z)} z^2
+ \begin{pmatrix}(1-l)^2&1-l\\1-l&1\end{pmatrix}\otimes I_d .
+\]
+The series converges by conditional square summability, and integrating
+the Gaussian characteristic functions gives exactly the symmetric
+jump law with free flight. Take the largest scale in each of
+$(0,1/4)$ and $(3/4,1)$. The smaller of those two scales has all
+negative moments finite since each maximum has distribution function
+$\exp(-c' z^{-\sigma})$. Its square times a structural constant
+bounds the smallest covariance eigenvalue from below, by separation
+of the two directions. The $L^1$ norms of derivatives of orders one
+and two of a Gaussian density are at most constants times the
+corresponding powers of the inverse square root of that eigenvalue,
+by linear transformation. Averaging proves the unit-time derivative
+bounds for the noise density. Scaling gives position width
+$r^{1/\theta}$ and velocity width $r^{1/\sigma}$. The shift of
+the density is by $(x+rv,v)$, yielding \eqref{der}. In particular
+the $L^1$ norm of each spatial first derivative of the noise density
+is at most $C r^{-1/\theta}$.
+
+We also use, for $0\le a\le r$,
+\begin{equation}\label{time}
+ |(\smo_a-I)\smo_r\phi(0,0)|\le C(a/r)\|\phi\|_\infty .
+\end{equation}
+
+The free noise pair $(Y,W)$ at time $a$ is symmetric. Apply the
+second derivative estimates to its centered difference with
+$L=\smo_r\phi$. The left side of \eqref{time} is at most
+\[
+ C\|\phi\|_\infty
+ \E\min\{1,(|Y|/r^{1/\theta}+|W|/r^{1/\sigma})^2\}.
+\]
+The sum inside is bounded by $2r^{-1/\sigma}\sup_{l\le a}|V_l|$
+from rest. Integration of the excursion bound gives at most
+$C(a/r)\int_0^1 y^{-\sigma/2}dy$ for the expectation.
+
+\para{From exact spacing to all smaller spacings}
+Let $J_b$ be the supremum on the left of \eqref{spatial} for
+displacements of length at most $b$, including all the indicated
+rules, payoffs and starts. We show $J_b\le C N(b)$ also in dimension
+one. Fix a unit vector $e$, $0<h\le b$, and
+\[
+ W(x,v)=u(t+r,x+he,v)-u(t+r,x,v).
+\]
+Its average $\bar W$ along any segment from $(x,v)$ to $(x+be,v)$
+has absolute value at most $N(b)$. Indeed translating the integral
+leaves two end intervals of length $h$ differing by exactly $be$,
+so \eqref{spatial} applies. By the first derivative estimate,
+\[
+ \|\smo_r W\|_\infty
+ \le \|\smo_r\bar W\|_\infty + C b r^{-1/\theta} \|W\|_\infty
+ \le N(b)+C b r^{-1/\theta} J_b .
+\]
+Here spatial translations commute with $\smo_r$. Choose
+$r=L b^\theta$ for a fixed $L$ so large that $C L^{-1/\theta}\le1/2$.
+If $r>1$, use $J_b\le2$ and \eqref{sand}. Otherwise \eqref{free}
+bounds the difference between $u(t)$ and $\smo_r u(t+r)$ by
+$C_L N(b)$. Taking the supremum of the small spatial differences
+now gives $J_b\le C_L' N(b)+J_b/2$.
+
+\section{The remaining offsets}
+
+For $0\le a\le b$ and $|y|,|w|\le b$, we compare $u(0,0,0)$
+to $u(a,y,w)$. Replacing $y$ by zero costs at most $J_b$.
+For $a>0$ replace $u(0,0,0)$ by $\smo_a u(a)(0,0)$ at cost
+$C N(b)$ by \eqref{free} and \eqref{sand}. For $a=0$ use
+$\smo_0=I$. Thus it remains to bound the functional
+\[
+ \mathcal D(\phi)=\smo_a\phi(0,0)-\phi(0,w)
+\]
+on $u(a)$. Put $r_0=b^\theta$, $r_j=2^j r_0$. Use the finite
+telescoping identity
+\[
+ u(a)= R_{r_0}(a)
+       +\sum_{j\ge0:\ r_j<1}\smo_{r_j} R_{r_j}(a+r_j),
+\]
+which holds since the remainder at a time at least one vanishes.
+The first term costs at most $C N(b)$ by \eqref{free}.
+For $r=r_j\ge b^\theta$ with $r<1$,
+\[
+ \|R_r(a+r)\|_\infty\le C\frac{r^{1/\theta}}b N(b).
+\]
+Indeed $r\le r^{1/\theta} b^{\theta-1}$ and $b^\theta\le C N(b)$.
+By \eqref{der} and \eqref{time} each smoothed term costs at most
+\[
+ C(b/r+b/r^{1/\sigma})\,\frac{r^{1/\theta}}{b} N(b)
+ = C(r^{1/\sigma}+r)N(b).
+\]
+Both geometric sums are bounded. Taking the supremum over $q$ gives
+the full variation in (1) of [O], for each choice of starts and
+rule, by the occupation identity there. Hence $M(b)\le C N(b)$,
+finishing the proof.\hfill$\square$
+
+\medskip
+\noindent [O] \emph{A two-point test for kinetic H\"older estimates},
+13 December 2026, companion manuscript in this directory.
+\end{document}

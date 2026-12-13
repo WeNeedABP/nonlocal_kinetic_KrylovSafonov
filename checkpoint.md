@@ -1,107 +1,133 @@
-# Research checkpoint — sharp order boundaries, 13 December 2026
+# Research checkpoint — two-particle characterization, 13 December 2026
 
-**DISPROVED.** The original general estimate and the follow-up's proposed
-single validity/failure transition are false. Two sharp extreme order
-thresholds admit variational formulas and monotone rational
-approximations. This result does not assume a connected failure set.
+**PROVED for the characterization. DISPROVED for the original general
+estimate.** The new result is an exact variational criterion at each
+tuple, a formula for the full sharp modulus and the optimal exponent,
+and stability of all strictly suboptimal exponents. A closed-form
+phase boundary or connectedness of bad orders is not claimed.
 
-## Target and logic
+## Problem and current objective
 
-Use the complete marked text below. Its source is
-[launch_message.txt](launch_message.txt), Git blob
-`524f80602f92cc3a7529e4dff5a6d3a849de0c50`, matching
-[the saved target](docs/research/TARGET.md) including the encoded
-spaces. Goodness means there is some exponent in $(0,1)$ and a finite
-bound at the given tuple, uniform over all admissible data. Badness
-means every such exponent and bound fail at that same tuple.
-The interior classical convention in §3 of the main paper uses only
-individual local regularity, for instance continuous first derivatives
-in time and position and two in velocity. No uniform derivative
-estimates, kernel regularity or receiving-tail restrictions are added.
+The complete marked text below comes from [launch_message.txt](launch_message.txt),
+Git blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, also in
+[the saved target](docs/research/TARGET.md). Keep the full exterior,
+increment evenness at each sender and Euclidean interior norm.
+The local classical convention in O §1 uses individual local first
+derivative bounds, continuous transport and locally uniform paired
+small-tail convergence, e.g. the usual continuous first derivatives
+in time and position and two in velocity. No uniform derivative or
+kernel regularity assumption is added. Goodness means a uniform
+estimate for some positive exponent at the given tuple. Badness
+means failure at every positive exponent there.
 
-The new question is whether a universal or ellipticity-dependent
-exponent splits $(0,1)$ into one true and one false interval. To rule
-that out even at fixed dimension and bounds, it suffices to find
-a single tuple $d,\lambda,\Lambda$ and three increasing orders with
-success, failure, success. The order remains a variable here.
+The interactive follow-up asks to push the earlier order and ratio
+results toward a characterization. Use the [combined paper](research/2026-12-13-characterization/proof/characterization.pdf),
+[review record](research/2026-12-13-characterization/audits/author_review.md)
+and [index with Git blobs](research/2026-12-13-characterization/SOURCE_INDEX.md).
+The earlier [order-threshold theorem T](research/2026-12-13-thresholds/proof/thresholds.pdf)
+shows goodness depends only on $d,s,R=\Lambda/\lambda$. It holds
+exactly for $R<R_c(d,s)$ with $R_c$ possibly infinite. A single
+transition in order is impossible in general. Good ranges occur near
+both endpoints, while a fixed sufficiently large $d,R$ can fail
+on all of $[1/4,2/3]$ by the [construction](research/2026-12-13-order-transition/proof/order_transition.pdf).
+The endpoints zero and one lie outside the problem.
 
-## Results and proof links
+## New results
 
-* [Order thresholds](research/2026-12-13-thresholds/proof/thresholds.pdf)
-  and [TeX](research/2026-12-13-thresholds/proof/thresholds.tex),
-  blob `50b7746bb5cd83f07008a261c2822928fb35a93c`.
-  For $R=\Lambda/\lambda$ goodness depends only on $(d,s,R)$.
-  It is open in $(s,R)$ at each $d$, with uniform estimates locally
-  in these variables after normalization. Every bad pair admits
-  whole-space classical solutions in $[0,1]$, zero source and
-  gaps tending to one at coalescing points of the original open core.
-  Section 2 gives explicit countable tests in (3)–(6). Section 5
-  gives a lower semicontinuous critical ratio $R_c(d,s)>1$, possibly
-  infinite. Goodness holds exactly for $R<R_c(d,s)$. At fixed $d$
-  sufficiently small contrast works at every order.
-* [Finite certificates](research/2026-12-13-thresholds/proof/finite_tests.pdf)
-  and [TeX](research/2026-12-13-thresholds/proof/finite_tests.tex),
-  blob `b6e4425c43ebe364db69937837d009013ee55337`.
-  The bad orders form a compact subset of $(0,1)$. If nonempty,
-  its extreme orders $s_-,s_+$ are both bad. The maximal good intervals
-  next to the endpoints are $(0,s_-)$ and $(s_+,1)$. For a rational
-  or arbitrarily tightly enclosed ratio the supplement produces
-  nested outer sets $K_n$ by finite rational tests, with $\min K_n$
-  increasing to $s_-$ and $\max K_n$ decreasing to $s_+$. If all
-  orders are good a finite stage is empty. There is no claimed
-  stopping error or numerical computation of these limits.
-* [L](research/2026-12-13-thresholds/notes/uniform_zero.md) gives
-  $0<s\le1/(8192R)$ good in every dimension.
-  [U](research/2026-12-13-thresholds/notes/nearone_new.md) gives a
-  positive interval near one at every fixed $d,R$.
-  [C](research/2026-12-13-order-transition/proof/order_transition.pdf)
-  supplies sufficiently large $d,R$ with the same parameters
-  failing at every $s\in[1/4,2/3]$. Consequently
-  $1/(8192R)<s_-\le1/4<2/3\le s_+<1$ for those choices.
-  The endpoints zero and one are outside the original problem.
+Let $D_k(b,t)$ be the full variation distance at time $t$ for
+position and velocity of two particles started at rest at $0,be_1$
+at time zero. For a given test use one common rule. The infima or
+suprema can use just two intensities on finite dyadic grids with
+unrestricted refinement. Write
 
-## Outstanding question and next test
+$$
+ F(b)=\sup_k D_k(b,1),\qquad
+ N(b)=\sup_k\int_0^1 D_k(b,t)\,dt,\qquad
+ \theta=2s/(1+2s).
+$$
 
-The separate question whether the failure set alone is always
-connected is exactly quasiconvexity of $R_c(d,\cdot)$. A triple
-$s_1<s_2<s_3$ violating
-$R_c(d,s_2)\le\max(R_c(d,s_1),R_c(d,s_3))$ would refute it.
-[Three annuli](research/2026-12-13-thresholds/notes/interpolation.md)
-show why interpolation of the least residual pointwise at one
-sender cannot suffice. Next test whether control of both endpoint
-residuals on the entire cylinder forces a bound for an intermediate
-order after averaging over neighboring senders, first for radial
-velocity profiles. Alternatively try to separate a certified good
-interval from bad intervals on both sides. Neither result is needed
-to reject a single separating exponent. The [selective activation
-route](research/2026-12-13-thresholds/notes/beyond.md) beyond $3/4$
-still needs recovery of information after large jumps at startup.
+1. [Part O](research/2026-12-13-characterization/proof/overlap.tex)
+   gives the fixed-pair criterion and a quantitative position-only
+   version when observation time is uniform on $[1,2]$ and recorded.
+   Goodness is equivalent to $F(1)<2$ (the time-one reduction is on
+   page two of the combined paper). Failure gives $F(b)=N(b)=2$
+   for every $b>0$. The estimates use actual stopped values, signed
+   cancellation at the boundary and bounded annular excess rates
+   per design only.
+2. [Part S](research/2026-12-13-characterization/proof/spatial.tex)
+   proves $\omega(b)\asymp N(b)$ for the worst Euclidean modulus at
+   data norm one. The exact test at any positive endpoint is the
+   corresponding power bound on $N$. Below $\theta$ the same bound
+   on $F$ suffices and is necessary. At $\theta$ it is open whether
+   the possible logarithmic loss from $F$ alone can be removed.
+3. [Part L](research/2026-12-13-characterization/proof/scales.tex)
+   proves $N(ab)\le C(1+|\log a|)N(a)N(b)$ with explicit $C$.
+   The supremal exponent, zero on the bad set, is the actual limit
+   $\lim_{b\downarrow0}\log\max(b^\theta,F(b))/\log b$.
+   An upper bound $C(1+|\log a|)N(a)<1$ at one scale certifies
+   a positive exponent. Sampling some grids gives a lower bound.
+4. [Part C](research/2026-12-13-characterization/proof/continuity.tex)
+   proves joint continuity at positive spacing and local Hölder
+   dependence at good tuples. The optimal exponent is lower
+   semicontinuous and every strictly smaller positive exponent
+   persists locally with uniform constants.
+
+## Other progress and next executable test
+
+* The [universal sufficient ratio](research/2026-12-13-characterization/notes/contrast_new.md)
+  is $257/256$ inclusive, hence $R_c(d,s)>257/256$. Constants and
+  exponents need not be common across tuples. The [lower positive
+  sector](research/2026-12-13-thresholds/notes/uniform_zero.md)
+  $0<s\le1/(8192R)$ and [upper one](research/2026-12-13-thresholds/notes/nearone_new.md)
+  remain valid. The [earlier finite search](research/2026-12-13-thresholds/proof/finite_tests.pdf)
+  gives nested outer sets without numerical convergence rates.
+* [Order width](research/2026-12-13-characterization/notes/connected.md)
+  proves $O(1/\log(1/r))$ width at gap scale $r$ for a single
+  bounded profile with uniformly bounded sources and fixed positive
+  gap. At bad orders one can attain that scale with contrast slack.
+  Thus interpolating one singular family at fixed distinct orders
+  cannot prove connectedness. [Two-pulse constraints](research/2026-12-13-characterization/notes/allorders.md)
+  restrict the specific symmetric decoder above $3/4$ under its raw
+  occupation and integrated classification requirements. They do
+  not decide general validity at or above $3/4$.
+
+At fixed $d,R$ the outstanding conjecture is that the level set
+$F_{d,s,1,R}(1)=2$ is an interval if nonempty. Equivalently ask
+for quasiconvexity of $R_c(d,\cdot)$. Next test a quantitative
+three-order implication for separately optimized tests. For
+$s_1<s_2<s_3$ on compact sets with both gaps bounded below,
+seek a positive lower bound on $2-F_{s_1}(1)$ or $2-F_{s_3}(1)$
+from $2-F_{s_2}(1)\ge\delta>0$, uniformly over grid refinement.
+By continuity and compactness, obtaining this for all compact
+ranges and $\delta$ is equivalent to connectedness. Start with
+the signed-law identity in L §3 for each order, preserving separate
+optimizers. A certified good order bracketed by two verified bad
+orders would instead disprove connectedness.
 
 ## Verification, clock and preservation
 
-The [source record](research/2026-12-13-thresholds/audits/author_review.md)
-links the two whole-paper reviews of each manuscript, separate reviews
-of the two positive sectors, and the earlier example. All reported
-NO_GAP_FOUND within their identified scopes. These are written AI
-reviews. There is no formal verification or human peer review.
-[Source index](research/2026-12-13-thresholds/SOURCE_INDEX.md).
+All eight fresh-context readings of the four frozen proofs and the
+three additional note reviews report NO_GAP_FOUND in their stated
+scopes. These are written AI assessments, without formal proof
+checking or human peer review. All assigned workers have returned.
+The combined paper includes the clock and localization clarifications.
 
 The original AUTO window from 2026-12-11 22:19:42 UTC to 2026-12-12
-08:19:42 UTC closed early on the first disproof. This interactive
-follow-up started 2026-12-13 15:28:24 UTC (16:28:24 CET), without
-renewing that budget. The mathematical handoff was prepared at
-15:57:22 UTC, 28 min 58 s after the observed start. All assigned
-workers have returned. The single-threshold question is resolved.
-Verification of repository preservation and publication follow.
+08:19:42 UTC closed early with the general disproof. This interactive
+follow-up started 2026-12-13 16:03:43 UTC (17:03:43 CET). It did
+not renew that budget. The mathematical handoff was prepared at
+16:41:58 UTC, 38 min 15 s into the follow-up.
+The requested further characterization has been obtained and audited.
+Preservation checks and publication follow this handoff.
 
-GitHub repository [lukasniebel/nonlocal_kinetic_KrylovSafonov](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov)
-on `research/2026-12-11-kinetic-continuation`, parent
-`9b557aaa38d399566df570f936dc87d4e5db4812`. COMMIT_AND_PUSH via GitHub because
-the target repository has no local checkout in this workspace.
-Use the commit containing this checkpoint for its Git identity.
-The unrelated parent checkout and main branch are untouched.
-The [preservation map](research/2026-12-13-thresholds/provenance/preservation.json)
-retains the preceding checkpoint, navigation and registry versions.
+GitHub repository [lukasniebel/nonlocal_kinetic_KrylovSafonov](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov),
+branch `research/2026-12-11-kinetic-continuation`, parent
+`2cb76a3d78624fe4f4b9d41282243fbd6dadeb8a`. COMMIT_AND_PUSH via
+GitHub from a verified overlay because the target repository has
+no local checkout here. Use the commit containing this checkpoint
+for its identity. The [preservation map](research/2026-12-13-characterization/provenance/preservation.json)
+retains the prior checkpoint, navigation and layout registry versions.
+No changes to main or to the unrelated parent Git history.
 
 ## Exact target
 

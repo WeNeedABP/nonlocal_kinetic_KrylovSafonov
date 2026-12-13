@@ -1,0 +1,273 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={The limiting exponent at small scales}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}The limiting exponent}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+
+\newcommand{\va}{\mathrm{var}}
+\newcommand{\smo}{\mathsf S}
+\newcommand{\coef}{\mathcal C}
+\begin{document}
+\begin{center}
+{\color{ink}\LARGE\bfseries The limiting exponent at small scales}\\[5pt]
+{\large A scale inequality for the two-particle tests}\\[7pt]
+{\small 13 December 2026}
+\end{center}
+\begin{abstract}
+The logarithmic slope of the sharp kinetic modulus has a limit.
+We bound the two-start occupation test at the product of two scales
+by the product of the tests times a logarithmic factor with explicit
+coefficient. In particular, a sufficiently small upper bound on this
+one test at one scale certifies a positive exponent. We also get a
+limit for the terminal test capped by the forcing exponent.
+\end{abstract}
+
+\section{Statement}
+
+Use the original problem and the two companion papers [O, S].
+Put $\sigma=2s$, $p=1+\sigma$, $\theta=\sigma/p$ and
+$J(dw)=|w|^{-d-\sigma}dw$. Write $\omega(b)$ for the sharp
+Euclidean interior modulus at data norm one, and $\beta_*$ for
+the supremal H\"older exponent (zero if no positive exponent works).
+On whole phase space start at rest at $0,be_1$, at time zero.
+Use a common rule $k$ with $\lambda\le k\le\Lambda$, even in the
+velocity increment, for jump intensity $k J(dw)\,dt$ and
+$\dot X=V$. Write $D_k(b,t)$ for the full variation distance,
+of maximum two, of the phase laws at time $t$. Recall
+\[
+ N(b)=\sup_k\int_0^1 D_k(b,t)\,dt,\qquad
+ F(b)=\sup_k D_k(b,1).
+\]
+Take either the finite binary dyadic rules of [O] or all Borel
+annular rules with excess over $\lambda$ confined to a finite annulus
+away from zero for each rule. The suprema coincide by [O], Lemma 2.
+
+\begin{theorem}\label{main}
+With the explicit $\coef$ of Section~\ref{const} and $0<a,b<1$,
+\begin{equation}\label{sub}
+ N(ab)\le \coef(1+|\log a|)\,N(a) N(b).
+\end{equation}
+Consequently, writing $G(b)=\max\{b^\theta,F(b)\}$,
+\begin{align*}
+ \beta_*
+ &=\lim_{b\downarrow0}\frac{\log\omega(b)}{\log b}
+  =\lim_{b\downarrow0}\frac{\log N(b)}{\log b}
+  =\lim_{b\downarrow0}\frac{\log G(b)}{\log b}\\
+ &=\sup_{0<a<1}
+  \frac{\log\big(\coef(1+|\log a|)N(a)\big)}{\log a}.
+\end{align*}
+If $\coef(1+|\log a|)N(a)<1$ for a single $a$, the estimate
+holds at the positive exponent given by that quotient.
+\end{theorem}
+
+All logarithms are natural. A small value must bound the full
+supremum. Testing finitely many rules to obtain a small lower bound
+on $N$ does not certify regularity. The limiting exponent does not
+itself decide endpoint attainment, which is characterized in [S].
+
+\section{Constants and preliminary estimates}\label{const}
+
+Set $S_d=|\mathbb S^{d-1}|$ and
+\[
+ C_0=\Lambda S_d\left(\frac1\sigma+\frac4{2-\sigma}\right),\qquad
+ K=\max\{1,(4 C_0 3^\sigma)^{1/\sigma}\},\qquad
+ c_0=K^{-\theta},\qquad A=c_0^{-1}+4\lceil K\rceil.
+\]
+Counting large jumps and using the squared martingale maximal
+inequality below the cutoff gives
+$\Prob(\sup_{l\le t}|V_l-V_0|\ge r)\le C_0 t r^{-\sigma}$.
+Thus $N(a)\ge c_0 a^\theta$ for $0<a\le1$, by using the disjoint
+position balls of radius $a/3$ up to time $c_0 a^\theta$ as in [S].
+
+Let $\smo_r$ be the free semigroup with multiplier $\lambda$. For a
+common Borel $|q|\le1$ set
+$u(t,z)=\E^k_{t,z}\int_t^1 q(l,Z_l)\,dl$, zero at and after one.
+For $0<r\le1$ write $R_r(t)=u(t)-\smo_r u(t+r)$.
+The tube comparison in [S], Section 2, gives
+\begin{equation}\label{R}
+ \|R_r(t)\|_\infty\le A N(r^{1/\theta}).
+\end{equation}
+Indeed use spacing $r^{1/\theta}$ there with $m=\lceil K\rceil$,
+since each exit probability is bounded by $C_0 3^\sigma K^{-\sigma}
+\le1/4$. The cost $r$ of the omitted source is at most
+$c_0^{-1}N(r^{1/\theta})$.
+
+For the free estimates define
+\[
+ c=\lambda\left(\int_0^\infty(2\pi z^2)^{-d/2}
+                  e^{-1/(2z^2)}z^{-1-\sigma}dz\right)^{-1},
+ \quad M_j=2(4\sigma/c)^{j/\sigma}\Gamma(1+j/\sigma).
+\]
+For any unit direction $e$ and $\|\phi\|_\infty\le1$,
+\[
+ \|\partial_{x,e}\smo_l\phi\|_\infty\le C_1 l^{-1/\theta},\quad
+ \|\partial_{v,e}^2\smo_l\phi\|_\infty\le C_2 l^{-2/\sigma},
+ \qquad C_1=4M_1,\quad C_2=64M_2.
+\]
+Indeed use the Gaussian mixture in [S], Section 3, with Poisson
+intensity $c\,dt\,z^{-1-\sigma}dz$ for the scales. At unit time
+the smaller $m_*$ of the two largest scales in the first and last
+quarters (one from each quarter) has $\E m_*^{-j}\le M_j$ by the
+maximum distribution there. The conditional covariance is bounded
+below by $m_*^2 I/16$, since the two corresponding direction vectors
+$(1-t,1)$ give a sum of two outer products with determinant at least
+$1/4$ and trace at most four.
+
+The standard Gaussian first and second directional derivatives have
+$L^1$ norms at most one and two, respectively. At unit time an
+initial velocity derivative differentiates in direction $(e,e)$,
+of squared norm two. Transforming and scaling gives the stated
+constants. Pair the generator below $l^{1/\sigma}$ and use the
+supremum bound above it. This gives
+\[
+ \|L_{k-\lambda}\smo_l\phi\|_\infty\le C_3/l,\qquad
+ C_3=\Lambda S_d\left(\frac{C_2}{2(2-\sigma)}+\frac2\sigma\right),
+\]
+where $L_{k-\lambda}$ acts at any fixed clock and denotes just the
+excess generator. We use
+\[
+ D_* = C_1/c_0+C_3,\qquad
+ \coef=c_0^{-1}+A\big[1+D_*(1+\theta/\log 2)\big].
+\]
+
+\section{Proof of the scale inequality}
+
+Fix the starts at distance $ab$ and one annular rule $k$. Let
+$\eta_t$ be the signed difference of the two phase laws. Put
+$\tau=a^\theta$. Rescaling the initial interval to unit time
+takes the separation to $b$. Hence by variation contraction
+\begin{equation}\label{pre}
+ \int_0^\tau\|\eta_t\|_{\va}\,dt\le\tau N(b),\qquad
+ \|\eta_\tau\|_{\va}\le N(b).
+\end{equation}
+Another use of the same scaling, this time compressing the unit
+experiment to a prefix of length $\tau/r$, gives
+\begin{equation}\label{compress}
+ N(r^{1/\theta})\le (r/\tau) N(a),\qquad \tau\le r\le1 .
+\end{equation}
+Indeed the compressed spacing is $a$, and the rule can be extended
+arbitrarily to the remainder of the unit interval.
+
+For $\tau\le r\le1$ and bounded Borel $\phi$, we claim
+\begin{equation}\label{sm}
+ |\eta_\tau(\smo_r\phi)|
+ \le D_*\,(\tau/r) N(b)\|\phi\|_\infty .
+\end{equation}
+Use the backward free function $\smo_{r+\tau-t}\phi$. Its expectation
+is preserved between excess proposals conditional on their times.
+Telescoping through the proposals and compensating their accepted
+increments yields
+\[
+ \eta_\tau(\smo_r\phi)
+ =\eta_0(\smo_{r+\tau}\phi)
+  +\int_0^\tau \eta_t\big(L_{k(t)-\lambda}\smo_{r+\tau-t}\phi\big)\,dt .
+\]
+This identity needs no clock differentiability of $k$ or $\phi$.
+The proposal rate for each rule is finite, the increments use the
+pre-state, and deterministic times almost surely are not jumps.
+The integral is bounded by $C_3(\tau/r)N(b)\|\phi\|_\infty$
+using \eqref{pre}. The first term costs at most
+$C_1 ab r^{-1/\theta}\|\phi\|_\infty$. Here
+$a r^{-1/\theta}=(\tau/r)^{1/\theta}\le\tau/r$ and
+$b\le N(b)/c_0$, proving \eqref{sm}.
+
+For the difference of source expectations the prefix costs at most
+$\tau N(b)$ by \eqref{pre}. The remaining term is $\eta_\tau(u(\tau))$.
+Expand as in [S], Section 4,
+\[
+ u(\tau)=R_\tau(\tau)+
+ \sum_{j\ge0:\ r_j<1}\smo_{r_j} R_{r_j}(\tau+r_j),
+ \qquad r_j=2^j\tau .
+\]
+The unsmoothed term costs at most $A N(a)N(b)$ by
+\eqref{R} and \eqref{pre}. Each smoothed term costs at most
+\[
+ D_* \frac{\tau}{r_j} N(b)\, A N(r_j^{1/\theta})
+ \le D_* A N(a)N(b)
+\]
+by \eqref{sm} and \eqref{compress}. There are at most
+$1+\theta|\log a|/\log2$ such terms. Taking the supremum over
+$q$ and then $k$ proves \eqref{sub} by the occupation identity
+in [O].
+
+\section{Existence of the limits}
+
+Put $Q(a)=\coef(1+|\log a|)N(a)$ and
+$\delta(a)=\log Q(a)/\log a$. Fix $a$. Write any $0<h<1$
+as $a^n b$ with $a\le b<1$, $n\ge0$. Iteration gives
+\[
+ N(h)\le 2 Q(a)^n\le 2\max(1,a^{-\delta(a)}) h^{\delta(a)}.
+\]
+Since $N(h)\ge c_0 h^\theta$, necessarily $\delta(a)\le\theta$.
+This proves the assertion at every positive $\delta(a)$ by [S].
+It also gives
+\[
+ \liminf_{h\downarrow0}\frac{\log N(h)}{\log h}
+ \ \ge\ \sup_{0<a<1}\delta(a)
+ \ \ge\ \limsup_{h\downarrow0}\frac{\log N(h)}{\log h},
+\]
+since $\log(\coef(1+|\log h|))/\log h\to0$. The two-sided
+comparison in [S] identifies this common limit with the one for
+$\omega$ and hence with $\beta_*$.
+
+Finally $G(a)\le c_0^{-1}N(a)$ by contraction and the lower bound.
+If $\beta_*=\theta$, use also $G(a)\ge a^\theta$. Otherwise fix
+$L>1$. For starts at distance $a^L$, cut at time $a^{(L-1)\theta}$
+and rescale the prefix to unit time. Variation on the remaining
+interval is bounded by the variation at the cut, so
+\[
+ N(a^L)\le a^{(L-1)\theta}N(a)+F(a).
+\]
+The first term divided by $N(a^L)$ tends to zero by the limit just
+proved, since $(L-1)(\theta-\beta_*)>0$. Thus
+$G(a)\ge F(a)\ge N(a^L)/2$ for small $a$ and
+$\limsup_{a\downarrow0}\log G(a)/\log a\le L\beta_*$. Send
+$L\downarrow1$ to conclude.\hfill$\square$
+
+\medskip
+\noindent [O] \emph{A two-point test for kinetic H\"older estimates}.\\
+\relax [S] \emph{A sharp modulus from spatial starts at rest}.\\
+Both are companion manuscripts in this directory, 13 December 2026.
+\end{document}
