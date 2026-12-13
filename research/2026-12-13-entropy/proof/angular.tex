@@ -1,0 +1,399 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={The ratio two in every dimension}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}The ratio two in every dimension}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+
+\newcommand{\va}{\mathrm{var}}
+\newcommand{\mk}{\mathcal K}
+\newcommand{\meet}{\operatorname{ov}}
+\newcommand{\hh}{\mathcal H}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\sph}{\mathbb S}
+\newcommand{\PP}{\mathcal P}
+\begin{document}
+
+\newcommand{\ck}{\mathfrak c}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tr}{\operatorname{tr}}
+
+\begin{center}
+{\LARGE\bfseries\color{ink} The ratio two in every dimension}\\[6pt]
+{\large A Gaussian quadratic estimate and a split by jump size}\\[6pt]
+{\small 13 December 2026}
+\end{center}
+
+\begin{theorem}\label{result}
+Under the original hypotheses on the equation and solution in
+Theorem 1 of [C], replace its restriction on the ellipticity ratio
+$R=\Lambda/\lambda$ by
+\begin{equation}\label{goal}
+ R\le 1+\max\left\{\frac{1}{s(2-s)},\ \frac{4}{3+s},\
+                                      \frac{1000}{999}\right\}.
+\end{equation}
+Then the same interior Euclidean H\"older estimate holds. In
+particular $R=2$ works simultaneously in the sense of every
+dimension $d\ge1$ and every $0<s<1$. The exponent and constant
+may depend on $d,s,\lambda,\Lambda$.
+\end{theorem}
+
+The theorem concerns measurable kernels even at each sender with
+full exterior velocity values. The classical convention of [O],
+Section 1, is unchanged. We use [C] for the reduction to a Gaussian
+dissipation estimate and [U] for the unequal Gaussian split.
+The new estimate of the absolute first moment below saves enough
+in this split when used with different constants at small and
+large marks. The polynomial signs and scalar interval estimates
+in the proof have reproducible certificates.
+
+\section{Absolute values of Gaussian quadratics}
+
+\begin{lemma}\label{quad}
+If $g$ is standard Gaussian in any finite dimension and
+$Q(g)=a+g^\top M g$ with $M$ real symmetric, then
+\begin{equation}\label{quadbound}
+       \operatorname{Var}|Q|\ge\tfrac3{10}\operatorname{Var} Q .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Let $g'$ be an independent standard Gaussian and
+$g_\theta=g\cos\theta+g'\sin\theta$. For each fixed pair,
+\[
+            Q(g_\theta)=A+B\cos(2\theta-\phi),\qquad B\ge0 .
+\]
+Also $\E B^2=\operatorname{Var}Q$, since the expected angular
+mean square of the difference at angles separated by $\pi/2$
+equals both $2\E B^2$ and $2\operatorname{Var} Q$ by independence.
+
+For $p\ge0$ define
+\[
+ v(p)=2\,\E_\theta\min(p^2,\cos^2\theta),\quad
+ B_j(p)=a_j(p)^2/2,\qquad
+ a_j(p)=2\E_\theta |p+\cos\theta|\cos(j\theta),\quad j\ge1 ,
+\]
+where the angular average is uniform on the circle. Take
+$p=|A|/B$, omitting terms weighted by $B^2$ when $B=0$.
+By the same independent pair comparison for absolute values,
+\begin{equation}\label{angular1}
+                 \operatorname{Var}|Q|=\E B^2 v(p),
+\end{equation}
+using $(|x+y|-|x-y|)^2=4\min(x^2,y^2)$.
+For integers $j\ge1$ put
+\[
+ c_{nj}=2^{1-2n}\binom{2n}{n-j}
+\]
+with zero for $n<j$. There are nonnegative summable numbers $h_n$
+such that for all $j\ge1$
+\begin{equation}\label{angular2}
+                   \E B^2 B_j(p)=\sum_{n\ge1} h_n c_{nj}.
+\end{equation}
+Indeed the left side is the coefficient of $\cos(2j t)$ in
+$\E |Q(g)||Q(g_t)|$, by averaging also over a common rotation
+of the two inputs. The nonconstant Fourier coefficients of
+$|Q(g_\theta)|$ have amplitudes $B|a_j(p)|$ at frequencies $2j$.
+For the other expression expand $|Q|$ in orthonormal Gaussian
+Hermite polynomials and let $h_n$ be the squared norm at degree
+$2n$. Odd degrees vanish by evenness. Correlation $\cos t$ multiplies
+the term at degree $2n$ by $(\cos t)^{2n}$, whose coefficient is
+$c_{nj}$. To recall the argument, the generating functions
+$\exp(u\cdot g-|u|^2/2)$ at the two inputs have product expectation
+$\exp((u\cdot w)\cos t)$ for parameters $u,w$. Comparison of
+coefficients gives the diagonal correlation formula. Polynomials
+are dense since a square integrable function orthogonal to them
+has vanishing Gaussian-weighted Laplace transform by the entire
+power series and hence vanishing Fourier transform. Approximation
+in $L^2$ justifies the expansion, uniformly in $t$ by Cauchy--Schwarz.
+
+Consider the following eight rational numbers, all with denominator
+$10^5$. Their numerators in order are
+\begin{center}
+\small
+$-90291,\ 361150,\ -812593,\ -991705,\ 2450065,\ 3394255,\
+ -3467656,\ -5509710$.
+\end{center}
+Denote them by $b_j$. The two elementary checks below give
+\begin{equation}\label{dual}
+ \sum_{j=1}^8 b_j c_{nj}\le0 \quad(n\ge1),\qquad
+              v(p)+\sum_{j=1}^8 b_j B_j(p)\ge 3/10 \quad(p\ge0).
+\end{equation}
+Multiply the second inequality by $B^2$ and take expectation.
+The first inequality and \eqref{angular2} allow us to discard the
+sum. Now \eqref{angular1} gives \eqref{quadbound}.
+\end{proof}
+
+\para{Verification of \eqref{dual}}
+Dividing the first expression by
+$2^{1-2n}\binom{2n}n$ and clearing the denominator reduces its
+sign to that of
+\[
+ P(n)=\sum_{j=1}^8 10^5 b_j
+       \prod_{i=0}^{j-1}(n-i)\prod_{i=j}^7(n+1+i).
+\]
+Its maximum at integers 1 through 19 is $-4233600$, and all nine
+coefficients of $P(20+x)$ are negative by expansion.
+
+For $p\ge1$ the second expression is $1+b_1/2>3/10$.
+For $p=\sin t$, $0\le t\le\pi/2$, put $\theta_0=\pi/2+t$.
+Integrating on the two sides of $\theta_0$ gives
+\begin{align*}
+ v(p)&=\frac4\pi\left(\frac t2-\frac{p\cos t}2+
+                                p^2(\pi/2-t)\right),\qquad
+ a_1(p)=\frac2\pi(t+p\cos t),\\
+ a_j(p)&=\frac4\pi\left(\frac{p\sin(j\theta_0)}j+
+    \frac{\sin((j+1)\theta_0)}{2(j+1)}
+   +\frac{\sin((j-1)\theta_0)}{2(j-1)}\right),\qquad 2\le j\le8 .
+\end{align*}
+As functions of $t$, $|a_j|\le2$ by Cauchy--Schwarz and
+$|a_j'|\le4/\pi$, $|a_j''|\le8/\pi$ by differentiating
+$a_j'=4\cos t\sin(j\theta_0)/(j\pi)$. Also $|v''|\le8$.
+Consequently the absolute second derivative of the full
+expression is below 2000, using $\sum |b_j|<171$.
+At the 2049 nodes $t=i\pi/4096$, $0\le i\le2048$, its lower
+bound is $0.30073261770626$. Linear interpolation loses at most
+$2000(1.6/2048)^2/8$, proving the desired bound.
+
+The accompanying \texttt{code/rotation.py} does the two finite
+computations. For the latter use outward intervals with endpoints
+on the grid $10^{-14}\Z$. Enclose $\pi$ by
+$16\arctan(1/5)-4\arctan(1/239)$ using 18 terms of each
+alternating series and its next term. The identity follows by
+the tangent addition formula. For cosine and sine use the degree
+23 Taylor polynomials at zero and error at most
+$1.6^{24}/24!<10^{-14}$. Use the recurrence
+$h_{j+1}=-2p h_j-h_{j-1}$ for $h_j=\sin(j\theta_0)$ starting
+from zero and $\cos t$. The interval endpoints are rounded out
+after every product and reciprocal. No floating point values
+enter either inequality.
+
+\section{Projection onto centered quadratics}
+
+Use the notation of [U]. In particular $a=17/20$ in the
+covariance split, $U$ is the dimensionless squared velocity
+frequency at the maximizing covariance, $k_0=1/(4+4s)$ and
+$k<k_0$ will be chosen close to $k_0$. For the mark
+$w=\sqrt y\,g/r_v$ write $D_w=\delta_w m_+$ for the response.
+Use $c=7/10$ and $r(u)=cu/(1-c-u)$, $0\le u<1-c$.
+
+For fixed phase, clock and $y$, decompose $D_w$ orthogonally
+in $L^2(g)$ into its mean, centered Gaussian quadratic projection
+and remainder. If the norms of these pieces are $m,q,r_0$, then
+\begin{equation}\label{projection}
+       (\E_g|D_w|)^2\le m^2+(1-u)q^2+(1+r(u))r_0^2 .
+\end{equation}
+In fact the corresponding three norms $M,Q,R'$ of the sign
+function of $D_w$ satisfy $M^2+Q^2+(R')^2\le1$ and
+$M^2+Q^2/c\le1$. For the latter, test against arbitrary constants
+plus centered quadratics, using Lemma~\ref{quad} in the form
+$(\E|f|)^2\le(\E f)^2+c\operatorname{Var} f$ on this subspace
+and take the dual norm. Combine the two constraints with weight
+$cu/((1-u)(1-c))$ on the latter. The coefficients on $Q^2,(R')^2$
+are then $1/(1-u),1/(1+r(u))$, giving \eqref{projection} by
+weighted Cauchy--Schwarz.
+
+On a single Fourier mode the multiplier is
+$\cos(g\cdot v)-1$ with $|v|^2=2z$, $z=yU$. Its variance is
+$(1-e^{-2z})^2/2$. Its centered quadratic projection is
+$-e^{-z}((g\cdot v)^2-|v|^2)/2$ by Gaussian integration.
+Thus the squared quadratic and remainder norms are
+\[
+          Q(z)=2z^2e^{-2z},\qquad
+          T(z)=e^{-2z}(\cosh(2z)-1-2z^2).
+\]
+In particular $0\le T(z)\le (2/3)z^4$ by Taylor's theorem.
+By Plancherel in phase and the Gaussian factors in [U], the
+integrals of $q^2$ and $r_0^2$ over phase and clock are
+$\E e^{-aU}Q(yU)$ and $\E e^{-aU}T(yU)$, respectively.
+All projections commute with the phase transform, being fixed
+orthogonal projections in $g$.
+
+\section{Two sizes of marks}
+
+We need the improvement only for $7/10\le s<1$. Use [U],
+equations (1)--(4), and put
+\[
+ t_*=29/20,\qquad h=j=3/5,\qquad w_0=e^{-aj},\qquad
+ u_1=149/500,\quad u_2=3/20,\quad \delta=1/40 .
+\]
+In [U] (1) take the absolute first moment in $g$ before using
+Cauchy--Schwarz in $y$, clock and phase. This is permitted since
+$m_-$ does not depend on $g$. Bound the squared absolute first
+moment by the second moment as before against $y^{-1-s}dy$.
+Against $t_*y^{-2-s}dy$ use \eqref{projection}.
+
+\para{Using $u_2$ everywhere first}
+Define
+\[
+ d_s=\frac{2(2^s-1)}{s(1+s)}-1,\qquad
+ F_2=F-s2^s(u_2-r(u_2)d_s),\qquad
+ B=t_* F_2-\frac{aA}{1-aj},
+\]
+where $A=2-4^s/2$ and $F=2(4^s-1)/(1+s)$ are as in [U].
+One may replace $F$ by $F_2$ in [U] (1). Indeed
+\begin{align*}
+ \frac{s}{\Gamma(1-s)}\int_0^\infty Q(z)z^{-2-s}\,dz&=s2^s,\\
+ \frac{s}{\Gamma(1-s)}\int_0^\infty (Q(z)+T(z))z^{-2-s}\,dz
+ &=\frac{2^{1+s}(2^s-1)}{1+s}.
+\end{align*}
+The first integral is the Gamma integral. For the second write
+$(1-e^{-2z})^2/2$ as half the centered exponential remainder at
+$4z$ minus the remainder at $2z$, as in [U] Section 2. Substitution
+$z=yU$ gives the claim, including zero contribution when $U=0$.
+
+\para{Improving the small marks}
+Use $u_1$ on $y\le\delta$. Denote by $\E_*$ expectation tilted
+by $U/k$, and put $D=\E_* Ue^{-aU}$, $0<D\le\bar D$ from
+[U] (3). Write
+\begin{align*}
+ H(D)={}&2(u_1-u_2)\left(D-\frac{2(1-s)\delta}{2-s}\,
+                                      \frac34\right)\\
+ &\hspace{5mm}-(r(u_1)-r(u_2))\frac{2(1-s)\delta^2}{3(3-s)}
+                                      \frac{11}{5}.
+\end{align*}
+Before normalization, the additional saving in the integral
+against $y^{-2-s}dy$ is at least
+\[
+                        \frac{k\delta^{1-s}}{1-s}H(D).
+\]
+Indeed the gain is the integral of
+$\E e^{-aU}[(u_1-u_2)Q(yU)-(r(u_1)-r(u_2))T(yU)]$.
+Use $Q(z)\ge2z^2(1-2z)$, $T(z)\le(2/3)z^4$ and
+\[
+ \E_* U^2 e^{-aU}\le(2/(ae))^2<3/4,\qquad
+ \E_* U^3 e^{-aU}\le(3/(ae))^3<11/5 ,
+\]
+using $e>2.718$. Integrating the three powers of $y$ proves the
+bound. We may also keep $u_2$ throughout, so the better bound
+uses the positive part of $H(D)$.
+
+Recall $I=\Gamma(1-s)\E U^s/s$. Since $\Gamma(2-s)\le1$ by
+log convexity between 1 and 2, the improvement divided by $I$
+is at least
+$(k/\E U^s)s\delta^{1-s} H(D)$, even when $H(D)$ is negative.
+By [U] Sections 2--3 define
+\begin{align*}
+ X(D)&=\frac{w_0-aD}{1-aj},\qquad S(D)=D^s X(D)^{1-s},\\
+ Y(D)&=B S(D)-t_*s\delta^{1-s}H(D).
+\end{align*}
+When $B>0$ the improved upper bound replacing [U] (1)--(2) is
+\begin{equation}\label{master}
+ \left(1+\frac{2\int P_a\,d\nu}{I}\right)^2
+ \le E_0(1-a)^{-k}t_*^{-s}
+        \left[\frac{A w_0}{1-aj}+\frac{k}{\E U^s}Y(D)\right].
+\end{equation}
+Here the term $B S(D)$ uses
+$\E_* U^s e^{-aU}\le S(D)$ by the tangent inequality and
+H\"older as in [U] (4). We keep the actual $D$ until after
+subtracting the new saving.
+
+\section{Checking the constants and concluding the proof}
+
+Set $k=k_0$ in the scalar bounds. Write $g_*=\exp(0.423(1-s)
+-0.3(1-s)^2)$ and
+\[
+ E_*=\frac{1+s/k}{1+sk/18}
+       \prod_{n=1}^{16}\left(1-\frac{sk}{(n+s)(n+k)}\right).
+\]
+As in [U], $E_0\le E_*$, $1/\Gamma(1+s)\le g_*$.
+Here the omitted factors have total subtracted fractions at least
+$sk\sum_{n\ge17}(n+1)^{-2}\ge sk/18$, giving the denominator
+by $e^{-x}\le 1/(1+x)$. Use
+$\bar D=\tfrac{27}{50}(1-(1-6^{-k})/(5k))$ and
+$P_*=\min(s(2-s),(3+s)/4)$. On $7/10\le s\le1$ the checks give
+\begin{align}
+ B&>0,\quad \bar D>0,\quad X(\bar D)>0,\quad
+                 Y'(\bar D)>0,\quad Y(\bar D)>0,\notag\\
+ E_*(1-a)^{-k}t_*^{-s}
+ \left[\frac{A w_0}{1-aj}+k E_*g_*Y(\bar D)\right]
+            &<(1+2P_*)^2-0.021 .                         \label{finite}
+\end{align}
+Indeed \texttt{code/split.py} uses the outward arithmetic of [U]
+on each of the 3000 closed subintervals of width $1/10000$.
+Here $S'=S(s/D-a(1-s)/(w_0-aD))$. Split
+$\delta^{1-s}=(1/5)^{1-s}(1/8)^{1-s}$ to keep both arguments
+inside the certified log range. The least lower bound for the
+squared gap before subtracting $0.021$ is
+$2167702006394/10^{14}$. The check at $s=1$ concerns only the
+scalar formulas. See [U] for the Taylor tails, moment inequality
+and Gamma bounds used in this certificate.
+
+The function $Y$ is concave in $D$ on $[0,\bar D]$ since the
+weighted geometric mean is concave, $B>0$ and $H$ is affine.
+Thus $Y(D)\le Y(\bar D)$. Also $1/\E U^s\le E_0/\Gamma(1+s)$.
+The strict inequalities in \eqref{finite} persist for $k<k_0$
+sufficiently close at each fixed $s<1$. Inserting these bounds in
+\eqref{master} proves
+\[
+  \frac{\int P_a\,d\nu}{I}
+       \le \min(P_*,999/1000)-\varepsilon_s
+\]
+for some $\varepsilon_s>0$, since $P_*\le1$ and
+$9-(1+2\cdot0.999)^2<0.021$.
+
+For $s\le3/10$ the pairing result [P] already covers
+\eqref{goal}, since $6s/(4-s)$ is bounded above by $s(2-s)$,
+$(3+s)/4$ and $999/1000$ there. For $3/10\le s\le7/10$ use
+[U], since $s+1/5$ is bounded by those three quantities there.
+For the remaining orders the preceding strict dissipation
+estimate gives the negative jump contribution at contact, including
+equality in \eqref{goal}. Indeed its coefficient is bounded by a
+positive multiple of $(R-1)(\int P_a\,d\nu)/I-1$, strictly negative.
+This is the only replacement in the argument of [U], which applies
+[C] Sections 4--5 unchanged, in particular the uniformity in the
+proposal rate, the projection to recorded time and position and
+the application of [O]. This proves Theorem~\ref{result}.
+\hfill$\square$
+
+\section*{Sources}
+\noindent [U] \emph{Unequal Gaussian factors and a dimension-free
+range}, \texttt{newlower.md} in this directory. The remaining paths
+are under \texttt{research/}.\\
+\relax [C] \emph{A dimension-free order and contrast bound},\\
+\texttt{2026-12-13-explicit/proof/covariance.tex}.\\
+\relax [P] \emph{Pairing opposite translations},\\
+\texttt{2026-12-13-explicit/proof/pairing.tex}.\\
+\relax [O] \emph{A two-point test for kinetic H\"older estimates},\\
+\texttt{2026-12-13-characterization/proof/overlap.tex}.
+\end{document}

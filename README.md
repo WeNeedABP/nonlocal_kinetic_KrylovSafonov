@@ -1,56 +1,56 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**13 December 2026 · Every finite ellipticity ratio works close enough to one, at fixed dimension.**
-[Read the 20-page paper and parameter chart](research/2026-12-13-endpoint/proof/ranges.pdf),
-[checkpoint](checkpoint.md) or [source index](research/2026-12-13-endpoint/SOURCE_INDEX.md).
-The [original question](docs/research/TARGET.md) asks for interior Euclidean
-Hölder regularity of bounded classical solutions with measurable kernels
-even in each velocity increment. The unrestricted assertion is false.
+**13 December 2026 · A ratio above two at every order.**
+[Paper and parameter chart](research/2026-12-13-entropy/proof/paper.pdf) ·
+[Checkpoint](checkpoint.md) · [Source index](research/2026-12-13-entropy/SOURCE_INDEX.md)
 
-## A full interval of ratios
+The [original question](docs/research/TARGET.md) concerns interior Euclidean
+Hölder estimates for bounded classical solutions with measurable jump
+kernels even in each velocity increment. The unrestricted assertion is
+false. For each $d,s$ the good ratios are exactly $1\le R=\Lambda/\lambda<R_c(d,s)$
+by [the threshold theorem](research/2026-12-13-thresholds/proof/thresholds.tex).
+The exponent and constant may depend on the full tuple.
 
-Write $R=\Lambda/\lambda$, $D=2d+1$. The [new theorem](research/2026-12-13-endpoint/proof/endpoint.tex)
-proves
+## Two explicit results
 
-$$
- 0<1-s\le\frac{10^{-22}}{2D^2(\log D)^3}
- \quad\Longrightarrow\quad R_c(d,s)=+\infty .
-$$
-
-The order interval is independent of the ratio. The exponent and constant
-may depend on the full tuple. The very small width is sufficient. A positive
-matrix measure from the jumps controls how often an adaptive cell can carry
-too much mass. The proof uses the [position projection](research/2026-12-13-explicit/proof/directional.tex)
-and [two-particle criterion](research/2026-12-13-characterization/proof/overlap.tex).
-
-## Practical bounds
-
-The estimate also holds, including equality, if
+The [linear test](research/2026-12-13-entropy/proof/linear.tex) proves
+the estimate in every dimension if either
 
 $$
- R\le\max\left\{\frac56+\frac{2}{3s},\ \frac34+\frac1{3d(1-s)}\right\}.
+ s(2R-3)\le1 \qquad\text{or}\qquad R\le2+\frac1{600}.
 $$
 
-The [first branch](research/2026-12-13-explicit/proof/pairing.tex) and
-the [new addendum](research/2026-12-13-endpoint/proof/clean.tex) give
-every order for $R\le3/2+8/(27d)$. The precise crossing covers $1.80705$
-in dimension one. The [moving covariance argument](research/2026-12-13-endpoint/proof/gramian.md)
-also gives $d(1-s)(57R-20)\le20$ and a stronger unrounded criterion.
-See the [reviews and correction](research/2026-12-13-endpoint/audits/author_review.md).
+The proof uses [unequal Gaussian factors](research/2026-12-13-entropy/proof/newlower.md)
+and a [variance bound for absolute Gaussian quadratics](research/2026-12-13-entropy/proof/angular.tex).
+With the earlier [high-order bound](research/2026-12-13-endpoint/proof/clean.tex)
+this covers every order through $2+2/(15d)$. The exact crossing
+on page 2 covers $2.15545$ in dimension one and $2.04685$ in dimension three.
+
+Independently the [entropy theorem](research/2026-12-13-entropy/proof/entropy.tex)
+proves, with $D=2d+1$,
+
+$$
+ 0<(1-s)D\log D\le10^{-8}\quad\Longrightarrow\quad R_c(d,s)=+\infty .
+$$
+
+A logarithmic Gaussian comparison controls excess mass across many scales,
+improving the earlier sufficient width from order $1/(D^2\log^3 D)$
+to order $1/(D\log D)$. The interval is independent of the ratio.
+See the [audits and exact checks](research/2026-12-13-entropy/audits/author_review.md).
 
 ## What remains open
 
-By [the threshold theorem](research/2026-12-13-thresholds/proof/thresholds.tex)
-the good ratios are exactly $1\le R<R_c(d,s)$. The exact common-mass
-test still optimizes over particle rules. The [counterexamples](research/2026-12-13-order-transition/proof/order_transition.pdf)
-cover any compact subinterval of $(0,3/4)$ for sufficiently large fixed
-$d,R$. The largest all-ratios interval and the numerical boundary in
-general are unknown. The bad set at fixed $d,R$ need not touch either
-endpoint. Whether it must be connected remains open.
+The [counterexamples](research/2026-12-13-order-transition/proof/order_transition.pdf)
+cover any compact interval inside $(0,3/4)$ for sufficiently large fixed
+$d,R$. The [exact two-particle test](research/2026-12-13-characterization/proof/overlap.tex)
+optimizes common mass over rules. The explicit numerical boundary, the
+largest all-ratios interval and connectedness of the failure set at
+fixed $d,R$ remain open.
 
-Next try an entropy bound for the whole distribution of child masses,
-in place of discarding every unusually dense cell. For connectedness,
-compare three separately optimized common masses. The
-[single profile](research/2026-12-13-characterization/notes/connected.md)
+Next try to charge the cost of the logarithmic comparison to the
+matrix changes at each intermediate scale. The current proof charges
+the full discrepancy over an interval of logarithmic length of order
+$\log D$. For connectedness, compare three separately optimized rules.
+A [single shrinking profile](research/2026-12-13-characterization/notes/connected.md)
 and [direct interpolation](research/2026-12-13-thresholds/notes/interpolation.md)
-approaches fail to transfer the required gaps.
+do not transfer the required gaps.

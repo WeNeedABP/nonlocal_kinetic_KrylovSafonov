@@ -1,0 +1,6 @@
+Power 3 / 4. Bernstein leaves and maximum depth (3, 2)
+Power 4 / 4. Bernstein leaves and maximum depth (4, 3)
+Part 0 squared slack 20095625043346 / 100000000000000 at 2500 / 10000
+Part 1 squared slack 5859654983444 / 100000000000000 at 7499 / 10000
+Part 2 squared slack 2483098810700 / 100000000000000 at 7649 / 10000
+Part 3 squared slack 2052128703201 / 100000000000000 at 9309 / 10000
