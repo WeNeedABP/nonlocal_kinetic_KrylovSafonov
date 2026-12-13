@@ -1,11 +1,11 @@
-# Research checkpoint · a ratio above two at every order · 13 December 2026
+# Research checkpoint · Failure in every dimension · 13 December 2026
 
-**PROVED** for the sufficient conditions below. **DISPROVED** for the
-original unrestricted assertion. **OPEN** for an explicit sharp boundary,
-the largest all-ratios interval and connectedness of the failure set.
-Read the [23-page paper and chart](research/2026-12-13-entropy/proof/paper.pdf),
-[reviews](research/2026-12-13-entropy/audits/author_review.md) and
-[source index](research/2026-12-13-entropy/SOURCE_INDEX.md).
+**DISPROVED** for the unrestricted question. **PROVED** for the
+sufficient regions below. **OPEN** for a sharp explicit boundary,
+the largest all-ratios interval and connectedness.
+[41-page paper with guide](research/2026-12-13-order2/proof/paper.pdf) ·
+[Audit record](research/2026-12-13-order2/audits/author_review.md) ·
+[Source index](research/2026-12-13-order2/SOURCE_INDEX.md)
 
 ## Precise setting
 
@@ -28,20 +28,33 @@ Fix $d\ge1$, $0<s<1$ and $R=\Lambda/\lambda$. By
 holds exactly when $1\le R<R_c(d,s)$. A finite critical ratio itself
 fails. $R_c$ is lower semicontinuous in $s$ and nonincreasing in $d$.
 
-* **L.** The [new linear test](research/2026-12-13-entropy/proof/linear.tex)
-  proves the estimate in every dimension when $s(2R-3)\le1$ or
-  $R\le2+1/600$. Both include equality.
-* **E.** Put $D=2d+1$. The [new entropy theorem](research/2026-12-13-entropy/proof/entropy.tex)
-  proves $R_c(d,s)=\infty$ when $(1-s)D\log D\le10^{-8}$. This
-  improves the [previous width](research/2026-12-13-endpoint/proof/endpoint.tex)
-  by a factor $2\cdot10^{14}D(\log D)^2$. It still gives a very
-  narrow interval. At fixed dimension, even arbitrary growth of
-  finite $R(s)$ is allowed sufficiently near one. This also works
-  eventually if dimension varies with $(1-s)D\log D\to0$.
-  The exponent and constant always depend on the fixed tuple.
-* **Combination.** Together with [pairing](research/2026-12-13-explicit/proof/pairing.tex)
-  and [the previous high-order test](research/2026-12-13-endpoint/proof/clean.tex),
-  L gives the following explicit closed sufficient range.
+* **A, F.** In **every dimension** $R_c(d,s)<\infty$ on
+  $0<s<8/(5+\sqrt{89})$. The [main proof](research/2026-12-13-order2/proof/recovery.tex)
+  reaches $10/19$ and the [two-time argument](research/2026-12-13-order2/proof/forecast.md)
+  gives the extension. One finite contrast works on each compact
+  subinterval for every $d\ge1$, for example on $[1/4,11/20]$.
+  At every larger contrast there are bounded whole-space classical
+  solutions with $h=0$, values in $[0,1]$ and interior pairs at
+  vanishing separation with a gap at least $1/2$.
+* **R.** At $d\ge2$ the [restart theorem](research/2026-12-13-order2/proof/restarts.md)
+  gives failure for $s<(5d-1)/(6d+2)$ at all sufficiently large
+  ratios, uniformly on compact subintervals inside this range at
+  fixed $d$. The upper endpoints $9/14,7/10,19/26,\ldots$ increase
+  to $5/6$. Thus every compact order interval inside $(0,5/6)$
+  works with sufficiently large fixed $d,R$.
+* **U, G.** The sufficient contrasts obey
+  $\log R_c(d,s)\le Cs^{-4}\log(2/s)$ for every dimension through
+  $11/20$ by [U](research/2026-12-13-order2/proof/uniform.md)
+  and F. For $d\ge2$ we have $\log R_c(d,s)\le Cs^{-2}$ through
+  $3/5$ by [G](research/2026-12-13-order2/proof/growth.md).
+  The constants are absolute and have not been evaluated.
+* **H.** Every finite ratio works if
+  $d(1-s)\log(\max(32,2d+1))\le1/4000$ by
+  [four-level comparison](research/2026-12-13-order2/proof/entropy2.md).
+  This strengthens the [previous entropy bound](research/2026-12-13-entropy/proof/entropy.tex).
+  The exponent and constant may depend on the tuple.
+* **L.** The [previous tests](research/2026-12-13-entropy/proof/paper.pdf)
+  include the following closed sufficient range.
 
 $$
  R\le\max\left\{\frac56+\frac{2}{3s},\ \frac32+\frac1{2s},\
@@ -65,103 +78,109 @@ order zero is asserted. For large ratios keep also the earlier
 [moving covariance](research/2026-12-13-endpoint/proof/gramian.md)
 condition $d(1-s)(57R-20)\le20$ and its unrounded variant (14).
 
-## Mechanisms and dependencies
+## Mechanisms
 
-L uses a maximizing Gaussian covariance from the
-[covariance proof](research/2026-12-13-explicit/proof/covariance.tex).
-[Part I](research/2026-12-13-entropy/proof/newlower.md) assigns the
-larger covariance to the second difference and the smaller one to
-the sender. [Part II](research/2026-12-13-entropy/proof/angular.tex)
-proves $\mathrm{Var}|Q|\ge0.3\,\mathrm{Var}Q$ for a constant plus
-a homogeneous quadratic of a standard Gaussian by comparing angular
-and Hermite coefficients. This saves energy on the centered quadratic
-projection of the response. In L a tangent cancels the remaining
-moment at low orders. At high orders two contact inequalities bound
-tilted moments of orders $3/4$ and $1$. They keep the small-mark
-saving affine in the last moment before its upper bound is inserted.
-The 7500-cell [certificate](research/2026-12-13-entropy/code/linear.py)
-and [independent verifier](research/2026-12-13-entropy/code/linear_independent.py)
-both give strict slack at the scalar limit. The actual covariance
-exponent is then chosen strictly below $1/(4+4s)$ at the fixed order.
+The counterexamples use independent lattice offsets for two starting
+points. Recovery forecasts restore the position target. Its time
+lies on a grid so that the following affine trajectory satisfies
+a common congruence regardless of the hidden restart time.
+Correction lists and true tests are charged at their separate
+information costs. In one dimension a short string of erased
+levels can nearly saturate the risk exponent. An overlap inequality
+in A §5 gives a strict saving. The exponent must dominate the
+total proposal rate. The conversion to smooth whole-space examples
+in A §8 projects predictable excess densities onto the stopped
+occupation measures before using a single kernel.
 
-E works independently. A positive matrix measure on the small jump
-segments is compared with occupation in adaptive cells. A regularized
-determinant controls the total squared discrepancy of matrix square
-roots, including the missing trace from null cells. A quadratic
-infimum applied to the logarithm of a Gaussian evolution gives a
-simultaneous test for the full positive log density ratio. Conditional
-entropy loss per level is at most $8+40L G_j$, with $L=1024\log D$
-in E and $G_j$ as in §3. Summing yields the phase estimate with
-loss $3/4$ at some integrability strictly above one.
+H compares matrix measures and occupation across four nested
+partitions. The normalized entropy loss is below $0.358$ before
+exceptional levels. The resulting phase bound and velocity
+averaging imply overlap by the positive-limit argument of the
+[directional proof](research/2026-12-13-explicit/proof/directional.tex)
+§§6–7 and [O](research/2026-12-13-characterization/proof/overlap.tex).
+O uses the common mass of observations $(U,X_U)$ with $U$
+independent uniform on $[1,2]$, starts $(0,0),(e_1,0)$ and one
+common Borel rule. Its criterion is exact but still requires
+optimization over rules.
 
-Both arguments use velocity averaging and positivity of limiting
-position observations. See [directional proof](research/2026-12-13-explicit/proof/directional.tex)
-§§6–7 and [O](research/2026-12-13-characterization/proof/overlap.tex)
-Theorem 1. The uniform lower bound required by O is on common mass
-of the laws of $(U,X_U)$, starts $(0,0),(e_1,0)$, one common
-Borel rule, $U$ independent uniform on $[1,2]$. Annular restrictions
-on excess noise apply to this test only. The exact optimization
-and the optimal modulus are in [the characterization](research/2026-12-13-characterization/proof/characterization.pdf).
-
-## Open obligations and next action
+## What the shape results decide
 
 Failure requires $x=R-2>1/600$, $d>(4+2/x)/(15+12x)$ and
 
 $$
  \max\left\{\frac4{6R-5},\frac1{2R-3}\right\}<s<
  1-\max\left\{\frac4{3d(4R-3)},\frac{20}{d(57R-20)},
-                    \frac{10^{-8}}{D\log D}\right\}.
+                    \frac1{4000d\log(\max(32,2d+1))}\right\}.
 $$
 
-These are necessary restrictions only. The [known counterexamples](research/2026-12-13-order-transition/proof/order_transition.pdf)
-give failure throughout any compact interval in $(0,3/4)$ at
-sufficiently large fixed $d,R$. An order threshold with only one
-transition cannot hold in general. The bad set is compactly contained
-in $(0,1)$ for each fixed $d,R$, and may be empty. Its connectedness
-is open. To prove it in general, it would suffice to show
-$R_c(d,s_2)\le\max(R_c(d,s_1),R_c(d,s_3))$ whenever
-$s_1<s_2<s_3$. This requires comparing separately optimized tests.
-Neither [shrinking one profile](research/2026-12-13-characterization/notes/connected.md)
-nor [interpolation of a fixed residual](research/2026-12-13-thresholds/notes/interpolation.md)
-transfers the needed gap.
+For each $d$ the minimum of $R_c(d,\cdot)$ is now known to be
+finite and attained. Indeed, by A a sublevel set is nonempty, by
+the restrictions it stays away from both endpoints, and by T it is
+closed. For every sufficiently large $R$ the bad set contains
+$[1/4,11/20]$. The component containing $1/2$ grows by inclusion as
+$R$ increases. Its left endpoint tends to zero and is at most
+$C(\log\log R/\log R)^{1/4}$ by U, or $C/\sqrt{\log R}$ in
+dimension at least two by G. Its limiting right endpoint is at
+least the sufficient open endpoint in F or R respectively.
+See the deductions on page 2 of the paper.
 
-Next split the duration integral of E §5 into dyadic pieces and
-allow the comparison matrix to be updated on each corresponding
-intermediate partition. The desired bound is a constant times the
-sum of the intermediate determinant losses, plus a summable cost
-for changes of matrix and cutoffs. The current bound pays order
-$L$ times the entire discrepancy. Closing the new estimate and
-tracking the exceptional levels would target a width of order
-$1/d$ without the logarithm. A distinct route is to sharpen L by
-optimizing the source moment $H(-a)$ jointly with the two tilted
-moments under all contact constraints. A valid joint majorant has
-to hold for all $U\ge0$, including the large positive tail. Neither
-route alone establishes sharpness.
+## Open obligations and next action
+
+The sufficient cuts are not known sharp. An explicit value of
+$R_c$, the largest all-ratios region and connectedness are open.
+At each $d$ connectedness for every contrast is equivalent to
+
+$$
+ R_c(d,s_2)\le\max\{R_c(d,s_1),R_c(d,s_3)\}
+                \quad(0<s_1<s_2<s_3<1).
+$$
+
+For a direct test let $p_N(s)$ be O's infimum of observed common
+mass with excess restricted to $1/N\le |w|\le N$, all other
+parameters fixed. It decreases to the exact infimum. Starting
+from independent near minimizers for $s_1,s_3$, seek
+$p_{N'}(s_2)\le C(p_N(s_1)+p_N(s_3))^\delta+o_N(1)$ with
+$N'\to\infty$, $\delta>0$ and constants independent of the
+rules. A first concrete test is to write the one-step backward
+operators on a dyadic annulus and check whether the interpolated
+radial weights preserve an upper bound for the minimum over
+the two coupled value functions. The transport time change
+must be included, and a factor multiplying at each annulus
+would not suffice. Neither
+[shrinking a single profile](research/2026-12-13-characterization/notes/connected.md)
+nor [fixed residual interpolation](research/2026-12-13-thresholds/notes/interpolation.md)
+supplies this comparison.
+
+Alternatively try to remove the logarithm in H by updating the
+comparison matrix on each dyadic subinterval of the duration
+integral. Charge each interval to its own determinant drop,
+including the costs of changing cutoff and matrix. The restricted
+[tracking obstruction](research/2026-12-13-order2/notes/lattices2.md)
+does not exclude different codes beyond $5/6$.
 
 ## Audit and execution
 
-Three reviews of E, two of Part I, three of Part II and two of L
-found no gap within their scopes. These are separate written AI
-reviews with reproducible exact calculations, without external peer
-review or formal verification. All reviewers have returned.
-[Review map](research/2026-12-13-entropy/audits/author_review.md) ·
-[Final packet](research/2026-12-13-entropy/audit_packet.md)
+The [review map](research/2026-12-13-order2/audits/author_review.md)
+records separate written AI reviews, their scopes, and the unused
+clock correction to R. All reviewers have returned. The
+[packet](research/2026-12-13-order2/audit_packet.md) pins the sources.
+No formal verification or external peer review is claimed.
 
 The original AUTO window ran from the observed start on 11 December
 2026 at 22:19:42 UTC with fixed deadline 12 December 08:19:42 UTC.
 It closed early with the general disproof. The current interactive
-continuation began 13 December 2026 at 18:25:19 UTC (19:25:19 CET)
-without renewing that window. At 19:05:40 UTC, 40 min 21 s into this
-continuation, the new sufficient theorems and their reviews were
-complete. This is the mathematical handoff for the broader open
-characterization. Publication and repository checks follow.
+continuation began 13 December 2026 at 19:47:56 UTC (20:47:56 CET)
+without renewing that window. At 20:41:36 UTC, 53 min 40 s into
+the continuation, the new sufficient theorems and their reviews
+were complete. This is the mathematical handoff for the open
+sharp characterization. Publication and repository checks follow.
 
 GitHub [lukasniebel/nonlocal_kinetic_KrylovSafonov](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov),
 branch `research/2026-12-11-kinetic-continuation`, parent
-`9ef3b2e821203e216ba2b0467b9c9c057f9d8aa6`. COMMIT_AND_PUSH through
+`0529f0f840e8b85d7fcc3bcd988fc65506f6a13c`. COMMIT_AND_PUSH through
 GitHub on a verified overlay of that parent, without a local checkout
 of this target. The commit containing this record identifies the
-publication. The [preservation map](research/2026-12-13-entropy/provenance/preservation.json)
+publication. The [preservation map](research/2026-12-13-order2/provenance/preservation.json)
 retains all four previous versions of changed existing files.
 
 ## Exact target

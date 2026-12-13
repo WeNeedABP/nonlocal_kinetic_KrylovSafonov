@@ -1,0 +1,63 @@
+# Independent whole-proof audit of aligned restarts
+
+**Verdict — NO_GAP_FOUND for revision 2**, blob 2b765e1f45662e89b73cc4a68959327d923aedb9. The original version had a gap in the treatment of unused clock points. I checked the correction against that failure and rechecked the conclusion using the amended deletion rule.
+
+## Scope and evidence
+
+I read the candidate and its dependencies from disk, checked the target between the launch and audit packet delimiters for equality, and independently computed the following Git blob identifiers from the bytes. All paths apart from the launch are relative to research/.
+
+| Source | Blob |
+| --- | --- |
+| work/gates/launch_message.txt | 524f80602f92cc3a7529e4dff5a6d3a849de0c50 |
+| 2026-12-13-order2/versions/restarts_v1.md | 6893481e67b82f64da089d8b5e6f60a5be580240 |
+| 2026-12-13-order2/proof/restarts.md | 2b765e1f45662e89b73cc4a68959327d923aedb9 |
+| [W] 2026-12-13-order2/proof/explicit2.md | 7f9c3cd2ea79e80418011b92aad463e37a73badc |
+| [S] 2026-12-13-order2/proof/startup2.md | d02700501ad960e2e60c42d6264a67a5de4bf81b |
+| [Q] 2026-12-13-order-transition/proof/order_transition.tex | 7e6828d4ecdc0f6866e06e81a1bce8cfe9a8d77b |
+| 2026-12-13-order-transition/notes/periodic_resets.md | f7d8490f95f6dac9855a2070d7436ba6f85fa1aa |
+
+The audit packet initially specified revision 1. I compared the entire revised file to the preserved version. Only the start of §5 changed. The SHA-256 of revision 2 is 63e0d6d7e8dedbc8c077575844ac29622c9636aee878f67df9133a6619b7ee17. This review uses the construction and estimates from [S] and [W] with the new parameters and schedule. It does not rely on their theorem ranges extending to the new cases.
+
+## Failed argument in revision 1 and its repair
+
+A first-$m$ potential coarse point can make the next finer segment a recovery even when it sends no jump. For example, take $i=j-B$, $n=j+1$ and $t$ in the first cell of a noninitial $j$ segment, about $H\tau_{j+1}/2$ after its start. An unused point from $i$ on this axis about $H\tau_{j+1}$ before $t$ is in the preceding segment. It has length $B+1$ and last index $j+1$. It escapes both the short charge and the actual long list. The observation is well past $4H\tau_{j+4}$ from the latest cell start. The source slot can be inactive with the other points outside the relevant age range. All the time inequalities can hold strictly. Thus the original claim that the preceding segment was free of triggers did not follow.
+
+Revision 2 erases the last four affected indices for **every** long point. Since $Z$ counts all potential long lengths, this costs at most $4dZ/B$ pairs. At a surviving index $j$ of any such point we have $e\ge j+4$. Its age is at most $2H\tau_{j+4}$. Excluding the initial $4H\tau_{j+4}$ of the observed cell places this point strictly after its slot, since $\zeta\tau_j<2H\tau_{j+4}$. This rules out even an unused long trigger in the preceding segment. Only actual marks need a mesh entry. If there are $N$ of them then $\sum_j\sum_{e\ge j} r_e/r_j\le 2N$ with multiplicity, so rounding deletions cost at most $2dZ/B$ pairs. The full debit fits $6dT_0Z/B\le\rho Z$. No new moment or list price is necessary.
+
+## Parameter arithmetic and predictability
+
+The range gives $(5d-1)P>3d+1$. At the limiting $P$, $2P-1-1/d$ is $(d-1)^2/[d(5d-1)]$. At the proposed limiting choices the margin $dT_0-(d+1)P$ is $(5d-1)P-3d-1$ below one and $(d-1)(P+1)$ above. Lowering $\ell_0$ opens the gap between $\ell_0$ and $P-1/2+\ell_0/2$. One can take $1/d<\beta<0.55$, $\ell_0-\gamma>\beta$, $a-\chi>\ell_0$ and $\delta<P$ with all other stated margins strict. The interval from $1/(dT_0)$ to the minimum of $1,\beta/T_0,1/((d+1)P)$ is open and nonempty. Choosing $\kappa$ inside leaves room for $q>1$ near one and small positive $\omega,\varepsilon,\rho$. Choosing $B$ after these choices absorbs both the mesh overhead and the peak proposal rate. Finite subcovers preserve margins on a compact interval. One fixes $b$ before sending $n$ to infinity.
+
+Revealing unused signs at cell end determines the next segment without revealing its own signs. Triggering depends on the first $m$ points even in inactive slots. No path state or success at a coarser level is consulted to decide a trigger. With only the design conditioned upon, each accepted ring has a predictable request, a fresh fair sign and even jitter. All actual marks have size at most $3r_i$. The active rate is at most $C(b)b^n$. Summing the level densities over $3r_i\ge |w|$ yields both bounds $C(b)|w|^{-d-\sigma}$ and $C(b)r_n^{-d-\sigma}$. The maximal velocity estimate follows from $\sum_i b^{(1-2P)i}<\infty$ and the square-integrable compensated background.
+
+## Concentration and joint law
+
+A block of length $H\tau_i$ can meet at most two slots at each of the $B$ relevant coarser levels on its axis. At most $1+2Bm$ recovery segments are needed for initialization and these triggers. Each including its possible subsequent reset costs $O((\log b)^2)$ in normalized squares. Charge every further recovery to a distinct long-run array of the preceding segment. Adding the line cap bound through the first plus from that same array gives one variable per regular array, independent across arrays, of size $O((\log b)^2)$ and mean $O((\log b)^2 b^{-a+\chi})$. Counting even unused arrays works since $H b^{-a+\chi}=o(1)$. This domination avoids conditioning the jump law on the realized schedule.
+
+I checked overlapping exit tests by choosing one cell, coordinate and exit sign at each prescribed failing level. The stopped signed sum has predictable weights including the exit jumps, with even cutoff of the background. Symmetry and $e^{-x^2/2}\cosh x\le1$ give the [S] exponential bound with the optional sum of squared jumps. By geometric growth the square of the sum of active absolute weights costs a constant times their squared sum. Charging each entire intersecting finer block gives mean per selected cell
+$$
+ O((\log b)^3 b^{2\delta+1-2P-\ell_0}+\lambda_0 b^{2\delta+1-2P}).
+$$
+An individual random array or background mark contributes at most $O((\log b)^2 b^{2\delta-2P})$ across all selected cells. These bounds vanish by fixed powers, allowing the independent array moments and Poisson formula at a squared logarithmic parameter. Cauchy–Schwarz then gives the simultaneous exit bound with any prescribed logarithmic coefficient. The cell and sign union and the subset expansion in [W] apply. Taking twice the exponents separately for clock shortages and disturbance failures suffices for their sum without independence.
+
+Averaging over shifts gives $\Pr(L_i'\ge p)\le C(\log b)K b^{-p}$ because a qualifying short point must lie in the last $2K\tau_{i+p}$. The first-segment indicator is independent of the other two charges jointly by the uniform cell index and identical full clocks on the extended grids. The latest-cell delay and $L_i'$ can be dependent. With the extra indicator, the exponent for $p\le3$ is at most $\ell_0-4+4\beta<0$, and for $p\ge4$ at most $\gamma-4+5\beta<0$ with successive decrement $1-\beta$. The charge without this indicator uses $\beta+\gamma<1$.
+
+Conditional on shifts and all clocks, only own regular arrays enter the random schedule of each pair. Its mean number of recoveries is $O(\log b)$ before inspecting those arrays. The refining arrays are independent of the schedule. The all-negative cost, two-segment long-run cost and refining cost together are $o(b^{-\beta})$ per pair. The conditional product over pairs is valid even when their coarser clocks are shared. Integrate these signs first. Conditional on shifts, long and short classifications use disjoint Poisson regions. The long moment uses the peak rate and $(1-z_*)B>L+5$, uniformly after conditioning on short points. The short background is independent of the grid and proposal variables and is paid by $D_*$. This proves the joint moment via the stated Hölder split without conditioning it on clock success, paths or exits.
+
+## Tracking, list tests and risk
+
+The first segment is excluded. A short same-axis coarse jump anywhere in the block has $j-i\le B$. If in the current or preceding segment, its age is at most $2K\tau_j$ and the corresponding source charge erases the pair. Earlier such jumps force a subsequent recovery, as do earlier excessive regular runs. Together with the corrected long-point argument, this ensures a regular current segment and a last recovery free of interfering coarse jumps through the subsequent tracking interval after subtraction. Short background marks are excluded. Other-axis coarser jitter and all same-level jitter cost $o(\xi r_j)$ by the cap on counts and choice of $F$. The [S] disturbance estimate controls all intervening realized increments, including random subintervals.
+
+The initial forecast can start from arbitrary data because the nearest correction is below $2r_j$. Passing from distance $2f$ to $f$ in cell units yields an external forecast error $O(f^2\xi\ell_j)$ by integration by parts. Refining corrections fit since $b^{a-\gamma-\chi}K\xi=o(1)$. At the velocity success the pre-state is within $r_j/2$ of the chosen velocity. Comparing backwards through at most $m$ bounded changes costs $O(m\zeta\ell_j)$ in position, so even observation in the first reset cell after its slot is valid. Subsequent line requests are $O(2^k\xi r_j)$ and fit both cap branches. The next boundary position depends only on fresh disturbances after success. The outgoing velocity error is bounded by twice the entering position error in normalized units plus $O(\xi)$, closing the induction independently of the number of cells.
+
+The mesh errors in [S] sum to less than $\theta/10$ on retained levels for both variables. The corrected velocity recovers the exact lattice point $V_*$. Since $T-u=\nu K\tau_j$ and $V_*/r_j-D$ is integral, the translation $\nu D$ cancels in $X_*-(T-u)V_*$. The test therefore uses the block start and never multiplies a velocity error by the block length. The true list attains the [W] lower bound, with the empty option covering overlong lists of negative score.
+
+For every fixed list the other label retains independent uniform offsets. Conditioning on its velocity offset first gives passing probability at most $4\theta^2/K$ per eligible pair. The finite maximum is Borel. Summing the exponential score before maximizing costs at most $5^{dn}\exp(o_b(1)(n+1))$, since each index has a convergent series of entry weights bounded using $(d+1)(a+5)<\varepsilon B/2$. The true score is nonnegative, so the conditional Markov bound can use exponent $\kappa$. The strict margin $\kappa dT_0(1-\omega)>1$ pays even the factor $C(b)b^n$ on integrated decoder errors. The terminal error is included separately when selecting a common deterministic design.
+
+## Transfer and exact claim
+
+The early stop at displacement $b^{-\omega n/2}/3$ has probability $O(C(b)b^{-\omega n})$. The proximity rule is correct on early stopped occupation. The Radon–Nikodym projection in [S] preserves predictable generator **expectations** against bounded tests, along with evenness, support, pointwise bounds and integrated rate after null-row repairs. This suffices for the comparison with the selected row. The error on late occupation is bounded by twice the rate bound times the integrated misclassification probability.
+
+Since $d>\sigma$, cutting at $r_n^2$ loses at most $C(b)r_n^{d-\sigma}$. The remaining joint mark and occupation measure is finite. Bounded smooth annular approximants and a common smooth terminal approximation are valid for singular phase laws. In [Q] §7 the shear sends jumps to $(-sw,w)$. The small-mark second difference and finite large tail give the background generator bound with two spare derivatives. At each stage the smooth annular operator is bounded on every stated spatial norm. The factorial expansion and backward derivative yield the classical solution. Thinning gives its range. The stopped comparison uses bounded transformed derivatives and bounded increments for the full tail, so it requires no tail first moment. The missing large background costs less than $1/8$ per label.
+
+Reflection and time reversal give the required transport sign and the one-sided top face. Continuity places the separation inside the open time interval. The full velocity exterior is retained. Scaling both phase variables by $\alpha$ multiplies the row by $\alpha^{-\sigma}$ and divides the separation by $\alpha$, preserving divergence for each fixed requested pair of bounds at or above the ratio threshold. This verifies failure with zero source and sup norm at most one on each stated compact order interval in fixed dimension $d\ge2$. The argument makes no endpoint or optimality claim.

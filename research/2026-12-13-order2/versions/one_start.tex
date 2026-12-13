@@ -1,0 +1,432 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={Failure in one space dimension}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}Counterexample}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\begin{document}
+
+\newcommand{\Score}{\mathcal S}
+\begin{center}
+{\LARGE\bfseries\color{ink} Failure in one space dimension}\\[5pt]
+{\large Two spatial lattices and a weighted decision rule}\\[6pt]
+{\small 13 December 2026}
+\end{center}
+\begin{abstract}
+For each $0<s\le1/200$ sufficiently large finite ellipticity
+ratio precludes any uniform interior modulus, already in dimension
+one. The bounds can be fixed on compact subintervals. A long spatial
+period gives more information than is needed to correct a single
+recent jump. We keep a second spatial lattice during recovery.
+\end{abstract}
+
+\section{Statement}
+
+Let $B_r$ be the open Euclidean ball in $\R^d$ of radius $r$ centered
+at zero. Write
+\[
+ D=[0,1]\times B_1\times\R^d,\quad Q=(0,1]\times B_1\times B_1,\quad
+ Q_*=(1/2,1)\times B_{1/2}\times B_{1/2}.
+\]
+Put $\sigma=2s$ and $J(\mathrm dw)=|w|^{-d-\sigma}\dd w$. The equation is
+\begin{equation}\label{eq}
+ (\partial_t+v\cdot\nabla_x) f(t,x,v)
+ =\operatorname{P.V.}\!\int_{\R^d}\big(f(t,x,v+w)-f(t,x,v)\big) k(t,x,v,w)\,J(\mathrm dw).
+\end{equation}
+The original kernel is $K(t,x,v,v+w)=k(t,x,v,w)|w|^{-d-\sigma}$.
+Here $k$ is even in $w$ at every fixed sender.
+
+
+\begin{theorem}\label{thm}
+For every compact interval $I\subset(0,1/200]$ there is
+$R_0<\infty$ such that for every $s\in I$, $d\ge 1$, and
+$0<\lambda\le\Lambda$ with $\Lambda/\lambda\ge R_0$, there are
+measurable multipliers $k_n$ even in $w$, with
+$\lambda\le k_n\le\Lambda$, and classical whole-space solutions
+$0\le f_n\le1$ of \eqref{eq} for $0<t\le1$ with continuous initial
+data, such that for some $\delta_n\downarrow0$ and $t_n^*\in(1/2,1)$,
+\[
+ |f_n(t_n^*,0,0)-f_n(t_n^*,-\delta_n e_1,0)|\ge 1/2.
+\]
+In particular there is no uniform modulus of continuity on $Q_*$
+with data norms bounded by one, even with zero source.
+\end{theorem}
+
+The full velocity exterior is retained on restriction to $D$. At
+$d=1$ and the initial choice of bounds, the excess multiplier over
+the lower bound is smooth with compact support away from $w=0$ at
+each stage. Only symmetry at each sender is used.
+
+
+Here [Q] denotes the earlier paper on the interval $(0,3/4)$,
+whose Section 7 supplies the conversion to classical solutions.
+We give all new probability estimates. The time integrated
+decoding error must be smaller than the inverse of the total
+proposal rate. Accuracy tending to one alone would not suffice.
+
+\para{Parameters}
+Work in $d=1$. Set
+\[
+ P=1/\sigma\in[100,P_+],\quad
+ \ell=3/4,\quad\gamma=1/2,\quad
+ a=P-0.18,\quad q=P-0.17,\quad T=2a+\gamma=2P+0.14 .
+\]
+Here $P_+$ is fixed. All strict choices can be made uniformly
+on this compact interval. Write
+\[
+ T_w=2(a-8),\quad T_1=a-8,\quad
+ k=\frac{1+z}T .
+
+\]
+Choose an integer $A_0>1000(P_++1)$, set $M=10^5 A_0^4$,
+$L=M+100$, and fix $0<z<1/(100M)$.
+The scores $T,T_w,T_1$ and the moment parameter $k$ satisfy
+\begin{equation}\label{costs}
+ k(T-T_w)<0.09,\qquad k(T-T_1)<0.55,\qquad 2Pk<1 .
+\end{equation}
+Also $k(3T_w/4-P-2)>0.15$. Choose an integer $B$ sufficiently
+large as specified below and put $F=100(P_++1)(B+L+10)$. With $b$ a large integer take
+\[
+ K=2^{\lceil\gamma\log_2 b\rceil},\quad J_0=\lceil b^{1/4}\rceil,
+ \quad H=K(1+J_0),\qquad
+ \zeta=b^{-L},\qquad \lambda=b^{-100(B+L+10)} .
+\]
+We choose $b$ once, then let the integer $n$ increase. Constants
+$C$ may depend on all fixed parameters before $b$, uniformly in
+$P$, and $C(b)$ may depend also on $b$. Neither depends on $n$.
+
+
+\para{The auxiliary problem}
+For each label $c=0,1$, with arbitrary deterministic initial state,
+use $X_t=X_0+\int_0^t V_u\,du$. The background is an independent
+compensated Poisson velocity martingale with intensity
+$\lambda\ind_{|w|\le1}J(dw)\,dt$. Add finitely many pulses of
+symmetric jumps. We shall obtain predictable densities $p_{c,t}(w)$
+and a single Borel decision $D_n(t,x,v)\in\{0,1\}$ with
+\begin{align}
+ &0\le p_{c,t}(w)\le C(b)\min\{r_n^{-1-\sigma},|w|^{-1-\sigma}\}
+ \ind_{|w|\le1},\quad \int p_{c,t}(w)\,dw\le C(b)b^n,\notag\\
+ &\E_c\sup_{t\le1}|V_t-V_0|^2\le C(b),\qquad r_j=b^{-Pj},
+ \label{rates}\\
+ &b^n\int_{t_0}^1\Prob_c(D_n(t,X_t,V_t)\ne c)\,dt
+       +\Prob_c(D_n(1,X_1,V_1)\ne c)=o(1),\quad t_0=b^{-\eta n}
+ \label{risk}
+\end{align}
+for a small fixed $\eta>0$. The auxiliary rows may use the history.
+Only their stopped occupation averages enter the PDE.
+
+\section{One slot in each cell}
+
+For levels $1\le j\le n$ set $\tau_j=b^{-j}$,
+$\ell_j=\tau_j r_j$, $\rho_j=b^{-F}r_j$, using the same scales
+for other integer indices as needed. A level has consecutive
+blocks of $H$ cells of length $\tau_j$ and an independent uniform
+shift on $[0,H\tau_j)$. The first $\zeta\tau_j$ of each cell is
+its slot. Use the infinite grids in both directions even if some
+cells are unused. The two labels share the grids.
+
+Condition the shifts on the following separation. For $i<j\le i+L$
+the distance between any two cell starts on the two grids is at
+least $b^{-3}\tau_j$. As $\tau_i/\tau_j$ is an integer, each
+earlier level excludes a fraction at most $2b^{-3}$ when choosing
+a new shift. The event thus has probability at least
+$(1-2Lb^{-3})^n$. In estimates we may integrate over
+independent shifts and divide by this bound. For each fixed
+observation time $t$ under independent shifts, the ages $d_j$ of
+the latest cell starts $u_j=t-d_j$ are independent uniform on
+$[0,\tau_j)$, and the cell indices within their blocks are
+independent uniform on $\{0,\ldots,H-1\}$, independent of these ages.
+Null endpoint coincidences can be ignored at each deterministic $t$.
+
+Each label has four independent uniform offsets $A,D,A',D'$ on
+$[0,1)$ per level, independent over levels and labels and of
+the shifts and all drivers. Only its own offsets enter its law.
+A block is called interrupted if it intersects any slot on a
+coarser grid $i$ with $j-L\le i<j$. This depends on grids alone.
+Use blocks starting in $[0,1]$, restricted to time one. Ignore
+the initial incomplete block of each level.
+
+
+\para{Pulse rule}
+Suppress the index $j$ on $\tau_j,r_j,\rho_j$ in a cell. A slot
+contains at most two pulses. Put $m=\lceil40\log b\rceil$.
+Reserve windows $p=1,\ldots,2m$ at every start $u$, with
+\[
+ G_p=L A_0^{5(p-1)},\qquad
+ [u+(\zeta-b^{-G_p})\tau,\ u+(\zeta-b^{-G_p}/2)\tau).
+\]
+Each has an independent homogeneous Poisson clock of mean
+$200\log b$ on its window. The first $m$ windows are for pulse
+one and the rest for pulse two. Assign independent arrays of
+$m$ fair signs per pulse. Use only the first ring in each window,
+terminating that pulse at the first plus or the first empty
+window, or upon exhausting its array.
+
+For the estimates, generate these clocks and arrays also for
+unused slots, including past and future cells. The potential
+time of a window is the first ring or, for an empty window,
+an independent sample from its first-ring law conditional on
+being nonempty. Conditional on grids the potential times are
+independent of all empty flags and signs. These auxiliary times
+need never be known by the rule.
+
+For a real request $y$ computed from the history just before
+a ring, with cap $c_*>0$, use the velocity jump
+\[
+ S\max(-c_*,\min(c_*,y))+\omega ,
+\]
+with the new sign $S$ and fresh independent noise from a fixed
+smooth even density scaled into $[-\rho,\rho]$. Choose nearest
+points with a fixed tie rule. A forecast to a target $Z$ at a
+future time $t'$ requests
+\[
+                      y=\frac{Z-X_s-(t'-s)V_{s-}}{t'-s}
+\]
+at ring time $s$. A forecast to a lattice chooses the nearest
+point to $X_s+(t'-s)V_{s-}$ afresh at each ring.
+
+\para{Weak pulses}
+Index the cells within the block by $h=0,\ldots,H-1$.
+The weak grid at boundary $h$ is
+\[
+              W_h=b^{-8}\ell_j(A'+hD'+\mathbb Z).
+\]
+A weak pulse uses pulse two to forecast to $W_{h+1}$
+at the next cell start, with cap $2b^{-8}r$. In weak mode
+run only this pulse.
+
+\para{Recovery in normal mode}
+Write $v_0$ for the \emph{time} at boundary $K$ of this block.
+During the first $K$ cells, in pulse one at
+$v_0-f\tau$, for $f=K,K/2,\ldots,1$, forecast to
+$K\ell_j(A+\mathbb Z)$ at $v_0$, with cap $2r$. Use weak
+pulses in all $K$ recovery cells except the last, $f=1$. Let $X_*$
+be the point chosen at the plus of the $f=1$ pulse.
+In pulse one at $v_0$ reset velocity by requesting
+a nearest point of $r(D+\mathbb Z)$ minus $V_{s-}$ with cap
+$2r$, calling the point at the plus $V_*$. If a plus is absent
+use $K\ell_j A$ or $rD$ as the respective reference. No weak
+pulses occur from $v_0$ onwards in this block.
+
+\para{Following a line in normal mode}
+For $K<h<H$ use pulse one in cell $h$ to forecast
+to the point on
+\[
+                   \Xi(s)=X_*+(s-v_0)V_*
+\]
+at the next boundary. At the ring with $p$ preceding negatives
+use cap $r\min(1,2^p b^{-a})$. This completes the construction.
+Interlace the finitely many proposals with the background.
+After fixing the design every actual proposal law at its
+pre-state is even, including under these stopping rules.
+
+All marks at level $j$ have size at most $3r_j<1$, with density
+at most $C/\rho_j$ per jump. The rate is at most $C(b)b^j$.
+Sum over $j$ with $3r_j\ge|w|$ and use $b^j=r_j^{-\sigma}$
+to get the density bounds in \eqref{rates}. The expected sum
+of squared jumps is at most
+$C(b)(1+\sum_{j\ge1}b^{(1-2P)j})$. The martingale maximal
+inequality gives the remaining bound.
+
+\section{Small disturbances and successful pulses}
+
+Fix $t\in[t_0,1]$. Omit levels with $H\tau_j>t$, at most
+$\eta n+O(1)$ levels. All latest blocks in use start at
+nonnegative times. On each level consider as small disturbances
+all finer pulses and the background on $|w|\le r_{j+1}$.
+With probability at least $1-b^{-3n}$, all but at most $\eta n$
+levels have these disturbances bounded in cumulative velocity
+on every subinterval of every cell of their current block up to
+$t$ by $2b^{-q}r_j$.
+
+\begin{proof}
+Condition on the design. Each block at level $i$ has a bound
+$r_i^2 Y$ on its total squared pulse jumps, with $Y\le C H\log b$
+and $\E Y\le C(\log b)^2$. In fact recovery and the velocity
+reset cost $C(\log b)^2$ in these units, all weak pulses
+$C H b^{-16}\log b$. In a line pulse sum twice the squared
+normalized caps through the first plus of the sign array, plus
+$2m b^{-2F}$. This gives independent bounds per such pulse
+of size at most $C\log b$ and expectation at most $C b^{-a}$
+by summing $\sum_{p\ge0}2^{-p}\min(1,4^p b^{-2a})$.
+Use these bounds even for partial blocks.
+
+For $N=\lceil\eta n\rceil$ selected distinct levels choose a
+cell and exit sign at each. Form the sum $M$ of their signed
+disturbance martingales starting at the selected cell starts,
+normalized by $b^{-q}r_j$, and stopped separately on first
+exit of each normalized process from $(-1,1)$ or at cell end
+or $t$. Simultaneous exits of the specified signs give
+$M_1\ge N$. For $u>0$,
+\[
+               \E\exp(uM_1-u^2[M]_1/2)\le1
+\]
+by conditional symmetry and $\cosh(x)\le e^{x^2/2}$. At a
+background jump the selection by size is even. Indeed the
+compensated jump formula, stopping first on bounded sets, gives
+nonpositive drift by pairing signs, with integrable quadratic
+remainders. Fatou gives the inequality. Here $[M]$ sums squared
+jumps.
+
+
+For each mark, the square of the sum of the eligible absolute
+weights is at most a constant times the sum of their squares,
+by geometric growth. Thus $[Z]_1$ is bounded by summing at each
+selected cell the squared disturbances with their squared weight,
+times a fixed constant. Replace each contributing finer block
+by the preceding bounds for the whole block. For $i=j+p$,
+$p\ge1$, there are at most $2+b^p/H$ such blocks. The expected
+pulse bound per selected cell is at most
+\[
+ C(\log b)^2 b^{2q}\sum_{p\ge1} b^{-2Pp}(2+b^p/H)
+                       \le C(\log b)^2 b^{-0.09}.
+\]
+After combining repeated uses of one independent sign array,
+its contribution is at most $C(\log b)b^{2q-2P}$, again by
+geometric growth. Deterministic terms need only the expectation
+bound. For background the expected bound per cell is at most
+$C\lambda b^{2q-2P+1}$ by integration, and each mark costs
+at most $C b^{2q-2P}$ in all. Hence for $u=C_1\log b$ at any
+fixed $C_1$ we have $\E e^{u^2[Z]_1/2}\le\exp(o_b(1)N)$.
+Indeed the independent sign bounds and the Poisson exponential
+formula use $e^x-1\le2x$ for the individual small exponents.
+Cauchy--Schwarz gives probability at most
+$b^{-C_1 N/2}\exp(o_b(1)N)$ for these exits.
+Taking $C_1>20/\eta$ absorbs $2^n(2H)^N$ choices.
+Two prefixes control every subinterval.
+\end{proof}
+
+Flag a level if any window of the current block is empty or
+any initial run of negatives in its sign arrays exceeds
+$4\log_2 b$. Count all windows including future ones. Given
+the grids and potential times the flags are independent,
+with probability at most $C H (m b^{-200}+b^{-4})$ each.
+
+\para{Consequences for a clean block}
+In addition to the small disturbance bound and absence of flags,
+first suppose no coarser or remaining background jumps occur
+in the portion of a block in use. Forecast increments obey
+$d(X_s+(t'-s)V_s)=(t'-s)dV_s$. Integration by parts bounds
+the contribution of small disturbances on any part of a cell
+by $C b^{-q}\ell_j$ for $|t'-s|\le2\tau_j$, and on $f$ cells
+at distance at most $2f\tau_j$ by $C f^2 b^{-q}\ell_j$.
+Jitters from the level's own jumps are negligible on these
+scales by the choice of $F$.
+
+In a weak cell the forecast cap never binds. At the plus the
+intended forecast holds up to jitter. Throughout the rest of
+the cell the forecast to its right boundary stays within
+$C b^{-q}\ell_j$ of $W_{h+1}$. If the preceding cell in this
+block was weak as well, the forecast back to the left boundary
+stays that close to $W_h$. Indeed the current slot changes
+this backward forecast by at most $C m\zeta\ell_j$ from its
+own marks, including any recovery pulse.
+
+In recovery, the first $f=K$ cap suffices even for arbitrary
+entering values by nearest rounding. After a successful forecast
+at $2f$, just before the next pulse at $f$, the error relative
+to that target is bounded by
+$C f^2(b^{-q}+m b^{-8})\ell_j$ from the small disturbances and
+the intervening weak pulses. A negative doubles the distance
+at most, up to intervening disturbances. Thus until the next
+plus at $f$ the required velocity requests have size at most
+\[
+             C b^4 f (b^{-q}+m b^{-8})r_j<r_j .
+\]
+This also proves the cap check by induction up to any first
+possible clipping. After the last plus at $f=1$ there is no
+weak pulse. The error at $v_0$ is at most $C b^{-q}\ell_j$.
+The velocity reset cap always suffices. After its plus,
+velocity differs from $V_*$ by at most $C b^{-q}r_j$
+and position differs from $\Xi$ by at most $C b^{-q}\ell_j$
+until the next boundary. The cost from velocities before that
+plus is at most $C m\zeta\ell_j$ in position, using the sum
+of all velocity changes in the slot.
+
+In each following cell one successful line forecast restores
+the position bound at the next boundary with a fresh constant
+independent of entering errors. At the successful ring the
+velocity error after the jump is minus the current position
+error divided by the remaining duration, up to jitter. The
+position error during the slot differs from its entering value
+by at most $C(m+1)\zeta\ell_j$ if the entering velocity error
+is at most $r_j$, using the absolute caps. Hence the velocity
+bound after success also has a fixed constant. Starting with
+these two bounds, the request at ring $p$ is at most
+$C2^p b^{-q} r_j$, by doubling the forecast error and summing
+intervening changes with geometrically decreasing weights.
+It fits both caps since $2^p\le b^4$ and $q>a$. This closes
+the simultaneous induction. These conclusions apply after a
+completed slot and up to the next one.
+
+
+\section{Tests and their prices}
+
+Put $\theta=b^{-a}$. For a fixed observation $(x,v)$ at $t$,
+a list subtracts specified corrections, separately for each level
+$j$, to give $(\hat x,\hat v)$. A test may be skipped with score
+zero. The other options at a nonomitted level after its latest
+slot are as follows.
+\begin{enumerate}
+\item For $h\ge K$,
+let $V_*$ be the nearest point of $r_j(D+\mathbb Z)$ to
+$\hat v$. Require
+\[
+ |\hat v-V_*|\le\theta r_j,\qquad
+ \dist(\hat x-(t-v_0)V_*,K\ell_j(A+\mathbb Z))\le\theta\ell_j .
+\]
+This earns $T$.
+\item In any cell require the forecasts to the two ends,
+using $(\hat x,\hat v)$, to be within $\theta\ell_j$ of $W_h$
+and $W_{h+1}$, respectively. This earns $T_w$.
+\item In any cell the test at the right end alone earns
+$T_1$. In the last recovery cell $h=K-1$
+a forecast to $K\ell_j(A+\mathbb Z)$ at $v_0$ to the same
+accuracy also earns $T_1$.
+\end{enumerate}
+Offer all indicated options irrespective of the hidden mode.
+Choose at most one option per level. Each test with score $S$
+costs probability at most $4b^{-S}$ for the other label conditional
+on the true trajectory, true design and all grids, for any fixed
+list independent of the other offsets. For the first test condition
+on $D$ before testing $A$. For the second use the integer torus
+automorphism $(A',D')\mapsto(A'+hD',A'+(h+1)D')$.
+The costs multiply across levels. We specify the allowable lists
+and a single price for each list entry below. The decision chooses
+the label maximizing total score less total price, with fixed
+ties. Constants in the lists may use $b$ and the fixed parameters,
+but never the offsets.
+

@@ -1,56 +1,50 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**13 December 2026 · A ratio above two at every order.**
-[Paper and parameter chart](research/2026-12-13-entropy/proof/paper.pdf) ·
-[Checkpoint](checkpoint.md) · [Source index](research/2026-12-13-entropy/SOURCE_INDEX.md)
+**13 December 2026 · Failure around $s=1/2$ in every dimension.**
+[Paper and two-page guide](research/2026-12-13-order2/proof/paper.pdf) ·
+[Checkpoint](checkpoint.md) · [Source index](research/2026-12-13-order2/SOURCE_INDEX.md)
 
-The [original question](docs/research/TARGET.md) concerns interior Euclidean
-Hölder estimates for bounded classical solutions with measurable jump
-kernels even in each velocity increment. The unrestricted assertion is
-false. For each $d,s$ the good ratios are exactly $1\le R=\Lambda/\lambda<R_c(d,s)$
-by [the threshold theorem](research/2026-12-13-thresholds/proof/thresholds.tex).
-The exponent and constant may depend on the full tuple.
+The [exact problem](docs/research/TARGET.md) concerns a uniform interior
+Euclidean Hölder estimate for bounded classical solutions with measurable
+kernels even in the velocity increment at each sender. The unrestricted
+assertion is false. For fixed $d,s$, the [threshold theorem](research/2026-12-13-thresholds/proof/thresholds.tex)
+gives the exact criterion $R=\Lambda/\lambda<R_c(d,s)$. A finite critical
+ratio itself fails.
 
-## Two explicit results
+## Where the critical ratio is finite
 
-The [linear test](research/2026-12-13-entropy/proof/linear.tex) proves
-the estimate in every dimension if either
+The new [one-dimensional proof](research/2026-12-13-order2/proof/recovery.pdf)
+and [aligned forecasts](research/2026-12-13-order2/proof/forecast.md)
+give failure throughout $0<s<8/(5+\sqrt{89})$ at sufficiently large contrast.
+A single finite ratio suffices on each compact subinterval, simultaneously
+for all $d\ge1$. In particular take $[1/4,11/20]$. The examples have
+zero source and violate every uniform modulus.
 
-$$
- s(2R-3)\le1 \qquad\text{or}\qquad R\le2+\frac1{600}.
-$$
+The [higher-dimensional construction](research/2026-12-13-order2/proof/restarts.md)
+gives $0<s<(5d-1)/(6d+2)$ for $d\ge2$, again uniformly on compact
+subintervals at fixed dimension. The upper endpoints start at $9/14$
+and $7/10$ and increase to $5/6$. For absolute $C$ the new upper bounds
+on $\log R_c$ are
+[$Cs^{-4}\log(2/s)$](research/2026-12-13-order2/proof/uniform.md)
+through $11/20$ with the forecast extension and [$Cs^{-2}$](research/2026-12-13-order2/proof/growth.md)
+through $3/5$ in $d\ge2$.
 
-The proof uses [unequal Gaussian factors](research/2026-12-13-entropy/proof/newlower.md)
-and a [variance bound for absolute Gaussian quadratics](research/2026-12-13-entropy/proof/angular.tex).
-With the earlier [high-order bound](research/2026-12-13-endpoint/proof/clean.tex)
-this covers every order through $2+2/(15d)$. The exact crossing
-on page 2 covers $2.15545$ in dimension one and $2.04685$ in dimension three.
+## Where the estimate holds
 
-Independently the [entropy theorem](research/2026-12-13-entropy/proof/entropy.tex)
-proves, with $D=2d+1$,
-
-$$
- 0<(1-s)D\log D\le10^{-8}\quad\Longrightarrow\quad R_c(d,s)=+\infty .
-$$
-
-A logarithmic Gaussian comparison controls excess mass across many scales,
-improving the earlier sufficient width from order $1/(D^2\log^3 D)$
-to order $1/(D\log D)$. The interval is independent of the ratio.
-See the [audits and exact checks](research/2026-12-13-entropy/audits/author_review.md).
+All finite ratios work for $d(1-s)\log(\max(32,2d+1))\le1/4000$ by
+the [four-level entropy comparison](research/2026-12-13-order2/proof/entropy2.md).
+The [earlier tests](research/2026-12-13-entropy/proof/paper.pdf) include
+$s(2R-3)\le1$ or $R\le2+1/600$ in every dimension. Constants in the
+estimate may depend on the full tuple.
 
 ## What remains open
 
-The [counterexamples](research/2026-12-13-order-transition/proof/order_transition.pdf)
-cover any compact interval inside $(0,3/4)$ for sufficiently large fixed
-$d,R$. The [exact two-particle test](research/2026-12-13-characterization/proof/overlap.tex)
-optimizes common mass over rules. The explicit numerical boundary, the
-largest all-ratios interval and connectedness of the failure set at
-fixed $d,R$ remain open.
-
-Next try to charge the cost of the logarithmic comparison to the
-matrix changes at each intermediate scale. The current proof charges
-the full discrepancy over an interval of logarithmic length of order
-$\log D$. For connectedness, compare three separately optimized rules.
-A [single shrinking profile](research/2026-12-13-characterization/notes/connected.md)
-and [direct interpolation](research/2026-12-13-thresholds/notes/interpolation.md)
-do not transfer the required gaps.
+At fixed $d,R$ failure is a compact subset of $(0,1)$. At large $R$
+it has a component containing $1/2$ whose left endpoint tends to zero
+as $R$ increases. The exact numerical threshold, largest all-ratios
+interval and connectedness remain open. [Interpolating a fixed residual](research/2026-12-13-thresholds/notes/interpolation.md)
+does not control separately optimized rules. Next compare the optimal common mass of two position laws at three
+orders, using the [overlap criterion](research/2026-12-13-characterization/proof/overlap.tex).
+The desired implication is that positive overlap at the middle order
+forces it at one of the outer orders. The [audit record](research/2026-12-13-order2/audits/author_review.md)
+gives the scope and the correction for unused clock points.
