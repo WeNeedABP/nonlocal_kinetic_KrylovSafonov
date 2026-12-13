@@ -1,0 +1,14 @@
+Gramian revision 2, Git blob e91fca66b978161241e1228f316e9fe748ff0010
+(1) Normalized shear rows, Schur complements and inverse passed
+(2) Entropy loss 0.158 and paired large-mark cost 0.279 passed
+(7) Sum 1 <= 79589140469/7152600000000 < 7/625
+(7) Sum 2 <= 599095132271243/55068892200000000 < 109/10000
+(10)-(11) A_rho <= 33788529/23750000 < 57/40 and B_rho <= 1062423/5000000 < 213/1000
+(12) Both R bounds passed for all d>=1, including equality
+Refinement R <= 1 - 37/(57 sqrt(d)) + 20/(57 d (1-s))
+Strict squared slack H^2 - 4B = 29/8000
+All-order sufficient thresholds by crossing with the pairing bound
+d=1    original [1.727947479103, 1.727947479104]    refined [1.727947479103, 1.727947479104]
+d=2    original [1.608115287988, 1.608115287989]    refined [1.628268616173, 1.628268616174]
+d=3    original [1.570700207013, 1.570700207014]    refined [1.591776962751, 1.591776962752]
+All exact checks passed.

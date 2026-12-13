@@ -1,0 +1,178 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={A simpler numerical range}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}A simpler numerical range}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+
+\newcommand{\va}{\mathrm{var}}
+\newcommand{\mk}{\mathcal K}
+\newcommand{\meet}{\operatorname{ov}}
+\newcommand{\hh}{\mathcal H}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\sph}{\mathbb S}
+\newcommand{\PP}{\mathcal P}
+\begin{document}
+
+\newcommand{\ck}{\mathfrak c}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tr}{\operatorname{tr}}
+
+\begin{center}
+{\LARGE\bfseries\color{ink} A simpler numerical range}\\[6pt]
+{\large Choosing the parameter in the square estimate}\\[6pt]
+{\small 13 December 2026}
+\end{center}
+
+\begin{theorem}
+Under the original hypotheses in Theorem 1 of the endpoint paper,
+with its restriction on $s$ removed and $R=\Lambda/\lambda$, the
+interior Euclidean H\"older estimate holds if
+\[
+ R\le\max\left\{\frac56+\frac{2}{3s},\
+                       \frac34+\frac1{3d(1-s)}\right\}.
+\]
+\end{theorem}
+
+\begin{proof}
+The first branch is the pairing theorem [P]. To prove the extension
+write $r=(1-s)/s$ (the variable $\rho$ of the moving covariance
+paper [M]) and $z=1/\sqrt d$. The first branch is $3/2+2r/3$.
+Whenever the second branch is needed,
+\[
+ \frac32+\frac{2r}3<\frac34+\frac{1+r}{3dr}
+ \quad\Longrightarrow\quad 8r^2+5r-4<0,\qquad 0<r<\frac12 .
+\]
+In particular all estimates through (9) in [M] are available.
+
+Take $l=1/2+r$ in (9). Before the minimization in $\delta$, the
+right side there, i.e.\ the limit of $D_q/(d\Delta)$, is
+\[
+ \frac{A(R-1)+B\Delta/\delta}{1-\delta},\qquad
+ \Delta=2(1-s)=\frac{2r}{1+r},
+\]
+where
+\begin{align*}
+ A&=0.395(1+l)\frac{1+3r/4}{1+3r}
+   +0.0727776(1+1/l)\frac{1+r/2}{1+3r/2}
+   +\frac{0.558}{0.912}(1+r/2),\\
+ B&=0.0708282(1+1/l)\frac{(1+r/2)(1+r)}{(1+2r)^2}.
+\end{align*}
+These follow directly from (8)--(9), or by multiplying the
+first coefficient in (10) by $(1+l)/(3/2)$ and both Taylor
+coefficients by $(1+1/l)/3$. All terminating decimals are exact.
+As in (12)--(14), it suffices that
+\[
+ A(R-1)<\frac{z^2}{\Delta}-2z\sqrt B.
+\]
+Indeed $A(R-1)\ge0$, so this forces $z^2/\Delta>4B\Delta$,
+and squaring after moving the term $\sqrt{B\Delta}$ is reversible.
+The optimizer and then $q$ can be fixed before varying the rule.
+
+Substitute the upper bound $R=3/4+z^2(1+r)/(3r)$. We need
+\[
+ \left(\frac12-\frac A3\right)\frac{1+r}{r}z^2
+                   -2z\sqrt B+\frac A4>0 .
+\]
+Put $a=(1+2r)^2(1+3r)(2+3r)$, $n=aA$ and
+\[
+ X=(6a-4n)(1+r),\qquad W=3rn,\qquad Y=(12ra)^2B .
+\]
+After multiplication by $12ra$ this is $Xz^2-2z\sqrt Y+W>0$.
+On $0<r\le 2/5$ we have $XW>Y$. This suffices by $W>0$.
+On $2/5\le r\le1/2$ we have $W>X$ and $(X+W)^2>4Y$.
+The sum $X+W$ is positive at $2/5$ and cannot vanish on this
+interval. Since $0<z\le1$, we get
+\[
+ Xz^2+W=(X+W)z+(1-z)(W-Xz)>2z\sqrt Y.
+\]
+
+Here are exact finite checks of the signs. For each polynomial $P$
+of the indicated variable $r$ on $[u,v]$, form
+\[
+             (1+t)^{12}P\left(\frac{u+vt}{1+t}\right).
+\]
+All three are polynomials of degree at most twelve, since $n$
+has degree at most five, $X,W$ at most six, and the denominator
+of $B$ divides $(1+2r)^3$ up to a constant. The table records the
+bounds on coefficients after the substitution.
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+$P$ & $[u,v]$ & constant & degrees 1 to 12\\
+\midrule
+$XW-Y$ & $[0,2/5]$ & $0$ & $>2$\\
+$W-X$ & $[2/5,1/2]$ & $>8$ & $>8$\\
+$(X+W)^2-4Y$ & $[2/5,1/2]$ & $>106$ & $>106$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For reproducibility, evaluate the displayed polynomial at integers
+$0,\ldots,12$, subtract consecutive entries to form each new
+difference row, and sum the first entries of rows $j=0,\ldots,12$
+times $\binom tj$. This is polynomial interpolation since the
+forward difference sends $\binom tj$ to $\binom t{j-1}$ for $j\ge1$.
+The exact rational operations appear in
+\texttt{code/verify\_clean.py}. Nonnegative $t$ and the leading
+coefficient at the right endpoint give the required signs.
+The return to the original estimate is exactly as in [M].
+\end{proof}
+
+\para{At every order}
+The decreasing and increasing branches in $s$ intersect where
+$8d r^2+(9d-4)r-4=0$. Therefore their maximum covers
+every order for
+\[
+ R\le\frac32+\frac{16}{3(9d-4+\sqrt{(9d-4)^2+128d})}.
+\]
+In particular $R\le3/2+8/(27d)$ suffices. Indeed at $r=4/(9d)$
+the quadratic equals $-16/(81d)$.
+
+\medskip
+\noindent [M] \emph{A single moving covariance}, \texttt{gramian.md},
+equations (8)--(14) and the return to position observations.\\
+\relax [P] \emph{Pairing opposite translations},
+\texttt{research/2026-12-13-explicit/proof/pairing.tex}.
+\end{document}

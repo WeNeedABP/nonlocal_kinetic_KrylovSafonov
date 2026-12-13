@@ -41,6 +41,7 @@ PRESERVATION_MANIFESTS = (
     Path("research/2026-12-13-thresholds/provenance/preservation.json"),
     Path("research/2026-12-13-characterization/provenance/preservation.json"),
     Path("research/2026-12-13-explicit/provenance/preservation.json"),
+    Path("research/2026-12-13-endpoint/provenance/preservation.json"),
 )
 SHA = re.compile(r"[0-9a-f]{40}\Z")
 

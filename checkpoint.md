@@ -1,11 +1,11 @@
-# Research checkpoint — explicit regularity ranges, 13 December 2026
+# Research checkpoint · all finite ratios near one · 13 December 2026
 
-**PROVED for the new sufficient conditions. DISPROVED for the original
-unrestricted assertion.** The interactive goal was to simplify the
-dependence on the parameters and enlarge the positive region.
-Read the [chart and proofs](research/2026-12-13-explicit/proof/explicit.pdf),
-[review record](research/2026-12-13-explicit/audits/author_review.md)
-and [index](research/2026-12-13-explicit/SOURCE_INDEX.md).
+**PROVED** for the all-ratios interval and the new explicit sufficient
+bounds. **DISPROVED** for the original unrestricted assertion. **OPEN**
+for an explicit sharp boundary and connectedness of the failure set.
+See the [20-page paper](research/2026-12-13-endpoint/proof/ranges.pdf),
+[reviews and version map](research/2026-12-13-endpoint/audits/author_review.md)
+and [source index](research/2026-12-13-endpoint/SOURCE_INDEX.md).
 
 ## Precise setting
 
@@ -21,103 +21,120 @@ kernel regularity assumption is added. Goodness means a uniform
 estimate for some positive exponent at the given tuple. Badness
 means failure at every positive exponent there.
 
-## Explicit results
+## Results at fixed dimension
 
-Write $R=\Lambda/\lambda$ and $0<s<1$. The estimate holds if
+By [T §6](research/2026-12-13-thresholds/proof/thresholds.tex) the
+estimate holds exactly when $1\le R=\Lambda/\lambda<R_c(d,s)$,
+with infinity allowed. Put $D=2d+1$, $\sigma=2s$.
 
-$$
- R\le\max\left\{\frac56+\frac{2}{3s},\
-              \frac12+\frac1{10d(1-s)}\right\}.
-$$
-
-Both endpoints are included. By [T, Theorem 1](research/2026-12-13-thresholds/proof/thresholds.tex)
-goodness holds exactly for $R<R_c(d,s)$, with infinity allowed,
-so this gives a **strict lower bound** on the critical ratio.
-It gives existence of an exponent and constant at each fixed tuple.
-It does not compute a numerical exponent.
-
-* [Part I](research/2026-12-13-explicit/proof/covariance.tex)
-  controls the weighted phase concentration optimized over all
-  Gaussian covariances of the indicated two-by-two form. The shear
-  derivative vanishes at contact. Varying the velocity entry gives
-  a Gamma moment comparison. Backward transport across disjoint
-  spectral regions rules out loss through thin tilted Gaussians.
-  This proves $2s(R-1)\le1$ is sufficient.
-* The [pairing addendum](research/2026-12-13-explicit/proof/pairing.tex)
-  pairs each translation with its reverse and bounds the large-mark
-  gain by $(2H-H^2)/4$. The two scale errors cancel with the correct
-  sign after integration. Changing the scalar lemma improves the
-  sufficient condition to $s(6R-5)\le4$. At $s=1/2$ this permits
-  $R\le13/6$. For $R=2$ it gives $s\le4/7$ in any dimension.
-* [Part II](research/2026-12-13-explicit/proof/directional.tex)
-  averages the entropy of the directional small-jump coefficients in
-  a moving Gaussian frame. The explicit sufficient condition
-  $5d(2R-1)(1-s)\le1$ follows by estimating the change of radius
-  and using velocity averaging at integrability just above one.
-  Its unrounded strict condition after (9) is slightly stronger.
-
-The common input [O, Theorem 1](research/2026-12-13-characterization/proof/overlap.tex)
-requires positive common mass for the laws of time and position of
-two particles started at rest at $0,e_1$ under one common rule, with
-the observed time uniform on $[1,2]$. Each proof obtains strong
-compactness of the observation densities and positivity almost
-everywhere of all limits. Annular restrictions are on the test
-processes alone. See the [preceding paper](research/2026-12-13-characterization/proof/characterization.pdf)
-for the equivalence and the optimal exponent.
-
-## Consequences and unresolved questions
-
-A failure must satisfy
+* **E1.** The [endpoint proof](research/2026-12-13-endpoint/proof/endpoint.tex)
+  gives $R_c(d,s)=\infty$ if $0<1-s\le 10^{-22}/(2D^2(\log D)^3)$.
+  Thus the whole interval of finite ratios is attained at each of
+  these fixed orders. Even $R=R(s)$ growing arbitrarily fast works
+  there, with the exponent and constant chosen for each tuple.
+  The same conclusion eventually holds for varying $d$ whenever
+  $(1-s)D^2(\log D)^3\to0$.
+* **E2.** The [moving covariance](research/2026-12-13-endpoint/proof/gramian.md)
+  gives $d(1-s)(57R-20)\le20$ as a sufficient condition, and (14)
+  gives an unrounded variant. The error in (7) of the first draft
+  affected this argument alone. Its second denominator is now
+  $2m+2-\sigma$ and the square of the radial average is retained.
+* **E3.** Using the new [choice of parameter](research/2026-12-13-endpoint/proof/clean.tex)
+  in E2 through (9) and [pairing](research/2026-12-13-explicit/proof/pairing.tex)
+  gives the following closed sufficient range.
 
 $$
- \frac4{6R-5}<s<1-\frac1{5d(2R-1)}.
+ R\le\max\left\{\frac56+\frac{2}{3s},\ \frac34+\frac1{3d(1-s)}\right\}.
 $$
 
-The interval is empty for $R\le 3/2+4/(30d-3+\sqrt{(30d-3)^2+240d})$.
-In particular $R\le3/2+1/(15d)$ works at every order. This improves
-the earlier $257/256$ and gives explicit bounds at both ends even
-when $R$ is large. The [counterexample](research/2026-12-13-order-transition/proof/order_transition.pdf)
-covers any compact subinterval of $(0,3/4)$ for sufficiently large
-fixed $d,R$. Thus a single good/bad transition is impossible in
-general. No assertion here treats $s=0$ or $s=1$ as in the problem.
+Every order therefore works up through
 
-There is no proof that this outer interval is sharp or that the
-actual bad orders are connected. For the sharp boundary, next
-retain $2(\sqrt{1-H^2}+H-1)$ in the estimate of $4P$ in the
-addendum, using the quartic saving $H^4/4$ on the large marks.
-Integrate the extra power together with the existing scale errors
-and optimize the threshold $T$ with a rational certificate. For
-connectedness, compare the separately optimized two-point tests at
-three orders as in the [prior checkpoint](docs/research/archive/2026-12-13-before-explicit/checkpoint.md).
-The [single profile obstruction](research/2026-12-13-characterization/notes/connected.md)
-prevents the most direct interpolation.
+$$
+ R_{\rm all}(d)=\frac32+\frac{16}{3(9d-4+\sqrt{(9d-4)^2+128d})}
+ >\frac32+\frac8{27d}.
+$$
 
-## Verification and status
+For $d=1,2,3$ this covers $1.80705,1.65125,1.60022$, respectively.
+The minimum critical ratio, if finite, is attained by [T §6] and
+is strictly above this bound. No common exponent down to zero follows.
 
-The first draft of Part I had a gap in its small-time projection
-bound. Splitting at $r^{2s}$ fixes it. Three reviews of the revision,
-two of the pairing addendum and two of Part II found no remaining
-gap in their stated scopes. Two additional reviews concern the
-earlier upper band. The two polynomial computations each agree
-with a separate exact implementation. All reviews are written AI
-assessments, without formal verification or external peer review.
-All reviewers have returned.
+## Main proof and precise dependencies
 
-The original AUTO window from 2026-12-11 22:19:42 UTC to 2026-12-12
-08:19:42 UTC closed early with the general disproof. This interactive
-follow-up began 2026-12-13 17:01:11 UTC (18:01:11 CET). It did
-not renew that window. The mathematical handoff was prepared at
-17:40:24 UTC, 39 min 13 s into this follow-up. The improved
-sufficient conditions are proved and audited. Preservation checks
-and publication follow the handoff.
+E1 represents time-integrated small jumps by a positive matrix measure
+spread on velocity segments. Its ratios to occupation on nested cells
+have little average relative variation, by a determinant inequality.
+A slowly updated prediction chooses the kinetic scale of each cell.
+On an admissible cell a single test of all overly dense grandchildren
+compares the law to a short constant-coefficient Gaussian evolution.
+Its weighted Hessian bound lets the square of the matrix discrepancy
+control the probability. Over many scales this gives the smoothed
+phase bound $\|m_r\|_q^q\le C r^{-3(q-1)/4}$ for some $1<q<4/3$.
+E2 and E3 use a different bound at integrability close to one.
+
+The [projection proof](research/2026-12-13-explicit/proof/directional.tex)
+§§6–7 gives strong compactness of position densities and positivity
+a.e. of their limits. The [observation test](research/2026-12-13-characterization/proof/overlap.tex)
+requires uniformly positive common mass for the two laws of $(U,X_U)$,
+starts $(0,0),(e_1,0)$ under one common rule, with $U$ independent
+and uniform on $[1,2]$. Annular restrictions apply only to the test
+processes. See also the [preceding characterization](research/2026-12-13-characterization/proof/characterization.pdf)
+for the optimal exponent.
+
+## Remaining obligations and next action
+
+Failure now requires
+
+$$
+ \frac4{6R-5}<s<1-\max\left\{\frac4{3d(4R-3)},\
+ \frac{20}{d(57R-20)},\ \frac{10^{-22}}{2D^2(\log D)^3}\right\}.
+$$
+
+These are necessary restrictions only. The [known counterexamples](research/2026-12-13-order-transition/proof/order_transition.pdf)
+give failure throughout any compact interval in $(0,3/4)$ at
+sufficiently large fixed $d,R$. A single good-to-bad transition
+cannot hold in general. The maximal all-ratios interval is unknown.
+
+Next use the local test in E1 §6 on nested superlevel sets of
+$\log[(\mu(Q)/\mu(C))/(|Q|/|C|)]$ for grandchildren $Q$ of full
+children $C$. Seek an integrated positive-tail bound of order
+$1+L^2G_j$ per parent, independent of $D$ outside the matrix energy.
+The present absolute error persists at every threshold, costing an
+extra factor $D$ if integrated directly. Try a simultaneous bound
+using a logarithm of the heat extension and its gradient square.
+Also rework the discarded levels if this succeeds. Alternatively,
+test whether $R_c(d,s_2)\le\max(R_c(d,s_1),R_c(d,s_3))$ for
+$s_1<s_2<s_3$ via three separately optimized particle rules. This
+would give connectedness at fixed $d,R$. A
+[single shrinking profile](research/2026-12-13-characterization/notes/connected.md)
+cannot transfer the fixed gap, and
+[direct interpolation](research/2026-12-13-thresholds/notes/interpolation.md)
+does not settle the question. The [spatial oscillation note](research/2026-12-13-endpoint/notes/higher_codes.md)
+concerns a restricted class of tests only.
+
+## Audit and execution
+
+Three fresh-context reviews of E1, two reviews of corrected E2
+and two reviews of E3 found no remaining gap in their respective
+scopes. Two independent rational calculations verify the polynomial
+signs of E3. Reviews were written AI assessments, without formal
+verification or external peer review. All workers have returned.
+
+The original AUTO research window from 11 December 22:19:42 UTC
+through 12 December 08:19:42 UTC closed early with the general
+disproof. The current interactive continuation began 13 December
+2026 at 17:44:42 UTC (18:44:42 CET). It did not renew that window.
+The mathematical handoff at 18:20:12 UTC was 35 min 30 s into this
+continuation. The question about exhaustion near one has been
+settled with a sufficient interval. The wider characterization is
+a research checkpoint. Preservation and publication checks follow.
 
 GitHub repository [lukasniebel/nonlocal_kinetic_KrylovSafonov](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov),
 branch `research/2026-12-11-kinetic-continuation`, parent
-`fca6d237d0cada77409c908792672c3a09252773`. COMMIT_AND_PUSH through
-GitHub using a verified overlay of the parent tree in the absence
-of a local checkout of the target. The commit containing this file
-identifies the publication. The [preservation map](research/2026-12-13-explicit/provenance/preservation.json)
-retains all four previous versions of the edited files.
+`02c7a204f6b31ed8cbdbaa991419bc0813ba32c7`. COMMIT_AND_PUSH through
+GitHub on a verified overlay of the parent tree without a local
+checkout of this target. The commit containing this record identifies
+the publication. The [preservation map](research/2026-12-13-endpoint/provenance/preservation.json)
+retains all four prior versions of the changed existing files.
 
 ## Exact target
 
