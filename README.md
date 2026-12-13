@@ -1,58 +1,50 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**DISPROVED in general · 11 December 2026.** The [original problem](docs/research/TARGET.md)
-asks whether every bounded classical solution for a measurable,
-increment-even stable kernel satisfies a uniform interior Euclidean
-Hölder estimate. At **d = 64, s = 1/20000** and one fixed pair of
-ellipticity constants, no positive exponent works.
+**13 December 2026 · The uniform estimate fails across s = 1/2.**
+For every compact interval inside **0 < s < 3/4**, the failure holds
+throughout that interval in all sufficiently large dimensions and at
+all sufficiently large ellipticity ratios. Both thresholds can be
+chosen once for the interval. See the [new proof](research/2026-12-13-order-transition/proof/order_transition.pdf),
+[LaTeX source](research/2026-12-13-order-transition/proof/order_transition.tex)
+and [order-set consequences](research/2026-12-13-order-transition/notes/order_set.md).
 
-Read the [nine-page proof](research/2026-12-11-kinetic-continuation/proof/counterexample.pdf)
-or [LaTeX source](research/2026-12-11-kinetic-continuation/proof/counterexample.tex).
-The [checkpoint](checkpoint.md) preserves the verbatim target, scope
-and clock. The [December index](research/2026-12-11-kinetic-continuation/SOURCE_INDEX.md)
-and [full summary](SUMMARY.md) give source hashes and prior work.
+The [original problem](docs/research/TARGET.md) asks for an interior
+Euclidean Hölder bound for bounded classical solutions with measurable
+increment-even stable velocity kernels. The [checkpoint](checkpoint.md)
+preserves the verbatim target. The [summary](SUMMARY.md) and
+[13 December index](research/2026-12-13-order-transition/SOURCE_INDEX.md) track source versions.
 
-## How the counterexample works
+## What the examples show
 
-Two nearby initial positions carry different labels. At many scales
-pairs of symmetric velocity pulses steer both a position forecast
-and velocity close to shifted lattices. One recent jump can disturb
-many scales. Sections 4–5 show that a finite list of its possible
-increments and ages suffices to recover the correct label with error
-decaying faster than the extra jump rate grows.
+Take the interval [1/4, 2/3]. At a single fixed dimension and pair of
+bounds, each order in the interval admits a sequence of classical
+solutions between zero and one with zero source. Values differ by at
+least 1/2 at equal interior times and velocities as spatial separation
+tends to zero. Even a uniform modulus fails. The kernel at each stage
+retains its full velocity exterior and evenness at every sender.
 
-Section 6 chooses one smooth excess multiplier per stage and compares
-one classical backward solution on both auxiliary paths. The stable
-background includes the full velocity exterior. The resulting solutions
-lie in [0,1], have zero source and differ by at least 1/2 at equal
-interior times and velocities while the spatial distance tends to zero.
-The same sequence rules out every uniform modulus for this tuple.
+The [11 December proof](research/2026-12-11-kinetic-continuation/proof/counterexample.pdf)
+gave a specific example in dimension 64 at s = 1/20000. The new proof
+moves the position targets with the velocity lattice. Trajectories on
+both targets stay on them in free flight, reducing the expected cost
+of repeated corrections. Sections 4–5 control the squared disturbances
+at all relevant scales. Sections 6–7 recover the labels and realize
+the gap for one classical equation per stage. See the
+[review record](research/2026-12-13-order-transition/audits/author_review.md).
 
-## Verification and scope
+## What remains open
 
-The [resolution audit](research/2026-12-11-kinetic-continuation/audits/root_resolution.md)
-links two reviews of the [three-part proof](research/2026-12-11-kinetic-continuation/audit_packet.md)
-and two of the [standalone version](research/2026-12-11-kinetic-continuation/audit_packet_standalone.md).
-All are written AI reviews. No gap was found. External peer review and
-formal verification have not been performed. The next useful check is
-an independent reconstruction of the jump accounting in §§4–5 and
-the stopped comparison in §6. No target proof obligation remains.
+For each fixed tuple the earlier proofs give the estimate
+[near zero](research/2026-12-11-kinetic-continuation/notes/positive_pair_duhamel_linear_sector.md)
+and [near one](research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md).
+Together these results give at least two distinct boundary points for
+the parameters above. Their locations and the shape of the failure set
+remain unknown. Neither endpoint belongs to the original problem.
 
-## Restricted positive results and earlier routes
-
-- For **2s ≤ c_d λ/Λ** the estimate does hold in every dimension.
-  [KOC39](research/2026-12-11-kinetic-continuation/notes/kinetic_occupation_compactness.md),
-  [PPD39](research/2026-12-11-kinetic-continuation/notes/positive_pair_duhamel_linear_sector.md)
-  and [BFO39](research/2026-12-11-kinetic-continuation/notes/broad_flight_original_holder.md)
-  combine spatial compactness with overlap. The absorption requires
-  small order relative to contrast. See also the [earlier ledger](docs/research/RESULTS.md).
-- [NRT39](research/2026-12-11-kinetic-continuation/notes/natural_scale_finite_receiver_transfer.md)
-  controls finite stable receiving shifts on the November variational
-  route. The independent time-dependent covariance cost remains open
-  there. Earlier microscopic obstructions lacked the prescribed starting
-  configuration. Neither route is used in the disproof.
-
-The [November status](docs/research/CURRENT_STATE.md), dated catalogs and
-[earlier checkpoints](research/2026-12-11-kinetic-continuation/provenance/milestone_1.json)
-describe historical stages. The positive range outside the proved
-sectors and the minimum dimension for failure remain separate questions.
+The new proof needs P/2 < a < min(P, 2P − 1), with P = 1/(2s).
+At s = 3/4 the interval closes. The next test is to reduce the cost of
+recovering long jumps or to improve the square bound for repeated pulses.
+The [alternative periodic reset argument](research/2026-12-13-order-transition/notes/periodic_resets.md)
+encounters the same constraint. Earlier variational work still lacks a
+time-dependent covariance estimate. Its partial estimates and the
+older ledgers are historical resources outside the proof of Theorem 1.

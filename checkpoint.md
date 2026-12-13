@@ -1,85 +1,113 @@
-# Research checkpoint — December 2026 continuation
+# Research checkpoint — order dependence, 13 December 2026
 
-**DISPROVED.** AUTO. Observed start 2026-12-11 22:19:42 UTC (23:19:42 CET).
-Fixed ten-hour deadline 2026-12-12 08:19:42 UTC (09:19:42 CET), including
-orientation. Never reset this deadline on resumption.
+**DISPROVED.** The general estimate fails. The value $s=1/2$ can
+be strictly inside an interval of failure for fixed $d,\lambda,\Lambda$.
 
-Repository [lukasniebel/nonlocal_kinetic_KrylovSafonov](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov).
-No checkout in the launch workspace. Using GitHub directly, COMMIT_AND_PUSH.
-New branch `research/2026-12-11-kinetic-continuation` based on two-slot
-`7d34b41dbbc504cb095077e75e19969dcf56d579`. Main fb881e69d8a65f99c6d090b5c3767608730d6bb9
-and simplex sibling bc51d71820b10864d9bdd4e217ffb9b53e21ee88 left intact.
-Source `launch_message.txt` blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50.
-The exact marked text matches docs/research/TARGET.md and the prior checkpoint.
+## Contract and status
 
-Prove the estimate at each fixed tuple, uniformly over every increment-even
-kernel and bounded classical solution. To refute it one fixed tuple must
-defeat every positive exponent and every finite bound. Preserve the
-Euclidean norm, full velocity tails, essential bounds, domain and quantifiers.
+The original [launch message](launch_message.txt) has Git blob
+`524f80602f92cc3a7529e4dff5a6d3a849de0c50`. Its marked text is reproduced
+verbatim below, including the encoded spaces. It agrees byte for byte
+with the marked text in [TARGET.md](docs/research/TARGET.md), the
+prior checkpoint and all three versions of this follow-up's review packet.
 
-## Resolution and boundary
+The question asks for an exponent in $(0,1)$ and finite bound at each
+fixed tuple, uniform over every admissible kernel, solution and source.
+The negation requires one fixed tuple for which every such exponent
+and bound fail for some admissible data. The original Euclidean norm,
+open interior time interval, exterior velocities, sender-wise evenness,
+pointwise kernel bounds and classical principal value all matter.
 
-The mathematical handoff was prepared at 2026-12-11T22:51:20Z after 31 min 38 s.
-The early boundary is an audited written disproof. The budget was
-not exhausted. All assigned research and audit workers have returned.
-Only preservation checks, synchronization and delivery follow this handoff.
-Historical deadlines and earlier open-status text do not apply here.
+The [11 December proof](research/2026-12-11-kinetic-continuation/proof/counterexample.pdf)
+resolved the universal problem at $d=64$, $s=1/20000$ and a large fixed
+ratio. That specific tuple is distinct from the choices below.
+The follow-up asks whether $s=1/2$ gives a general change of behavior.
 
-**Theorem 1.** See [proof](research/2026-12-11-kinetic-continuation/proof/counterexample.pdf)
-and [LaTeX](research/2026-12-11-kinetic-continuation/proof/counterexample.tex),
-Git blob `3bcc0c4ab59f57c384413d8f1c098ac74f5d81a4`. In dimension 64 take
-s = 1/20000, B = 10^8, a sufficiently large fixed integer b,
-λ = b^(−512B) and Λ = λ + C(b) from the pointwise bound (3).
-For a sequence of kernels with these constants the classical solutions
-are in [0,1], with h = 0. At v = 0 and a common interior time per stage,
-their values at positions 0 and −δₙ e₁ differ by ≥ 1/2 where
-δₙ = b^(−0.001n). The Euclidean seminorm diverges for every α > 0.
-This refutes the requested universal assertion. It leaves open a
-classification of the remaining parameter tuples.
+## Stronger result
 
-**Mechanism and verification.** Lemma 2 distinguishes two auxiliary
-laws by position and velocity lattices. The averaged error b^(−1.02n)
-beats the extra rate C(b)b^n. Removing the last level affected by each
-long jump makes every subtraction follow the relevant resets.
-Section 6 transfers to one smooth excess over the full stable kernel
-by a stopped comparison on the original laws. No earlier research
-theorem or numerical evidence is needed. The [audit](research/2026-12-11-kinetic-continuation/audits/root_resolution.md)
-records self-review and links two separate whole-proof AI reviews of
-each of the [component packet](research/2026-12-11-kinetic-continuation/audit_packet.md)
-and [standalone proof](research/2026-12-11-kinetic-continuation/audit_packet_standalone.md).
-All report NO_GAP_FOUND. These are written reviews, without formal
-verification or external peer review.
+[Theorem 1](research/2026-12-13-order-transition/proof/order_transition.pdf)
+and [source](research/2026-12-13-order-transition/proof/order_transition.tex)
+(Git blob `7e6828d4ecdc0f6866e06e81a1bce8cfe9a8d77b`).
+For every compact interval $I\subset(0,3/4)$ there are $d_0(I)$ and
+$R_0(I)<\infty$ such that every $d\ge d_0$, $\Lambda/\lambda\ge R_0$,
+$0<\lambda\le\Lambda$ and $s\in I$ admits classical examples with
+$0\le f_n\le1$, $h_n=0$ and one admissible kernel per stage. At the
+same interior time and zero velocity the two values differ by at least
+$1/2$ while their spatial distance tends to zero. This excludes any
+common modulus. The sequence may depend on $s$. The parameters can be
+held fixed throughout $[1/4,2/3]$, so even orders above $1/2$ can fail.
 
-**Other results.** [December index](research/2026-12-11-kinetic-continuation/SOURCE_INDEX.md).
-KOC39, PPD39 and BFO39 prove the requested estimate when
-2s ≤ c_d λ/Λ. Their absorption requires small order relative to
-contrast. APO39 gives a separately self-checked annular moment variant.
-FRT39/NRT39 and TJV39/UPC39 control specified receiving and power
-costs on the earlier variational route. They leave an independent
-moving covariance cost. The November microscopic obstructions lack
-the prescribed starting law. Revisit these routes only under extra
-hypotheses or for restricted ranges. They cannot yield the refuted
-general estimate.
+**Mechanism.** In Lemma 2 the position target shifts each period by
+the velocity offset. A path already on both lattices then follows the
+new targets in free flight. Sections 4–5 control the cost of repeated
+corrections by sign runs, realized squares and a finite iteration on
+one window. For $P=1/(2s)$ this allows a tolerance exponent just
+above $P/2$ and below $\min(P,2P-1)$ with a strict uniform margin.
+One chooses the dimension and base before sending the number of levels
+to infinity. Section 6 beats the extra jump rate in the decoder error.
+Section 7 uses the original stopped occupations to approximate one row
+and one payoff. The classical equation keeps the entire exterior.
+Projection and simultaneous dilation cover higher dimensions and ratios.
 
-**Next action.** No unresolved proof obligation for this target.
-For further validation, independently reconstruct the simultaneous
-loss and list size estimates in §§4–5. The decisive tests are a failure
-exponent strictly larger than one and a list exponent below 800000n
-in base b after the subset cost. Alternatively, rederive (12) and
-the stopped comparison for (13) using only the original occupations.
-If a gap is found, isolate the first failed inequality and reopen
-the corresponding step before relying on Theorem 1.
+**Review.** See the [current packet](research/2026-12-13-order-transition/audit_packet.md)
+and [author's verification](research/2026-12-13-order-transition/audits/author_review.md).
+The proof is standalone. No older theorem, numerical experiment or
+claim of priority is required. The version record distinguishes the
+earlier reviews from the written review of the final source.
 
-**Preservation.** The milestone commit
-`73f5d9c1b217ffeeedfa904252ee0947fc840ff1` was pushed to the
-branch above. The final proof and reports accompany this checkpoint
-in the following commit. Use the branch head for its Git identity.
-The launch workspace had no target checkout or local upstream. The
-unrelated parent checkout was not used for publication. See the
-[base verification](research/2026-12-11-kinetic-continuation/provenance/input_verification.json),
-[archive map](research/2026-12-11-kinetic-continuation/provenance/preservation.json)
-and [milestone versions](research/2026-12-11-kinetic-continuation/provenance/milestone_1.json).
-Prior source blobs, dated catalogs and snapshots remain historical.
+## Open order question
+
+The [order-set note](research/2026-12-13-order-transition/notes/order_set.md)
+records the source versions and the separate argument from the
+previous positive sectors at fixed parameters. Near zero it uses
+KOC39, PPD39 and BFO39 for $2s\le c_d\lambda/\Lambda$. Near one
+it uses NTC1–3 and its dependencies. With the interval above there
+are at least two distinct boundary points of the failure set, one
+in $(0,1/4]$ and one in $[2/3,1)$. The argument gives no
+connectedness or exact locations. Neither endpoint $0,1$ belongs
+to the original problem. Low dimension and lower contrast require
+separate analysis. There is no general classification here.
+
+**Next test.** At $P=2/3$ the current list exponent $dP$ per level
+equals the limiting two-test gain $2d(2P-1)$. Try a joint covering of
+the displacement and forecast errors from overlapping long marks.
+For example first partition by the intervals with constant active
+mark set and retain just the sums of $w$ and $(t-s)w$ there. Test
+whether a strict saving survives even for one mark spanning nearly
+all levels. Include the multiplicity and the probability budget
+needed to beat the rate $C(b)b^n$. Alternatively, improve the child
+period square bound in §5.2 and repeat the induction also for the
+levels two or more steps finer. The [capped pulse variant](research/2026-12-13-order-transition/notes/periodic_resets.md)
+is a separate working note reaching the same restriction, without
+its own whole-proof audit. Older variational estimates still need
+a time-dependent covariance bound. No such extension is required
+for Theorem 1.
+
+## Execution and preservation
+
+The original AUTO window started at 2026-12-11 22:19:42 UTC, with
+fixed deadline 2026-12-12 08:19:42 UTC. It closed early on the audited
+disproof. This interactive follow-up began 2026-12-13 14:55:55 UTC
+(15:55:55 CET). It does not renew the old window.
+
+The target repository is
+[lukasniebel/nonlocal_kinetic_KrylovSafonov](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov).
+COMMIT_AND_PUSH via GitHub on `research/2026-12-11-kinetic-continuation`,
+continuing `dd8a69443827e8eb0429bc1eb9a0fbe3cad1bb8a`.
+The workspace has no local checkout of the target. The unrelated parent
+checkout is excluded. Use the commit containing this checkpoint for its
+Git identity. No merge to main. See the [source index](research/2026-12-13-order-transition/SOURCE_INDEX.md)
+and [preservation map](research/2026-12-13-order-transition/provenance/preservation.json)
+for the prior navigation and tool versions.
+
+The mathematical handoff was reached at 2026-12-13 15:23:49 UTC,
+27 min 54 s after this follow-up began. All assigned workers returned.
+The [final whole-proof review](research/2026-12-13-order-transition/audits/order_release.md)
+and the author review both report NO_GAP_FOUND. There is no remaining
+proof obligation for the original universal question or the proposed
+universal transition at one half. Verification is by written AI review,
+without formal verification or external peer review. Preservation checks
+and publication follow the handoff.
 
 ## Exact target
 
