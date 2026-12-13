@@ -1,12 +1,13 @@
-# Research checkpoint — two-particle characterization, 13 December 2026
+# Research checkpoint — explicit regularity ranges, 13 December 2026
 
-**PROVED for the characterization. DISPROVED for the original general
-estimate.** The new result is an exact variational criterion at each
-tuple, a formula for the full sharp modulus and the optimal exponent,
-and stability of all strictly suboptimal exponents. A closed-form
-phase boundary or connectedness of bad orders is not claimed.
+**PROVED for the new sufficient conditions. DISPROVED for the original
+unrestricted assertion.** The interactive goal was to simplify the
+dependence on the parameters and enlarge the positive region.
+Read the [chart and proofs](research/2026-12-13-explicit/proof/explicit.pdf),
+[review record](research/2026-12-13-explicit/audits/author_review.md)
+and [index](research/2026-12-13-explicit/SOURCE_INDEX.md).
 
-## Problem and current objective
+## Precise setting
 
 The complete marked text below comes from [launch_message.txt](launch_message.txt),
 Git blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, also in
@@ -20,114 +21,103 @@ kernel regularity assumption is added. Goodness means a uniform
 estimate for some positive exponent at the given tuple. Badness
 means failure at every positive exponent there.
 
-The interactive follow-up asks to push the earlier order and ratio
-results toward a characterization. Use the [combined paper](research/2026-12-13-characterization/proof/characterization.pdf),
-[review record](research/2026-12-13-characterization/audits/author_review.md)
-and [index with Git blobs](research/2026-12-13-characterization/SOURCE_INDEX.md).
-The earlier [order-threshold theorem T](research/2026-12-13-thresholds/proof/thresholds.pdf)
-shows goodness depends only on $d,s,R=\Lambda/\lambda$. It holds
-exactly for $R<R_c(d,s)$ with $R_c$ possibly infinite. A single
-transition in order is impossible in general. Good ranges occur near
-both endpoints, while a fixed sufficiently large $d,R$ can fail
-on all of $[1/4,2/3]$ by the [construction](research/2026-12-13-order-transition/proof/order_transition.pdf).
-The endpoints zero and one lie outside the problem.
+## Explicit results
 
-## New results
-
-Let $D_k(b,t)$ be the full variation distance at time $t$ for
-position and velocity of two particles started at rest at $0,be_1$
-at time zero. For a given test use one common rule. The infima or
-suprema can use just two intensities on finite dyadic grids with
-unrestricted refinement. Write
+Write $R=\Lambda/\lambda$ and $0<s<1$. The estimate holds if
 
 $$
- F(b)=\sup_k D_k(b,1),\qquad
- N(b)=\sup_k\int_0^1 D_k(b,t)\,dt,\qquad
- \theta=2s/(1+2s).
+ R\le\max\left\{\frac56+\frac{2}{3s},\
+              \frac12+\frac1{10d(1-s)}\right\}.
 $$
 
-1. [Part O](research/2026-12-13-characterization/proof/overlap.tex)
-   gives the fixed-pair criterion and a quantitative position-only
-   version when observation time is uniform on $[1,2]$ and recorded.
-   Goodness is equivalent to $F(1)<2$ (the time-one reduction is on
-   page two of the combined paper). Failure gives $F(b)=N(b)=2$
-   for every $b>0$. The estimates use actual stopped values, signed
-   cancellation at the boundary and bounded annular excess rates
-   per design only.
-2. [Part S](research/2026-12-13-characterization/proof/spatial.tex)
-   proves $\omega(b)\asymp N(b)$ for the worst Euclidean modulus at
-   data norm one. The exact test at any positive endpoint is the
-   corresponding power bound on $N$. Below $\theta$ the same bound
-   on $F$ suffices and is necessary. At $\theta$ it is open whether
-   the possible logarithmic loss from $F$ alone can be removed.
-3. [Part L](research/2026-12-13-characterization/proof/scales.tex)
-   proves $N(ab)\le C(1+|\log a|)N(a)N(b)$ with explicit $C$.
-   The supremal exponent, zero on the bad set, is the actual limit
-   $\lim_{b\downarrow0}\log\max(b^\theta,F(b))/\log b$.
-   An upper bound $C(1+|\log a|)N(a)<1$ at one scale certifies
-   a positive exponent. Sampling some grids gives a lower bound.
-4. [Part C](research/2026-12-13-characterization/proof/continuity.tex)
-   proves joint continuity at positive spacing and local Hölder
-   dependence at good tuples. The optimal exponent is lower
-   semicontinuous and every strictly smaller positive exponent
-   persists locally with uniform constants.
+Both endpoints are included. By [T, Theorem 1](research/2026-12-13-thresholds/proof/thresholds.tex)
+goodness holds exactly for $R<R_c(d,s)$, with infinity allowed,
+so this gives a **strict lower bound** on the critical ratio.
+It gives existence of an exponent and constant at each fixed tuple.
+It does not compute a numerical exponent.
 
-## Other progress and next executable test
+* [Part I](research/2026-12-13-explicit/proof/covariance.tex)
+  controls the weighted phase concentration optimized over all
+  Gaussian covariances of the indicated two-by-two form. The shear
+  derivative vanishes at contact. Varying the velocity entry gives
+  a Gamma moment comparison. Backward transport across disjoint
+  spectral regions rules out loss through thin tilted Gaussians.
+  This proves $2s(R-1)\le1$ is sufficient.
+* The [pairing addendum](research/2026-12-13-explicit/proof/pairing.tex)
+  pairs each translation with its reverse and bounds the large-mark
+  gain by $(2H-H^2)/4$. The two scale errors cancel with the correct
+  sign after integration. Changing the scalar lemma improves the
+  sufficient condition to $s(6R-5)\le4$. At $s=1/2$ this permits
+  $R\le13/6$. For $R=2$ it gives $s\le4/7$ in any dimension.
+* [Part II](research/2026-12-13-explicit/proof/directional.tex)
+  averages the entropy of the directional small-jump coefficients in
+  a moving Gaussian frame. The explicit sufficient condition
+  $5d(2R-1)(1-s)\le1$ follows by estimating the change of radius
+  and using velocity averaging at integrability just above one.
+  Its unrounded strict condition after (9) is slightly stronger.
 
-* The [universal sufficient ratio](research/2026-12-13-characterization/notes/contrast_new.md)
-  is $257/256$ inclusive, hence $R_c(d,s)>257/256$. Constants and
-  exponents need not be common across tuples. The [lower positive
-  sector](research/2026-12-13-thresholds/notes/uniform_zero.md)
-  $0<s\le1/(8192R)$ and [upper one](research/2026-12-13-thresholds/notes/nearone_new.md)
-  remain valid. The [earlier finite search](research/2026-12-13-thresholds/proof/finite_tests.pdf)
-  gives nested outer sets without numerical convergence rates.
-* [Order width](research/2026-12-13-characterization/notes/connected.md)
-  proves $O(1/\log(1/r))$ width at gap scale $r$ for a single
-  bounded profile with uniformly bounded sources and fixed positive
-  gap. At bad orders one can attain that scale with contrast slack.
-  Thus interpolating one singular family at fixed distinct orders
-  cannot prove connectedness. [Two-pulse constraints](research/2026-12-13-characterization/notes/allorders.md)
-  restrict the specific symmetric decoder above $3/4$ under its raw
-  occupation and integrated classification requirements. They do
-  not decide general validity at or above $3/4$.
+The common input [O, Theorem 1](research/2026-12-13-characterization/proof/overlap.tex)
+requires positive common mass for the laws of time and position of
+two particles started at rest at $0,e_1$ under one common rule, with
+the observed time uniform on $[1,2]$. Each proof obtains strong
+compactness of the observation densities and positivity almost
+everywhere of all limits. Annular restrictions are on the test
+processes alone. See the [preceding paper](research/2026-12-13-characterization/proof/characterization.pdf)
+for the equivalence and the optimal exponent.
 
-At fixed $d,R$ the outstanding conjecture is that the level set
-$F_{d,s,1,R}(1)=2$ is an interval if nonempty. Equivalently ask
-for quasiconvexity of $R_c(d,\cdot)$. Next test a quantitative
-three-order implication for separately optimized tests. For
-$s_1<s_2<s_3$ on compact sets with both gaps bounded below,
-seek a positive lower bound on $2-F_{s_1}(1)$ or $2-F_{s_3}(1)$
-from $2-F_{s_2}(1)\ge\delta>0$, uniformly over grid refinement.
-By continuity and compactness, obtaining this for all compact
-ranges and $\delta$ is equivalent to connectedness. Start with
-the signed-law identity in L §3 for each order, preserving separate
-optimizers. A certified good order bracketed by two verified bad
-orders would instead disprove connectedness.
+## Consequences and unresolved questions
 
-## Verification, clock and preservation
+A failure must satisfy
 
-All eight fresh-context readings of the four frozen proofs and the
-three additional note reviews report NO_GAP_FOUND in their stated
-scopes. These are written AI assessments, without formal proof
-checking or human peer review. All assigned workers have returned.
-The combined paper includes the clock and localization clarifications.
+$$
+ \frac4{6R-5}<s<1-\frac1{5d(2R-1)}.
+$$
+
+The interval is empty for $R\le 3/2+4/(30d-3+\sqrt{(30d-3)^2+240d})$.
+In particular $R\le3/2+1/(15d)$ works at every order. This improves
+the earlier $257/256$ and gives explicit bounds at both ends even
+when $R$ is large. The [counterexample](research/2026-12-13-order-transition/proof/order_transition.pdf)
+covers any compact subinterval of $(0,3/4)$ for sufficiently large
+fixed $d,R$. Thus a single good/bad transition is impossible in
+general. No assertion here treats $s=0$ or $s=1$ as in the problem.
+
+There is no proof that this outer interval is sharp or that the
+actual bad orders are connected. For the sharp boundary, next
+retain $2(\sqrt{1-H^2}+H-1)$ in the estimate of $4P$ in the
+addendum, using the quartic saving $H^4/4$ on the large marks.
+Integrate the extra power together with the existing scale errors
+and optimize the threshold $T$ with a rational certificate. For
+connectedness, compare the separately optimized two-point tests at
+three orders as in the [prior checkpoint](docs/research/archive/2026-12-13-before-explicit/checkpoint.md).
+The [single profile obstruction](research/2026-12-13-characterization/notes/connected.md)
+prevents the most direct interpolation.
+
+## Verification and status
+
+The first draft of Part I had a gap in its small-time projection
+bound. Splitting at $r^{2s}$ fixes it. Three reviews of the revision,
+two of the pairing addendum and two of Part II found no remaining
+gap in their stated scopes. Two additional reviews concern the
+earlier upper band. The two polynomial computations each agree
+with a separate exact implementation. All reviews are written AI
+assessments, without formal verification or external peer review.
+All reviewers have returned.
 
 The original AUTO window from 2026-12-11 22:19:42 UTC to 2026-12-12
 08:19:42 UTC closed early with the general disproof. This interactive
-follow-up started 2026-12-13 16:03:43 UTC (17:03:43 CET). It did
-not renew that budget. The mathematical handoff was prepared at
-16:41:58 UTC, 38 min 15 s into the follow-up.
-The requested further characterization has been obtained and audited.
-Preservation checks and publication follow this handoff.
+follow-up began 2026-12-13 17:01:11 UTC (18:01:11 CET). It did
+not renew that window. The mathematical handoff was prepared at
+17:40:24 UTC, 39 min 13 s into this follow-up. The improved
+sufficient conditions are proved and audited. Preservation checks
+and publication follow the handoff.
 
 GitHub repository [lukasniebel/nonlocal_kinetic_KrylovSafonov](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov),
 branch `research/2026-12-11-kinetic-continuation`, parent
-`2cb76a3d78624fe4f4b9d41282243fbd6dadeb8a`. COMMIT_AND_PUSH via
-GitHub from a verified overlay because the target repository has
-no local checkout here. Use the commit containing this checkpoint
-for its identity. The [preservation map](research/2026-12-13-characterization/provenance/preservation.json)
-retains the prior checkpoint, navigation and layout registry versions.
-No changes to main or to the unrelated parent Git history.
+`fca6d237d0cada77409c908792672c3a09252773`. COMMIT_AND_PUSH through
+GitHub using a verified overlay of the parent tree in the absence
+of a local checkout of the target. The commit containing this file
+identifies the publication. The [preservation map](research/2026-12-13-explicit/provenance/preservation.json)
+retains all four previous versions of the edited files.
 
 ## Exact target
 

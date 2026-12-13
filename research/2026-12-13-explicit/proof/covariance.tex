@@ -1,0 +1,706 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={A dimension-free order and contrast bound}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}Order and contrast}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+
+\newcommand{\va}{\mathrm{var}}
+\newcommand{\mk}{\mathcal K}
+\newcommand{\meet}{\operatorname{ov}}
+\newcommand{\hh}{\mathcal H}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\sph}{\mathbb S}
+\newcommand{\PP}{\mathcal P}
+\begin{document}
+
+\newcommand{\ck}{\mathfrak c}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tr}{\operatorname{tr}}
+\begin{center}
+{\LARGE\bfseries\color{ink} A dimension-free order and contrast bound}\\[4pt]
+{\large Kinetic H\"older estimates by optimizing a Gaussian covariance}\\[7pt]
+{\small 13 December 2026}
+\end{center}
+\begin{abstract}
+The interior kinetic H\"older estimate with arbitrary increment-even
+jump kernels holds if $2s(\Lambda/\lambda-1)\le1$. In particular a
+ratio of $3/2$ works at every order and in every dimension. We
+maximize a phase concentration functional over all tilts and widths
+of a Gaussian. The transport contribution vanishes at the maximizing
+covariance. Variation of the velocity width gives a Laplace transform
+comparison and a dimension-free estimate of the possible gain from
+extra jumps. A short exact polynomial calculation verifies the scalar
+constant. An argument along the shear orbit excludes degenerating
+covariances.
+\end{abstract}
+
+\section{The result}
+
+Write $\sigma=2s\in(0,2)$, $p=1+\sigma$, $R=\Lambda/\lambda$,
+$0<\lambda\le\Lambda$ and $J(dw)=|w|^{-d-\sigma}dw$.
+Set $D=[0,1]\times B_1\times\R^d$, $Q=(0,1]\times B_1^2$ and
+$Q_*=(1/2,1)\times B_{1/2}^2$, where $B_a^2=B_a\times B_a$.
+Use $\TT=\partial_t+v\cdot\nabla_x$.
+
+\begin{theorem}\label{main}
+For every dimension $d\ge1$, suppose
+\begin{equation}\label{ratio}
+             2s(R-1)\le1 .
+\end{equation}
+Let $f$ be bounded on $D$ and solve classically on $Q$
+\[
+ \TT f=\mathrm{PV}\int_{\R^d}
+ [f(t,x,v+w)-f(t,x,v)] k(t,x,v,w)J(dw)+h
+\]
+with $h\in L^\infty(Q)$ and measurable $k$ even in $w$ with values
+in $[\lambda,\Lambda]$ at every sender and nonzero mark.
+There exist $0<\alpha<1$ and $C<\infty$ depending only on
+$d,s,\lambda,\Lambda$ such that
+\[
+ \|f\|_{C^\alpha(Q_*)}\le C\big(\|f\|_{L^\infty(D)}
+                                      +\|h\|_{L^\infty(Q)}\big).
+\]
+\end{theorem}
+
+This gives $R\le3$ at $s=1/4$, $R\le2$ at $s=1/2$ and
+$R\le5/3$ at $s=3/4$. By openness [T] the critical ratio satisfies
+$R_c(d,s)>1+1/(2s)$. The boundary in \eqref{ratio} is sufficient.
+The exponent is Euclidean and may depend on the tuple. We use the
+classical convention of [O], Section 1, e.g.\ continuous first
+derivatives in time and position and two in velocity locally.
+There are no derivative bounds on the data side.
+
+\para{Reduction to spatial occupations}
+We use [O], Theorem 1. Start particles at rest at $0,e_1$ at time
+zero, with $\dot X=V$ and velocity marks of intensity $kJ(dw)\,dt$
+under a common rule. For the reduction one needs only a full
+additive symmetric background $\lambda J$ and a Borel even excess
+$q=k-\lambda$ supported on a finite annulus away from zero per
+rule. The rule may vary arbitrarily in time, position, velocity
+and mark, within the bounds. It suffices that the two laws of
+$(U,X_U)$, with $U$ independent uniform on $[1,2]$, have common
+mass bounded below uniformly in the rule. This implication in [O]
+includes the original local equation and full exterior tails.
+We will show strong $L^1$ precompactness of these spatial occupations
+and strict positivity almost everywhere of every limit. For clarity
+the last step is detailed in Section~\ref{projection}.
+
+Finite proposals of intensity $(\Lambda-\lambda)J$ on the annulus
+are independently thinned at pre-states with probability
+$q/(\Lambda-\lambda)$, omitting proposals when $R=1$. Interlacing
+with the compensated small jumps and finite large jumps of the
+background gives the Markov process. Symmetry cancels the compensator
+on each finite symmetric annulus. From every launch, also conditionally
+after stopping,
+\begin{equation}\label{tail}
+ \Prob\{\sup_{0\le l\le t}|V_l-V_0|\ge b\}\le C t b^{-\sigma},
+\end{equation}
+by counting larger jumps and the martingale maximal inequality for
+the others, with second moment at most $C t b^{2-\sigma}$.
+Constants may depend on the tuple but are uniform in the rule and
+proposal rate unless otherwise specified.
+
+\section{Concentration over all Gaussian shapes}\label{gauss}
+
+Write $\mu_t$ for the phase law from any initial probability. For
+a positive definite symmetric $2\times2$ matrix $C$ let $G_C$
+be the centered Gaussian density with covariance $C\otimes I_d$
+and put
+\[
+ W_C(\xi,\eta)=\exp[-(C_{11}|\xi|^2+2C_{12}\xi\cdot\eta+
+                                  C_{22}|\eta|^2)/2].
+\]
+Use $\widehat\mu_t=\int e^{-i(x\cdot\xi+v\cdot\eta)}d\mu_t$ and
+$d\zeta=(2\pi)^{-2d}d\xi\,d\eta$. Define
+\begin{align*}
+ e_t(C)&=\int W_C|\widehat\mu_t|^2\,d\zeta
+   =\|G_{C/2}*\mu_t\|_2^2=\E G_C(Z_t-\tilde Z_t),\\
+ E(C)&=\int_0^1 t^{2N} e_t(C)\,dt,\qquad
+ M_L=\sup_{\text{rate}\le L,\,C}(\det C)^k E(C),
+\end{align*}
+with independent copies $Z=(X,V),\tilde Z$ at the same clock.
+Here $k$ from now on denotes an exponent, $0<k<1/(2(p+1))$.
+The supremum includes every initial law independent of future drivers,
+and the rate bound refers to the dominating proposals. Choose an
+integer $N$ with $2N>d(p+1)/\sigma+2$.
+
+\para{Initial bounds}
+For each $L<\infty$, $0<M_L<\infty$. Indeed the free phase noise
+over duration $t$ has characteristic function
+$\exp(-c\int_0^t|\eta+l\xi|^\sigma dl)$, $c>0$, by independent
+increments. The integral dominates $c't(|\eta|^\sigma+|t\xi|^\sigma)$
+by compactness on the unit sphere. Inversion gives density supremum
+at most $C_*t^{-d(p+1)/\sigma}$.
+
+Conditional on $n$ proposal times and marks through time $t$ there is
+a free gap of duration at least $t/(n+1)$. No decisions are conditioned
+on. The background remains independent of the proposals. Subsequent
+free flights contract the density bound and each fixed proposal
+costs a factor at most two by splitting the law and translating one
+piece. Taking the Poisson expectation bounds the density by
+$C_L t^{-d(p+1)/\sigma}$ for $t\le1$. Thus $E(C)\le C_L$ by
+Plancherel. Also $E(C)\le C_* (\det C)^{-d/2}$ by the Gaussian
+supremum. This proves finiteness. For an individual rule and start
+the maximum over $C$ is attained. The two determinant extremes give
+zero in the limit. If the determinant stays in a compact positive
+interval and the largest eigenvalue diverges, pass to a convergent
+subsequence of its unit eigenvectors. Then $W_C\to0$ almost everywhere
+and dominated convergence applies using the integrated density bound.
+
+Uniformly in $L$, we have
+\begin{equation}\label{timecost}
+ \int_0^1 t^{2N-1} e_t(C)\,dt\le C_* M_L(\det C)^{-k}.
+\end{equation}
+Indeed on $[a/2,a]$, $a=2^{-j}$, rescale time by $a$ and phase by
+$D_a=\diag(a^{p/\sigma},a^{1/\sigma})$. The rescaled process
+has rate at most $aL$ and the same intensity bounds. The energy
+$e_{at}(C)$ becomes $(\det D_a)^{-d}$ times the rescaled energy at
+$D_a^{-1}CD_a^{-1}$. The cost of this interval relative to
+$M_L(\det C)^{-k}$ is at most
+$2a^{2N-(d-2k)(p+1)/\sigma}$, a summable bound.
+
+\para{Shear identity}
+Let $C(h)$ be given by
+$W_{C(h)}(\xi,\eta)=W_C(\xi,\eta+h\xi)$, so its determinant is
+unchanged. Write $J_C$ for the time integral with weight $t^{2N}$
+of the expected jump part of the two-copy generator applied to
+$G_C(Z-\tilde Z)$. Then
+\begin{equation}\label{shear}
+ e_1(C)=2N\int_0^1 t^{2N-1} e_t(C)\,dt
+          -\left.\frac d{dh}E(C(h))\right|_{h=0}+J_C .
+\end{equation}
+
+This follows by the jump formula, since the flight changes the
+Fourier weight to $W_C(\xi,\eta-h\xi)$ at elapsed time $h$.
+The flight derivative of the Gaussian is bounded. Paired increments
+at small marks are quadratic and the large marks have finite measure.
+All differentiations of Gaussian integrals are justified on compact
+sets of positive definite matrices by Gaussian domination.
+
+Put $r_v^2=(C^{-1})_{22}$. A useful uniform bound at \emph{any}
+shape is
+\begin{equation}\label{abs}
+ |J_C|\le C_* M_L(\det C)^{-k} r_v^\sigma.
+\end{equation}
+In fact write $m=t^N G_{C/2}*\mu_t$, with its $L^2$ norm taken over
+time and phase. Let $m_w$ be the same convolution after weighting
+$\mu_t$ by the multiplier at mark $w$, so
+$\lambda m\le m_w\le\Lambda m$. With $\tau_w$ velocity translation
+and $\delta_w=(\tau_w+\tau_{-w})/2-I$, convolution and evenness give
+\begin{equation}\label{jump}
+ J_C=2\int \langle m_w,\delta_w m\rangle J(dw).
+\end{equation}
+The copies contribute equally. By Plancherel,
+$\|\delta_w m\|_2\le C_*\min(1,|w|^2r_v^2)
+ (M_L(\det C)^{-k})^{1/2}$.
+Indeed for the quadratic estimate use
+$|\eta|^4 W_C\le C_*r_v^4 W_{C/2}$ by the matrix Cauchy inequality.
+Integrating the bound proves \eqref{abs}.
+
+\para{Contact with a Gamma law}
+Choose any rule and maximize $(\det C)^k E(C)$ over $C$ for this
+rule. Under the probability measure
+$t^{2N}W_C|\widehat\mu_t|^2dt\,d\zeta/E(C)$ put
+$U=|\eta|^2/(2r_v^2)$. Then
+\begin{equation}\label{gamma}
+ H(y):=\E e^{-yU}\le(1+y)^{-k}\quad(y>-1),\qquad
+ \E U=k,\qquad \E U^2\le k(k+1).
+\end{equation}
+Indeed adding $y/r_v^2$ to $C_{22}$ multiplies the determinant by
+$1+y$ and preserves positivity for $y>-1$. Differentiate at zero,
+where equality holds.
+
+\section{A scalar dissipation estimate}\label{dissipation}
+
+In \eqref{jump} replace $m$ by $m/\sqrt{E(C)}$ and call this unit
+function $m$ below. Only its positivity and the law \eqref{gamma}
+of the velocity frequency for its squared Fourier transform will be
+used. Let $g$ be a standard $d$-dimensional Gaussian and for $y>0$
+put
+\[
+ w=\sqrt{y}\,g/r_v,\quad Y=(\tau_w m+\tau_{-w}m)/2,\quad
+ D=Y-m,\quad l(y)=1-H(y),\quad P(y)=\E_g\int m D_+ .
+\]
+Integrals in phase and time are implicit here. Gaussian averaging
+of the Fourier multipliers gives
+\begin{equation}\label{second}
+ \E_g\langle m,D\rangle=-l(y),\qquad
+ A(y)=\E_g\|D\|_2^2=2l(y)-\tfrac12 l(4y).
+\end{equation}
+The Gaussian law of $w$ mixed against $y^{-1-s}dy$ is a positive
+constant depending on $d,s$ times $r_v^{-2s}J(dw)$ by substitution.
+Since the excess weight in \eqref{jump} is between zero and
+$(\Lambda-\lambda)m$ after normalization, we obtain
+\begin{equation}\label{sign}
+ J_C\le c_{d,s}\lambda E(C)r_v^\sigma
+   \int_0^\infty\big[(R-1)P(y)-l(y)\big]\frac{dy}{y^{1+s}},
+ \qquad c_{d,s}>0.
+\end{equation}
+
+\begin{lemma}\label{scalar}
+For each $0<s<1$ there is $k$ strictly below $k_0=1/(4+4s)$,
+arbitrarily close to $k_0$, and $\eps_s>0$ such that at every
+contact \eqref{gamma},
+\[
+ \int_0^\infty P(y)\frac{dy}{y^{1+s}}
+ \le (2s-\eps_s)\int_0^\infty l(y)\frac{dy}{y^{1+s}} .
+\]
+\end{lemma}
+
+\subsection{The tangent and its two corrections}
+
+Fix $b=3/2$, $a(y)=1+b/y$, and $0<k\le1/4$.
+Since $2P(y)=\int m\,\E_g |D|-l(y)$, Cauchy--Schwarz gives
+\begin{equation}\label{tangent}
+ 4P(y)\le a(y) A(y)+a(y)^{-1}-2l(y)=:B(y).
+\end{equation}
+
+\para{Large marks}
+For $y\ge T=8^{1/k}$ we can improve \eqref{tangent} by subtracting
+\begin{equation}\label{large}
+ \tfrac12-b/y-4y^{-k}+4y^{-2k}.
+\end{equation}
+Indeed $B(y)\ge1/2-b/y$ by \eqref{second}.
+On $\{Y>m\}$ let $z$ be the integral of $mY$ including Gaussian
+averaging. Then $0\le z\le H(y)\le y^{-k}\le1/8$ and by
+Cauchy--Schwarz $P(y)\le z-z^2$, since $\E_g\|Y\|_2^2\le1$.
+This proves the improvement.
+
+\para{A Gaussian quadratic estimate}
+For any scalar quadratic $Q(g)=c+g^T M g$, with $M$ symmetric,
+\begin{equation}\label{rotation}
+ \operatorname{Var}|Q|\ge (1/2-1/\pi)\operatorname{Var}Q .
+\end{equation}
+To see this take independent standard $g,g'$ and rotate
+$g_\phi=g\cos\phi+g'\sin\phi$. At each fixed pair
+$Q(g_\phi)=a_0+a_1\cos(2\phi-\psi)$. Compare this with the value
+at $\phi+\pi/4$. The angular mean squared difference after taking
+absolute values is at least $1-2/\pi$ times the original. Indeed
+for $a_1\ne0$ the ratio is
+\[
+ 2 I(x),\qquad
+ I(x)=\E_\theta\min\{(x+\cos\theta)^2,\sin^2\theta\},
+ \qquad x=\sqrt2 a_0/a_1
+\]
+by $(|u+v|-|u-v|)^2=4\min(u^2,v^2)$ with a uniform angle.
+This even function has minimum $I(0)=1/2-1/\pi$.
+For $0<x<1$ the two roots of $(x+t)^2=1-t^2$ are
+$t_\pm=(-x\pm\sqrt{2-x^2})/2$. Their squared sum is one and they
+have opposite signs, so
+\[
+ I'(x)=\frac2\pi\int_{t_-}^{t_+}\frac{x+t}{\sqrt{1-t^2}}\,dt
+       =\frac2\pi(\pi x/2-x)>0 .
+\]
+
+Monotonicity for $x\ge1$ is pointwise. The case $a_1=0$ is
+immediate. The Gaussian pair under comparison has correlation
+$\rho I_d$, $\rho=1/\sqrt2$. The covariance of its quadratic values
+is $\rho^2\operatorname{Var}Q$ by conditioning. The covariance
+of their absolute values is nonnegative by writing the two inputs
+as $\sqrt\rho Z+\sqrt{1-\rho}Z_i$ with three independent standard
+Gaussians, and conditioning on $Z$. Taking expectations in the angular
+comparison gives \eqref{rotation}.
+
+\para{Small marks}
+For $0<y\le h=10^{-4}$ one can subtract $7y/100$ from the right
+side of \eqref{tangent}. In fact let $Q_w=w^T\nabla_v^2 m\, w/2$.
+Plancherel gives
+\[
+ \E_g\|Q_w\|_2^2=3y^2\E U^2,\qquad
+ \|\E_g Q_w\|_2^2=y^2\E U^2 .
+\]
+Thus \eqref{rotation} at each phase point and clock gives
+$\|\E_g|Q_w|\|_2\le \rho_0(\E_g\|Q_w\|_2^2)^{1/2}$,
+$\rho_0^2=(2+2/\pi)/3$. Taylor's inequality
+$|\cos x-1+x^2/2|\le x^4/24$ and the Gaussian eighth moment give
+\[
+ \big(\E_g\|D-Q_w\|_2^2\big)^{1/2}
+ \le \frac{\sqrt{105}}6 y^2(\E U^4)^{1/2}\le7y^2.
+\]
+Here $\E U^4\le (4/(0.9\exp(1)))^4 10^{1/4}<14$ by
+\eqref{gamma}. It follows by two triangle inequalities that
+$\int m\,\E_g|D|\le\rho_0\sqrt{A(y)}+14y^2$. The saved amount
+in \eqref{tangent} is at least
+$(1-\rho_0^2)/a(y)-28y^2\ge7y/100$, as claimed.
+
+\subsection{Integration}
+
+Write
+\[
+ I=\int_0^\infty l(y)\frac{dy}{y^{1+s}},\quad
+ B_0=\frac{\Gamma(1-s)\Gamma(k+s)}{s\Gamma(k)},\quad
+ E_0=\frac{\Gamma(1+s)\Gamma(k)}{\Gamma(k+s)} .
+\]
+By comparison to a Gamma variable of shape $k$ and rate one,
+\[
+ I=\frac{\Gamma(1-s)}s\E U^s\ge B_0,\qquad
+ \E U^{1+s}\le\frac{\Gamma(k+1+s)}{\Gamma(k)} .
+\]
+The first uses $1-e^{-yU}$, the second $e^{-yU}-1+yU$,
+integrated against $y^{-1-s}dy$ and $y^{-2-s}dy$ respectively.
+For the latter the factor is $\Gamma(1-s)/(s(1+s))$ by two
+integrations by parts. The linear terms have equal expectations
+by \eqref{gamma}. In particular
+\[
+ \int_0^\infty A(y)\frac{dy}{y^{2+s}}
+ =2(4^s-1)\frac{\Gamma(1-s)}{s(1+s)}\E U^{1+s}
+ \le 2(4^s-1)\frac{k+s}{1+s}B_0 .
+\]
+The remaining two integrals of \eqref{tangent} are
+\[
+ \int_0^\infty(A-2l)\frac{dy}{y^{1+s}}=-\frac{4^s}2 I,\qquad
+ \int_0^\infty a(y)^{-1}\frac{dy}{y^{1+s}}
+   = b^{-s}\frac{\pi}{\sin\pi s}.
+\]
+Here the elementary beta integral gives
+$\pi/\sin\pi s=\Gamma(s)\Gamma(1-s)=B_0 E_0$.
+
+Put $\mathrm{sinc}(x)=\sin(\pi x)/(\pi x)$ and
+\begin{align*}
+ H_0&=\mathrm{sinc}(s)\,8^{-s/k}
+    \left(\frac{k}{2(s+k)}-\frac{b s}{4096}
+                              +\frac{s}{16(s+2k)}\right),\\
+ T_0&=\frac7{100}\mathrm{sinc}(1-s)\,h^{1-s}.
+\end{align*}
+
+Integrating \eqref{large} over $[T,\infty)$ saves at least
+$B_0 E_0 H_0$, since $T\ge4096$, and the small marks save
+$B_0 E_0 T_0$. Hence
+\begin{equation}\label{finalscalar}
+ \frac{4}{B_0}\int_0^\infty P(y)\frac{dy}{y^{1+s}}
+ \le -\frac{4^s}{2}+3(4^s-1)\frac{k+s}{1+s}
+                       +E_0(b^{-s}-H_0-T_0).
+\end{equation}
+We prove that the right side is strictly less than $8s$ at
+$k=k_0$. Continuity in $k$ then proves Lemma~\ref{scalar}.
+
+\subsection{Exact verification of one scalar inequality}\label{cert}
+
+The remaining check involves just one polynomial with rational
+coefficients. We give its construction and a reproducible coefficient
+test. Put
+\[
+ w=4(1+s),\quad k_0=1/w,\quad u=sw,\quad
+ d_0=(w+1)(1+s)(2w+1)(2+s).
+\]
+Use the following upper bound for $E_0$ at $k=k_0$:
+\[
+ E_*=(1+u)\frac{((w+1)(1+s)-s)((2w+1)(2+s)-s)}{d_0}
+                 \frac{4w}{4w+s}.
+\]
+Indeed by the Euler product for Gamma,
+$E_0=(1+u)\prod_{n\ge1}(1-sk/((n+s)(n+k)))$.
+After the first two factors the sum of the subtracted fractions
+is at least $sk\sum_{n\ge3}(n+1)^{-2}\ge sk/4$.
+The remaining product is at most $\exp(-sk/4)\le(1+sk/4)^{-1}$.
+
+Take $x=1387s/1000$, $z=-81s/200$ and
+\[
+ P_*=\sum_{i=0}^6 x^i/i!+\frac54 x^7/7!,
+ \qquad M_*=\sum_{i=0}^4 z^i/i! .
+\]
+Then $4^s\le P_*$ by the positive series and its geometric tail,
+and $b^{-s}\le M_*$ by Taylor's formula. We use
+$\log4<1.387$, $\log(3/2)>0.405$, $\log 8<2.08$ and
+$\log(10^4)<9.22$.
+
+These rational log comparisons follow, for example, by retaining
+terms through degree 21 in the series for
+$\log((1+t)/(1-t))$ and bounding the tail by
+$2t^{23}/(23(1-t^2))$, using $t=1/3,1/5,1/9$ for
+$2,3/2,5/4$ and $10=8\cdot5/4$.
+Use the lower bounds
+\begin{align*}
+ H_*&=(1-5s^2/3)(1-13u/200)^{32}
+      \left(\frac1{2(1+u)}-\frac{3s}{8192}
+                                 +\frac u{16(2+u)}\right),\\
+ T_*&=\frac{7s}{100}\big(1-461(1-s)/800\big)^{16}.
+\end{align*}
+Here $\mathrm{sinc}(s)\ge 1-5s^2/3$ and
+$\mathrm{sinc}(1-s)\ge s$ by the cubic sine lower bound
+on the nearer half-interval and reflection. Use
+$1-t\le\exp(-t)$ for the powers, whose bases are positive.
+If $1-5s^2/3<0$ the bound for $H_0$ is automatic. The bracket in
+$H_*$ is positive. The coefficient of $4^s$ in \eqref{finalscalar}
+is positive since $6(k_0+s)>1+s$. Also $M_*-H_*-T_*>0$
+since $M_*\ge2/3$, $H_*\le1/2+1/16$ and $T_*\le7/100$.
+
+Finally let $P_0(s)$ be
+\[
+ w(1+s)d_0(4w+s)(1+u)(2+u)
+ \left[8s+P_*/2-\frac{3(P_*-1)(1+u)}{w(1+s)}
+                   -E_*(M_*-H_*-T_*)\right].
+\]
+This polynomial has degree at most 100 by direct counting.
+The constant term of $(1+X)^{100}P_0(X/(1+X))$ is zero and
+all coefficients of degrees 1 through 100 are strictly positive.
+
+For reproducibility the following is the complete coefficient
+calculation in recurrence form. Form $v_j=(1+j)^{100}P_0(j/(1+j))$
+for $j=0,\ldots,100$. Start with $B=1$ and all $c_i=0$.
+At step $m=0,\ldots,100$ add $(v_0/m!)[X^i]B$ to $c_i$ for
+$0\le i\le m$, replace $B$ by $(X-m)B$, and replace the list
+$v$ by its consecutive forward differences. This is Newton
+interpolation of a polynomial of known degree. The resulting
+counts $(\#\{c_i<0\},\#\{c_i=0\},\#\{c_i>0\})=(0,1,100)$
+are checked using only integer fractions by the accompanying
+\texttt{code/verify\_scalar.py}. Thus $P_0(s)>0$ throughout
+$0<s<1$ by setting $X=s/(1-s)$. This proves the strict bound
+in \eqref{finalscalar} and completes Lemma~\ref{scalar}.
+
+\section{Ruling out a diverging maximum}\label{escape}
+
+Take $k$ as in Lemma~\ref{scalar}. At a maximizing covariance
+the derivative in \eqref{shear} vanishes. By \eqref{ratio},
+\eqref{sign} and Lemma~\ref{scalar},
+\[
+ J_C\le-c_* E(C) r_v^\sigma,\qquad c_*>0 ,
+\]
+using $I\ge B_0>0$. For any $L$ choose a rule and initial law
+whose maximum over $C$ is at least $M_L/2$. At that maximum
+\eqref{timecost}, \eqref{shear} and $e_1(C)\ge0$ imply
+$r_v\le C_*$ independently of $L$.
+
+We claim $\sup_L M_L<\infty$. Otherwise take a sequence of such
+maxima with $M_L\to\infty$. Then $\det C\to0$ by the Gaussian
+supremum. Use the coordinates
+\[
+ W_C=\exp[-(|X|^2+|Y|^2)/2],\qquad
+ X=\xi/r_x,\quad Y=(\eta-m\xi)/r_y .
+\]
+
+Here $r_y=C_{22}^{-1/2}$, $m=-C_{12}/C_{22}$,
+$r_x^2=(C^{-1})_{11}$. Thus
+$r_v^2=r_y^2+m^2 r_x^2$ and $r_x r_y=(\det C)^{-1/2}$.
+In particular $r_y/r_x\to0$.
+For each fixed $B>0$ and $0\le l\le B$, the shear
+$h=-l r_y/r_x$ replaces $Y$ by $Y-lX$. Its velocity frequency
+scale is at most $r_v+B r_y$. By \eqref{timecost},
+\eqref{shear} at the sheared point and \eqref{abs},
+\[
+ \frac d{dh}E(C(h))\le C_{*,B} M_L(\det C)^{-k}.
+\]
+This is a one-sided bound, using $e_1\ge0$. Integrating
+\emph{backwards} from zero shows that for large sequence indices
+each of these sheared energies is at least
+$M_L(\det C)^{-k}/3$.
+
+Put $D_L=M_L(\det C)^{-k}$. In the sheared energy, the region
+$|X|<c$ contributes at most
+$\exp(1/2)(1+c^{-2})^{-k}D_L$ by increasing the coefficient of
+$|X|^2$ from one to $1+c^{-2}$. The region $|Y-lX|>A$
+contributes at most $2^k\exp(-A^2/4)D_L$ by halving its
+quadratic coefficient. Fix $c>0$ small and $A>1$ large so the
+remaining set carries at least $D_L/6$. Choose
+$l_j=3Aj/c$, $j=1,\ldots,n$, with $B=l_n$. The sets
+\[
+ S_j=\{|X|\ge c,\ |Y-l_j X|\le A\}
+\]
+are disjoint. In order to compare all these energies with a
+single broader Gaussian, also discard $|X|>A$. This costs at most
+$2^k\exp(-A^2/4)D_L$ by the same argument, leaving at least
+$D_L/12$ after increasing $A$ if needed.
+
+On these trimmed sets the weight
+$\exp(-(|X|^2+|Y/(1+B)|^2)/2)$ is at least
+$\exp(-A^2/2)$ times the corresponding sheared weight.
+Its energy, however, is at most $(1+B)^{2k}D_L$ by the
+determinant bound. Hence $n\exp(-A^2/2)/12\le(1+3An/c)^{2k}$.
+Choosing $n$ sufficiently large \emph{before} taking the
+sequence index large contradicts $2k<1$.
+
+In particular taking $C=\diag(r^{2p},r^2)$ gives the uniform
+phase estimate
+\begin{equation}\label{phase}
+ \int_0^1 t^{2N} e_t(C)\,dt\le C_* r^{-\gamma},\qquad
+              \gamma=2k(p+1)<1 .
+\end{equation}
+
+\section{From phase concentration to position observations}\label{projection}
+
+We give details to specify how the strict exponent in \eqref{phase}
+is used. This part follows the projection and flight arguments of
+[G], Sections 4--5, with the exponent $\gamma$ allowed to approach one.
+
+\para{Projection}
+Use $F=t^N\widehat\mu_t$. Along characteristics we have
+\begin{align*}
+ (\partial_t-\xi\cdot\nabla_\eta)F &= G,\\
+ G &= Nt^{N-1}\widehat\mu_t+
+ t^N\int(\cos(\eta\cdot w)-1)\widehat{(k_w\mu_t)}\,J(dw),
+\end{align*}
+where $k_w$ denotes the actual multiplier. Use the jump formula on
+the exponential with velocity frequency moving at speed $-\xi$.
+Transport then cancels, and evenness makes the paired integral
+convergent. This proves the integrated identity without a velocity
+moment. Extend by zero to negative times, since $F(0)=0$.
+On $0<t\le1$, $|\xi|\le r^{-p}$, $|\eta|\le3/r$,
+$0<r\le1$ we have
+\begin{equation}\label{Fourier}
+ \int (|F|^2+r^{2\sigma}|G|^2)\,dt\,d\zeta\le C_* r^{-\gamma}.
+\end{equation}
+
+Indeed the Gaussian weight in \eqref{phase} is bounded below
+there. The same weighted estimate holds for each $k_w\mu_t$
+up to $\Lambda^2$ by positivity of the physical Gaussian. Apply
+Minkowski with $C\min(1,|w|^2/r^2)$ for the cosine difference,
+costing $C_*r^{-\sigma}$. For the time derivative of the weight
+use $r^\sigma/t\le1$ for $t\ge r^\sigma$. Below this cutoff use
+$|\widehat\mu_t|\le1$. The squared cost is at most
+$C_* r^{2\sigma-d(p+1)}\int_0^{r^\sigma}t^{2N-2}dt
+=C_*' r^{(2N+1)\sigma-d(p+1)}$, uniformly bounded by the choice of $N$.
+
+Set $a=(1-\gamma)/2$. On
+$r^{-p}/2\le|\xi|\le r^{-p}$ and $|\eta|\le r^{-a}$ average the
+characteristic formula over backward durations $0\le u\le r^\sigma$.
+Cauchy--Schwarz bounds $|F|^2$ by a constant times the duration
+average of $(|F|^2+r^{2\sigma}|G|^2)(t-u,\xi,\eta+u\xi)$.
+After translation each frequency is counted for a duration at most
+$2r^{-a}/|\xi|$, and the translated frequencies remain in the
+box of \eqref{Fourier}. Thus the integral of $|F|^2$ over this
+restricted shell and time is bounded by
+$C_* r^{1-a-\gamma}=C_* r^a$.
+
+For a smooth compact velocity cutoff $\psi$, the weighted position
+transform is obtained by integrating $F$ against
+$(2\pi)^{-d}\widehat\psi(-\eta)$. Cauchy--Schwarz gives the same
+squared estimate inside the velocity frequency cutoff. Outside,
+use rapid decay of $\widehat\psi$ and $|F|\le1$, absorbing the
+polynomial spatial frequency volume. Summing over dyadic spatial
+shells and removing $t^N$ on $[1/2,1]$ gives uniformly bounded
+$L^2(dt\,dx)$ densities of the cutoff spatial occupations and a
+uniformly vanishing high spatial frequency tail. By scaling time
+and phase the assertion holds on each fixed band $[H/2,H]$.
+
+For tight initial laws the phase laws are uniformly tight by
+\eqref{tail} and integration of the velocity. This gives
+equicontinuity of the cutoff transforms in the spatial frequency.
+On bounded frequencies their time equicontinuity follows from the
+generator on $e^{-ix\cdot\xi}\psi(v)$, bounded by compact velocity
+support and evenness. Arzel`a--Ascoli and Plancherel give strong
+$L^2$ precompactness. Spatial tightness gives strong $L^1$
+precompactness as well. Removing the velocity cutoff by tightness
+gives strong $L^1$ precompactness of the full spatial occupations.
+
+\para{Positive limits}
+We spell out why every such limit on $[1,2]$ is positive almost
+everywhere. Let $E\subset(1,2)\times B_M$ be a Borel set of positive
+measure, trimmed away from the time endpoints while retaining positive
+measure. Choose $M_0$ so that $|X|+|V|\le M_0$ with probability
+at least $1/2$ at each time. For $h>0$ small mark background jumps
+from these pre-states during $s'\in[1,2-2h]$ so their post-velocity
+$u$ is uniform on $B_{D/h}$, $D>2(M+M_0+1)$, at total rate
+$c h^\sigma$ when eligible. This is possible since the velocity
+density there dominates $c' h^{d+\sigma}$. Use independent
+uniform marks and only the first selection, without changing any
+jump. Predictable compensation shows its time density lies between
+$c h^\sigma/4$ and $c h^\sigma$ on the launch interval, since the
+probability of earlier selection is at most $c h^\sigma$. The
+selected $u$ is uniform conditional on launch time and prehistory.
+
+Observe $t=s'+h\tau$ for independent uniform $1\le\tau\le2$,
+retaining the event $\sup_{[s',s'+2h]}|V-u|\le B r$,
+$r=h^{1/\sigma}$. Its conditional probability is at least $1/2$
+by \eqref{tail} for a fixed large $B$. Divide the resulting
+submeasure on $(t,x)$ by $c h^\sigma$ and call it $\zeta_h$.
+The original occupation dominates $c h^{1+\sigma}\zeta_h$ by
+the single selection and the observation density $1/h$.
+
+For fixed launch time and prehistory partition the velocity ball
+by cubes of side $r$, centers $u_j$ and masses $p_j\le C(hr)^d$.
+On each piece subtract the flight at velocity $u_j$ from $X_{s'}$
+and divide elapsed time, velocity and space by $h,r,hr$ respectively.
+The new rule is admissible, since $h r^{-\sigma}=1$. On the retained
+event the scaled velocities remain bounded. The restricted
+occupation is dominated by the unrestricted one with a smooth
+cutoff equal to one on that ball. The projection bound on $[1,2]$
+therefore gives a uniform conditional $L^2$ bound per piece
+in scaled coordinates. Scaling back to $(\tau,x)$ costs
+$(hr)^{-d/2}$. The tubes
+$|x-X_{s'}-h\tau u_j|\le C hr$ have bounded overlap at every
+$\tau$. The squared norm after summation is at most
+$C(hr)^{-d}\sum_j p_j^2\le C$. Average over prehistories and
+multiply by the normalized time density, at most one. This gives
+densities $g_{s'}(\tau,x)$, zero off the launch interval, uniformly
+bounded in $L^2(d\tau\,dx)$. Jointly measurable versions follow
+by differentiation of the measure kernels. The density of $\zeta_h$
+is $\int_1^2 g_{t-h\tau}(\tau,x)d\tau$, uniformly bounded in
+$L^2(dt\,dx)$ by Cauchy--Schwarz and change of variables.
+
+For a nonnegative continuous test $\phi$ supported compactly in
+$(1,2)\times B_{M+1}$ and $h$ sufficiently small, we have
+\[
+ \int\phi\,d\zeta_h\ge c_1\int\phi\,dt\,dx-C\omega_\phi(2Bhr),
+\]
+where $\omega_\phi$ is its modulus of continuity. Indeed the
+predicted position $X_{s'}+h\tau u$ has density bounded below
+on $B_{M+1}$ given prehistory and $\tau$, the event probability
+is at least half for every launch, and the position error on it
+is at most $2Bhr$. Use the lower launch density and the time margins.
+
+Approximate $\ind_E$ in $L^1$ and $L^2$ by one such test, using
+the uniform $L^2$ bound, then fix $h$ small. We obtain
+$\zeta_h(E)\ge c_1|E|/2$, so the original occupations give $E$
+a uniform positive mass. This proves strict positivity of every
+limit. If the infimum of common mass for the two starts were zero,
+simultaneous subsequential strong $L^1$ limits would have zero
+overlap, contradicting positivity. The reduction in Section 1
+finishes the proof of Theorem~\ref{main}.\hfill$\square$
+
+\section*{Sources and calculation}
+\noindent [O] \emph{A two-point test for kinetic H\"older estimates},
+Theorem 1.\\
+\texttt{2026-12-13-characterization/proof/overlap.tex}.\\
+\relax [G] \emph{A numerical all-order contrast in every dimension},
+Sections 4--5.\\
+\texttt{2026-12-13-characterization/notes/contrast\_new.md}.\\
+\relax [T] \emph{Order thresholds}, Theorem 1.\\
+\texttt{2026-12-13-thresholds/proof/thresholds.tex}.\\
+Paths are relative to \texttt{research/}. The coefficient check
+is run from the present research directory by
+\texttt{python3 -B code/verify\_scalar.py}. No external packages
+are required.
+\end{document}

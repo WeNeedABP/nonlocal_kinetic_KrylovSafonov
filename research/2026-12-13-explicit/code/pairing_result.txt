@@ -1,0 +1,4 @@
+degrees and signs 100 [0]
+first positive 371831328/25
+coefficient sha256 582d8bb038c35518ce80af5ac05464cf175615c2476c486aec4ebd33f5a6ec9c
+strict positivity for 0 < s < 1 verified

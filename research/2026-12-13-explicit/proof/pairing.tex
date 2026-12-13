@@ -1,0 +1,242 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={Pairing opposite translations}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}Opposite translations}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+
+\newcommand{\va}{\mathrm{var}}
+\newcommand{\mk}{\mathcal K}
+\newcommand{\meet}{\operatorname{ov}}
+\newcommand{\hh}{\mathcal H}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\sph}{\mathbb S}
+\newcommand{\PP}{\mathcal P}
+\begin{document}
+
+\newcommand{\ck}{\mathfrak c}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tr}{\operatorname{tr}}
+\begin{center}
+{\LARGE\bfseries\color{ink} Pairing opposite translations}\\[5pt]
+{\large A stronger dimension-free estimate for every order}\\[7pt]
+{\small 13 December 2026}
+\end{center}
+
+\begin{theorem}
+Under the hypotheses of Theorem 1 of the covariance paper [G],
+replace its restriction on $R=\Lambda/\lambda$ by
+\begin{equation}\tag{P}
+ s(6R-5)\le4,\qquad\text{equivalently}\qquad
+ R\le\frac56+\frac{2}{3s}.
+\end{equation}
+Then the same uniform interior Euclidean H\"older estimate holds.
+\end{theorem}
+This increases the allowable ratio by $(1-s)/(6s)$ over [G].
+In particular $R=2$ works for $s\le4/7$, $R=3$ for $s\le4/13$
+and $R=7/2$ for $s\le1/4$. There is no restriction on dimension.
+
+\section{A sharper bound at large marks}
+Use the notation and proof of [G]. Only its scalar lemma needs
+a new estimate. At a maximizing Gaussian shape the velocity frequency
+variable $U$ satisfies
+\[
+ H(y)=\E e^{-yU}\le h_y=(1+y)^{-k}\quad (y>-1),\qquad
+ \E U=k,\qquad 0<k\le1/4.
+\]
+Write $\delta(y)=h_y-H(y)\ge0$ and $l(y)=1-H(y)$. Take the positive
+unit $L^2$ function $m$ of [G], Section 3. For the Gaussian velocity
+translation $w$ of variance $y/r_v^2$ per coordinate let
+$Y=(\tau_w m+\tau_{-w}m)/2$, $D=Y-m$,
+$P(y)=\E_w\int mD_+$ and $A(y)=\E_w\int D^2=2l(y)-l(4y)/2$.
+The integration includes the clock and both phase variables.
+Fourier transformation gives $\E_w\int m\tau_wm=H(y)$.
+The key extra estimate is
+\begin{equation}\label{new}
+ 2P(y)+l(y)=\E_w\int m|D|
+ \le \tfrac12\E_w\int|m^2-(\tau_wm)^2|
+ \le\sqrt{1-H(y)^2}.
+\end{equation}
+Indeed the triangle inequality followed by translation in the
+$-w$ term puts the two weights $m,\tau_wm$ on the same absolute
+difference. Apply Cauchy--Schwarz to the sum and difference over
+all variables including $w$. Hence $4P(y)\le 2H(y)-H(y)^2$.
+
+Take $c=6/5$, $b=3/2$, $a(y)=c+b/y$. The tangent bound of [G] is
+\[
+ 4P(y)\le B(y)=a(y) A(y)+a(y)^{-1}-2l(y).
+\]
+On $0<y\le h=10^{-4}$ the saving $7y/100$ of [G] still applies.
+Indeed the argument there gives a saving of at least
+$(1-\rho_0^2)/a(y)-28y^2$ with $\rho_0^2=(2+2/\pi)/3$ and
+$1/[9(b+ch)]-28h>7/100$.
+
+Put $T=(5/2)^{1/k}$. For $y\ge T$ one has $H(y)\le h_y\le2/5$.
+As a function of $a\ge c$, $B$ is increasing there since
+$A\ge2(1-2/5)-1/2=7/10>1/c^2$. Thus
+\begin{align*}
+ B(y)-4P(y)
+ &\ge \tfrac{19}{30}-2c H(y)+H(y)^2+\tfrac c2 H(4y)\\
+ &\ge \tfrac{19}{30}-c(2-0.707/2)y^{-k}+y^{-2k}
+           +(2c-2)\delta(y)-\tfrac c2\delta(4y).
+\end{align*}
+Here $19/30=3c/2-2+1/c$. To get the last line,
+$-2cH+H^2$ gains at least $(2c-2)\delta$ over its value at
+$h_y$. Then $h_{4y}\ge4^{-k}h_y\ge0.707h_y$. The resulting
+quadratic in $h_y$ is decreasing up to $2/5$, so $h_y$ can
+be replaced by $y^{-k}$.
+
+\section{Cancellation of the two scale errors}
+
+Integrate with $d\nu=y^{-1-s}dy$. Set
+\[
+ I=\int l\,d\nu,\qquad
+ B_0=\int(1-h_y)\,d\nu=\frac{\Gamma(1-s)\Gamma(k+s)}{s\Gamma(k)},
+ \qquad E_0=\frac{\Gamma(1+s)\Gamma(k)}{\Gamma(k+s)} .
+\]
+In particular $\int\delta\,d\nu=I-B_0$.
+By the same moment integrations as in [G], Section 3,
+\begin{align*}
+ \int B\,d\nu
+ &\le (2c-2-c4^s/2)I+
+ B_0\left[3(4^s-1)\frac{k+s}{1+s}
+              + E_0\,c^{-1}(4/5)^s\right].
+\end{align*}
+Indeed the $b/y$ term is unchanged and
+$\int a^{-1}d\nu=c^{-1}(c/b)^s\pi/\sin(\pi s)$.
+Subtract the savings from Section 1. When $I$ is replaced by
+$B_0$, all terms involving $\delta$ combine into
+\[
+ (2c-2)\int_0^T\delta(y)\,d\nu
+      -\tfrac c2\,4^s\int_0^{4T}\delta(y)\,d\nu \le0 .
+\]
+This uses the change of variable $y\mapsto4y$ on the omitted
+tail and $2c-2=2/5<c/2$.
+
+With $\mathrm{sinc}(x)=\sin(\pi x)/(\pi x)$ put
+\[
+ F(u)=\frac{19}{30}-\frac{9879}{12500}\frac{u}{1+u}
+                  +\frac4{25}\frac{u}{2+u}.
+\]
+The two remaining savings divided by $B_0 E_0=\pi/\sin(\pi s)$ are
+\[
+ H_0=\mathrm{sinc}(s)(5/2)^{-s/k}F(s/k),\qquad
+ T_0=\tfrac7{100}\mathrm{sinc}(1-s)\,h^{1-s}.
+\]
+In fact the three powers $y^{-jk}$ for $j=0,1,2$ on $[T,\infty)$
+give $T^{-s}(2/5)^j/(s+jk)$.
+We obtain
+\begin{equation}\label{cost}
+ \frac4{B_0}\int P\,d\nu
+ \le 2c-2-\frac{c4^s}2+3(4^s-1)\frac{k+s}{1+s}
+            +E_0\left[c^{-1}(4/5)^s-H_0-T_0\right].
+\end{equation}
+We will show that the right side is strictly less than
+$24s/(4-s)$ at $k=k_0=1/(4+4s)$. By continuity choose $k<k_0$
+arbitrarily close with the same strict inequality. Since $I\ge B_0$,
+this gives $\int P\,d\nu\le(6s/(4-s)-\eps_s)I$ for some
+$\eps_s>0$. As $(R-1)6s/(4-s)\le1$, this is exactly the strict
+jump dissipation required at the start of [G], Section 4. Sections
+4 and 5 of [G] apply unchanged, including the choice of $N$,
+exclusion of degenerating covariances, projection and the final
+use of recorded time-position overlap. This proves (P) once the
+scalar comparison is checked.
+
+\section{Certificate on the entire order interval}
+
+At $k=k_0$ write $w=4(1+s)$, $u=sw$, $f_j=(jw+1)(j+s)$ and
+$d_0=(6w+s)\prod_{j=1}^4 f_j$. By the Euler product as in [G],
+\[
+ E_0\le E_*=(1+u)\frac{6w}{d_0}\prod_{j=1}^4(f_j-s).
+\]
+Indeed the omitted fractions sum to at least
+$sk\sum_{j\ge5}(j+1)^{-2}\ge sk/6$, and $e^{-sk/6}\le 6w/(6w+s)$.
+Put $x=1.3863s$, $z=-0.2231s$, and use the rational bounds
+\begin{align*}
+ 4^s &\le P_*=\sum_{i=0}^8 x^i/i!+\tfrac65 x^9/9!,&
+ c^{-1}(4/5)^s &\le M_*=\frac1c\sum_{i=0}^4 z^i/i!,\\
+ H_0&\ge H_*=(1-5s^2/3)(1-917u/32000)^{32}F(u),\\
+ T_0&\ge T_*=\tfrac7{100}s^2(3-2s)(1-461(1-s)/1600)^{32}.
+\end{align*}
+Use $\log 4<1.3863$, $\log(5/4)>0.2231$, $\log(5/2)<0.917$
+and $\log(10^4)<9.22$, from the log series with the same remainder
+as in [G] for $2,5/4$. For $P_*$ use the geometric tail with ratio
+at most $1.3863/10$, and for $M_*$ use Taylor's formula.
+The lower exponential bounds follow from $1-t\le e^{-t}$,
+with positive bases. The function $F$ decreases to the positive
+limit $19/30-9879/12500+4/25$, by differentiation.
+Use $\mathrm{sinc}(s)\ge1-5s^2/3$ when this is positive, and
+otherwise $H_*\le0$. Also $\mathrm{sinc}(1-s)\ge s^2(3-2s)$.
+For $s\le1/2$ use $\mathrm{sinc}(1-s)\ge s$ from [G] and
+$s(3-2s)\le1$. Otherwise use
+$1-5(1-s)^2/3\ge 1-(1+2s)(1-s)^2$.
+
+The coefficient of $4^s$ in \eqref{cost} is positive since
+$k_0+s\ge(1+s)/4$. Also $M_*\ge2/3$ and $T_*\le7/100$.
+For $s\le1/4$ use $M_*\ge(1-0.2231/4)/c$ and $H_*\le19/30$.
+For $s>1/4$ use $u>1$ and $H_*\le F(1)<1/3$.
+Thus $M_*-H_*-T_*>0$, so using the upper bound for $E_0$ after
+these replacements is valid.
+
+Form the polynomial
+\begin{multline*}
+ P_0(s)=w(1+s)d_0(4-s)(1+u)(2+u)\\
+ {}\cdot\left[\frac{24s}{4-s}-2c+2+\frac{cP_*}2
+ -\frac{3(P_*-1)(1+u)}{w(1+s)}-E_*(M_*-H_*-T_*)\right].
+\end{multline*}
+By counting degrees after cancellation its degree is at most 100.
+The coefficients of $(1+X)^{100}P_0(X/(1+X))$ have zero constant
+term and 100 strictly positive remaining entries. The first positive
+one is $371831328/25$. This finite calculation uses exactly the
+forward differences recurrence of [G], Section 3, now on the new
+polynomial. The complete rational computation is
+\texttt{code/verify\_pairing.py}. Setting $X=s/(1-s)$ proves the
+strict comparison throughout $0<s<1$. \hfill$\square$
+
+\medskip
+\noindent [G] \emph{A dimension-free order and contrast bound},
+\texttt{covariance.tex}, in the same directory. Its full classical
+convention and the earlier overlap implication are in force.
+\end{document}
