@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "current_repository": "WeNeedABP/nonlocal_kinetic_KrylovSafonov",
+  "date": "2026-12-14",
+  "scope": "Exact navigation versions for the remaining branch merge; inherits the frozen migration repository identity",
+  "archives": [
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-12-14-before-branch-merge/simplex-bc51d718/README.md",
+      "source_commit": "bc51d71820b10864d9bdd4e217ffb9b53e21ee88",
+      "git_blob_sha": "5b906b3794177d4809c66fa490fb0cf261eaa4d1",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3385,
+      "reason": "Exact incoming navigation version retained while main keeps its later research state"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-12-14-before-branch-merge/simplex-bc51d718/SUMMARY.md",
+      "source_commit": "bc51d71820b10864d9bdd4e217ffb9b53e21ee88",
+      "git_blob_sha": "15a0c27fd0d76a04222b066b36a3eb87197c30aa",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 171277,
+      "reason": "Exact incoming navigation version retained while main keeps its later research state"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-12-14-before-branch-merge/simplex-bc51d718/checkpoint.md",
+      "source_commit": "bc51d71820b10864d9bdd4e217ffb9b53e21ee88",
+      "git_blob_sha": "535292ab4cccd506a070568c1b1ccebb6191cf3d",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8079,
+      "reason": "Exact incoming navigation version retained while main keeps its later research state"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-12-14-before-branch-merge/simplex-bc51d718/docs/research/APPROACHES.md",
+      "source_commit": "bc51d71820b10864d9bdd4e217ffb9b53e21ee88",
+      "git_blob_sha": "c83e688ff3f9f550eb999486d268a7dd2650173b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 116926,
+      "reason": "Exact incoming navigation version retained while main keeps its later research state"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-12-14-before-branch-merge/simplex-bc51d718/docs/research/CURRENT_STATE.md",
+      "source_commit": "bc51d71820b10864d9bdd4e217ffb9b53e21ee88",
+      "git_blob_sha": "5faf9c89c2eaba3d7a606bf6659ad63cbec66373",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 198394,
+      "reason": "Exact incoming navigation version retained while main keeps its later research state"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-12-14-before-branch-merge/simplex-bc51d718/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "bc51d71820b10864d9bdd4e217ffb9b53e21ee88",
+      "git_blob_sha": "3438f706044231e30ec00d2c7c4e987b05916618",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 113564,
+      "reason": "Exact incoming navigation version retained while main keeps its later research state"
+    },
+    {
+      "original_path": "research/2026-11-24-two-slot-reserve/README.md",
+      "preserved_path": "docs/research/archive/2026-12-14-before-branch-merge/simplex-bc51d718/research/2026-11-24-two-slot-reserve/README.md",
+      "source_commit": "bc51d71820b10864d9bdd4e217ffb9b53e21ee88",
+      "git_blob_sha": "d12e12d906f90cd02b9ab1b530dc32638bd8ab61",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 1330,
+      "reason": "Exact incoming navigation version retained while main keeps its later research state"
+    },
+    {
+      "original_path": "research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-12-14-before-branch-merge/simplex-bc51d718/research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md",
+      "source_commit": "bc51d71820b10864d9bdd4e217ffb9b53e21ee88",
+      "git_blob_sha": "f610a1d4d8abd4c1eb5b629b7cb5df19861637b3",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8241,
+      "reason": "Exact incoming navigation version retained while main keeps its later research state"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-12-14-before-branch-merge/main-38d6b5ad/README.md",
+      "source_commit": "38d6b5ad9bbb30f18ec42aa48e7676c974f0f517",
+      "git_blob_sha": "bae6e103cbdbdebfb6b7c90892c75558aafacb50",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 2710,
+      "reason": "Exact main version before adding branch-integration navigation and registering preservation"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-12-14-before-branch-merge/main-38d6b5ad/SUMMARY.md",
+      "source_commit": "38d6b5ad9bbb30f18ec42aa48e7676c974f0f517",
+      "git_blob_sha": "20f18d2c502c8d5feb3019dfc8b085359c64d338",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 340335,
+      "reason": "Exact main version before adding branch-integration navigation and registering preservation"
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-12-14-before-branch-merge/main-38d6b5ad/tools/repository_layout.py",
+      "source_commit": "38d6b5ad9bbb30f18ec42aa48e7676c974f0f517",
+      "git_blob_sha": "48ad356531a203d30ee50f699365b2fc21f99f10",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 28743,
+      "reason": "Exact main version before adding branch-integration navigation and registering preservation"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-24-before-continuation/README.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "9ff8844355ea1cc2aad0b40e9d92e067d3fa6fa9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3176,
+      "reason": "Distinct original simplex pre-continuation archive and provenance retained"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-24-before-continuation/SUMMARY.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "0179ebafd5cb17dd28ccf889d91c3aa86a8cdc2f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 168058,
+      "reason": "Distinct original simplex pre-continuation archive and provenance retained"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-24-before-continuation/checkpoint.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "7dfb94d6c30d4ecfe4e627c6639566a4538f914c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11262,
+      "reason": "Distinct original simplex pre-continuation archive and provenance retained"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-24-before-continuation/docs/research/CURRENT_STATE.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "87990dddfd0c5265b83d6be4805678acc7d1ad29",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 196472,
+      "reason": "Distinct original simplex pre-continuation archive and provenance retained"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-24-before-continuation/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "93f394088d9a917408e4b515908a31b2d3a21ba7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 111642,
+      "reason": "Distinct original simplex pre-continuation archive and provenance retained"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-24-before-continuation/docs/research/APPROACHES.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "48ab4c3b2fe5d4d328d58b5757967ed49613b57f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 115004,
+      "reason": "Distinct original simplex pre-continuation archive and provenance retained"
+    }
+  ]
+}

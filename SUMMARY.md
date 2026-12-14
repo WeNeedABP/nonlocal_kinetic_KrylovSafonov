@@ -1,5 +1,38 @@
 # Research summary
 
+## Branch integration — 14 December 2026
+
+[Integration record](docs/research/integration-2026-12-14/README.md): the independent simplex-reserve
+commit adds 17 research files and six pre-continuation archive files. The eight
+incoming navigation versions are preserved exactly; the current research
+narrative and existing dated source indexes retain their scope.
+
+FILE: docs/research/integration-2026-12-14/README.md
+SOURCE_HASH: 1d400b23a7c2f1219f1f66db83f2793da3d7792f
+SUMMARY: Merge scope, source branches, conflict resolution, and links to both historical source indexes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Repository integration and provenance only; original mathematical scopes and audit qualifications remain unchanged.
+READ_NEXT: Read the integration record and the exact source and matching audit before reuse.
+
+FILE: docs/research/integration-2026-12-14/snapshot.json
+SOURCE_HASH: c39c73c44f2fe5dd342abe8ae647866df4d7ce2b
+SUMMARY: Pinned source commits and complete-tree identities, plus every imported file and exact blob identity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Repository integration and provenance only; original mathematical scopes and audit qualifications remain unchanged.
+READ_NEXT: Read the integration record and the exact source and matching audit before reuse.
+
+FILE: docs/research/integration-2026-12-14/preservation.json
+SOURCE_HASH: 5ff465deb252b825bde870f810e0826ad7334c1d
+SUMMARY: Registered exact archive mappings for both navigation versions and the incoming provenance copies.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Repository integration and provenance only; original mathematical scopes and audit qualifications remain unchanged.
+READ_NEXT: Read the integration record and the exact source and matching audit before reuse.
+
+FILE: docs/research/archive/2026-12-14-before-branch-merge/simplex-bc51d718/research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md
+SOURCE_HASH: f610a1d4d8abd4c1eb5b629b7cb5df19861637b3
+SUMMARY: Exact historical simplex source index with its original source hashes and audit scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Repository integration and provenance only; original mathematical scopes and audit qualifications remain unchanged.
+READ_NEXT: Read the integration record and the exact source and matching audit before reuse.
+
+## Research state — 13 December 2026
+
 **13 December 2026 · Finite certificates and order dependence**  
 [Guide and four proofs](research/2026-12-13-shape/proof/paper.pdf) ·
 [Checkpoint](checkpoint.md) · [Source index](research/2026-12-13-shape/SOURCE_INDEX.md)
@@ -17,7 +50,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Use the published proof map. Full-class conne
 READ_NEXT: See the precise result, hypotheses and remaining obligations.
 
 FILE: README.md
-SOURCE_HASH: bae6e103cbdbdebfb6b7c90892c75558aafacb50
+SOURCE_HASH: 757bd6bf41097a0c35649f378e62e90788748abb
 SUMMARY: Overview of the uniform problem, explicit regions and the missing implication.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Threshold, overlap and order2 proofs, current C, B, F and I.
 READ_NEXT: See the precise result, hypotheses and remaining obligations.
