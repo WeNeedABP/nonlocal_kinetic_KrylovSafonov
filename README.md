@@ -48,3 +48,9 @@ $C\min(s_2-s_1,s_3-s_2)$. To finish, prove it vanishes or exhibit a
 positive instance. Next test a common intermediate annulus using both
 outer optimized signed occupations in the [defect formula](research/2026-12-13-shape/proof/dual.md),
 charging only disagreement of their conditional actions.
+
+## Integrated branch records
+
+The [14 December branch integration](docs/research/integration-2026-12-14/README.md) includes the
+independent simplex-reserve notes and audits, with exact archived navigation
+and a source-tree snapshot for all four research branches.

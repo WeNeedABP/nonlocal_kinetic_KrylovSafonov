@@ -1,0 +1,581 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "run_observed_start_utc": "2026-11-24 16:50:06 UTC",
+  "run_fixed_deadline_utc": "2026-11-25 02:50:06 UTC",
+  "scope": "Read-only repository recovery, exact sparse Git metadata, inherited preservation gates, remote ancestry. No mathematics certified and no GitHub mutation performed by this report.",
+  "starting_branch": "research/2026-11-24-two-slot-reserve",
+  "starting_commit": "283c0619b5784d87797c70af86496948dce2b792",
+  "starting_tree": "9b0e5ea0406963abd868560a4610f5846e4e3f40",
+  "main_commit": "fb881e69d8a65f99c6d090b5c3767608730d6bb9",
+  "clone_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov.git",
+  "upstream": "origin/research/2026-11-24-two-slot-reserve",
+  "sparse_checkout": {
+    "tracked_leaf_count": 11914,
+    "verified_tree_objects": 506,
+    "shallow_commit_bytes_reconstructed_and_sha_verified": true,
+    "commit_original_timezone": "+0100",
+    "omitted_archive_blobs": "Not downloaded. Exact leaf identities and complete subtrees are retained in local Git metadata. Retrieval and publication use GitHub connector.",
+    "original_worktree_content_policy": "Never replaced. Only author-requested, hash-verified extra final-newline corrections were made to unchanged source files and exact archives; the intentionally new checkpoint was retained."
+  },
+  "checks": {
+    "catalog": {
+      "snapshot_files": 5229,
+      "preserved_at_original_path": 3117,
+      "relocated_sources": 2109,
+      "replaced_navigation_preserved_in_archive": 3,
+      "migration_overlay": true,
+      "preservation_overlay": true,
+      "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+      "failures": []
+    },
+    "catalog-2026-11-05-milestone2": {
+      "snapshot_files": 5292,
+      "preserved_at_original_path": 3166,
+      "relocated_sources": 2126,
+      "replaced_navigation_preserved_in_archive": 0,
+      "migration_overlay": true,
+      "preservation_overlay": true,
+      "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+      "failures": []
+    },
+    "catalog-2026-11-06-recovered": {
+      "snapshot_files": 5458,
+      "preserved_at_original_path": 5443,
+      "relocated_sources": 15,
+      "replaced_navigation_preserved_in_archive": 0,
+      "migration_overlay": true,
+      "preservation_overlay": true,
+      "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+      "failures": []
+    },
+    "catalog-2026-11-19-integrated": {
+      "snapshot_files": 9291,
+      "preserved_at_original_path": 9281,
+      "relocated_sources": 10,
+      "replaced_navigation_preserved_in_archive": 0,
+      "migration_overlay": true,
+      "preservation_overlay": true,
+      "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+      "failures": []
+    },
+    "integration-2026-11-19": {
+      "schema_version": 1,
+      "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "scope": "Complete source-tree identities, exact preservation, imported indexes, target and maintained links; not mathematical proof verification",
+      "mode": "complete-tree-json",
+      "candidate_ref": "283c0619b5784d87797c70af86496948dce2b792",
+      "candidate_tree": "9b0e5ea0406963abd868560a4610f5846e4e3f40",
+      "candidate_files": 11914,
+      "expected_candidate_tree_checked": true,
+      "input_branches": [
+        {
+          "branch": "main",
+          "commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+          "source_files": 8655,
+          "preserved_files": 8655
+        },
+        {
+          "branch": "recovery/integrate-native-overlap-2026-11-06",
+          "commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+          "source_files": 5484,
+          "preserved_files": 5484
+        },
+        {
+          "branch": "recovery/native-overlap-2026-11-06",
+          "commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+          "source_files": 5388,
+          "preserved_files": 5388
+        },
+        {
+          "branch": "research/2026-11-18-late-continuation",
+          "commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+          "source_files": 8671,
+          "preserved_files": 8671
+        },
+        {
+          "branch": "research/2026-11-19-morning-continuation",
+          "commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+          "source_files": 8961,
+          "preserved_files": 8961
+        }
+      ],
+      "historical_provenance_source_trees": 0,
+      "integration_archive_records": 29,
+      "verified_integration_archive_records": 29,
+      "additions": [
+        {
+          "prefix": "research/2026-11-18-late-continuation/",
+          "files": 312
+        },
+        {
+          "prefix": "research/2026-11-19-morning-continuation/",
+          "files": 290
+        }
+      ],
+      "added_research_files": 602,
+      "existing_research_files_unchanged": 7771,
+      "main_only_research_files_retained": 296,
+      "target_blocks_checked": [
+        "launch_message.txt",
+        "checkpoint.md",
+        "docs/research/TARGET.md"
+      ],
+      "source_index_citations": [
+        {
+          "index": "research/2026-11-18-late-continuation/SOURCE_INDEX.md",
+          "exact_blob_citations": 307
+        },
+        {
+          "index": "research/2026-11-19-morning-continuation/SOURCE_INDEX.md",
+          "exact_blob_citations": 245
+        }
+      ],
+      "maintained_documents_checked": 15,
+      "maintained_local_links_checked": 691,
+      "ancestry": "Exact GitHub comparison receipt checked for every recorded input branch tip",
+      "ancestry_checked": true,
+      "complete_verification": true,
+      "failures": []
+    },
+    "integration-2026-11-23": {
+      "schema_version": 1,
+      "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+      "scope": "Complete source-tree identities, exact preservation, imported indexes, target and maintained links; not mathematical proof verification",
+      "mode": "complete-tree-json",
+      "candidate_ref": "283c0619b5784d87797c70af86496948dce2b792",
+      "candidate_tree": "9b0e5ea0406963abd868560a4610f5846e4e3f40",
+      "candidate_files": 11914,
+      "expected_candidate_tree_checked": true,
+      "input_branches": [
+        {
+          "branch": "main",
+          "commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+          "source_files": 10145,
+          "preserved_files": 10145
+        },
+        {
+          "branch": "research/2026-11-20-duality-contact",
+          "commit": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+          "source_files": 10428,
+          "preserved_files": 10428
+        },
+        {
+          "branch": "research/2026-11-21-communication",
+          "commit": "b85c88e5b674c27b735844ca1719683a597674fc",
+          "source_files": 10640,
+          "preserved_files": 10640
+        },
+        {
+          "branch": "research/2026-11-22-native-repair",
+          "commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+          "source_files": 10876,
+          "preserved_files": 10876
+        },
+        {
+          "branch": "research/2026-11-22-rigorous-transfer",
+          "commit": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+          "source_files": 10876,
+          "preserved_files": 10876
+        }
+      ],
+      "historical_provenance_source_trees": 0,
+      "integration_archive_records": 40,
+      "verified_integration_archive_records": 40,
+      "additions": [
+        {
+          "prefix": "research/2026-11-20-duality-contact/",
+          "files": 259
+        },
+        {
+          "prefix": "research/2026-11-21-communication/",
+          "files": 178
+        },
+        {
+          "prefix": "research/2026-11-22-rigorous-transfer/",
+          "files": 663
+        }
+      ],
+      "added_research_files": 1100,
+      "existing_research_files_unchanged": 9134,
+      "main_only_research_files_retained": 0,
+      "target_blocks_checked": [
+        "launch_message.txt",
+        "docs/research/TARGET.md",
+        "checkpoint.md"
+      ],
+      "source_index_citations": [
+        {
+          "index": "research/2026-11-20-duality-contact/SOURCE_INDEX.md",
+          "exact_blob_citations": 137
+        },
+        {
+          "index": "research/2026-11-21-communication/SOURCE_INDEX.md",
+          "exact_blob_citations": 150
+        },
+        {
+          "index": "research/2026-11-22-rigorous-transfer/SOURCE_INDEX.md",
+          "exact_blob_citations": 406
+        }
+      ],
+      "maintained_documents_checked": 11,
+      "maintained_local_links_checked": 461,
+      "ancestry": "Exact GitHub comparison receipt checked for every recorded input branch tip",
+      "ancestry_checked": true,
+      "complete_verification": true,
+      "failures": []
+    },
+    "recovery": {
+      "scope": "Exact Git identities, documented versions, current navigation and ancestry; not mathematical proof verification",
+      "organized_main_files": 5300,
+      "organized_main_preserved": 5300,
+      "recovered_tip_files": 5388,
+      "recovered_tip_preserved": 5388,
+      "recovered_additions_preserved_at_original_paths": 121,
+      "preserved_navigation_versions": 338,
+      "ancestry": "NOT CHECKED in tree-JSON mode; verify separately against GitHub",
+      "curated_claim_records": 54,
+      "current_summary_hash_entries": 417,
+      "target_blocks_equal": true,
+      "failures": []
+    },
+    "layout": {
+      "baseline_commit": "8a4de38661f3fbb25ac5ae613f63a1bc90751685",
+      "baseline_tree": "09727a198c0d232c3584ea1e38d64c674f5f6241",
+      "baseline_files": 5267,
+      "baseline_tree_reconstructed": true,
+      "independent_baseline_inventory_checked": false,
+      "candidate_files": 11914,
+      "candidate_tree": "9b0e5ea0406963abd868560a4610f5846e4e3f40",
+      "preserved_files": 5267,
+      "preserved_by_action": {
+        "archived-before-edit": 13,
+        "moved": 2109,
+        "unchanged": 3145
+      },
+      "preservation_overlay_records": 369,
+      "preservation_overlay_versions": 338,
+      "preservation_overlay_destinations": 368,
+      "preserved_overlay_versions": 338,
+      "preserved_overlay_destinations": 368,
+      "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+      "failures": []
+    }
+  },
+  "layout_regression_tests": {
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "result": "OK"
+  },
+  "ancestry_receipt": {
+    "candidate_commit": "283c0619b5784d87797c70af86496948dce2b792",
+    "candidate_tree": "9b0e5ea0406963abd868560a4610f5846e4e3f40",
+    "comparisons": [
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+        "head": "283c0619b5784d87797c70af86496948dce2b792",
+        "status": "ahead",
+        "ahead_by": 31,
+        "behind_by": 0,
+        "total_commits": 31,
+        "too_large": null,
+        "base_commit": {
+          "sha": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/0a04d2e31ea495a6d9a360483f42154d694d959e",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/0a04d2e31ea495a6d9a360483f42154d694d959e"
+        },
+        "merge_base_commit": {
+          "sha": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/0a04d2e31ea495a6d9a360483f42154d694d959e",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/0a04d2e31ea495a6d9a360483f42154d694d959e"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+        "head": "283c0619b5784d87797c70af86496948dce2b792",
+        "status": "ahead",
+        "ahead_by": 25,
+        "behind_by": 0,
+        "total_commits": 25,
+        "too_large": null,
+        "base_commit": {
+          "sha": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/a2746f4ec8ccca01bb07594adb5ea683807063c0",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/a2746f4ec8ccca01bb07594adb5ea683807063c0"
+        },
+        "merge_base_commit": {
+          "sha": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/a2746f4ec8ccca01bb07594adb5ea683807063c0",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/a2746f4ec8ccca01bb07594adb5ea683807063c0"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "b85c88e5b674c27b735844ca1719683a597674fc",
+        "head": "283c0619b5784d87797c70af86496948dce2b792",
+        "status": "ahead",
+        "ahead_by": 19,
+        "behind_by": 0,
+        "total_commits": 19,
+        "too_large": null,
+        "base_commit": {
+          "sha": "b85c88e5b674c27b735844ca1719683a597674fc",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/b85c88e5b674c27b735844ca1719683a597674fc",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b85c88e5b674c27b735844ca1719683a597674fc"
+        },
+        "merge_base_commit": {
+          "sha": "b85c88e5b674c27b735844ca1719683a597674fc",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/b85c88e5b674c27b735844ca1719683a597674fc",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b85c88e5b674c27b735844ca1719683a597674fc"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+        "head": "283c0619b5784d87797c70af86496948dce2b792",
+        "status": "ahead",
+        "ahead_by": 23,
+        "behind_by": 0,
+        "total_commits": 23,
+        "too_large": null,
+        "base_commit": {
+          "sha": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/003e48f1d40be17af2b647050ea35fbce0ff05d2",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/003e48f1d40be17af2b647050ea35fbce0ff05d2"
+        },
+        "merge_base_commit": {
+          "sha": "003e48f1d40be17af2b647050ea35fbce0ff05d2",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/003e48f1d40be17af2b647050ea35fbce0ff05d2",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/003e48f1d40be17af2b647050ea35fbce0ff05d2"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+        "head": "283c0619b5784d87797c70af86496948dce2b792",
+        "status": "ahead",
+        "ahead_by": 85,
+        "behind_by": 0,
+        "total_commits": 85,
+        "too_large": null,
+        "base_commit": {
+          "sha": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7"
+        },
+        "merge_base_commit": {
+          "sha": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+        "head": "283c0619b5784d87797c70af86496948dce2b792",
+        "status": "ahead",
+        "ahead_by": 211,
+        "behind_by": 0,
+        "total_commits": 211,
+        "too_large": null,
+        "base_commit": {
+          "sha": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/cb6e8a7ba09fe00082f28f9e55929dcd68931331"
+        },
+        "merge_base_commit": {
+          "sha": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/cb6e8a7ba09fe00082f28f9e55929dcd68931331"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+        "head": "283c0619b5784d87797c70af86496948dce2b792",
+        "status": "ahead",
+        "ahead_by": 215,
+        "behind_by": 0,
+        "total_commits": 215,
+        "too_large": null,
+        "base_commit": {
+          "sha": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232"
+        },
+        "merge_base_commit": {
+          "sha": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+        "head": "283c0619b5784d87797c70af86496948dce2b792",
+        "status": "ahead",
+        "ahead_by": 82,
+        "behind_by": 0,
+        "total_commits": 82,
+        "too_large": null,
+        "base_commit": {
+          "sha": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/58482afd6e5d44c392ac7366aed5ec78f7a97da8"
+        },
+        "merge_base_commit": {
+          "sha": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/58482afd6e5d44c392ac7366aed5ec78f7a97da8"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+        "head": "283c0619b5784d87797c70af86496948dce2b792",
+        "status": "ahead",
+        "ahead_by": 69,
+        "behind_by": 0,
+        "total_commits": 69,
+        "too_large": null,
+        "base_commit": {
+          "sha": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/393ad2a2350cc0a40926cce1cfc1db86b02f1de3"
+        },
+        "merge_base_commit": {
+          "sha": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/393ad2a2350cc0a40926cce1cfc1db86b02f1de3"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+        "head": "283c0619b5784d87797c70af86496948dce2b792",
+        "status": "ahead",
+        "ahead_by": 220,
+        "behind_by": 0,
+        "total_commits": 220,
+        "too_large": null,
+        "base_commit": {
+          "sha": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/c747b08b2d998cc936ae8bfee9d74942d7809563",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/c747b08b2d998cc936ae8bfee9d74942d7809563"
+        },
+        "merge_base_commit": {
+          "sha": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/c747b08b2d998cc936ae8bfee9d74942d7809563",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/c747b08b2d998cc936ae8bfee9d74942d7809563"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "fb881e69d8a65f99c6d090b5c3767608730d6bb9",
+        "head": "283c0619b5784d87797c70af86496948dce2b792",
+        "status": "ahead",
+        "ahead_by": 9,
+        "behind_by": 0,
+        "total_commits": 9,
+        "too_large": null,
+        "base_commit": {
+          "sha": "fb881e69d8a65f99c6d090b5c3767608730d6bb9",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/fb881e69d8a65f99c6d090b5c3767608730d6bb9",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/fb881e69d8a65f99c6d090b5c3767608730d6bb9"
+        },
+        "merge_base_commit": {
+          "sha": "fb881e69d8a65f99c6d090b5c3767608730d6bb9",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/fb881e69d8a65f99c6d090b5c3767608730d6bb9",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/fb881e69d8a65f99c6d090b5c3767608730d6bb9"
+        }
+      }
+    ]
+  },
+  "recovered_commit_parent_and_tree_recheck": {
+    "commits": 7,
+    "all_match_frozen_record": true,
+    "retrieved": [
+      {
+        "sha": "b93ceaa68b314bea64e36961b26708a4cd81d870",
+        "parents": [
+          "8a4de38661f3fbb25ac5ae613f63a1bc90751685"
+        ],
+        "tree": "b40feea122fa9a91d93693b62d5b2d1225e54994",
+        "author_date": "2026-11-05T21:10:15Z",
+        "committer_date": "2026-11-05T21:10:15Z",
+        "message": "Resume native overlap research with decaying-source barrier and logarithmic collision budget\n\nRecord the newly authorized fixed 10-hour window and preserve the exact target and initial navigation. Prove and independently reconstruct a merged time-phase barrier giving source C/(2+t) on the same original native rows and receivers. Add the audited, selected-path logarithmic near-collision estimate. The unrestricted target and finite-height spatial overlap remain unresolved."
+      },
+      {
+        "sha": "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa",
+        "parents": [
+          "b93ceaa68b314bea64e36961b26708a4cd81d870"
+        ],
+        "tree": "1fdf230796e8ba1522b892216e1d6906663da51d",
+        "author_date": "2026-11-05T21:44:03Z",
+        "committer_date": "2026-11-05T21:44:03Z",
+        "message": "Pay common-time minimum geometry and audit the covariance observation interface\n\nProve and audit simultaneous minimum fibers with the full defect measure, fixed late-block relative envelopes, and coercive phase-location payment on a common receiving ball. Retain exact barrier credit in physical finite-level separation, including the kinetic rescaling debit. Construct and independently review an actual-law fine-Gaussian covariance telescope obstruction, then prove its entire family has summable loss after a fixed coarse velocity observation. Preserve the exact target and all inherited mathematical sources. Finite-height spatial interaction and the unrestricted target remain unresolved."
+      },
+      {
+        "sha": "6d33790bb633cf4aac1727c1a0bd931cb95a1c59",
+        "parents": [
+          "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa"
+        ],
+        "tree": "14111c16e1fa0aca341435e97d3c39ce6f2cbe93",
+        "author_date": "2026-11-05T21:54:53Z",
+        "committer_date": "2026-11-05T21:54:53Z",
+        "message": "Record the complete tree catalog for the second research milestone\n\nFreeze all 5,292 path and blob identities at 959cde9 with selectively materialized exact summaries and source-header excerpts. Preserve the older catalog and explicitly record unavailable historical summary indexes, snapshot scope, and the distinction between byte agreement and mathematical review."
+      },
+      {
+        "sha": "73db292e6728e12144706dfd6a860388004b0dcb",
+        "parents": [
+          "6d33790bb633cf4aac1727c1a0bd931cb95a1c59"
+        ],
+        "tree": "091a01783ac0fce35dba9dacac0c4318e560cc9c",
+        "author_date": "2026-11-05T22:53:03Z",
+        "committer_date": "2026-11-05T22:53:03Z",
+        "message": "Prove exact-time finite projection density and audit native overlap interfaces"
+      },
+      {
+        "sha": "d697a3e7897b687764c903a1d6b32534b49413f1",
+        "parents": [
+          "73db292e6728e12144706dfd6a860388004b0dcb"
+        ],
+        "tree": "fc37f7496b95cb349df9b3b5ef7d560bcf2f9b95",
+        "author_date": "2026-11-06T00:12:28Z",
+        "committer_date": "2026-11-06T00:12:28Z",
+        "message": "Prove time-integrated Brownian overlap and retain native curvature and posterior budgets"
+      },
+      {
+        "sha": "52a269c5a20c075b5b29a2b63eb8a947b72d31ec",
+        "parents": [
+          "d697a3e7897b687764c903a1d6b32534b49413f1"
+        ],
+        "tree": "0028b1bb1944e0a5f0306543d16ab1a0fd62adb3",
+        "author_date": "2026-11-06T00:51:42Z",
+        "committer_date": "2026-11-06T00:51:42Z",
+        "message": "Retain native color time compactness and quantify center work and posterior costs"
+      },
+      {
+        "sha": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+        "parents": [
+          "52a269c5a20c075b5b29a2b63eb8a947b72d31ec"
+        ],
+        "tree": "19c9b61fa905185f1d31214bd4554f08006778cb",
+        "author_date": "2026-11-06T01:33:32Z",
+        "committer_date": "2026-11-06T01:33:32Z",
+        "message": "Pay scalar outward range and actual source-cohort fidelity with exponential native ledgers"
+      }
+    ]
+  },
+  "new_task_changes": "These checks concern the exact starting commit. New research changes need their own candidate-tree preservation, exact-target and source/audit checks before publication.",
+  "publication_recipe": [
+    "Create blobs for task-owned UTF-8 bytes and confirm every returned SHA against local Git hashing.",
+    "Create tree with base_tree_sha equal to the current inspected upstream tree; include only intended new/updated paths and exact previous-byte archive paths. Never specify null entries or delete historical files.",
+    "Create commit with parent_sha equal to the inspected upstream head.",
+    "Update research/2026-11-24-two-slot-reserve with expected_sha equal to that head and force=false.",
+    "Read the resulting commit/ref/tree and verify exact task-owned identities; rebase the patch on a moved head instead of forcing."
+  ]
+}
