@@ -1,0 +1,13 @@
+{
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "base_commit": "fb881e69d8a65f99c6d090b5c3767608730d6bb9",
+  "base_tree": "3d3c58ac63e52405448cb83ee15d9c47f0a429c4",
+  "branch": "research/2026-11-23-selected-repair",
+  "observed_start_utc": "2026-11-23T07:25:45Z",
+  "fixed_deadline_utc": "2026-11-23T17:25:45Z",
+  "start_europe_zurich": "2026-11-23 08:25:45 CET",
+  "deadline_europe_zurich": "2026-11-23 18:25:45 CET",
+  "project_window_budget_hours": 10,
+  "budget_resolution": "The explicit PROJECT_WINDOW_BUDGET and NEW PROJECT_WINDOW_BUDGET authorization control over the later four-hour template references.",
+  "status": "ACTIVE_RESEARCH"
+}

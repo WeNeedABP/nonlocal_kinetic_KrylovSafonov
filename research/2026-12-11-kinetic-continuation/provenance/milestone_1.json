@@ -1,0 +1,39 @@
+{
+  "source_commit": "73f5d9c1b217ffeeedfa904252ee0947fc840ff1",
+  "source_tree": "c6ec0a901bd31c67a0ced5b9879b284c578cc8ff",
+  "scope": "Navigation at the first milestone, before the full reviews. Relative links in these exact copies refer to the original paths at the source commit.",
+  "versions": [
+    {
+      "path": "README.md",
+      "type": "blob",
+      "mode": "100644",
+      "size": 2820,
+      "sha": "ecfee6e169dd742e1c035a2c6478344ffeb91346",
+      "preserved_path": "research/2026-12-11-kinetic-continuation/versions/milestone-1/README.md"
+    },
+    {
+      "path": "SUMMARY.md",
+      "type": "blob",
+      "mode": "100644",
+      "size": 229354,
+      "sha": "b0323db042a9fd329d3923158816ad8dff87e2e8",
+      "preserved_path": "research/2026-12-11-kinetic-continuation/versions/milestone-1/SUMMARY.md"
+    },
+    {
+      "path": "checkpoint.md",
+      "type": "blob",
+      "mode": "100644",
+      "size": 4912,
+      "sha": "62774d38048b800fcc235dadcb5289c803185960",
+      "preserved_path": "research/2026-12-11-kinetic-continuation/versions/milestone-1/checkpoint.md"
+    },
+    {
+      "path": "research/2026-12-11-kinetic-continuation/SOURCE_INDEX.md",
+      "type": "blob",
+      "mode": "100644",
+      "size": 7242,
+      "sha": "7395679da9389388d767c47c2a17ee654dfcc988",
+      "preserved_path": "research/2026-12-11-kinetic-continuation/versions/milestone-1/SOURCE_INDEX.md"
+    }
+  ]
+}

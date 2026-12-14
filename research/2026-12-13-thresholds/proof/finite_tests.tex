@@ -1,0 +1,419 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={Finite certificates for the good orders}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}Order thresholds}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{accent}\small\bfseries ANALYSIS OF PDEs \quad / \quad 13 DECEMBER 2026}\par
+\vspace{7pt}
+\noindent{\color{ink}\LARGE\bfseries Finite certificates for the good orders\par}
+\vspace{9pt}\hrule\vspace{10pt}
+\noindent\textbf{Abstract.}
+We turn the extreme-order formulas of the companion paper into
+monotone limits of rational numbers. At fixed dimension and rational
+contrast, an explicit enumeration using finite tests removes all
+good orders from a compact search interval. It never removes a bad
+order. The test at the upper endpoint uses the angular second-order
+limit solely for compactness of the search. The method does not
+supply an effective stopping error for the endpoint limits.
+
+\section{The statement}
+
+Use the exact equation, data norms, classical convention and terminology
+of \emph{Order thresholds for kinetic H\"older estimates} [T], with
+$\sigma=2s$, $R=\Lambda/\lambda$ and $\bad_d(R)$ the set where
+the estimate fails. In particular $\TT=\partial_t+v\cdot\nabla_x$,
+and at every sender it is the velocity \emph{increment} that has
+an even jump density. We write $d_\sigma$ for the symmetric kinetic
+distance of [T, Section 3]. All good and bad order assertions below
+are about $0<s<1$.
+
+\begin{theorem}\label{th}
+Let $d\in\N$ be fixed. For rational $R\ge1$ one can generate by finite
+rational computations decreasing sets $K_n(d,R)$, finite unions of
+closed rational intervals, possibly empty or with singletons, such that
+\[
+ K_n(d,R)\subset [1/(16384R),1],
+ \qquad \bigcap_{n\ge1}K_n(d,R)=\bad_d(R).
+\]
+If the bad set is nonempty, the maximal initial and final thresholds
+are given by
+\begin{equation}\label{formula}
+  \boxed{\displaystyle
+ s_-(d,R)=\lim_{n\to\infty}\min K_n(d,R)\ \text{from below},
+ \qquad
+ s_+(d,R)=\lim_{n\to\infty}\max K_n(d,R)\ \text{from above}.}
+\end{equation}
+If all orders are good, a finite stage is empty. Given a real $R$
+by enclosures of arbitrarily small width, the same conclusions hold
+using a rational $B>R$ in the initial lower cutoff.
+\end{theorem}
+
+In particular, on input a closed rational order interval inside
+$(0,1)$, the search confirms validity on the entire interval after
+finitely many steps if it is true there. On an interval containing a
+failure, the search for such a certificate runs forever. Neither an
+order remaining at one finite stage nor slow shrinkage is evidence of
+failure. This is a one-sided procedure.
+
+\section{A compact family of obstructions}
+
+Work on the closed rectangle
+\[
+       s\in[a,1],\qquad 1\le R\le B,\qquad a=1/(16384 B)
+\]
+with $B\ge1$ rational. By [L] of [T] all smaller positive orders and
+$a$ itself are good. For $s<1$ normalize to multiplier bounds
+$2-\sigma,(2-\sigma)R$, which preserves goodness by [T, Section 2].
+Put $g_R(y)=R y^+-y^-$, the upper extremal on a scalar increment.
+Use $Z=(x,v)$ and $\Delta_w$ as in [T]. At an upper test by $p$ for
+a continuous function $u$ at $z=(t,x,v)$, use
+\begin{align}
+ \mathcal A_{\sigma,R,r}(p,u;z)
+ &=\frac{2-\sigma}{2}\left[
+   \int_{|w|\le r}g_R(\Delta_w p(z))J_\sigma(\dd w)
+   +\int_{|w|>r}g_R(\Delta_w u(z))J_\sigma(\dd w)\right],
+     &&\sigma<2,\label{op}\\
+ \mathcal A_{2,R,r}(p,u;z)&=
+ \tfrac12\int_{\mathbb S^{d-1}}g_R(\omega^\top D^2_v p(z)\omega)
+                     \dd\omega .\label{local}
+\end{align}
+We call $U$ admissible on $t\le0$ if for $u=U,-U$ and every smooth
+$p$ touching $u$ from above at an interior time,
+\begin{equation}\label{ineq}
+       \TT p(z)\le \mathcal A_{\sigma,R,r}(p,u;z)
+\end{equation}
+whenever $r>0$ is small enough that the closed velocity ball at
+the contact is in the neighborhood of upper contact. Additive
+constants on tests have no effect. It suffices that $p$ have continuous
+first derivatives and continuous second velocity derivatives.
+Even if the bound is first proved only for all sufficiently small
+radii, increasing the radius within the contact neighborhood can only
+increase the right side.
+
+For $n\ge1$ take $\gamma_n=a/(8n)$ and choose a common explicit
+quasi-triangle constant $C_0=2^{4+\lceil1/(2a)\rceil}$ in [T].
+Indeed the time factor is at most $2^{1/(2a)}$, and if two distances
+are at most $r$, the corrected spatial displacement of the concatenation
+is at most $4r^{1+\sigma}$. Set $C=4C_0$. The obstruction at $n$
+consists of a continuous admissible $U_n$ such that
+\begin{equation}\label{bounds}
+ \begin{gathered}
+ U_n(0)=0,\quad |U_n(z)-U_n(z')|\le C d_\sigma(z,z')^{\gamma_n},\\
+ |U_n(P_n)|=1,\qquad d_\sigma(P_n,0)=1,\qquad (P_n)_t\le0 .
+ \end{gathered}
+\end{equation}
+The functions at different $n$ need not be related.
+
+\begin{lemma}\label{compact}
+There are obstructions for every $n$ at a common $(s,R)$ in the
+rectangle if and only if $s<1$ and $s\in\bad_d(R)$.
+\end{lemma}
+
+\begin{proof}
+If the estimate fails, use the rescaling before the second dilation
+in [T, Section 3] at the fixed normalized pair, with $\gamma=\gamma_n$.
+The source bound still tends to zero, and \eqref{bounds} follows by
+local compactness from [T, (7)] and the two anchors. To see
+\eqref{ineq}, take a strict upper test on a small closed neighborhood
+of the limit contact. The maxima at approximating stages converge
+to the contact. The transport derivatives agree there. In the trimmed
+upper inequality of [T, (9)], now for the first dilation and including
+the factor $2-\sigma$, replace the inner increments up to a small
+radius by those of the upper test. This raises the right side.
+The quadratic bound permits passage to the limit on the inner ball,
+and uniform convergence suffices on any fixed annulus. The remaining
+tail costs $O(K^{\gamma_n-\sigma})+o(1)$ at cutoff $K$ by the estimates
+preceding [T, (9)]. Send $K$ to infinity. Add and then remove a small
+positive quadratic for a non-strict test. The other sign is identical.
+
+At $s=1$ the right side of \eqref{local} is the supremum, over
+measurable $1\le k(\omega)\le R$, of
+$\tfrac12\int k(\omega)\omega^\top D^2_v p\,\omega\,\dd\omega$.
+The associated matrices lie between
+$l I$ and $Rl I$ for $l=|\mathbb S^{d-1}|/(2d)$. Thus the two
+inequalities imply the full local kinetic Pucci inequalities.
+The anchored Liouville result in [U, Sections 2--3] of [T] forces
+constancy at every sufficiently small growth exponent. Indeed on
+backward boxes of time, space and velocity sizes $r^2,r^3,r$
+the growth in \eqref{bounds} is $O(1+r^{\gamma_n})$. Reflect time
+and position to use the forward-in-duration boxes of that result,
+move the starting time into the interior and use continuity at the
+cap. This contradicts the anchors for large $n$. No equation at
+$s=1$ is thereby ascribed to the original integral.
+
+For the converse at $s<1$, assume the estimate holds with exponent
+$\alpha$ at the normalized pair. Take $n$ so large that
+$\gamma=\gamma_n<\alpha\min(1,\sigma)$. For $N\to\infty$ consider
+\[
+ V(t,x,v)=N^{-\gamma}U_n(N^\sigma(t-1),N^{1+\sigma}x,Nv)
+                   \quad(0\le t\le1).
+\]
+The inequalities are invariant by change of variables, and
+$|V|\le C'\langle Z\rangle^\gamma$ uniformly in $N$ by \eqref{bounds}.
+This $V$ can be approximated locally uniformly on $0\le t<1$ by
+the equations of [T, Section 4], multiplying the entire right side
+of [T, (10)] by $2-\sigma$. The translation intensity and the
+constants in the barriers are adjusted by the same normalization,
+and the uniform polynomial growth bound still holds.
+
+Here is the modification for a continuous $V$. Maximize
+\[
+ w_e(t,Z)-V(t,Z')-\Psi(t,Z)-k|Z-Z'|^2/2
+\]
+over both full phase spaces and $0\le t<1$. Use the growing
+barrier of [T, Section 4.2] plus $\delta/(1-t)$.
+If local uniform convergence from above fails we have a strictly
+positive maximum bounded away from zero for small fixed $\delta$.
+Both powers of growth are less than the barrier power, so all such
+maxima are in a common compact set. As there, $k|Z-Z'|^2$ becomes
+arbitrarily small with large fixed $k$ by continuity of $V$.
+For small $e$ the maximum is interior in time and uses the lower
+operator. At the primed point use the lower test
+\[
+ (t',Y)\longmapsto w_e(t',Z)-\Psi(t',Z)-k|Z-Y|^2/2-\max
+\]
+for $V$, subtracting the attained maximum as a constant. Its
+transport derivative there is $\partial_t(w_e-\Psi)(t,Z)
++k v'\cdot(x-x')$. Its second velocity difference is $-k|w|^2$.
+The inequality for $-V$ with radius $e$ and simultaneous translation
+outside that ball now give
+\[
+ \delta\le k|Z-Z'|^2+C k e^{2-\sigma}+C e .
+\]
+Indeed the unprimed increment on the small ball is at most
+$\Delta_w\Psi+k|w|^2$. Outside the ball use monotonicity and the
+$R$-Lipschitz bound of the lower integrand, with smoothing error
+$O(e^{1+\sigma}e^{-\sigma})$. The barrier pays for its own increments.
+This is impossible, and changing signs handles the lower error.
+
+Truncate each approximant with a fixed smooth velocity cutoff
+equal to one on $B_2$ and zero outside $B_3$. On $D$ the values
+are uniformly bounded and the resulting source on $Q$ is bounded
+by $C'\int_{|w|>1}(1+|w|^\gamma)J_\sigma(\dd w)$ by the growth
+bound. The estimate and passage to the limit give $[V]_{C^\alpha(Q_*)}$
+bounded independently of $N$. Any fixed two points of strictly
+negative time for $U_n$ now have gap $O(N^{\gamma-\alpha\min(1,\sigma)})$.
+Sending $N$ to infinity and using continuity contradicts the anchors.
+\end{proof}
+
+\section{Finite tests on a compact product}
+
+We describe the actual enumeration. A rational box in any of
+the spaces below uses rational endpoints in each coordinate.
+All open sets of coordinates are taken in the relative topology.
+
+\subsection{Samples and elementary violations}
+
+Enumerate the rational points $z_i$ in $t\le0$, starting with zero.
+For each $n$ use one coordinate $u_{ni}$ for each such point and
+coordinates for an anchor $P_n$ and its sign $\epsilon_n\in\{-1,1\}$.
+Take $P_n$ in $[-1,0]\times[-2,2]^d\times[-1,1]^d$, sufficient by
+\eqref{bounds}. Each $u_{ni}$ lies in a finite rational interval
+$[-M_i,M_i]$, choosing an integer strictly larger than
+$C(1+\max_{2a\le\sigma\le2} d_\sigma(z_i,0))$.
+A computable upper bound is obtained by taking the larger of the
+two endpoint powers in each distance term. The countable product
+of these intervals, anchor boxes, sign sets and the common parameter
+rectangle is compact by diagonal subsequences.
+
+An open cylinder restricts finitely many coordinates to rational
+open intervals and may prescribe finitely many signs. Enumerate every
+strict violation of the following requirements by such cylinders,
+using enclosing intervals for the expressions and accepting a
+violation only when it holds throughout the cylinder:
+\[
+ \begin{gathered}
+ u_{n0}=0,\qquad d_\sigma(P_n,0)=1,\qquad
+ |u_{ni}-u_{nj}|\le C d_\sigma(z_i,z_j)^{\gamma_n},\\
+ |u_{ni}-\epsilon_n|\le C d_\sigma(z_i,P_n)^{\gamma_n}.
+ \end{gathered}
+\]
+Here the zero sample has index zero. These expressions involve only
+computable continuous functions on compact boxes. Positive powers of
+a nonnegative bounded variable, with exponents in a positive compact
+interval, can be enclosed by testing endpoints of the base and
+exponent intervals, including zero. Strict violations are therefore
+all detected by sufficiently fine boxes and arithmetic. Any point
+of the product passing these tests extends uniquely by continuity
+to functions with exactly the bounds and anchors in \eqref{bounds}.
+
+\subsection{Detecting a failed differential inequality}
+
+For each $n$ use both signs $u=\pm U_n$. Enumerate rational polynomials
+$p$, closed rational boxes $Q'\subset\operatorname{int}Q_0$
+of positive side lengths in $t<0$, and rational $0<r<1$ with all
+velocity translates of $Q'$ by $|w|\le r$ in $\operatorname{int}Q_0$.
+Mark a cylinder as forbidden if, assuming the sample bounds, both
+strict inequalities below are certified throughout it.
+\begin{align}
+  \max_{Q'}(u-p)&>\max_{Q_0\setminus\operatorname{int}Q'}(u-p),\label{mxa}\\
+  \min_{z\in Q'}\big(\TT p(z)-\mathcal A_{\sigma,R,r}(p,u;z)\big)&>0.
+                                                          \label{mxb}
+\end{align}
+These conditions force a contact at a point of $\operatorname{int}Q'$
+where \eqref{ineq} fails. Conversely suppose a continuous extension
+fails \eqref{ineq}. Shrink the radius to a smaller rational one if
+necessary, then make the contact strict by adding a sufficiently small
+positive quadratic centered there. The strict differential violation
+survives since the change of inner integral is bounded by a fixed
+multiple of the coefficient. Take $Q_0$ inside the original contact
+neighborhood enclosing the required velocity ball, decreasing $r$
+again before choosing the box if necessary. Continuity of the
+patched expression permits $Q'$ small enough that \eqref{mxb} holds
+throughout. Strictness gives \eqref{mxa}. Approximate the test on
+$Q_0$ by rational polynomials with the first derivatives and second
+velocity derivatives as in [T, Section 2]. Both strict margins
+persist, since the quadratic difference bound controls the small
+ball. Thus it suffices to detect these countably many tests.
+
+\para{Finite enclosures}
+We give details to ensure the procedure requires no oracle for a
+function or its derivatives.
+\begin{enumerate}
+\item On each compact box, bound the oscillation of $u$ on a grid
+cell by $C$ times an upper bound for its $d_\sigma$ diameter raised
+to $\gamma_n$. The diameter bound follows by interval substitution
+in the distance formula and tends to zero with the mesh. Use the
+rational samples with their cylinder intervals at grid points.
+This bounds the maxima in \eqref{mxa} from both sides, using
+a finite union of boxes for its right-hand set. Use the same bounds
+for $u(z)$ and $u(t,x,v\pm w)$ in products of cells, extending the
+grid over the needed compact velocity range.
+\item For $|w|\ge M\ge1$, \eqref{bounds} gives
+$|\Delta_w u|\le 2C|w|^{\gamma_n}$. A uniform error bound on
+omitting that tail is
+\[
+       2BC|\mathbb S^{d-1}|M^{\gamma_n-2a}/(2a-\gamma_n).
+\]
+Choose rational $0<\epsilon<r$. On the annuli
+$\epsilon\le|w|\le r$ and $r\le|w|\le M$ use interval quadrature
+in $w$ including the factor $2-\sigma$, for each cell of $Q'$.
+The weight is continuous on these annuli. Discarding or adding
+boundary cubes with an absolute error allowance uses only a
+supremum bound times the volumes of the shells of thickness
+twice the cube diagonal. For sufficiently fine mesh the shells
+stay away from zero. For fixed $\epsilon,M$, refining the mesh,
+the parameter and sample intervals and the arithmetic yields
+arbitrarily precise bounds.
+\item Near zero, replace the integral on $|w|\le\epsilon$ including
+its prefactor by
+\[
+ \frac{\epsilon^{2-\sigma}}2
+ \int_{\mathbb S^{d-1}} g_R(\omega^\top D_v^2p(z)\omega)\dd\omega .
+\]
+This is exact for \eqref{local}. Otherwise the error is at most
+$BC_p|\mathbb S^{d-1}|\epsilon$, where
+$|\Delta_w p-w^\top D_v^2p\,w|\le C_p|w|^3$ from coefficient
+bounds on third derivatives. This estimate follows by integrating
+in radius, using $g_R$ positively homogeneous and $B$-Lipschitz.
+For an angular integral of $f$ use the integral of $f(y/|y|)$
+on $1\le|y|\le2$ multiplied by $d/(2^d-1)$. This requires only the
+same annulus quadrature and covers $d=1$. All volume constants may
+likewise be enclosed by grids on a fixed shell.
+\end{enumerate}
+
+For positive bases and rational exponents root bisection suffices
+at interval endpoints. Refine the base and exponent intervals together
+when enclosing variable powers. Thus for any actual sampled collection
+with a strict violation one may first choose $\epsilon,M$, then grids,
+then sufficiently narrow rational intervals containing the relevant
+finite samples and parameters, and then enough arithmetic precision
+to certify both margins. All choices are included by enumeration.
+Only a finite calculation is required for each attempted certificate.
+In particular the factor in the last display is evaluated continuously
+up to $\sigma=2$ for each fixed $\epsilon>0$.
+
+\section{Elimination and the limits}
+
+Enumerate rational open rectangles in the parameter space, relative
+to the original compact rectangle and with rational closures.
+For each one search for a finite list of forbidden cylinders covering
+the product of its closure with all remaining coordinate intervals
+and sign sets. This is a finite coverage certificate. Indeed, project
+onto the finitely many coordinates used, split the finitely many
+signs and try rational grids in the resulting finite boxes. Certify
+coverage only when each closed cell is contained in a single open
+cylinder. Whenever a cover exists, a sufficiently fine grid works
+by compactness. All the enumerations above are interleaved. For
+example at step $n$ try the first $n$ finite descriptions in
+length-lexicographic order in a fixed finite alphabet. A description
+specifies one parameter rectangle, the entire finite list, all
+violations, grid sizes, cutoffs, precisions and the coverage mesh.
+Check every claim with rational enclosures, rejecting malformed
+strings and inconclusive comparisons. This gives finite steps even
+for false proposed certificates.
+
+No removed rectangle can contain a bad point by Lemma~\ref{compact}.
+Conversely the complement of all forbidden cylinders in the product
+is compact. Its projection onto the parameter rectangle is precisely
+the bad pairs by that lemma and the sample extension argument.
+Every other point, including every point on $s=1$, therefore has
+a relative rational open rectangle whose closure avoids the projection.
+The product over this closure is compact and covered by the forbidden
+cylinders, so a finite subcover exists. Our search will certify and
+remove that open rectangle.
+
+For rational $R$ choose $B=R$. Start with $[a,1]$ and subtract the
+order intervals of every certified open rectangle whose contrast
+interval contains $R$, through stage $n$. These are the sets $K_n$,
+with rational endpoints. For an enclosed real input $R$ choose a
+rational upper bound $B>R$ from an initial enclosure. Make the
+subtractions only on certification of membership in the relative open
+contrast interval by some sufficiently narrow enclosure, intersected
+with $[1,B]$. Recheck previous rectangles at each new precision.
+Openness ensures eventual subtraction of every required interval,
+also when $R=1$. This proves the intersection assertion.
+Nested compactness gives \eqref{formula} and eventual emptiness when
+appropriate. The same argument applies after intersection with a
+closed rational order interval. This proves Theorem~\ref{th}.
+
+\medskip\noindent\textbf{Dependencies.}
+[T] is the accompanying \emph{Order thresholds for kinetic H\"older
+estimates}. Its [L] gives the explicit lower cutoff, and the local
+Liouville part of its [U] excludes limiting obstructions at the
+upper endpoint. No counterexample is needed to run the test.
+\end{document}

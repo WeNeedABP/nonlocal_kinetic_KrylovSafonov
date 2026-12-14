@@ -1,0 +1,121 @@
+{
+  "scope": "Actual-prior relaxed-current diagnostics; floating point, not a proof.\n\nImports only GaussianRule/crossings from the unchanged root module.\nAll source weights and posterior means are from the SAME finite Gaussian\nprior. Receiving effective heights are independently relaxed as in GBF.\nMixture crossing layers are explicit, including proposal-mixture layers.\n",
+  "rows": [
+    {
+      "p": 0.02,
+      "I": 0.2509276441587379,
+      "V": 0.22094226347823118,
+      "gaussian_current": 0.21028678769447362,
+      "current_over_fisher": 0.9517725779757507,
+      "variance_scale": 1.0,
+      "order": 40,
+      "outer_order": 16,
+      "max_old_logB_discrepancy": 7.105427357601002e-15,
+      "min_sampled_oriented_current": 1.159868817435239e-06,
+      "sampled_mark_count": 800,
+      "name": "rare_pair",
+      "scaled_positions": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "base_cost": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "feature_cost": [
+        0.0,
+        null,
+        0.0
+      ]
+    },
+    {
+      "p": 0.005,
+      "I": 0.23632439893987875,
+      "V": 0.22258000295055846,
+      "gaussian_current": 0.22864623359733593,
+      "current_over_fisher": 1.0272541583536818,
+      "variance_scale": 1.0,
+      "order": 40,
+      "outer_order": 16,
+      "max_old_logB_discrepancy": 2.842170943040401e-14,
+      "min_sampled_oriented_current": 6.752281900168633e-06,
+      "sampled_mark_count": 800,
+      "name": "rare_pair",
+      "scaled_positions": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "base_cost": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "feature_cost": [
+        0.0,
+        null,
+        0.0
+      ]
+    },
+    {
+      "p": 0.02,
+      "I": 0.9904215367327289,
+      "V": 0.004947290811001691,
+      "gaussian_current": 0.001877175100696638,
+      "current_over_fisher": 0.37943496196387155,
+      "variance_scale": 1.0,
+      "order": 40,
+      "outer_order": 16,
+      "max_old_logB_discrepancy": 2.220446049250313e-16,
+      "min_sampled_oriented_current": 3.6758567301120593e-09,
+      "sampled_mark_count": 800,
+      "name": "small_fixed_pair",
+      "scaled_positions": [
+        -0.25,
+        0.0,
+        0.25
+      ],
+      "base_cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "feature_cost": [
+        0.0,
+        null,
+        0.0
+      ]
+    },
+    {
+      "p": 0.005,
+      "I": 0.9938377723002366,
+      "V": 0.013599111626298689,
+      "gaussian_current": 0.005302710499613456,
+      "current_over_fisher": 0.3899306546876776,
+      "variance_scale": 1.0,
+      "order": 40,
+      "outer_order": 16,
+      "max_old_logB_discrepancy": 1.1102230246251565e-15,
+      "min_sampled_oriented_current": 5.398764346686846e-08,
+      "sampled_mark_count": 800,
+      "name": "small_fixed_pair",
+      "scaled_positions": [
+        -0.25,
+        0.0,
+        0.25
+      ],
+      "base_cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "feature_cost": [
+        0.0,
+        null,
+        0.0
+      ]
+    }
+  ]
+}

@@ -34,6 +34,17 @@ PRESERVATION_MANIFESTS = (
     Path("research/2026-11-21-communication/provenance/preservation.json"),
     Path("research/2026-11-22-rigorous-transfer/provenance/preservation.json"),
     Path("docs/research/integration-2026-11-23/preservation.json"),
+    Path("research/2026-11-23-selected-repair/provenance/preservation.json"),
+    Path("research/2026-11-24-two-slot-reserve/provenance/preservation.json"),
+    Path("research/2026-12-11-kinetic-continuation/provenance/preservation.json"),
+    Path("research/2026-12-13-order-transition/provenance/preservation.json"),
+    Path("research/2026-12-13-thresholds/provenance/preservation.json"),
+    Path("research/2026-12-13-characterization/provenance/preservation.json"),
+    Path("research/2026-12-13-explicit/provenance/preservation.json"),
+    Path("research/2026-12-13-endpoint/provenance/preservation.json"),
+    Path("research/2026-12-13-entropy/provenance/preservation.json"),
+    Path("research/2026-12-13-order2/provenance/preservation.json"),
+    Path("research/2026-12-13-shape/provenance/preservation.json"),
 )
 SHA = re.compile(r"[0-9a-f]{40}\Z")
 

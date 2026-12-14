@@ -1,0 +1,563 @@
+{
+  "schema_version": 1,
+  "base_commit": "040da467ecaa0ec4633e5b80ac7c4e722310d154",
+  "base_tree": "128bdff92d8d6479e60eb3b64a67bac06ffbfcf3",
+  "description": "Exact changes to the complete base tree. This manifest's own file and the subsequent publication receipt are intentionally not included in this list.",
+  "preservation_manifest": "research/2026-11-24-two-slot-reserve/provenance/preservation.json",
+  "verification_source": "research/2026-11-24-two-slot-reserve/code/root_verify_remote_git_tree.mjs",
+  "changes": [
+    {
+      "path": "checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f2586969be3c3ed100b0a54fef1d1c8ab8ebc92",
+      "size": 11686,
+      "status": "new_navigation_after_outage"
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f25e9459e7ff46cb9a7bc15d63c195ce682996d9",
+      "size": 2701,
+      "status": "new_navigation_after_outage"
+    },
+    {
+      "path": "docs/research/archive/2026-11-24-milestone-040da467/checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a3bfd061b6ecc102dd702936de5041312583c1f",
+      "size": 7627,
+      "status": "exact_published_archive"
+    },
+    {
+      "path": "docs/research/archive/2026-11-24-milestone-040da467/docs/research/APPROACHES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4014eb2afbc675422fab6c2059612dfa41ec687",
+      "size": 1908,
+      "status": "exact_published_archive"
+    },
+    {
+      "path": "docs/research/archive/2026-11-24-milestone-040da467/docs/research/CURRENT_STATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e18fc1307db2089b8f38bf8f3a4aadef070d83a",
+      "size": 5267,
+      "status": "exact_published_archive"
+    },
+    {
+      "path": "docs/research/archive/2026-11-24-milestone-040da467/docs/research/OPEN_PROBLEMS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbc5e69af83de2bc1fdbfaa693d16d3ef48a1b22",
+      "size": 1140,
+      "status": "exact_published_archive"
+    },
+    {
+      "path": "docs/research/archive/2026-11-24-milestone-040da467/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5c9b1a7953179dd1d9047d55f84d670002bcfa7",
+      "size": 2912,
+      "status": "exact_published_archive"
+    },
+    {
+      "path": "docs/research/archive/2026-11-24-milestone-040da467/research/2026-11-24-two-slot-reserve/checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a3bfd061b6ecc102dd702936de5041312583c1f",
+      "size": 7627,
+      "status": "exact_published_archive"
+    },
+    {
+      "path": "docs/research/archive/2026-11-24-milestone-040da467/research/2026-11-24-two-slot-reserve/provenance/preservation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5aa79250be5e6e3a5175902a9cd8399ad26c7e56",
+      "size": 3302,
+      "status": "exact_published_archive"
+    },
+    {
+      "path": "docs/research/archive/2026-11-24-milestone-040da467/research/2026-11-24-two-slot-reserve/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ecce268e9ef91bfd8a6136868f7ff585f10b7b5",
+      "size": 992,
+      "status": "exact_published_archive"
+    },
+    {
+      "path": "docs/research/archive/2026-11-24-milestone-040da467/research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61577acad66de1411064612bcbf9988f6a701961",
+      "size": 17297,
+      "status": "exact_published_archive"
+    },
+    {
+      "path": "docs/research/archive/2026-11-24-milestone-040da467/SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d1e6b2fd360873008f6b38d9dc372f5630990dd",
+      "size": 186213,
+      "status": "exact_published_archive"
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31f7b15e9aa3b85e10416b6aecfc2f386399062b",
+      "size": 4434,
+      "status": "new_navigation_after_outage"
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bb17ab5e0fb438250d492f1b97d9ca4934c0a9a",
+      "size": 2540,
+      "status": "new_navigation_after_outage"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "451ef8fcc684fbef32c55ca266a0500786f35443",
+      "size": 3955,
+      "status": "new_navigation_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/challenge_audit_common_slot_deficit_fisher.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a5aa679a10b2fc173c1d7ce61308c5d06a67e09",
+      "size": 3553,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/challenge_audit_one_hot_gap_entropy_and_influence_moments.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f44b4b764c3e8a16f384bde62711440f9bdcc31d",
+      "size": 6438,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/challenge_audit_weighted_carrier_selected_microhistory.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f27a60219e551b90a133b44fc68e8fdc32fa267a",
+      "size": 7135,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/reserve_audit_full_finite_prior_joint_loss_fisher_identity.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd1e4d07f2b186541bb0cd2950f4247616365210",
+      "size": 5106,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/reserve_audit_joint_loss_covariance_and_gap_relative_fisher.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de5150f25792ed5b1090cc74eb0768cc5917e47e",
+      "size": 9117,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/reserve_audit_native_log_deficit_and_shadow_limit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac7f95cf2fcb21cbcf8cf9f11dafc2e4a3a80a13",
+      "size": 7585,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/reserve_audit_selected_microhistory_current_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5256252b65f725760c3ebff2bda2118b0a05d357",
+      "size": 12766,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/root_audit_bellman_patch_full_source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4930baecf88a844f4d834aea45b8a80f67069984",
+      "size": 5146,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/root_audit_canonical_negative_curvature_and_retained_loss_entropy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fea73146a8d28561c64aa08e08d1527fa9983abb",
+      "size": 4998,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/root_audit_continuous_patch_value_and_reference_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1bfec76df918a0eee04004f3e89a72193ee6e03",
+      "size": 5806,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/root_audit_controlled_patch_proposal_subsets.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "106b81c146b7d5f223fa27aeb916641feb06b87f",
+      "size": 3881,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/root_audit_localized_height_and_uniform_full_copy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "518f896c943cb968c6b06296ba1e4e1619ff2995",
+      "size": 7779,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/root_audit_one_hot_gap_entropy_and_influence_moments.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b8a0868fae41e4c3b55ec6708a2a1f84ff496c0",
+      "size": 3886,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/audits/root_audit_stopped_carrier_killing_and_native_fine_scale.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02981ab55bf05716f6fa56125d84c405927db0d6",
+      "size": 5250,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f2586969be3c3ed100b0a54fef1d1c8ab8ebc92",
+      "size": 11686,
+      "status": "new_navigation_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/code/root_verify_remote_git_tree.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b325ba91973b1b9b4e9b0d2a10503d7c6d13977",
+      "size": 4211,
+      "status": "new_verification_source"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/challenge_actual_selected_microhistory_current_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d8d1580eebc6440c1e01b2a0b7e0552b7f0ab07",
+      "size": 21267,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/challenge_binary_output_entropy_and_uniform_history_copy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c6fc0b3b34379969213976cc59f6498e775619e",
+      "size": 10161,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/challenge_continuous_reference_history_full_current_limit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50856a815a48fc329c774a6e8980eb6772d58f9d",
+      "size": 18623,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/challenge_localized_patch_full_remaining_age.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e9ee5b79c484baa58a6db9da37e1278c12bb038",
+      "size": 5191,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/challenge_localized_patch_reference_history.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cf874c54ccfe8565e95d61bbfd8880388170d3f",
+      "size": 11254,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/challenge_rotating_screen_fixed_neighborhood_and_natural_observer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1536fee116c7cc98067c873ef4e3fd828b98f2de",
+      "size": 6447,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/challenge_rotating_screen_native_fidelity_reconstructed.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c19d04923f4320dacfaf4cee553544b259d17f2",
+      "size": 16548,
+      "status": "new_reconstruction_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/challenge_shrinking_patch_variational_fisher_limit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7f88169e5beffc6e78288d821a009fc48f0e754",
+      "size": 10076,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/reserve_canonical_influence_negative_curvature_and_noise_entropy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b490cc8c894ce5d35d7b989d4a28ae83e041cd2",
+      "size": 7499,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/reserve_common_slot_deficit_controls_gaussian_fisher.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56e3e78739f229fd14aea39df712f86eba7ebe15",
+      "size": 8790,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/reserve_one_hot_gap_entropy_and_influence_moments.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89dda5e0947580561628fca950defa862ca0d020",
+      "size": 9509,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/reserve_one_hot_parameter_derivatives_and_noise_entropy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f06ff6f2bf7212fd538c4f03fc50f2335a59066",
+      "size": 7834,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/reserve_stopped_carrier_instantaneous_coefficient_limit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54a03c85256b9c5e9460ceb654f7f35dcfe8e464",
+      "size": 8963,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/reserve_stopped_carrier_killing_and_native_fine_scale.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "044261889bbbe58b7f541ae43a11b56d286ec9c1",
+      "size": 13347,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/reserve_weighted_carrier_constraint_coding_with_native_forcing.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4ab8458980a328d6cdc93c33a30e5801e9eabe8",
+      "size": 4547,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/reserve_weighted_carrier_instantaneous_constraint_coding.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5377f66336968d157aa9082a33ba8b4ff422d45b",
+      "size": 16783,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/root_full_finite_prior_joint_loss_fisher_identity.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3362ad4e91d028ac7be7b992b7ab5979be2dfb5a",
+      "size": 7264,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_audit_localized_patch_reference_histories.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db6449488fe553e767686b63155ec313ed304172",
+      "size": 7530,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_audit_one_hot_parameter_derivatives_and_noise_entropy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "189d424cab813b405e3c4d6ba050df297ad9f666",
+      "size": 6565,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_audit_rotating_screen_fixed_neighborhood_and_natural_observer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0424a3c9a62708f9a54208265019a44b4fe898d3",
+      "size": 5570,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_audit_rotating_screen_reconstructed_proof.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52fc9856c7c118b5ae998f034bf73479bc892a8a",
+      "size": 8793,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_audit_stopped_carrier_killing_and_fine_scale.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f73db90331b90cae9fe6ec54a1c50f3395c0f056",
+      "size": 6367,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_audit_weighted_carrier_constraint_coding_and_native_forcing.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02c7119f6292c774cf424f3f1287c822c089c744",
+      "size": 8241,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_bellman_patch_history_with_full_native_source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08c1d0cb5c46b3df78c78badaf64a3bfd22e706d",
+      "size": 15855,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_controlled_patch_hitting_via_proposal_subsets.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b48b983d9b7e14cb3318c50d77a151cad16e30b7",
+      "size": 8505,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_joint_loss_covariance_and_gap_relative_fisher.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26251e18163364817e3f8b8973278a0a7368cd71",
+      "size": 12390,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_localized_height_repair_for_log_pair_geometry.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d527cc8e6e1f92bfb9af9eb7f935ad0dc4374041",
+      "size": 11735,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_loss_entropy_retaining_source_information.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bc6bc1803592b20c33d952bcb3103470cab035e",
+      "size": 6547,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_native_log_deficit_ledger_and_shadow_limit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fb5d5d02be8d4a5a2ee7565967a84bd7efea6f3",
+      "size": 14159,
+      "status": "exact_recovery"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/notes/transfer_weighted_carrier_selected_microhistory_current_limit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad1c03435ef1d850d6547796eb7c445cdefb6581",
+      "size": 22570,
+      "status": "new_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/execution_outage_recovery.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa5973982002a68a496853c4e2455e5dcbe92d34",
+      "size": 22739,
+      "status": "new_recovery_manifest"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/first_milestone_remote_observations.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99640a4acd05b744546fb0f6c360b6ab207d34b3",
+      "size": 8429,
+      "status": "reassembled_verification_observations"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/preservation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99177cf2f14ec34a7ff9f4305d770f9171a4b4c7",
+      "size": 8298,
+      "status": "new_navigation_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc52485929d96d5e7f173795030d83156eafb3fd",
+      "size": 1506,
+      "status": "new_navigation_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/SOURCE_INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67aaa8fb4bf17b0315ad7e615a59b7446bb8f130",
+      "size": 53454,
+      "status": "new_navigation_after_outage"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/versions/challenge_actual_selected_microhistory_current_obstruction_1aa2053a.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1aa2053a19f740775b322610bc76a7b26c03f601",
+      "size": 18965,
+      "status": "preserved_superseded_new_source"
+    },
+    {
+      "path": "SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c615530753108c9a298c7f8161dc22f61810bcae",
+      "size": 222439,
+      "status": "new_navigation_after_outage"
+    }
+  ],
+  "checks": {
+    "base_tree_reconstructed": true,
+    "base_leaves": 11994,
+    "base_leaves_retained_same_path": 11984,
+    "base_leaves_exactly_archived": 10,
+    "source_index_records_checked": 612,
+    "exact_marked_target_preserved": true,
+    "post_outage_python_gate_rerun": false
+  }
+}

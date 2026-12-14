@@ -1,0 +1,75 @@
+{
+  "format": "gzip-compressed-exact-Git-tree-inventory",
+  "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+  "source_tree": "9b0e5ea0406963abd868560a4610f5846e4e3f40",
+  "files": 11914,
+  "uncompressed_bytes": 2259931,
+  "uncompressed_git_blob_sha": "95a9afc860632a93fe627d7fd636a1e9425ef607",
+  "compressed_bytes": 502381,
+  "compressed_git_blob_sha": "6da7b9d35fc6cb95dddcffb3c435cfcdf327bc08",
+  "reason": "Lossless compact snapshot; a large uncompressed connector upload did not complete.",
+  "compressed_chunks": [
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/base_inventory_parts/part_001.bin",
+      "bytes": 45000,
+      "git_blob_sha": "193b88aaaa1c8c57055450a157f2dfee50387efa"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/base_inventory_parts/part_002.bin",
+      "bytes": 45000,
+      "git_blob_sha": "8e389a79281e3668a35b1e4d31a44338b505c77f"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/base_inventory_parts/part_003.bin",
+      "bytes": 45000,
+      "git_blob_sha": "18684866f727297811ae36f6f340a229bca3ceb9"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/base_inventory_parts/part_004.bin",
+      "bytes": 45000,
+      "git_blob_sha": "1d55060a0db96f9926a9b2ea26227bc2180faafe"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/base_inventory_parts/part_005.bin",
+      "bytes": 45000,
+      "git_blob_sha": "13dd5ca92d6781214dc5565769690e945bc5bf31"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/base_inventory_parts/part_006.bin",
+      "bytes": 45000,
+      "git_blob_sha": "b45eccca19282e4ed502904f2afe9d71b48f9f55"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/base_inventory_parts/part_007.bin",
+      "bytes": 45000,
+      "git_blob_sha": "07208191b87bbd90e78099167795e4a0f921f907"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/base_inventory_parts/part_008.bin",
+      "bytes": 45000,
+      "git_blob_sha": "7228bd47da6328013e01736bc7aaa57adc78bb19"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/base_inventory_parts/part_009.bin",
+      "bytes": 45000,
+      "git_blob_sha": "b3e759951c7f27f93bb194538ce960a34f7b71bc"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/base_inventory_parts/part_010.bin",
+      "bytes": 45000,
+      "git_blob_sha": "48fb39f2a1c60d3c93c234d38f7f14dfa9173f9f"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/base_inventory_parts/part_011.bin",
+      "bytes": 45000,
+      "git_blob_sha": "5821be4a7558636949ce912c8d5a77fa40f092d9"
+    },
+    {
+      "path": "research/2026-11-24-two-slot-reserve/provenance/base_inventory_parts/part_012.bin",
+      "bytes": 7381,
+      "git_blob_sha": "07ffc4cf216c1a9e82201ef8bf2135783a07c26a"
+    }
+  ],
+  "reconstruction": "Concatenate compressed_chunks in the listed order, verify compressed_git_blob_sha, then gzip.decompress; verify uncompressed_git_blob_sha.",
+  "compressed_path_workspace_only": "research/2026-11-24-two-slot-reserve/provenance/base_inventory.json.gz"
+}

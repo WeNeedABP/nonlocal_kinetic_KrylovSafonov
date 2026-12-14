@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "date": "2026-12-13",
+  "archives": [
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-12-13-before-entropy/README.md",
+      "source_commit": "9ef3b2e821203e216ba2b0467b9c9c057f9d8aa6",
+      "git_blob_sha": "a7f6db8d98a823b965845d0d3e1898b58990bfd2",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 2795,
+      "reason": "Exact prior version before the 13 December entropy work"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-12-13-before-entropy/SUMMARY.md",
+      "source_commit": "9ef3b2e821203e216ba2b0467b9c9c057f9d8aa6",
+      "git_blob_sha": "da73ecc2d7de650d1e72cd35ba7143ed2061a014",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 287910,
+      "reason": "Exact prior version before the 13 December entropy work"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-12-13-before-entropy/checkpoint.md",
+      "source_commit": "9ef3b2e821203e216ba2b0467b9c9c057f9d8aa6",
+      "git_blob_sha": "46b5eb185ed080efff6532bcb39cc5614bde09e1",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8701,
+      "reason": "Exact prior version before the 13 December entropy work"
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-12-13-before-entropy/tools/repository_layout.py",
+      "source_commit": "9ef3b2e821203e216ba2b0467b9c9c057f9d8aa6",
+      "git_blob_sha": "d568b9a41c839e85d87ddae80edd8f1d2cc0173b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 28536,
+      "reason": "Exact prior version before the 13 December entropy work"
+    }
+  ]
+}

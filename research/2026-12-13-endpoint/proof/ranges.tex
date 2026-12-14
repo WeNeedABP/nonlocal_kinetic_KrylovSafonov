@@ -1,0 +1,198 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr,tikz,pdfpages}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={The full range of ellipticity ratios near order two}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}13 December 2026}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+
+\newcommand{\va}{\mathrm{var}}
+\newcommand{\mk}{\mathcal K}
+\newcommand{\meet}{\operatorname{ov}}
+\newcommand{\hh}{\mathcal H}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\sph}{\mathbb S}
+\newcommand{\PP}{\mathcal P}
+\begin{document}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\definecolor{mint}{HTML}{CBECE1}
+\definecolor{warm}{HTML}{D5843A}
+\definecolor{sand}{HTML}{FFEDD6}
+\pdfbookmark[1]{The full range near one}{full}
+{\color{accent}\small\bfseries KINETIC KRYLOV--SAFONOV ESTIMATES}\par
+\vspace{2pt}
+{\color{ink}\fontsize{24}{28}\selectfont\bfseries
+Every finite ellipticity ratio near $s=1$\par}
+{\large A dimension-dependent interval and two numerical bounds}\par
+
+Fix the dimension $d\ge1$ and write $R=\Lambda/\lambda$. We ask
+whether bounded classical solutions satisfy a uniform interior
+Euclidean H\"older estimate. The jump kernel lies between $\lambda$
+and $\Lambda$ times $|w|^{-d-2s}$, is even in $w$ at each sender and
+may depend measurably on time, position and velocity. The order
+parameter satisfies $0<s<1$. The precise statement is in Part I.
+
+\titleline{One interval works for all finite ratios}
+Let $R_c(d,s)$ be the critical ratio, so the estimate holds
+exactly for $1\le R<R_c(d,s)$. Write $D=2d+1$ and use natural
+logarithms. Then
+\[
+ \boxed{\quad 0<1-s\le\frac{10^{-22}}{2D^2(\log D)^3}
+            \quad\Longrightarrow\quad R_c(d,s)=+\infty .\quad}
+\]
+In particular $R$ can grow arbitrarily fast as $s$ tends to one.
+The H\"older exponent and estimate constant can still depend on
+$d,s,\lambda,\Lambda$. The width here is very small. No optimal
+width is asserted.
+
+\titleline{Why the ratio drops out}
+In \hyperref[partone]{Part I}, each small velocity jump spreads
+a positive matrix along its segment. Divide the resulting matrix
+measure on a cell by the time the particle spends there, in
+expectation. A determinant estimate bounds the total change of
+these matrices along a typical chain of nested cells. Close to
+order two, ellipticity prevents an excessive loss of determinant
+over many scales. The initial size of the matrices affects how
+many scales we need before the estimate takes effect.
+
+The cells adapt to the matrices. Inside each child we select
+grandchildren that carry too much mass for their volume. A single
+test of their union bounds the chance of landing in them.
+Consequently most points have small neighborhoods of low mass.
+Averaging in velocity then gives compactness of position densities.
+As in the earlier two-particle theorem, the final test is positive
+common mass of the two time-position observations under one rule.
+
+\titleline{What remains open}
+The estimate fails for some fixed tuples. Earlier counterexamples
+cover any compact interval in $(0,3/4)$ for sufficiently large fixed
+$d,R$. The exact two-particle test still involves an optimization
+over rules. Neither the maximal interval with $R_c=\infty$ nor the
+full numerical boundary is known. At fixed $d,R$ the failure set
+could in principle have several components.
+
+\medskip
+\titleline{Earlier results used here}
+The preceding papers are in the repository under \texttt{research/}.
+The test above is Theorem 1 of the two-point paper, and the
+critical ratio is defined in Section 6 of the thresholds paper.\\[2pt]
+{\small\ttfamily
+2026-12-13-characterization/proof/overlap.tex\\
+2026-12-13-thresholds/proof/thresholds.tex\\
+2026-12-13-order-transition/proof/order\_transition.tex}
+\newpage
+\pdfbookmark[1]{Numerical ranges}{guide}
+\titleline{A direct test in the rest of the parameter plane}
+For practical ratios, \hyperref[parttwo]{Part II} and the
+\hyperref[partthree]{addendum} give a much wider range. Together
+with the earlier pairing theorem, the estimate holds if
+\[
+ \boxed{\quad R\le\max\left\{\frac56+\frac{2}{3s},\
+                  \frac34+\frac{1}{3d(1-s)}\right\}.\quad}
+\]
+Both branches include equality. Equivalently, failure requires
+\[
+                \frac{4}{6R-5}<s<1-\frac{4}{3d(4R-3)}.
+\]
+For example, if $R=2$, the estimate holds through $s=4/7$ in every
+dimension, and again from $s=1-4/(15d)$ onwards.
+
+\begin{center}
+\begin{tikzpicture}[x=13.15cm,y=1.36cm,font=\small]
+\begin{scope}
+\clip (0,0) rectangle (1,3);
+\fill[ink!4] (0,0) rectangle (1,3);
+\fill[sand] (.66,0) -- plot[domain=.66:.903,samples=100] (\x,{1/(3*(1-\x))-.25}) -- (1,3.2) -- (1,0) -- cycle;
+\fill[mint] (0,0) -- (0,3.2) -- plot[domain=.20:1,samples=140] (\x,{2/(3*\x)-1/6}) --(1,0)-- cycle;
+\foreach \y in {.5,1,1.5,2,2.5,3} \draw[white,line width=.6pt] (0,\y)--(1,\y);
+\foreach \x in {.25,.5,.75} \draw[white,line width=.6pt] (\x,0)--(\x,3);
+\draw[accent,line width=1.25pt] plot[domain=.20:1,samples=140] (\x,{2/(3*\x)-1/6});
+\draw[warm,line width=1.3pt] plot[domain=.68466:.902,samples=90] (\x,{1/(3*(1-\x))-.25});
+\draw[ink,dashed,line width=1.05pt] plot[domain=.86931:.968,samples=80] (\x,{1/(9*(1-\x))-.25});
+\end{scope}
+\draw[ink!50] (0,3)--(0,0)--(1,0);
+\foreach \y/\l in {0/1,.5/1.5,1/2,1.5/2.5,2/3,2.5/3.5,3/4}{
+\draw[ink!50] (0,\y)--(-.007,\y) node[left,text=ink] {$\l$};}
+\foreach \x/\l in {0/0,.25/0.25,.5/0.5,.75/0.75,1/1}{
+\draw[ink!50] (\x,0)--(\x,-.065) node[below,text=ink] {$\l$};}
+\node[ink] at (-.042,3.25) {$R$};
+\node[ink] at (.5,-.62) {Order parameter $s$};
+\node[accent,align=center] at (.205,1.06) {\textbf{Estimate holds}\\in every dimension};
+\node[ink!85,align=center] at (.55,2.24) {Outside these\\sufficient bounds};
+\draw[warm,thick] (.784,2.57)--(.88,2.57);
+\node[ink,anchor=east] at (.784,2.57) {$d=1$};
+\draw[ink,dashed,thick] (.885,1.31)--(.929,1.31);
+\node[ink,anchor=east] at (.885,1.31) {$d=3$};
+\end{tikzpicture}
+\end{center}
+Green works in all dimensions. Orange adds the second branch for
+$d=1$. For $d=3$ the added region lies to the right of the dashed curve.
+The full-ratio strip from Part I is too narrow to show at this scale.
+
+\titleline{Ratios covered at every order}
+The two branches meet at a ratio of
+\[
+ R_{\rm all}(d)=\frac32+
+ \frac{16}{3(9d-4+\sqrt{(9d-4)^2+128d})}
+ >\frac32+\frac{8}{27d}.
+\]
+Every order works up to and including this sufficient ratio.
+\begin{center}
+\begin{tabular*}{.93\linewidth}{@{}l@{\extracolsep{\fill}}cccc@{}}
+\toprule
+Dimension & 1& 2& 3&10\\
+\midrule
+$R_{\rm all}(d)$, rounded down &1.80705&1.65125&1.60022&1.52977\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\small
+Part II also gives $d(1-s)(57R-20)\le20$, useful for very large
+ratios. The addendum uses the same argument with a different
+parameter. Each paper retains its own numbering.
+\includepdf[pages=-,addtotoc={1,section,1,{I. All finite ratios},partone}]{endpoint.pdf}
+\includepdf[pages=-,addtotoc={1,section,1,{II. A single moving covariance},parttwo}]{gramian.pdf}
+\includepdf[pages=-,addtotoc={1,section,1,{Addendum. A simpler range},partthree}]{clean.pdf}
+\end{document}

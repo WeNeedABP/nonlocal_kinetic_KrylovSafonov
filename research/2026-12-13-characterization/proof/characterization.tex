@@ -1,0 +1,188 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr,pdfpages}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={When does kinetic Holder regularity hold?}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}13 December 2026}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+
+\begin{document}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\pdfbookmark[1]{The characterization}{cover}
+{\color{accent}\small\bfseries KINETIC KRYLOV--SAFONOV ESTIMATES}\par
+\vspace{2pt}
+{\color{ink}\fontsize{25}{31}\selectfont\bfseries
+When does kinetic H\"older\\regularity hold?}\par
+\vspace{4pt}
+{\large A criterion using two particles started at rest}\par
+\medskip
+Fix $d$, $0<s<1$ and $0<\lambda\le\Lambda$.
+Start two particles at positions $0$ and $b e_1$, both with velocity
+zero. Position evolves by $\dot X=V$. For each comparison choose
+one common rule for velocity jumps, with intensity
+$k(t,x,v,w)|w|^{-d-2s}dw\,dt$. It suffices to use
+$k=\lambda$ except on finitely many dyadic boxes away from $w=0$
+and their reflections in $w$, where $k=\Lambda$.
+
+\titleline{What can an observer tell at time one?}
+Let $D_k(b,t)$ be the full variation distance between the two
+position--velocity laws at time $t$, with maximum two. Write
+\[
+ F(b)=\sup_k D_k(b,1),\qquad
+ N(b)=\sup_k\int_0^1 D_k(b,t)\,dt,\qquad
+ \theta=\frac{2s}{1+2s}.
+\]
+\begingroup\setlength{\fboxsep}{10pt}
+\colorbox{ink!6}{\parbox{\dimexpr\linewidth-2\fboxsep-3pt\relax}{
+\textbf{\color{ink}The original estimate holds exactly when $F(1)<2$.}
+With equally likely starting points, even the best observer then
+has error at least $(2-F(1))/4>0$ under every rule.
+In case of failure, $F(b)=N(b)=2$ for every $b>0$.}}
+\endgroup
+
+The optimal Euclidean modulus is comparable to $N(b)$ at small
+spacing. The supremal exponent is
+\[
+ \beta_*=\lim_{b\downarrow0}\frac{\log N(b)}{\log b}
+ =\lim_{b\downarrow0}
+ \frac{\log\max\{b^\theta,F(b)\}}{\log b}.
+\]
+
+
+\titleline{What this gives for the order question}
+With lower multiplier normalized to one and upper multiplier
+$R=\Lambda/\lambda$, the critical ratio has the formula
+\[
+ R_c(d,s)=\inf\{R\ge1:F_{d,s,1,R}(1)=2\},\qquad
+ \inf\varnothing=+\infty .
+\]
+The estimate holds exactly for $R<R_c(d,s)$ by monotonicity and
+openness. Both tests are continuous in order and ellipticity bounds at each
+positive spacing. Whether the level set $F(1)=2$ must be an interval
+in $s$ remains open. The tests require uniform control over all grids.
+
+\titleline{Guide to the four proofs}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}ll@{}}
+\toprule
+\textbf{Part}&\textbf{Result}&\textbf{PDF page}\\
+\midrule
+\hyperref[O]{O}& Fixed pair, observation without velocity and localization&\pageref{O}\\
+\hyperref[S]{S}& Sharp modulus from spatial starts at rest&\pageref{S}\\
+\hyperref[L]{L}& Scale inequality and existence of the limits&\pageref{L}\\
+\hyperref[C]{C}& Continuity and stability of suboptimal exponents&\pageref{C}\\
+\bottomrule
+\end{tabular*}
+\newpage
+\pdfbookmark[1]{Problem and reading notes}{guide}
+\titleline{The original problem}
+Let $D=[0,1]\times B_1\times\R^d$, $Q=(0,1]\times B_1\times B_1$
+and $Q_*=(1/2,1)\times B_{1/2}\times B_{1/2}$.
+For every bounded classical solution on $D$ of
+\[
+ (\partial_t+v\cdot\nabla_x) f
+ = \mathrm{PV}\int_{\R^d}\big(f(t,x,v+w)-f(t,x,v)\big)
+ \frac{k(t,x,v,w)}{|w|^{d+2s}}\,dw+h
+ \qquad\text{in }Q ,
+\]
+ask whether there are $0<\alpha<1$ and $C<\infty$ depending only
+on the fixed tuple, such that
+\[
+ \|f\|_{C^\alpha(Q_*)}\le C\big(\|f\|_{L^\infty(D)}
+                                  +\|h\|_{L^\infty(Q)}\big).
+\]
+The original multipliers are measurable, even in $w$, and lie in
+$[\lambda,\Lambda]$ at every sender and every nonzero mark. The
+finite binary restriction applies only to the observation tests.
+
+\titleline{How the fixed clocks agree}
+
+Part O uses terminal time two. Its final argument gives $F(b)=2$
+at any spacing for bad tuples, also at time one. For a good tuple,
+the common-neighborhood argument in Part O, Section 4, works at
+time one as follows. At time $1/2$ both starts can reach any fixed
+neighborhood of the origin with uniformly positive probability.
+From $e_1$ prescribe jumps close to $-4e_1,4e_1$ near times $1/8,3/8$.
+From zero prescribe none. Exclude the other large marks and control
+the small jumps exactly as there. The remaining duration $1/2$ has
+the same terminal comparison after kinetic scaling. Thus $F(1)<2$.
+For equal priors, minimizing the sum of the two conditional errors
+gives the integral of the minimum of the two densities with respect
+to their sum. Dividing by two yields the error formula on page one.
+
+\titleline{Observing position alone at a known time}
+An alternative test in Part O drops velocity from the observation.
+Take spacing one and record the pair $(U,X_U)$ for an independent
+time $U$ uniform on $[1,2]$. Write $A$ for the infimum of the common
+mass of these two laws. Regularity is equivalent to $A>0$, and
+$\beta_*\ge c A^2$ with $c>0$ depending on the fixed parameters.
+Here the time is recorded. This statement does not give a criterion
+for observing position alone at a prescribed deterministic time.
+
+\titleline{Two details about the classical argument}
+All observations use common absolute time. In particular the second
+phase law in (1) of Part O, launched at time $a$, has evolved for
+duration $t-a$ when compared with the first at time $t$.
+
+For (4) of Part O after undoing the shear, stop first on increasing
+phase balls if the ordinary time derivative is unbounded.
+The combined transport derivative, paired generator and function
+are bounded, and every path is bounded on a finite horizon. Dominated
+convergence removes these stops, including for squares of the payoffs.
+For local mollification at radius $\delta$, the transport commutator
+is bounded by $\delta\|\nabla_x u\|_\infty$ locally. Multiplication by
+a smooth cutoff adds paired terms of order $|w|^2$ by the local
+first derivative bound.
+
+\titleline{Endpoint and parameter conventions}
+The endpoint at a positive $\beta_*$ holds precisely for
+$N(b)=O(b^{\beta_*})$. Every strictly smaller positive exponent
+persists locally with a common constant. Each part retains its own
+numbering. Part C also uses Theorem 1 and Section 4 of the earlier
+order-threshold paper in the repository.
+
+\includepdf[pages=-,addtotoc={1,section,1,{O. A two-point test},O}]{overlap.pdf}
+\includepdf[pages=-,addtotoc={1,section,1,{S. Spatial starts at rest},S}]{spatial.pdf}
+\includepdf[pages=-,addtotoc={1,section,1,{L. The limiting exponent},L}]{scales.pdf}
+\includepdf[pages=-,addtotoc={1,section,1,{C. Continuity in the parameters},C}]{continuity.pdf}
+\end{document}

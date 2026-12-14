@@ -1,0 +1,13 @@
+{
+  "commit": "cf53d8c2684edbbb75fe2992584e98e95fef1981",
+  "tree": "2c081bf672e90a6343d9e360ec5126477a8aee40",
+  "parent": "1167b977edcd02f63f907fb6f924f6995c399bb1",
+  "branch": "research/2026-11-23-selected-repair",
+  "pushed_at": "2026-11-23 13:14:15 UTC",
+  "remote_tree": "2c081bf672e90a6343d9e360ec5126477a8aee40",
+  "verified_files": 11755,
+  "exact_prior_plus_delta_match": true,
+  "remote_total_entries": 12238,
+  "inventory_note": "Canonical file-only inventory saved only after comparing every leaf to the complete nontruncated remote tree; directory entries omitted.",
+  "ancestry_comparisons": 16
+}

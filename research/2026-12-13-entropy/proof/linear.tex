@@ -1,0 +1,276 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={A linear test for the order}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}A linear test for the order}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+
+\newcommand{\va}{\mathrm{var}}
+\newcommand{\mk}{\mathcal K}
+\newcommand{\meet}{\operatorname{ov}}
+\newcommand{\hh}{\mathcal H}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\sph}{\mathbb S}
+\newcommand{\PP}{\mathcal P}
+\begin{document}
+
+\newcommand{\ck}{\mathfrak c}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tr}{\operatorname{tr}}
+
+\begin{center}
+{\LARGE\bfseries\color{ink} A linear test for the order}\\[6pt]
+{\large Cancellation at low orders and two tilted moments}\\[6pt]
+{\small 13 December 2026}
+\end{center}
+
+\begin{theorem}\label{thm}
+In the setting of Theorem 1 of [G] the same interior H\"older
+estimate holds for every $d\ge1$ and $0<s<1$ whenever
+\begin{equation}\label{lin}
+     s(2R-3)\le1 \quad\text{or}\quad R\le 2+\frac{1}{600},
+              \qquad R=\Lambda/\lambda .
+\end{equation}
+Both conditions include equality. The exponent and constant may
+depend on the full tuple.
+\end{theorem}
+
+Here [G] is \emph{The ratio two in every dimension}
+(\texttt{angular.tex}), [U] is \emph{Unequal Gaussian factors}
+(\texttt{newlower.md}), and [C], [P] refer to the same covariance
+and pairing papers as in [G]. This result replaces the ratio hypothesis
+of [G]. The proof uses the Gaussian quadratic lemma of [G] but
+needs neither its final interval calculation nor that in [U].
+
+\section{The reduced inequality}
+
+For $s\le1/4$ use [P], since $5/6+2/(3s)$ is at least
+$3/2+1/(2s)$ and at least $7/2$ there. In the remaining range
+fix an order $s<1$. At the Gaussian covariance contact of [C],
+use the notation of [U], with $a$ now any number in $(0,1)$.
+Indeed $C_\pm$ remain positive definite and the derivation of
+[U] (1)--(2) is identical. Put
+\[
+ A=2-4^s/2,\quad F=2(4^s-1)/(1+s),\quad
+ d_s=2(2^s-1)/(s(1+s))-1,\quad r(u)=\frac{0.7u}{0.3-u}.
+\]
+Take $0<u<0.3$. By the projection in [G] Sections 2--3,
+using $u$ on all marks replaces $F$ in [U] (1) by
+$F_u=F-s2^s(u-r(u)d_s)$. The projections on constants and
+centered quadratics are unchanged for every $a$ since the
+only $a$-dependence is the factor $e^{-aU}$ in the squared
+response. Recall
+\[
+ H(y)=\E e^{-yU}\le(1+y)^{-k}\ (y>-1),\qquad
+ \E U=k,\qquad E_0=\Gamma(1+s)\Gamma(k)/\Gamma(k+s).
+\]
+Write $t=t_*$, let $0<j<1/a$, $\beta=tF_u-aA/(1-aj)$,
+and let $\E_*$ denote expectation tilted by $U/k$.
+For $t>0$, $\beta\ge0$, [U] (1)--(2) become
+\begin{equation}\label{main}
+ \left(1+\frac{2\int P_a\,d\nu}{I}\right)^2
+ \le E_0(1-a)^{-k}t^{-s}\left[
+   \frac{A e^{-aj}}{1-aj}+
+   \frac{k}{\E U^s}\,\beta S_s\right],\qquad
+ S_b=\E_* U^b e^{-aU}.
+\end{equation}
+In fact $\E[U^{s+1}e^{-aU}]=kS_s$. The variable $U$ is the
+dimensionless squared velocity frequency, and $I=\Gamma(1-s)\E U^s/s$.
+
+\para{Lower orders}
+For $1/4\le s\le1/2$ take
+\[
+ u=1/10,\qquad a=\frac{s}{k+s},\qquad
+ j=\frac{s}{a},\qquad t=\frac{aA}{(1-s)F_u}.
+\]
+Here $F_u>0$ by the check below. This makes $\beta$ vanish.
+The right hand side is simply
+\begin{equation}\label{small}
+ E_0(1-a)^{-k} e^{-s}
+       (F_u/a)^s \big(A/(1-s)\big)^{1-s}.
+\end{equation}
+
+\section{Higher orders}
+
+For $1/2\le s<1$ take
+\[
+ a=17/20,\qquad j=3/5,\qquad t=17/10,\qquad u=1/5 .
+\]
+Write $D=S_1$ and $L_b=1-(1-(1+b)^{-k})/(bk)$ for $b>0$.
+We claim
+\begin{equation}\label{moments}
+ S_{1/2}\le 0.47,\qquad S_{3/4}\le M=0.0082+0.483\,L_{10},
+ \qquad D\le D_0=0.5316\,L_{5.2}.
+\end{equation}
+The first estimate follows by maximizing $x^{1/2}e^{-ax}$,
+whose maximum is $(2ae)^{-1/2}<0.47$. For the others use
+\begin{equation}\label{power}
+ x^{r/4}e^{-ax}\le v+c\left(1-\frac{1-e^{-b x}}{b x}\right)
+                       \qquad(x>0)
+\end{equation}
+with $(r,b,c,v)=(3,10,0.483,0.0082)$ and $(4,5.2,0.5316,0)$.
+Taking tilted expectation and using $H(b)\le (1+b)^{-k}$
+proves \eqref{moments}. The tilted measure gives no mass to $0$.
+
+\para{Proof of \eqref{power}}
+Let $T_i$ be the degree-$i$ Taylor polynomial of the exponential
+at zero. Multiply the difference of the right and left sides by
+$x e^{ax}$ and set $x=z^4$. It is bounded from below by
+\[
+ p(z)=\left[(v+c)x+\frac cb(T_{59}(-b x)-1)\right]T_{12}(ax)-z^{4+r}.
+\]
+Indeed the true bracket with $e^{-b x}$ is nonnegative. First
+lower $e^{ax}$ to $T_{12}(ax)>0$ and then lower that bracket.
+The accompanying certificate checks $p\ge0$ on $0\le z\le9/8$.
+Beyond this interval $ax>1$, so the left side of \eqref{power}
+decreases and the right side increases, since
+$(1-e^{-b x})/(b x)=\int_0^1e^{-b x l}\,dl$.
+
+For the finite check, write $p(9z/8)=\sum_{i=0}^N p_i z^i$
+with $N=284$. Its coefficients in the nonnegative Bernstein basis
+$\binom Nj z^j(1-z)^{N-j}$ are
+$\sum_{i\le j}\binom ji p_i/\binom Ni$ by the binomial identity.
+On subdividing at the midpoint, repeatedly average adjacent
+coefficients. Reading the first entries in order and the last
+entries in reverse gives the two new lists, by binomial expansion
+under $z\mapsto z/2,(1+z)/2$. Discard a subinterval as soon as
+all coefficients are nonnegative. There are three terminal
+intervals for $r=3$ and four for $r=4$, with maximum depths
+two and three respectively. The code clears a common positive
+denominator and uses integer shifts for the powers of two.
+
+\para{Interpolation}
+Convexity in $b$ gives $S_s\le Z(D)$ with
+\[
+ Z(D)=\begin{cases}
+   (3-4s)0.47+(4s-2)M,&1/2\le s\le3/4,\\
+   4(1-s)M+(4s-3)D,&3/4\le s\le1 .
+ \end{cases}
+\]
+For $s\le153/200$ set $Y(D)=\beta Z(D)$. For $s\ge153/200$
+we also use the small marks in [G] Section 3 with $u_1=0.297$,
+$u_2=u$, $\delta=1/40$. At the common endpoint either method works.
+Explicitly, put
+\begin{align*}
+ H_1(D)&=2(u_1-u)\left(D-\frac{2(1-s)\delta}{2-s}\frac34\right)
+ -(r(u_1)-r(u))\frac{2(1-s)\delta^2}{3(3-s)}\frac{11}{5},\\
+ Y(D)&=\beta Z(D)-t s\delta^{1-s}H_1(D).
+\end{align*}
+Indeed applying the stronger projection on $y\le\delta$ saves
+at least $k\delta^{1-s}H_1(D)/(1-s)$ in the integral against
+$y^{-2-s}\,dy$. The bounds for the two higher moments in [G]
+apply unchanged as $a$ is the same. Taking the better of the two
+bounds and using $\Gamma(2-s)\le1$ proves that $\beta S_s$ in
+\eqref{main} can be replaced by $Y(D)$, even if $H_1(D)$ is negative.
+
+In all cases $\beta>0$, $Y(D)$ is affine nondecreasing and
+$Y(D_0)>0$, as checked below. In the last interval the slope is
+$\beta(4s-3)-2ts\delta^{1-s}(u_1-u)$. Since
+$1/\E U^s\le E_0/\Gamma(1+s)$ we obtain the upper bound
+\begin{equation}\label{large}
+ E_0(1-a)^{-k}t^{-s}
+ \left[\frac{A e^{-aj}}{1-aj}
+      +\frac{k E_0}{\Gamma(1+s)}Y(D_0)\right].
+\end{equation}
+
+\section{Strict scalar check}
+
+Take $k=k_0=1/(4+4s)$ for this check only. In \eqref{small}
+and \eqref{large} replace $E_0$ by the upper bound $E_*$ of [G]
+Section 4 with sixteen factors. For $l=1-s$ replace
+$1/\Gamma(1+s)$ by
+\[
+ g_*=\exp(0.423l-0.322l^2-0.067l^3).
+\]
+This follows from the series in [U] Section 4, retaining through
+degree three and using
+$\sum_{n\ge2} n^{-2}>0.644$ and $\sum_{n\ge2} n^{-3}>0.201$.
+For these use the first terms through 50 and 10 respectively and
+bound the tails by the integrals starting at 51 and 11.
+
+Call the resulting bound $C_*$. With $[i/10000,(i+1)/10000]$
+as closed cells, the following are lower bounds rounded down.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Range & Cells & $(1+4s/(1+s))^2-C_*$\\
+\midrule
+$[1/4,1/2]$ & 2500 & $0.20095$\\
+$[1/2,3/4]$ & 2500 & $0.05859$\\
+$[3/4,153/200]$ & 150 & $0.02483$\\
+$[153/200,1]$ & 2350 & $0.02052$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The calculation is \texttt{code/linear.py}. In addition to the
+two polynomial checks the script encloses the scalar expressions,
+including the sign checks above, by the outward arithmetic of [U]
+Section 4. It uses integer intervals in units of $10^{-14}$.
+For $\log x$ use the series in $(x-1)/(x+1)$ with 30 or 85 terms
+for absolute arguments bounded by $1/2$ or $4/5$, respectively.
+For $\exp x$ first divide by eight, use 16th degree Taylor with
+argument of absolute value at most $1/2$, then square three times.
+The initial series errors are at most $10^{-14}$ by the tail bounds
+in [U]. All argument ranges are checked, using
+$11^{-k}=2^{-k}(11/2)^{-k}$ and $\delta^l=(1/5)^l(1/8)^l$.
+The endpoint $s=1$ enters only in these scalar bounds.
+
+At each fixed $s<1$ in the table all strict checks persist for
+$k<k_0$ sufficiently close to $k_0$. Since
+$9-(1+2\cdot600/601)^2<0.02052$, we obtain
+\[
+      \frac{\int P_a\,d\nu}{I}
+        <\min\left\{\frac{2s}{1+s},\frac{600}{601}\right\}
+\]
+with a positive uniform margin at this fixed order, using
+\eqref{main} with the stated improvements. Condition \eqref{lin}
+therefore gives strict negative jump dissipation at the maximizing
+covariance as in [U] Section 4. For $R=1$ the normalized dissipation
+is $-I$. All estimates off the maximizing covariance and the
+passage to the full equation are unchanged from [C] Sections 4--5,
+as detailed in [U] and [G]. This proves Theorem~\ref{thm}.
+\hfill$\square$
+
+\end{document}

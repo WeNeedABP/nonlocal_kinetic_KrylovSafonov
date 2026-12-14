@@ -1,0 +1,95 @@
+{
+  "scope": "Actual-prior relaxed-current diagnostics; floating point, not a proof.\n\nImports only GaussianRule/crossings from the unchanged root module.\nAll source weights and posterior means are from the SAME finite Gaussian\nprior. Receiving effective heights are independently relaxed as in GBF.\nMixture crossing layers are explicit, including proposal-mixture layers.\n",
+  "rows": [
+    {
+      "p": 0.1,
+      "I": 0.6514197522661849,
+      "V": 0.2876226383884419,
+      "gaussian_current": 0.1461888518987625,
+      "current_over_fisher": 0.5082661528934681,
+      "variance_scale": 1.0,
+      "order": 24,
+      "outer_order": 10,
+      "max_old_logB_discrepancy": 8.881784197001252e-16,
+      "min_sampled_oriented_current": 1.5841138623073903e-08,
+      "sampled_mark_count": 1250,
+      "name": "asymmetric_three",
+      "scaled_positions": [
+        -1.4,
+        0.0,
+        0.8
+      ],
+      "base_cost": [
+        0.7,
+        0.0,
+        0.2
+      ],
+      "feature_cost": [
+        0.1,
+        1.2,
+        0.0
+      ]
+    },
+    {
+      "p": 0.02,
+      "I": 0.5983560937426924,
+      "V": 0.3752569809739297,
+      "gaussian_current": 0.20896646762872817,
+      "current_over_fisher": 0.5568623056295541,
+      "variance_scale": 1.0,
+      "order": 24,
+      "outer_order": 10,
+      "max_old_logB_discrepancy": 7.105427357601002e-15,
+      "min_sampled_oriented_current": 1.3288184996795849e-08,
+      "sampled_mark_count": 1300,
+      "name": "asymmetric_three",
+      "scaled_positions": [
+        -1.4,
+        0.0,
+        0.8
+      ],
+      "base_cost": [
+        0.7,
+        0.0,
+        0.2
+      ],
+      "feature_cost": [
+        0.1,
+        1.2,
+        0.0
+      ]
+    },
+    {
+      "p": 0.1,
+      "I": 0.5719934952422496,
+      "V": 0.2907417975017946,
+      "gaussian_current": 0.1482872194195341,
+      "current_over_fisher": 0.5100306206183471,
+      "variance_scale": 1.0,
+      "order": 24,
+      "outer_order": 10,
+      "max_old_logB_discrepancy": 8.881784197001252e-16,
+      "min_sampled_oriented_current": 2.370273755047947e-09,
+      "sampled_mark_count": 3230,
+      "name": "four_levels",
+      "scaled_positions": [
+        -1.8,
+        -0.5,
+        0.4,
+        1.5
+      ],
+      "base_cost": [
+        0.2,
+        0.0,
+        0.15,
+        0.6
+      ],
+      "feature_cost": [
+        0.0,
+        1.1,
+        0.4,
+        0.05
+      ]
+    }
+  ]
+}

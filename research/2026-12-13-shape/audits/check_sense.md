@@ -1,0 +1,79 @@
+# Independent audit of the universal pattern
+
+**Verdict — NO_GAP_FOUND** for Theorem 1 of `fixed.tex`, with the local classical convention of O §1. The result gives a common pattern and an exact singularity criterion. It leaves the connectedness question open.
+
+## Scope and provenance
+
+On 13 December 2026 I read the audit packet and independently checked the frozen TeX proof against the target reproduced there. I read O and T directly, including the arguments behind the needed results. I did not use any prior audit or the author's working notes as evidence. The following are Git blob identities computed from the files with `git hash-object`. The three TeX identities match the packet.
+
+| File under `research/` | Git blob |
+| --- | --- |
+| `2026-12-13-shape/audit_packet.md` | `5ebf2c30d4e90fb3f54445287f356c40a3fa1593` |
+| `2026-12-13-shape/proof/fixed.tex` (F) | `1a440b1d5b5b031bb5c47538196e085689e5f785` |
+| `2026-12-13-characterization/proof/overlap.tex` (O) | `bff14ffdcaf62b8cfa62d87f78c7cace50dd566c` |
+| `2026-12-13-thresholds/proof/thresholds.tex` (T) | `50b7746bb5cd83f07008a261c2822928fb35a93c` |
+
+The audit covers F in full, including the annular laws, detection, selection, forward probability statement for all launches, and both implications for the PDE. For O and T it covers the dependencies used by F. Auxiliary results on sharp exponents, external endpoint sectors, and specific counterexample ranges are unnecessary for F. The other candidate papers in the packet are outside this review.
+
+## Detector reconstruction (F 225–384)
+
+Use the finite measure $dt\,d\mathbb P$ on the two-unit observation horizon. All bounds before the phase cutoff are uniform over the start, tuple in the given compact strict-contrast set $H$, drive $b\in[m/2,3]$, and annular rules outside the prescribed bands. Evenness gives the paired generator. The positive continuous symbol constant $C_\sigma$ is bounded above and below on $[m,M]$. Differentiation under the integral follows by the same tail estimates with log powers. Consequently $A$ and $\rho$ range in compact subsets of $(0,\infty)$ and $(0,1)$ respectively.
+
+For plateau multiplier $c(1-\rho\cos\phi_n)$ extended to all marks, the symbol on $\zeta_n^l$ is exactly $-A(l\cdot n)^\sigma(1-\rho\cos\phi_n)\zeta_n^l$. Restoring the actual rule costs, after division by $B_n$, at most
+
+$$
+ C\frac{n^\sigma}{B_n}\left(\int_0^{1/L}r^{1-\sigma}\,dr+
+ \int_L^\infty r^{-1-\sigma}\,dr\right)
+ \le C(L^{M-2}+L^{-m}).
+$$
+
+The time term supplies $iln^b\zeta_n^l/B_n$. For $n'<n$ put $h=n'/n$. Expand $\overline{H_{n',l}}$ into bounded coefficients times $\overline{\zeta_{n'}}^j$, $0\le j\le3$. In the product test the additional time derivative divided by $B_n$ costs $Ch^{m/2}$. The change of jump symbol uses the **actual** bounded multiplier evaluated at the same sender in both terms. With $y=nw$ the absolute cosine difference is bounded by $Ch|y|^2$ on $|y|\le1$ and by $C\min(1,h|y|)$ outside. In particular it has integral at most $Ch^{m/2}$ for $h\le1$, since $m/2<\min(1,\sigma)$. No derivative of the multiplier occurs. The expected endpoint term of the product test is bounded by $C/B_n$. The jump formula applies to each finite frequency, since the tests have bounded transport and phase derivatives.
+
+Thus for initial frequency $n_0$ and geometric ratio $D>4L^2$, the squared norm in F (267–269) satisfies
+
+$$
+ \mathbb E\int_0^2|\langle H_{n,l}\rangle|^2\,dt
+ \le C\left(N^{-1}+L^{-m}+L^{M-2}+D^{-m/2}+n_0^{-m}\right).
+$$
+
+The diagonal gives $C/N$. Each of the fewer than $N^2$ ordered cross terms has the other bounds before division by $N^2$. This uses no independence between frequencies. It also explains why increasing the initial frequency after fixing the batch parameters preserves the guarantee. Disjointness holds for the full taper intervals.
+
+For the readout, write $q_n=r_n/(1+r_n)$ with $r_n=n^{b-\sigma}$. Replacing $q_n$ throughout the average by $q\in\{0,1,1/2\}$ costs at most $C\max_n|q_n-q|$. The resulting two residuals are $ilq z_l-(1-q)A l^\sigma Z_l$. Their moment arguments live in the compact convex hull in F. For $q=0,1/2$, vanishing residuals with $z_1=0$ force $z_2=-1$, hence $\zeta^2=-1$ almost surely in any representing law, giving $z_3=-z_1=0$. The second residual then cannot vanish. Compactness gives a strict gap from zero for $|z_1|$ in these two systems. This separates the static and fast systems for the switch. In the static system $1+z_2=2z_1/\rho$ and in the resonant system $Z_1=iz_1/A$. The denominators are uniformly separated from zero. This gives smooth real-part ratio readouts with smooth cutoffs, and uniform tolerances for approximate residuals. Choose the $\rho$ tolerance also small enough for its use in the resonant denominator. The unknown parameters occur in the analysis of residuals only. The estimator itself uses the observable phases, chosen drives, known symbol function and the prior compact ranges.
+
+The quantifiers of the construction are important.
+
+1. Choose the desired parameter accuracy and hence the moment tolerances and resonance tolerance $\eta$ first. For a single resonant batch get integrated failure below $\varepsilon/10$ by the displayed estimate and Chebyshev, including both harmonics. Its $N,L,D$ can be held fixed across all such batches.
+2. Consecutive batches have final log frequencies $\log n_0+(jN-1)\log D$. The sum of $h_j=\eta/\log n_j$ diverges. Intervals of length $h_j$ placed consecutively cover the compact order range after finitely many batches. Raising the starting frequency before this construction keeps the centers in the allowed drive range and all marks below the required radius. Two sufficiently small enlargements preserve multiplicity at most two and stay inside the open resonance ranges. The singleton order case can use one interval.
+3. For each true order, fix in advance the at most two second enlargements containing it. When the order error is below the enlargement margin, the random active weights can use only these batches. Their total integrated failure costs at most $2\varepsilon/10$. No union bound over the entire resonant cover or conditional independence given the estimated order is needed.
+4. Only now choose the finer order mesh. With valid averages, switches outside distance $\Delta$ of the true order are exact by increasing starting frequencies. At most three uncertain midpoints and the midpoint rounding error give at most $4\Delta$. For $m=M$ use that value. The additional static batch at $m/2$ obtains $\rho$. This finite additional list can use arbitrarily smaller marks and a union bound totaling less than $\varepsilon/4$, without changing the earlier cover.
+5. The smooth weighted reconstruction and the formulas for $\lambda,\Lambda$ are then accurate outside the stated exceptional set. For a fixed bounded set of starts, couple to the uncut specifications until the first phase exit. The uniform velocity excursion bound and integrated position identity make twice the exit probability smaller than the remaining budget.
+
+## Changes of law and simultaneous selection (F 134–221, 386–437)
+
+For fixed $r>0$, condition on large proposals, all the smaller drivers and observation time, leaving only the large acceptance coins random. The same decision string gives the same realized path in both constructions. Both outcomes of each coin have probabilities uniformly separated from zero on $H$, so the likelihood ratio is bounded by $C_H^N$. The count has a uniformly bounded exponential moment of each fixed positive order, for this fixed $r$. Cauchy–Schwarz and the bound of each loss by one give the claimed square-root comparison after summing the two starts. Resetting above $r/2$ leaves room for O's smoothing within $|w|<r$.
+
+For the smooth reference payoff the shear removes transport. Finite annular excess is bounded on each space of bounded uniformly continuous phase derivatives. The iterated simplex bound is uniform on compact tuple sets and $T\le2$ for fixed data. Thus $|D_wu|\le C\min(|w|^2,1)$. The jump formula under the alternative law gives the small-mark cost $Cr^{2-M}$ and the larger-mark cost $Cr^{-M}$ times its integrated mismatch probability. Tuple continuity follows by integrating the weighted density difference. For the position test the two velocity cutoff errors can be fixed first by the excursion bound, uniformly in the alternative law.
+
+The eight recursive preparations fix their loss budgets after learning each preceding radius. The covers and their finite stability tolerances precede the grid. Grid cubes meeting the compact bad part are finite in number. Parity separates cubes within a color by at least a mesh width, even using closed cubes. At a boundary one containing cube suffices. Different colors occupy disjoint bands. The detector is placed last below all eight layers. For the chosen cube of color $j$, first remove all larger layers and the old prefix by resetting $|w|\ge r_{j-1}$. The detector still has its bound for this modified law. On a correct estimate the selected weight is exactly one, the same-color alternatives vanish, and the entire rule on $|w|\ge r_j$ matches the candidate. Smaller marks are unrestricted in the stability estimate. Hence the temporary loss is below $2\eta_j$, and restoring the larger marks costs precisely the comparison already budgeted. This works separately for every tuple with the same assembled rule.
+
+## Limit, singularity and PDE (F 439–532)
+
+T gives compact bad parts of the exhausting blocks and excludes equal bounds. After preserving the first list across the second intervention, each separation has observation overlap below $2\varepsilon_j$ there. The observation after time one is a common Markov transition, hence time-one phase overlap is at most that large. Regular approximation and continuity in the tuple give the finite phase lists. The two cutoff requirements are simultaneously possible by the fixed-data estimates, uniformly in terminal time for the first $j$ dense tests. All later changes stay below the cutoff. This also gives local stabilization of every derivative off the mark diagonal.
+
+For any fixed tuple and launch, once $j$ is large enough that the tuple lies in $H_j$, comparing any later prefix with stage $j$ costs at most $2\varepsilon_j$ on the indicated dense tests at every time. Uniform tightness comes from the excursion and position estimates. This yields a probability limit curve, continuous against $C_0$ and narrowly continuous by tightness. The generators on smooth compact tests converge uniformly by the small-mark estimate, and the limiting generator on each such test is bounded continuous by dominated convergence. These facts suffice to pass the integrated identities.
+
+For uniqueness one must test **every** candidate forward solution against the backward payoffs. For $u\chi(z/R)$, compact smoothing suffices through one time and two phase derivatives, first short of a terminal boundary if needed. The transport product term is uniformly bounded because $|v|/R$ is bounded where the cutoff varies. The other term uses bounded $\mathcal Tu$, even if $\partial_tu$ alone grows at infinity. Uniformly bounded second phase derivatives and values dominate the paired integrals. Pointwise convergence and integration against $dt\,\mu_t$ remove the cutoff without a velocity moment assumption. The residual bound therefore compares every solution on each dense test with the same stage laws. This proves uniqueness for probability curves in the stated formulation.
+
+At bad tuples, hold stage $j$ and its observation witness fixed while passing to the later-prefix limit, then send $j$ to infinity. The phase witnesses pass by the generator residual estimate. Both common masses vanish. At good tuples the positive overlap inequalities pass on fixed continuous tests. These arguments avoid any assumption that singularity is preserved by weak convergence.
+
+The reflected function has transport derivative $-\mathcal Tu$ in reflected coordinates, so its source is $(L^{p_j}-L^a)u$ there, bounded by $\varepsilon_j$. It is classical on the whole strip with values in $[0,1]$. Shifting the common time inside loses at most a further $\varepsilon_j$. The points are interior for $j>2$ and their distance is $1/j$. Such gaps exclude every positive uniform Hölder exponent. The converse is restriction to an admissible multiplier. No implication between distinct orders follows from the common pattern alone.
+
+## Source checks
+
+- **O §§1–2.** Interlacing and the jump formula use only finite extra proposals, compensated small background jumps and zero annular drift. In the smoothing argument the first differing decision lies on the original path, so approximation in the original occupation measure controls total variation. Symmetrization and a slightly larger annulus preserve admissibility. The sheared backward construction provides the regularity used in F. For local solutions, clipping leaves the interior unchanged and the equation unchanged almost everywhere by Fubini. Compact cutoffs, the uniform paired small tails and the continuous transport derivative allow the residual inequalities to extend to all interior senders. This does not ask for exterior continuity.
+- **O §§4–5.** The normalized gap construction controls the exit error by $CL_j^{-\sigma}/D_j=o(1)$ and the expected excess over one by $C\gamma+o(1)$ via the marginal moments below $\sigma$. The flag intensity has a uniform positive common part in time and post-velocity on bounded positions, since the probability of an earlier flag is bounded by $\lambda|B_1|h_0$. Coupling that part yields a deterministic positive gap at equal time and velocity. The return scale $(D/b)^{1/(1+\sigma)}$ is bounded above for each prescribed $b>0$. A lower bound is unnecessary. The finite horizon can be fixed using only the first three time units for the flag bounds. Terminal overlap is then at most $C_{b,T}\gamma$ after the sequence limit. The square identity and averaging over $B_H$ give the position-time error $C H^\sigma(b_0+\varepsilon)+C H^{-\sigma}$, which tends to zero after optimization at bad tuples. For good tuples F's shorter steering interval works because the two ideal marks give displacement $-4(3/8-1/8)e_1=-e_1$ and zero final velocity. Conditioning on large drivers preserves the small-mark martingale estimate. The remaining time $1/2$ is covered by the stated kinetic dilation. O's smooth approximation extends the lower bound to annular rules.
+- **T §§2–5.** Normalization multiplies the kernel by $\ell r^{-\sigma}=a/b$. In the transfer proof the weighted blowup gives compact equicontinuity and a trimmed tail of order $K^{\gamma-\sigma_-}$. At a positive doubled maximum the lower operator is active. Separate small translations cost $Cke^{2-\sigma_+}$, matched middle translations use monotonicity and the barrier, and smoothing costs $Ce$. The tuple limit is taken at fixed cutoff, followed by large $K$ and small $e$. The opposite sign uses the upper operator. The growth barrier localizes the comparison uniformly at small $\gamma$ for each fixed target error. Choosing $N=1/\gamma$ and then approximating on the localized ball retains a normalized near-unit gap, proving the openness implication. At equal bounds the free sheared noise has integrable characteristic function by positivity of its symbol on the unit sphere. Its density gives a common spatial modulus by $L^1$ translation continuity and stochastic continuity gives the time modulus. This excludes such gaps at equality.
+
+## Issues and possible clarifications
+
+No blocking issue found. F 136–138 could cite T §5, “The constant multiplier,” explicitly alongside T Theorem 1 for the equal-bound assertion. F 285–296 could include the explicit $h^{m/2}$ bound above. Both changes would make the dependency and the uniformity in the drive easier to check.

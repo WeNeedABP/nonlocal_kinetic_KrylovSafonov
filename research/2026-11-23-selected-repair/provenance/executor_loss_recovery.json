@@ -1,0 +1,390 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "observed_executor_failure": "2026-11-23 15:34:52 UTC",
+  "snapshot_preparation": "2026-11-23 15:53:28 UTC",
+  "continuation": "Research and preservation continued using available GitHub, JavaScript and collaboration tools.",
+  "last_fully_verified_commit": "ec7d93fdb444ed2d8a2d597f71f5418d5dcb804c",
+  "published_history_retained_without_deletions": true,
+  "uploaded_sources": [
+    {
+      "path": "research/2026-11-23-selected-repair/notes/root_quadratic_regularized_receiver_hessian_and_response_ratio.md",
+      "sha": "862284cea9f73b665837f936cc8092a7d61199ae",
+      "expected": "862284cea9f73b665837f936cc8092a7d61199ae",
+      "exact": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/root_audit_price_transport_pooled_action_v2.md",
+      "sha": "de7cc332e05bdbdac8e7b266088a6aa610947289",
+      "expected": "de7cc332e05bdbdac8e7b266088a6aa610947289",
+      "exact": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/root_squared_feature_cap_and_lost_mean_reserve.md",
+      "sha": "c3768604851df590da87f7874eefc0bb63339417",
+      "expected": "c3768604851df590da87f7874eefc0bb63339417",
+      "exact": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/root_audit_capped_price_variational_current.md",
+      "sha": "7a9ae9465b7660d0b5077076bc0502be70ffcbfc",
+      "expected": "7a9ae9465b7660d0b5077076bc0502be70ffcbfc",
+      "exact": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/challenge_quadratic_envelope_euler_relative_entropy.md",
+      "sha": "ea9beca66786d691b30a2857554ed377b1b197bb",
+      "expected": "ea9beca66786d691b30a2857554ed377b1b197bb",
+      "exact": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/challenge_audit_quadratic_source_envelope.md",
+      "sha": "acedf701458ca6b2e507e97d2d191b135dff147d",
+      "expected": "acedf701458ca6b2e507e97d2d191b135dff147d",
+      "exact": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/potential_quadratic_source_envelope_relative_gap_and_current.md",
+      "sha": "ffc8eb9089f566b50757e9585d72eb0c371b3139",
+      "expected": "ffc8eb9089f566b50757e9585d72eb0c371b3139",
+      "exact": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/root_audit_capped_price_actual_law.md",
+      "sha": "9ea35ebab174bc08565946be300bc60db42ee76a",
+      "expected": "9ea35ebab174bc08565946be300bc60db42ee76a",
+      "exact": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/root_audit_quadratic_source_envelope.md",
+      "sha": "b94b7ab12602bb7eb92b33a6bbb5edaee28f4014",
+      "expected": "b94b7ab12602bb7eb92b33a6bbb5edaee28f4014",
+      "exact": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/root_audit_quadratic_entropy_and_conditional_window.md",
+      "sha": "cac3e43374c8c7c997742ec0bfbb2503fff0a047",
+      "expected": "cac3e43374c8c7c997742ec0bfbb2503fff0a047",
+      "exact": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/challenge_price_transport_and_pooled_native_action.md",
+      "sha": "9d9658fc62b7ef59c2feadd6a1236d3d38b14f60",
+      "expected": "9d9658fc62b7ef59c2feadd6a1236d3d38b14f60",
+      "exact": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/repair_capped_price_actual_source_law_and_bounded_euler.md",
+      "sha": "85772f26a5e0c1988dc2b70e5715fa7600918e92",
+      "expected": "85772f26a5e0c1988dc2b70e5715fa7600918e92",
+      "exact": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/repair_quadratic_source_envelope_actual_law.md",
+      "sha": "6a6785bc7c7751d3f270abc2f932e53d56fc5a68",
+      "expected": "6a6785bc7c7751d3f270abc2f932e53d56fc5a68",
+      "exact": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/repair_quadratic_receiving_regularization_and_native_energy.md",
+      "sha": "e978ef57c3ccae83717a14998134b4a37c7ddf36",
+      "expected": "e978ef57c3ccae83717a14998134b4a37c7ddf36",
+      "exact": true,
+      "corrected_from": "c923c698fbefd64fefff4700846ca58af9be53ed"
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/repair_moreau_weighted_contact_and_actual_price_triple.md",
+      "sha": "72ed19561763ce80ec94f08ae2715f0d2d899b37",
+      "expected": "72ed19561763ce80ec94f08ae2715f0d2d899b37",
+      "exact": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/potential_quadratic_envelope_normalization_and_parameter_window.md",
+      "sha": "c337495c490be8db08d030dac395896bb9bb237f",
+      "expected": "c337495c490be8db08d030dac395896bb9bb237f",
+      "exact": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/potential_capped_material_price_variational_current_and_endpoints.md",
+      "sha": "417c2c8b4157595e6605f38bdbcd1c632be91165",
+      "expected": "417c2c8b4157595e6605f38bdbcd1c632be91165",
+      "exact": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/potential_audit_quadratic_envelope_euler_relative_entropy.md",
+      "sha": "15eb22316b4773e4b0518f1087fcd6fcf2f932ba",
+      "expected": "15eb22316b4773e4b0518f1087fcd6fcf2f932ba",
+      "exact": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/challenge_progressive_kinetic_occupation_recovery.md",
+      "sha": "50569eda2bada30715f5c25ad8406aa0612a0013",
+      "exact": false,
+      "new_reconstruction": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/versions/repair_quadratic_receiving_regularization_c923c698.md",
+      "sha": "c923c698fbefd64fefff4700846ca58af9be53ed",
+      "expected": "c923c698fbefd64fefff4700846ca58af9be53ed",
+      "exact": true,
+      "preserved_prior_version": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/repair_buffered_own_output_posterior_row_comparison_rescue.md",
+      "sha": "041b00e5ee488db0b1b169e44e0d96a6cf3a37a8",
+      "status": "reconstructed",
+      "exact": false,
+      "new_reconstruction": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/potential_rescue_price_weighted_contact_map.md",
+      "sha": "f34efa37ad174477c5aa6f02e7545e2893fe80c9",
+      "status": "reconstructed",
+      "exact": false,
+      "new_reconstruction": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/potential_rescue_native_euler_cost_gap.md",
+      "sha": "ca00802957a147a43638bb60b9bf23f58e3e6a36",
+      "status": "reconstructed",
+      "exact": false,
+      "new_reconstruction": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/potential_rescue_material_price_cost_and_noise.md",
+      "sha": "319c3d3d8b21f0cf336b89b42110ced91e93659f",
+      "status": "reconstructed",
+      "exact": false,
+      "new_reconstruction": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/challenge_polynomial_tail_and_growing_collar_recovery.md",
+      "sha": "00bc05c18ffa273331f8b0e6e6336ecdc2aef915",
+      "status": "reconstructed",
+      "exact": false,
+      "new_reconstruction": true,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/challenge_quadratic_envelope_two_slot_partition_defect.md",
+      "sha": "940bf9fad8c1fad7d2a9632a85a98dfc6236024e",
+      "status": "new",
+      "exact": false,
+      "new_reconstruction": false,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/challenge_quadratic_envelope_growing_penalty_entropy_and_receiver.md",
+      "sha": "e56ecee1e646895e9147c9474556c259ebbe94ff",
+      "status": "new",
+      "exact": false,
+      "new_reconstruction": false,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/potential_moreau_rare_sheet_and_complementary_credit.md",
+      "sha": "63f163affbac696f8a199e5fdafab0bc5359dc3a",
+      "status": "new",
+      "exact": false,
+      "new_reconstruction": false,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/repair_audit_price_transport_and_pooled_action_rescue.md",
+      "sha": "7e769c261278004c6640fd27b1201b0a4b187c27",
+      "status": "new_audit",
+      "exact": false,
+      "new_reconstruction": false,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/repair_author_check_quadratic_receiving_correction.md",
+      "sha": "a4d6caa15db08d603b833d689b2678ea005fc9cf",
+      "status": "author_check",
+      "exact": false,
+      "new_reconstruction": false,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/repair_author_verification_contact_map_rescue.md",
+      "sha": "d5e19b96d6cbab9c58f3969ed12171e9c595e02e",
+      "status": "author_check",
+      "exact": false,
+      "new_reconstruction": false,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/root_audit_reconstructed_bpr_ctp_ecr_pec.md",
+      "sha": "b3243b9b6c4737c55ae17c1638b210e837b3357d",
+      "status": "new_independent_audit",
+      "exact": false
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/root_audit_moreau_contact_and_corrected_receiver.md",
+      "sha": "0e68037ba4fe4f8ced97e293a9a2b7ace680d49f",
+      "status": "new_independent_audit",
+      "exact": false
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/challenge_quadratic_envelope_response_tails_and_total_slot.md",
+      "sha": "01e4659df3a61311d5660120188aa93a86cf54b1",
+      "status": "new",
+      "exact": false,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/versions/root_audit_moreau_contact_f6b377af.md",
+      "sha": "f6b377afcdd5206c1f02ef798e4fc3c04a0744e8",
+      "status": "preserved_earlier_audit_draft",
+      "exact": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/audits/root_audit_quadratic_partition_and_growing_k.md",
+      "sha": "30c4a6b3caeb81a6f2e7550cc97da97abe2f9f27",
+      "status": "new_independent_audit",
+      "exact": false
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/code/repair_moreau_two_slot_regularized_receiver_probe.mjs",
+      "sha": "8d721d97957ca060a4dc26eaec6d7819b9a93c24",
+      "status": "diagnostic_code_or_data",
+      "exact": false,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/data/repair_moreau_two_slot_regularized_receiver_probe.json",
+      "sha": "7cc885a899fb8c7633dabd76aa26d567c5d950f2",
+      "status": "diagnostic_code_or_data",
+      "exact": false,
+      "agent_receipt": true
+    },
+    {
+      "path": "research/2026-11-23-selected-repair/notes/potential_moreau_rare_pair_small_gaussian_credit.md",
+      "sha": "1c9ab550fb44ec6a7dcb3c9937390c460f2f4ed1",
+      "status": "new_proof_pending_independent_review",
+      "exact": false,
+      "agent_receipt": true
+    }
+  ],
+  "unavailable_unpublished_originals": [
+    {
+      "original_path": "research/2026-11-23-selected-repair/notes/repair_buffered_own_output_posterior_row_comparison.md",
+      "known_original_git_blob_sha": "4cb591b459d2d8eb031f1208ab94d684a7795f5b",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/notes/repair_buffered_own_output_posterior_row_comparison_rescue.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/notes/repair_price_weighted_contact_map_and_source_transfer.md",
+      "known_original_git_blob_sha": "c6b8dca51a30f7fe125a7f06ea27cfee118b6c7e",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/notes/potential_rescue_price_weighted_contact_map.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/notes/potential_native_euler_cost_gap_entropy_rate.md",
+      "known_original_git_blob_sha": "4c352d5a6f41e187ed6a1bdeab9d1356dc70f24d",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/notes/potential_rescue_native_euler_cost_gap.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/notes/potential_material_price_euler_cost_and_noise_moments.md",
+      "known_original_git_blob_sha": "4e45b667a80fda8b1840975920abde63612f3055",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/notes/potential_rescue_material_price_cost_and_noise.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/notes/challenge_progressive_brownian_krylov_mechanism.md",
+      "known_original_git_blob_sha": "f6afd0069d7ed953608831acdc2a2518c567b57e",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/notes/challenge_progressive_kinetic_occupation_recovery.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/notes/challenge_kinetic_occupation_primary_source_scope.md",
+      "known_original_git_blob_sha": "8e2996b9868ce0032934012d4e3de00ace1b4ffe",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/notes/challenge_progressive_kinetic_occupation_recovery.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/notes/challenge_polynomial_tail_and_growing_collar_chain_birth.md",
+      "known_original_git_blob_sha": "c0011e9eee9d65901eccef2bf78492d4349c04e0",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/notes/challenge_polynomial_tail_and_growing_collar_recovery.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/audits/challenge_audit_capped_material_price_current.md",
+      "known_original_git_blob_sha": "03ae6567925060277c6774dd6ab8ee843fde6cd1",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": null,
+      "replacement_is_not_exact_original": false
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/audits/challenge_audit_price_weighted_contact_map.md",
+      "known_original_git_blob_sha": "a6e6c13debf3e49b60d540ff2d8ea980e05d739c",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/audits/root_audit_reconstructed_bpr_ctp_ecr_pec.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/audits/potential_audit_price_weighted_contact_map.md",
+      "known_original_git_blob_sha": "7fda1a23f1af4b9c46f8d289ed15ce10fba62522",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/audits/root_audit_reconstructed_bpr_ctp_ecr_pec.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/audits/challenge_audit_native_euler_cost_gap_entropy.md",
+      "known_original_git_blob_sha": "7604091d451f17aaeea32d0a8a72e377a73e7d6e",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/audits/root_audit_reconstructed_bpr_ctp_ecr_pec.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/audits/repair_audit_price_transport_and_pooled_action.md",
+      "known_original_git_blob_sha": "75a70100cd84b6e50af01e52c47913f411ad6648",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/audits/repair_audit_price_transport_and_pooled_action_rescue.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/audits/repair_audit_price_transport_pooled_action_v2.md",
+      "known_original_git_blob_sha": "9592cbb995974f089380f3d2b8ca25f240a9e77d",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/audits/repair_audit_price_transport_and_pooled_action_rescue.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/audits/root_audit_buffered_own_output_posterior_repair.md",
+      "known_original_git_blob_sha": "35e267a082d8bbc284ab5c4d886a125829afe239",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": "research/2026-11-23-selected-repair/audits/root_audit_reconstructed_bpr_ctp_ecr_pec.md",
+      "replacement_is_not_exact_original": true
+    },
+    {
+      "original_path": "research/2026-11-23-selected-repair/versions/challenge_price_transport_and_pooled_native_action_f051a620.md",
+      "known_original_git_blob_sha": "f051a620f4a36f3400ccc4f12871c6804f4031ff",
+      "exact_bytes_currently_unavailable": true,
+      "replacement_path": null,
+      "replacement_is_not_exact_original": false
+    }
+  ],
+  "scope": "Exact recoveries are hash-identified. Reconstructions are new versions with their own reviews. No unavailable original byte sequence is claimed recovered."
+}

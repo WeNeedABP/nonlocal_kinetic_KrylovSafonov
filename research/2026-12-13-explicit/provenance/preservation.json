@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "date": "2026-12-13",
+  "archives": [
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-12-13-before-explicit/README.md",
+      "source_commit": "fca6d237d0cada77409c908792672c3a09252773",
+      "git_blob_sha": "424316954ed1d5eb3f4158f1e60832cc6d678d80",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3307,
+      "reason": "Exact prior version before the 13 December explicit bounds work"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-12-13-before-explicit/SUMMARY.md",
+      "source_commit": "fca6d237d0cada77409c908792672c3a09252773",
+      "git_blob_sha": "e6cd57b93accb6562df92cadcfab19d2c9be0452",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 261416,
+      "reason": "Exact prior version before the 13 December explicit bounds work"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-12-13-before-explicit/checkpoint.md",
+      "source_commit": "fca6d237d0cada77409c908792672c3a09252773",
+      "git_blob_sha": "928383268f2133d7f605ad3633b8b1620af42744",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8942,
+      "reason": "Exact prior version before the 13 December explicit bounds work"
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-12-13-before-explicit/tools/repository_layout.py",
+      "source_commit": "fca6d237d0cada77409c908792672c3a09252773",
+      "git_blob_sha": "73bc42c83af7d4da2d2ccd6f086fbbbe31560ed7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 28394,
+      "reason": "Exact prior version before the 13 December explicit bounds work"
+    }
+  ]
+}

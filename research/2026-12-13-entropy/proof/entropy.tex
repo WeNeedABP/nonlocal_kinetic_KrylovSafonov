@@ -1,0 +1,879 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={Entropy and large jump orders}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}Entropy and large jump orders}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+
+\newcommand{\va}{\mathrm{var}}
+\newcommand{\mk}{\mathcal K}
+\newcommand{\meet}{\operatorname{ov}}
+\newcommand{\hh}{\mathcal H}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\sph}{\mathbb S}
+\newcommand{\PP}{\mathcal P}
+\begin{document}
+
+\newcommand{\ck}{\mathfrak c}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tr}{\operatorname{tr}}
+
+\newcommand{\diam}{\operatorname{diam}}
+\begin{center}
+{\LARGE\bfseries\color{ink} Entropy and the full range of ellipticity ratios}\\[6pt]
+{\large A comparison with kinetic Gaussian evolution}\\[6pt]
+{\small 13 December 2026}
+\end{center}
+\begin{abstract}
+We prove the interior H\"older estimate for all finite ellipticity
+ratios if $(1-s)(2d+1)\log(2d+1)\le10^{-8}$. We use the adaptive
+partitions of [A]. A regularized determinant controls the error
+in matching diffusion matrices, even if some directions are poorly
+predicted. A logarithmic heat comparison with a quadratic penalty
+bounds the conditional mean of the entire positive log density
+ratio in the partition. These two improvements replace a sufficient
+width of order $d^{-2}(\log d)^{-3}$ by one of order
+$d^{-1}(\log d)^{-1}$. All logarithms are natural.
+\end{abstract}
+
+\section{Result and notation}
+Let $d\ge1$, $0<s<1$, $0<\lambda\le\Lambda<\infty$,
+$\sigma=2s$, $\Delta=2-\sigma$, $p=1+\sigma$ and $D=2d+1$.
+Let $B_r$ denote the open Euclidean ball about zero in $\R^d$.
+
+\begin{theorem}\label{main}
+For every such tuple with
+\[
+          0<\Delta\le \frac{2\cdot10^{-8}}{D\log D},
+\]
+let $f$ be bounded on $\mathcal D=[0,1]\times B_1\times\R^d$
+and solve classically on $Q=(0,1]\times B_1\times B_1$
+\[
+ \TT f=\mathrm{PV}\!\int_{\R^d}
+ [f(t,x,v+w)-f(t,x,v)]k(t,x,v,w)|w|^{-d-\sigma}\,dw+h,
+ \qquad \TT=\partial_t+v\cdot\nabla_x,
+\]
+where $k$ is measurable, even in $w$ at every sender,
+$\lambda\le k\le\Lambda$ for all nonzero marks, and $h\in L^\infty(Q)$.
+Then for some $0<\alpha<1$, $C<\infty$ depending only on the tuple,
+\[
+ \|f\|_{C^\alpha((1/2,1)\times B_{1/2}\times B_{1/2})}
+ \le C(\|f\|_{L^\infty(\mathcal D)}+\|h\|_{L^\infty(Q)}).
+\]
+\end{theorem}
+
+The norm is Euclidean. We use the local classical convention of
+[O], Section 1, in particular continuous first derivatives in time
+and space and two in velocity locally suffice. There is no uniform
+bound on derivatives. The original kernel is
+$K(t,x,v,v+w)=k(t,x,v,w)|w|^{-d-\sigma}$. Symmetry exchanging
+sender and receiver is unnecessary.
+
+In the terminology of [T], the critical ratio $R_c(d,s)$ is
+\emph{infinite} throughout this interval. The width is deliberately
+conservative. The explicit ratio-dependent estimates of [E] are
+more useful for many numerical tuples. This result concerns the
+quantifier over \emph{all} finite ratios at one fixed order.
+
+\para{Reduction}
+By [O], Theorem 1, it suffices to prove positive common mass,
+uniformly over a common rule, of the two laws of $(U,X_U)$
+for starts $(0,0),(e_1,0)$ in position and velocity. Here $U$ is
+independent and uniform on $[1,2]$. In these processes $\dot X=V$
+and the velocity jump intensity is $k(t,X,V_-,w)|w|^{-d-\sigma}dw$.
+Take full additive stable noise at intensity $\lambda$ plus a
+Borel increment-even excess on a bounded annulus separated from
+zero, realized by thinning independent finite-rate proposals.
+The annulus may depend on the rule. This suffices for the test
+class in [O] and permits all boosts and kinetic scalings used below.
+The original PDE has no annular restriction.
+
+\para{Plan}
+We prove a uniform estimate on a high-probability set of
+space-time phase points, with exponentially small exceptions in
+the number of scales. This gives the small loss in $L^q$ for some
+$q>1$ needed in [E], Part II, Sections 6--7. That final implication
+uses no restriction on the contrast. The central issue is to choose
+local boxes that absorb every direction of a potentially very
+anisotropic diffusion matrix, while keeping consecutive boxes
+geometrically comparable.
+
+\section{The occupation and a positive matrix measure}\label{flux}
+
+For any initial probability independent of future drivers, let $\nu_t$
+be the phase law, and let $\mu(dt\,dx\,dv)=\frac13\ind_{[0,3]}dt\,
+\nu_t(dx,dv)$. Put $z=(t,x,v)$. There is a finite positive
+semidefinite matrix measure $S$ and a positive finite measure $B$
+such that for smooth compactly supported tests,
+\begin{equation}\label{weak}
+ \left|\int \TT\phi\,d\mu+\int D_v^2\phi:dS\right|
+ \le\int |\phi|\,dB .
+\end{equation}
+Indeed set, for Borel $E$,
+\begin{equation}\label{fluxform}
+ S(E)=\int\!d\mu(z)\int_{|w|\le1}
+  \frac{k(z,w)ww^\top}{|w|^{d+\sigma}}
+       \int_0^1(1-a)\ind_E(t,x,v+aw)\,da\,dw .
+\end{equation}
+This is Taylor's formula on the jump segment after subtracting
+the linear term. Evenness cancels the compensator on every
+symmetric annulus. The jump formula, integrated to time three,
+gives \eqref{weak} with $B$ the two endpoint laws divided by three,
+plus the outgoing and incoming measures for $|w|>1$ integrated
+against $\mu$. Thus
+\[
+ \operatorname{tr} S(\R^D)\le\Lambda|\sph^{d-1}|/(2\Delta),
+ \qquad B(\R^D)\le 2/3+2\Lambda|\sph^{d-1}|/\sigma .
+\]
+Testing entails no velocity moment, since the transport derivative
+of a compactly supported function is bounded.
+
+If $E'\subset E$ and all translates in velocity of points of $E'$
+by vectors of length at most $a\le1$ lie in $E$, then
+\begin{equation}\label{lower}
+ S(E)\succeq \frac{\lambda|\sph^{d-1}|}{2d\Delta}
+                    a^\Delta \mu(E')\,I .
+\end{equation}
+This follows by retaining $|w|\le a$ in \eqref{fluxform}. Matrix
+inequalities are in the positive semidefinite order. The small power
+$\Delta$ in \eqref{lower} is decisive.
+
+\para{Constants}
+In what follows set
+\begin{equation}\label{pars}
+ b=D^{1024},\quad L=\log b,\quad C_0=D^{12},\quad c=D^{-24},\quad
+ \kappa=D^{-12},\quad \epsilon=\frac1{64D},\quad m=64 .
+\end{equation}
+Thus $d\Delta L\le 1.024\cdot 10^{-5}$. We let the integer $N$
+tend to infinity at fixed tuple. A negligible exception has
+probability at most $C\exp(-aN)$ for some $C,a>0$ allowed to
+depend on the tuple, uniformly over the rule and starting law.
+We may assume $N$ sufficiently large depending only on the tuple.
+No uniformity over the ellipticity ratio is assumed for these
+constants.
+
+\section{Predicting the matrix and measuring the error}\label{mart}
+
+Use nested countable partitions of $\R^D$ at levels $0,\ldots,N$.
+Sample $z$ from $\mu$, denote its cell by $P_j$, the cell
+filtration by $\mathcal F_j$ and conditional expectation by $\E_j$.
+Define
+\[
+ A_j=\frac{S(P_j)}{\mu(P_j)},\qquad K=1+\operatorname{tr} S(\R^D).
+\]
+On null cells set $A_j=0$. Then $\E A_0\preceq K I$ and
+$\E_j A_{j+1}\preceq A_j$ by positivity, even if $S$ charges
+cells of zero $\mu$-mass.
+
+Set $U_0=K I$ and
+\begin{equation}\label{update}
+ H_j=U_j^{-1/2} A_j U_j^{-1/2},\qquad
+ U_{j+1}=U_j^{1/2}\operatorname{clip}(H_j)U_j^{1/2}.
+\end{equation}
+Use spectral calculus to clip each eigenvalue to $[C_0^{-1},C_0]$.
+Thus $U_j$ is determined before drawing the level $j$ partition
+inside each parent, and
+\begin{equation}\label{caps}
+ C_0^{-1}U_j\preceq U_{j+1}\preceq C_0 U_j,\qquad
+ U_{j+1}\preceq A_j+C_0^{-1}U_j .
+\end{equation}
+When $A_j$ is invertible we also have
+$U_{j+1}^{-1}\preceq A_j^{-1}+C_0^{-1}U_j^{-1}$ by the same
+scalar comparison.
+
+\para{Large prediction errors}
+Except on a negligible event, at most $\epsilon N$ indices
+$j<N$ fail
+\begin{equation}\label{good}
+                          \operatorname{tr} H_j\le C_0.
+\end{equation}
+Indeed
+$\E_j\operatorname{tr} H_{j+1}\le\operatorname{tr}(U_{j+1}^{-1}A_j)
+\le d+C_0^{-1}\operatorname{tr}H_j$
+by diagonalizing $H_j$. Write $Y_j=1+\operatorname{tr}H_j/C_0$.
+Then
+\[
+ \E_j Y_{j+1}\le 1+d/C_0+(Y_j-1)/C_0
+ \le (1+d/C_0)Y_j\exp(-\tfrac12\ind_{\{Y_j>2\}}).
+\]
+For the last inequality use the decreasing ratio of the middle
+expression to $Y_j$ on $[2,\infty)$. Iterate, using
+$\E Y_0\le1+d/C_0$, $Y_N\ge1$ and $d/C_0<\epsilon/4$.
+
+\para{A regularized determinant}
+For $j\le N-m$ set $H=H_j+cI$, $T=H^{-1/2}U_j^{-1/2}$ and
+\[
+ M=T A_{j+m}T^\top,\quad
+ G_j=\E_j\|M^{1/2}-I\|_F^2+\operatorname{tr}(I-\E_j M),
+ \qquad W_j=\det(A_j+cU_j)^{1/(2d)} .
+\]
+Here $\|\cdot\|_F$ is Frobenius norm. Define $W_j$ at all the
+remaining levels by the same formula. The matrix in the last trace
+is positive semidefinite and dominates $c H^{-1}$. The added $c I$
+permits the local heat equation to have a nondegenerate matrix at
+every cell. We charge its cost to this same trace.
+
+\begin{lemma}\label{energy}
+Outside a negligible event, either some $W_j<b^{-3\Delta N/10}$
+or
+\[
+                  \sum_{j=0}^{N-m}G_j
+       \le 8dm\left(0.35\Delta L+2c\right)N\le 0.00184 N .
+\]
+\end{lemma}
+\begin{proof}
+Write $P=cT U_{j+m}T^\top$. Iterating \eqref{caps} and using
+the supermartingale property gives
+\[
+ \E_j\operatorname{tr}P\le 2cd+C_0^{-m}\operatorname{tr}(c H^{-1}).
+\]
+For any positive definite matrix $Z$, weighted arithmetic-geometric
+means applied to the square roots of its eigenvalues and the
+additional value one yield
+\[
+ (\det Z)^{1/(2d)}
+ \le \tfrac12+\operatorname{tr}Z/(2d)
+       -\tfrac1{4d}\|Z^{1/2}-I\|_F^2 .
+\]
+Indeed give weight $1/2$ to one and $1/(2d)$ to each eigenvalue.
+The variance of the square roots dominates the sum over pairs
+including the extra value. Apply this with $Z=M+P$. By monotonicity
+of ordered eigenvalues and $(\sqrt x-\sqrt y)^2\le x-y$ for $x\ge y$,
+\[
+ \|(M+P)^{1/2}-I\|_F^2\ge
+               \tfrac12\|M^{1/2}-I\|_F^2-\operatorname{tr}P .
+\]
+Thus, denoting the trace deficit by $J=\operatorname{tr}(I-\E_j M)$,
+\[
+ \E_j\frac{W_{j+m}}{W_j}
+ \le 1-\frac J{2d}-\frac{G_j-J}{8d}
+       +\frac{3}{4d}(2cd+C_0^{-m}J)
+ \le \exp(1.5c-G_j/(8d)).
+\]
+In each residue class modulo $m$ iterate this inequality after
+multiplying by $\exp(G_j/(8d)-1.5c)$. The initial expectation of
+$W_a$ is at most $\sqrt{(1+2c)K}$ by the trace bound,
+\eqref{caps} and concavity of the square root. If all final
+$W$'s are at least $b^{-3\Delta N/10}$, a sum in a class exceeding
+$8d(0.35\Delta L+2c)N$ therefore has probability at most
+$\sqrt{(1+2c)K}\exp(-0.05\Delta LN)$. Take the union over
+classes. For the numerical bound use $d\Delta L\le1.024\cdot10^{-5}$
+and $dc\le D^{-23}/2$.
+\end{proof}
+
+\section{Adaptive geometry}\label{geometry}
+
+Write $h_j=b^{-j}$ and $L_j=(h_j U_j)^{1/2}$.
+In each parent cell use the following tiling of the whole space,
+intersecting the tiles with that parent. Level zero has parent
+$\R^D$. Use half-open unit cubes with uniformly translated origins,
+first in $t/h_j$ and $L_j^{-1}v$, then in
+$(h_j L_j)^{-1}(x-(t-t_j)v_j)$, where $t_j,v_j$ are
+the centers of the selected time and velocity bins in original
+coordinates. Let $x_j$ be the physical position center at time $t_j$.
+Thus a tile has the following chart taking it to $[-1/2,1/2)^D$:
+\begin{equation}\label{chart}
+ \Phi_j(t,x,v)=
+ \left(\frac{t-t_j}{h_j},(h_jL_j)^{-1}(x-x_j-(t-t_j)v_j),
+                           L_j^{-1}(v-v_j)\right).
+\end{equation}
+The cell $P_j$ is cut by all its ancestor tiles as well.
+Use a fresh uniform shift in $[0,1)^D$ per level, independent of
+the sampled point, with the same shift usable in every parent.
+The construction by countably many Borel operations and integration
+of the fixed measures over Borel cells is measurable. For
+the estimates of Section~\ref{mart}, first freeze all shifts. The conditional averages
+then concern the actual descendants in that fixed partition.
+
+\para{Shrinkage}
+For $0\le i<j$ on a common path,
+$\|L_i^{-1}L_j\|_{\rm op}\le\alpha^{j-i}$, where
+$\alpha=\sqrt{C_0/b}=D^{-506}$, by \eqref{caps}. Also
+$|L_i^{-1}(v_j-v_i)|\le\sqrt d$ since a point lies in both tiles.
+On differences of coordinates the affine map
+$\Phi_i\Phi_j^{-1}$ has sup-norm operator bound
+\[
+                       4D\alpha^{j-i}.
+\]
+Indeed its three diagonal blocks are $h_j/h_i$,
+$(h_j/h_i)L_i^{-1}L_j$, and $L_i^{-1}L_j$. The time-to-position
+block is $(h_j/h_i)L_i^{-1}(v_j-v_i)$. The same bound holds for
+$i=j$. In particular level $j+m$ descendants have diameter at most
+$4D\alpha^m$ in level $j$ coordinates, with the sup norm understood.
+
+\para{Avoiding the faces}
+At the sampled point write $r_i'$ for the smallest distance to any
+face of its level $i$ tile in its own chart. For fixed point $z$,
+under random shifts these have independent common laws satisfying
+$\Prob(r_i'\le u)\le 2D u$. In fact conditionally on earlier
+shifts the new normalized time and velocity coordinates are uniform,
+and given these the spatial coordinates are uniform by the remaining
+independent shift. This also holds at fixed points in null cells
+using the specified convention.
+
+Call $z$ interior at level $j$ if the closed sup-norm ball of
+radius $\kappa$ about $\Phi_j(z)$ lies in the interior of
+$\Phi_j(P_j)$. Failure requires $r_i'\le4D\kappa\alpha^{j-i}$
+for some $0\le i\le j$. Let $Z_i'$ count the nonnegative integers
+$l$ for which $r_i'\le4D\kappa\alpha^l$. These independent counts
+have $\Prob(Z_i'\ge k)\le 8D^2\kappa\alpha^{k-1}$ for $k\ge1$.
+Thus $\E e^{Z_i'}\le1+20D^2\kappa$ by the geometric series.
+Since $40D^2\kappa<\epsilon/2$, the probability that
+$\sum_{i=0}^N Z_i'>\epsilon N$ is negligible. Hence at most
+$\epsilon N$ levels fail interiority outside a negligible exception
+for the joint experiment.
+
+\para{Recovering the lower bound}
+Except with probability at most $2D(N+1)b^{-\epsilon N}$, at the
+sampled point
+\begin{equation}\label{margins}
+                   \min_{0\le i\le N} r_i'> b^{-\epsilon N}.
+\end{equation}
+For fixed shifts denote by $E$ the set of such points.
+For each $j$, the mass of paths with $\mu(P_j\cap E)<\mu(P_j)/2$
+is at most $2\mu(E^c)$. Averaging then summing over $j$ still
+gives a negligible exception. For $z'\in P_j\cap E$ all its velocity translates of length at
+most $a_N=b^{-0.55N}$ stay inside $P_j$. Indeed
+$U_i\succeq C_0^{-i} I$ for every $i$. In every ancestral chart
+the displacement of the velocity coordinate is at most
+$a_N b^{N/2} C_0^{N/2}<b^{-\epsilon N}$ and the position coordinates
+are unchanged inside those velocity bins. By \eqref{lower},
+outside the exception, simultaneously at all levels along this path
+\[
+                   A_j\succeq c_{d,s,\lambda}\,b^{-0.55\Delta N} I .
+\]
+By the inverse inequality following \eqref{caps} we obtain for
+all sufficiently large $N$ on the same paths
+\begin{equation}\label{floor}
+        U_j\succeq b^{-\Delta N} I,\qquad W_j\ge b^{-0.3\Delta N}.
+\end{equation}
+In particular the second alternative of Lemma~\ref{energy}
+holds outside a negligible event in the joint experiment.
+
+\section{A logarithmic comparison for kinetic Gaussians}\label{comparison}
+
+Use variables $z=(t,\xi)$, $\xi=(x,v)$, and write
+$\mathcal L_A=\TT+A:D_v^2$ for a constant positive semidefinite
+matrix $A$. Let $Jw=(0,w)$, $B_0\xi=(v,0)$ and $E_l=I+lB_0$.
+Given a positive definite $H$, put
+\[
+ \Sigma_l=2\int_0^l E_a J H J^\top E_a^\top\,da
+   =2\begin{pmatrix}l^3 H/3&l^2 H/2\\l^2 H/2&l H\end{pmatrix},\qquad
+ R_l=E_l^\top\Sigma_l^{-1} E_l .
+\]
+Write $P_l^H F(t,\xi)=\E F(t+l,E_l\xi+Z_l)$, with $Z_l$ centered
+Gaussian of covariance $\Sigma_l$. For smooth, compactly supported
+$0\le F\le M_0$ and $l>0$ define
+\begin{align}
+ w_l&=\log P_l^H e^F,\notag\\
+ f_l(t,\xi)&=\min_{y\in\R^{2d}}
+        \left\{w_l(t,y)+(\xi-y)^\top R_l(\xi-y)\right\}.
+                                                        \label{inf}
+\end{align}
+
+\begin{lemma}\label{bridge}
+We have $0\le f_l\le w_l\le M_0$. These functions are smooth for
+$l>0$ and, for every positive semidefinite matrix $M$,
+\begin{equation}\label{bridgeeq}
+ \partial_l f_l\ge \mathcal L_{H^{1/2}M H^{1/2}} f_l
+                 -\frac4l\|M^{1/2}-I\|_F^2 .
+\end{equation}
+Moreover
+\begin{equation}\label{regular}
+       D_v^2 f_l\preceq \frac4l H^{-1},
+ \qquad |H^{1/2}\nabla_v f_l|\le\sqrt{8 M_0/l}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Differentiation of the Gaussian gives
+$D_y^2 w_l\succeq -R_l$, since adding $R_l$ gives the covariance
+of the Gaussian score under the weight $e^F$ normalized to have
+integral one. Thus the objective is coercive and
+strictly convex in $y$, with Hessian at least $R_l$. It has a
+unique minimizer depending smoothly on the parameters. Testing
+$y=\xi$ gives the upper bound. At the minimizer, with $a=\xi-y$,
+\[
+ \nabla_\xi f_l=\nabla_y w_l(t,y)=2R_l a,\qquad a^\top R_l a\le M_0.
+\]
+The identity $J^\top R_l J=2H^{-1}/l$ yields the gradient bound,
+and holding the minimizing $y$ fixed gives the upper Hessian bound.
+
+The Gaussian semigroup satisfies
+$\partial_l w_l=\mathcal L_H w_l+|H^{1/2}\nabla_v w_l|^2$.
+Differentiation gives
+\[
+ R_l'=B_0^\top R_l+R_l B_0-2R_l J H J^\top R_l.
+\]
+Indeed $\Sigma_l'=2E_l J H J^\top E_l^\top$ and $E_l'=E_l B_0$.
+The first two terms cancel the difference of the transport
+velocities when subtracting $\TT f_l$ from $\partial_l f_l$.
+At the minimizer this yields
+\[
+ (\partial_l-\TT)f_l
+        = H:D_v^2 w_l(t,y)+\tfrac12|H^{1/2}\nabla_v w_l(t,y)|^2 .
+\]
+For the second derivatives, move $\xi$ in direction
+$JH^{1/2} M^{1/2}e_i$ and use the competitor moving $y$ in
+direction $JH^{1/2}e_i$ for each standard basis vector $e_i$.
+The upper test agrees at zero. Summing the second derivatives gives
+\[
+ (H^{1/2}M H^{1/2}):D_v^2 f_l
+ \le H:D_v^2 w_l(t,y)+\tfrac4l\|M^{1/2}-I\|_F^2 .
+\]
+Combining the last two formulas proves \eqref{bridgeeq}.
+\end{proof}
+
+\para{Comparison at short durations}
+Write $\tau=D^{-110}$, $l_0=b^{-10}$. Suppose
+\[
+  cI\preceq H\preceq 2 C_0 I,\quad
+         0\le F\le M_0=2DL\le D^9,\qquad
+             \|\nabla_{t,x,v} F\|_\infty\le b^{9/2}.
+\]
+For $0<l\le2\tau$ the full Lipschitz constant of $f_l$ is at most
+$2b^{9/2}$. This follows first for $w_l$ by translating the
+arguments of $F$ in the expectation, then for $f_l$ by translating
+both $\xi$ and $y$ together. For $|v|\le D$,
+\begin{equation}\label{close}
+                         f_{l_0}(t,\xi)\ge F(t,\xi)-1 .
+\end{equation}
+In fact Jensen bounds $w_l$ from below by $P_l^H F$. For a
+competitor $y$, the change in the argument of $F$ costs at most
+\[
+ b^{9/2}\left[l(1+D)+2|y-\xi|+\sqrt{\operatorname{tr}\Sigma_l}\right]
+\]
+in expectation. Since $R_l^{-1}=E_l^{-1}\Sigma_l E_l^{-\top}$,
+both $\operatorname{tr}\Sigma_l$ and $\|R_l^{-1}\|_{\rm op}$
+are at most $D^{17}l$ for these $l$. Subtracting the quadratic
+penalty, the term in $|y-\xi|$ costs at most $b^9 D^{17} l$.
+At $l_0$ the total is less than one.
+
+For $\tau\le u\le2\tau$ define
+\[
+ \Psi_u=\int_{l_0}^u f_l\,dl,\qquad
+ \psi_u=\Psi_u*\zeta ,
+\]
+where $\zeta$ is a smooth product probability supported in the
+space-time phase cube of radius $b^{-8}$. In each coordinate
+convolve four uniform densities of radius $b^{-8}/5$ and a smooth
+probability of that same radius. The $L^1$ norm of each derivative
+of order $k\le3$ is bounded by $(5b^8)^k$ by differentiating
+distinct factors. It follows from \eqref{regular} and integration
+that
+\begin{align}
+ 0\le\psi_u&\le 2\tau M_0,&
+ \|\psi_u\|_{C^3}&\le b^{25},\notag\\
+ |\nabla_v\psi_u|&\le 8\sqrt{M_0\tau/c},&
+ D_v^2\psi_u&\preceq 40L H^{-1}.
+ \label{psibds}
+\end{align}
+The $C^3$ norm takes the maximum sup norm of individual derivatives
+through order three. In the unit chart $[-1/2,1/2]^D$,
+\begin{equation}\label{testineq}
+ F\le (w_u*\zeta)-\mathcal L_{H^{1/2}M H^{1/2}}\psi_u
+               +40L\|M^{1/2}-I\|_F^2+2 .
+\end{equation}
+Indeed integrate \eqref{bridgeeq}, then convolve, using
+$\log(u/l_0)\le10L$. The initial error in \eqref{close} is at
+most one and $F$ changes under smoothing by at most
+$\sqrt D b^{-8}b^{9/2}$. The transport commutator costs at most
+$2\tau\sqrt D b^{-8}\,2b^{9/2}$ by the Lipschitz bound. Both
+extra terms fit inside the remaining unit error. In particular no
+high derivatives of the logarithm need to be estimated.
+
+\section{Entropy inside the adaptive partition}\label{local}
+
+Call a positive-mass parent $P_j$ admissible when
+$\epsilon N\le j\le N-m$, \eqref{good} holds and
+\begin{equation}\label{remain}
+                      h_j B(P_j)\le b^{-30}\mu(P_j).
+\end{equation}
+For fixed partitions the total probability of failure of
+\eqref{remain} at some such level is at most
+$b^{30} B(\R^D)\sum_{j\ge\epsilon N} h_j$, negligible.
+Use the parent chart, with $\Omega$ the interior of $\Phi_j(P_j)$.
+Let $\pi$ denote the pushforward of $\mu|_{P_j}/\mu(P_j)$ and
+$\mathcal S$ the pushforward of
+$U_j^{-1/2} S|_{P_j} U_j^{-1/2}/\mu(P_j)$. Then
+$\mathcal S(\R^D)=H_j$. As in [A], taking a smooth test supported
+compactly in $\Omega$, pulling back by \eqref{chart} and multiplying
+\eqref{weak} by $h_j/\mu(P_j)$ gives
+\begin{equation}\label{scaled}
+ \left|\int\TT\phi\,d\pi+\int D_v^2\phi:d\mathcal S\right|
+                 \le b^{-30}\|\phi\|_\infty .
+\end{equation}
+In fact the shear cancels the center velocity and $h_j L_j^{-2}=
+U_j^{-1}$. Use $H=H_j+cI$, satisfying the bounds of
+Section~\ref{comparison}.
+
+The full volume of a level $k$ tile before intersection with its
+ancestors is $V_k=h_k^D\det U_k$. This follows by taking the
+determinant in \eqref{chart}. Within an admissible parent,
+take each positive-mass child meeting the $\kappa$-interior
+of its parent, in the parent's chart. In each such child take
+all positive-mass grandchildren meeting the $\kappa$-interior
+of the child in the child's chart. These tiles are full by
+shrinkage. On each such grandchild $Q$ in its child $C$ put
+\begin{equation}\label{loss}
+ Z_j=\left(\log\frac{\mu(Q)V_{j+1}}{\mu(C)V_{j+2}}\right)_+ .
+\end{equation}
+Put $Z_j=0$ otherwise, including for inadmissible parents. All
+these choices are measurable. For instance intersection with
+the open margin condition can be checked on a countable dense
+subset of the full tile, since the tile is contained in the
+closure of its interior. The cap in \eqref{caps} gives
+$0\le Z_j\le DL+d\log C_0\le M_0$.
+
+\begin{lemma}\label{entropy}
+For the frozen partitions one has
+\[
+                       \E_j Z_j\le 8+40 L G_j.
+\]
+\end{lemma}
+\begin{proof}
+Work in an admissible parent. First construct a smooth reward
+$F$ as in Section~\ref{comparison}. On the parent chart take
+the maximum of $Z_j(Q)$ over grandchildren whose $b^{-4}$
+neighborhood contains the argument, taking zero for an empty
+list. Use sup-norm neighborhoods. Convolve with the same type
+of smooth product probability as above at radius $b^{-4}$.
+There are finitely many relevant tiles because the volumes have
+a fixed positive lower bound relative to this parent. Then $F$
+dominates $Z_j$ on the corresponding grandchildren and
+$\|\nabla F\|_\infty\le5\sqrt D M_0 b^4\le b^{9/2}$.
+
+The parent-to-child coordinate change has sup-norm linear part
+at most $4D C_0^{1/2} b^{3/2}$ by the block formula for
+\eqref{chart} and \eqref{caps}. Thus the twice enlarged
+grandchildren expand by at most $32D^2 C_0/b$ in their own
+coordinates, with volume change factor at most
+$(1+64D^2 C_0/b)^D\le2$. They stay in their children and
+at distance greater than $3\kappa/4$ from $\Omega^c$, using the
+margin conditions and the diameter bound $4D\alpha$ at each step.
+With volumes in the parent chart,
+\begin{equation}\label{expint}
+  \int_C(e^F-1)\le 2\sum_{Q\subset C:\,Z_j(Q)>0}|Q|e^{Z_j(Q)}
+                      \le 2|C|.
+\end{equation}
+Indeed the convolved function is bounded by the maximum on the
+twice enlarged cells and \eqref{loss} cancels their original
+volume. The function vanishes outside the listed children.
+Choose $0\le\chi\le1$ supported compactly in $\Omega$ and equal
+to one on the support of $F$. Convolve the indicator of the
+set with inner margin $\kappa/2$ with the same product smoothing
+at radius $\kappa/8$. Its individual derivatives of order
+$k\le3$ are bounded by $(40/\kappa)^k\le D^{16k}$.
+
+\para{The final logarithm}
+Uniformly for starting points in $[-1,1]^D$,
+\begin{equation}\label{final-log}
+           \frac1\tau\int_{\tau}^{2\tau} w_u\,du\le \log 11 .
+\end{equation}
+Indeed, fix a starting point and average $P_u^H(e^F-1)$ over
+that interval. The resulting space-time phase density of the
+free flight is the phase Gaussian density divided by $\tau$ on
+the corresponding time slab. On any contributing child we can
+use the extended time slab with durations $[\tau/2,3\tau]$,
+since the diameter is at most $4D\alpha$. On this child the ratio
+of the maximum to minimum of the extended density is at most two.
+To check this, at duration $l$ the inverse covariance is
+\[
+ \Sigma_l^{-1}=
+   \begin{pmatrix}6/l^3&-3/l^2\\-3/l^2&2/l\end{pmatrix}
+                       \otimes H^{-1}.
+\]
+Each displacement from the mean is at most three in absolute
+value. Differentiating the log density in any terminal phase
+coordinate or time costs at most $D^{36}\tau^{-4}$, using
+$\|H^{-1}\|\le D^{24}$, the derivative $2d/l$ of half the
+log determinant and starting speed at most $\sqrt d$.
+Thus oscillation is at most $4D^{38}\alpha\tau^{-4}<\log2$.
+By \eqref{expint}, the integral against $e^F-1$ costs at most
+four times the extended density mass of the child. Summing gives
+at most $4\cdot(5/2)=10$ because the children are disjoint.
+Jensen proves \eqref{final-log}. The bound holds also after
+smoothing in the starting variables by $\zeta$ on the unit chart.
+
+\para{Testing the actual law}
+On each positive-mass descendant $Q'$ at level $j+m$, use
+\eqref{testineq} with the corresponding matrix $M$ of
+Section~\ref{mart}. Then
+\[
+ H^{1/2}M H^{1/2}
+           =\mathcal S(Q')/\pi(Q')
+\]
+using chart images as arguments. Multiply by $\chi$, integrate
+against $\pi$ and sum. For fixed $u$ we obtain
+\begin{align}
+ \int F\,d\pi\le{}&
+   \int\chi(w_u*\zeta)\,d\pi+2+40L G_j
+     -\int\chi\TT\psi_u\,d\pi
+     -\int\chi D_v^2\psi_u:d\mathcal S+ b^{-2}.
+ \label{beforecut}
+\end{align}
+Here are the two details of the replacement of the matrix terms.
+On positive-mass descendants the cost is bounded by the oscillation
+of $\chi D_v^2\psi_u$ on each descendant times its matrix trace.
+In operator norm that oscillation is at most
+$4D\alpha^m D^2(1+D^{16})b^{25}$ by \eqref{psibds}. The total
+trace is at most $C_0$, so the cost is below $b^{-2}$.
+To include the null descendants in the negative matrix integral
+we add back at most
+\[
+ 40L\sum_{\pi(Q')=0}\operatorname{tr}(H^{-1}\mathcal S(Q'))
+       \le 40L\operatorname{tr}(I-\E_j M),
+\]
+using the upper Hessian bound and $\mathcal S(\R^D)=H-cI$.
+Together with the positive-mass cost of \eqref{testineq}
+this gives exactly the allowed $40L G_j$.
+
+Finally apply \eqref{scaled} to $\chi\psi_u$. The last two
+integrals with minus signs in \eqref{beforecut} are bounded above by
+\[
+ b^{-30}2\tau M_0
+ +2\tau M_0\big(D^{17}+ C_0 D^{33}\big)
+ +16 C_0 D^{17}\sqrt{M_0\tau/c}<1 .
+\]
+Indeed the extra terms differentiate $\chi$ in transport, twice
+in velocity, or once paired with $\nabla_v\psi_u$.
+Use \eqref{psibds} and the trace bound, with
+$|\TT\chi|,|\nabla_v\chi|\le D^{17}$.
+Averaging \eqref{beforecut} over $u$ and using \eqref{final-log}
+gives the lemma since $\E_j Z_j\le\int F\,d\pi$.
+\end{proof}
+
+\section{From relative mass to phase concentration}\label{concentration}
+
+With all shifts fixed, $Z_j$ is known at level $j+2$.
+In each parity, $Z_j-\E_j Z_j$ are martingale differences bounded
+by $2DL$. For example the conditional exponential moment at
+parameter $t$ is bounded by $\cosh(2tDL)\le e^{2t^2 D^2L^2}$ by
+the chord between the endpoints and the zero conditional mean.
+Iterating and choosing $t$ small depending on $D$ gives
+$\sum_j(Z_j-\E_j Z_j)\le 0.01LN$ outside a negligible event by
+taking a threshold $0.005LN$ in each parity. Thus in the joint
+experiment outside a negligible event
+\[
+ \sum_{j=0}^{N-m} Z_j
+       \le (8/L+40\cdot 0.00184+0.01)LN<0.1 LN ,
+\]
+by Lemmas~\ref{energy} and \ref{entropy} and \eqref{floor}.
+This argument takes the intersection of the high probability
+events after the exponential estimates.
+
+We discard the first $\lceil\epsilon N\rceil+1$ transitions and
+the last $m$. Among remaining transitions $k\to k+1$ put $j=k-1$.
+Outside the exceptions, at most $\epsilon N$ fail \eqref{good}
+at $j$ and at most $2\epsilon N$ lack interiority at $j$ or $j+1$.
+Also \eqref{remain} holds simultaneously on the relevant levels.
+In all, for sufficiently large $N$, at most $5\epsilon N$ transitions
+need be discarded. Every retained transition is covered by
+\eqref{loss}, so its mass ratio is at most
+$b^{-D}(\det U_{k+1}/\det U_k)e^{Z_j}$. For discarded transitions
+use one. Since all determinant ratios are at least $C_0^{-d}$,
+telescoping yields
+\[
+ \mu(P_N)\le b^{-D(1-5\epsilon)N+0.1N}
+                   C_0^{5d\epsilon N}\det U_N/\det U_0 .
+\]
+By \eqref{caps}, $\E\operatorname{tr} U_N\le2d K$, so except
+with probability at most $2b^{-N/(1000d)}$,
+$\det U_N/\det U_0\le b^{N/1000}$ by the arithmetic-geometric
+means inequality. As $5D\epsilon=5/64$ and $\log C_0/L=12/1024$,
+we have
+\begin{equation}\label{mass}
+                 \mu(P_N)\le b^{-(D-1/4)N}.
+\end{equation}
+
+For $r>0$ put
+\[
+ \mathcal B_r(z)=\{(t',x',v'): |t'-t|\le r^\sigma,\
+ |v'-v|\le r,\ |x'-x-(t'-t)v|\le r^p\}.
+\]
+Take $r_N=b^{-(1+4\epsilon)N/\sigma}$. We claim that
+$\mathcal B_{r_N}(z)\subset P_N$ under \eqref{margins} and \eqref{floor},
+for sufficiently large $N$. Indeed, in every ancestor chart
+including level $N$ the time displacement is at most $b^{-4\epsilon N}$.
+The velocity displacement is at most
+\[
+ r_N/\sqrt{h_N b^{-\Delta N}}
+ \le b^{-(2\epsilon-\Delta)N}.
+\]
+The position displacement in that chart is bounded by
+$b^{-4\epsilon N}(b^{-(2\epsilon-\Delta)N}+\sqrt d)$ by
+$|L_i^{-1}(v-v_i)|\le\sqrt d$. All three are smaller than
+$b^{-\epsilon N}$.
+
+Hence \eqref{mass} holds with the intrinsic ball on the left
+outside a negligible set for $\mu$ alone, because the resulting
+assertion no longer involves the shifts. Write $Q_0=d(p+1)$.
+Since
+\[
+ \frac{1+4\epsilon}{\sigma}(\sigma+Q_0-3/4)
+   =(1+4\epsilon)(D+d\Delta/\sigma-3/(4\sigma))
+   < D-1/4 ,
+\]
+we obtain for some $c>0$ and all $0<r\le1$,
+\begin{equation}\label{typically}
+ \mu\{z:\mu(\mathcal B_r(z))> C r^{\sigma+Q_0-3/4}\}
+ \le C r^c.
+\end{equation}
+Interpolation between consecutive $r_N$ uses containment of balls
+and the fixed scale ratio. Constants can absorb the finitely many
+initial levels. The positive exponent $c$ need not be large.
+
+\para{Recovering individual time slices}
+For the process after any fixed time or stopping time the maximal bound
+\begin{equation}\label{maxvel}
+ \Prob\left(\sup_{0\le l\le u}|V_{t+l}-V_t|>A\mid
+                      \text{history at }t\right)
+                  \le C u A^{-\sigma}
+\end{equation}
+holds by counting jumps above $A$ and using the second moment
+maximal inequality for the martingale of smaller jumps. Evenness
+cancels the annular drift. Set
+$P_r(x,v)=\{(y,w):|y-x|\le r^p,\ |w-v|\le r\}$.
+For $0\le t\le2$ and $0<r\le1/4$,
+\begin{equation}\label{slice}
+  \nu_t(P_r(x,v))\le C r^{-\sigma}\mu(\mathcal B_{4r}(t,x,v)).
+\end{equation}
+In fact from any point of $P_r(x,v)$ throughout the next
+$c_1 r^\sigma$ units of time the velocity stays within $2r$ of $v$
+with probability at least $1/2$, with $0<c_1\le1$ fixed by
+\eqref{maxvel}. The position error relative to the indicated
+flight is then at most $r^p+2c_1 r^{1+\sigma}$. Integrate this
+conditional lower bound to get \eqref{slice}. In particular no
+time regularity of the kernel has been used.
+
+Choose $1<q<4/3$ sufficiently close to one that
+$(q-1)Q_0<c$ and $pd(1-1/q)<2$. By \eqref{typically},
+\eqref{slice}, and the unit mass bound on the exceptional set,
+\begin{equation}\label{selfmass}
+ \int_0^2\int \nu_t(P_r(x,v))^{q-1}\nu_t(dx,dv)\,dt
+ \le C r^{(Q_0-3/4)(q-1)} .
+\end{equation}
+The same bound holds at $r>1/4$ after increasing $C$.
+
+\para{Gaussian estimate}
+Write $\phi_r$ for the centered product Gaussian in phase with
+standard deviations $r^p,r$ and $m_r=\nu_t*\phi_r$ in phase.
+For $0<r\le1$,
+\begin{equation}\label{goal}
+           \|m_r\|_{L^q([0,2]\times\R^{2d})}^q
+                          \le C r^{-3(q-1)/4}.
+\end{equation}
+Indeed a convolution with $r^{-Q_0}\ind_{P_r(0,0)}$ has $q$-power
+of its norm at most
+\[
+ C r^{-Q_0(q-1)}
+ \int_0^2\int\nu_t(P_{2r}(x,v))^{q-1}\nu_t(dx,dv)\,dt
+\]
+by writing out one factor, interchanging integrations and
+enlarging the box for the other factor. Apply \eqref{selfmass}.
+The Gaussian is bounded by the sum of these normalized indicators
+at radii $2^j r$, $j\ge0$, with weights at most
+$C2^{jQ_0}\exp(-c_2 4^j)$, after increasing $C$ for $j=0$.
+The triangle inequality proves \eqref{goal}.
+
+\section{Projection and conclusion}\label{end}
+
+We specify the use of [E], Part II, the directional entropy paper.
+Only Sections 6 and 7 starting at (10) are needed. Its normalized
+jump measure is a constant multiple of $|w|^{-d-\sigma}dw$.
+The calculations after (10) hold with any fixed lower and upper
+constants, or one can make its common dilation at the start.
+Our estimate \eqref{goal} is stronger than the first bound in (10)
+since $3(q-1)/4 < \sigma\beta=(q-1)/q$. It holds for all starting
+probabilities with a common constant. The second bound follows
+from the same convolution calculation. The transport commutator
+and the jumps below $r$ are bounded by $C r^{-\sigma}m_{2r}$,
+using the Gaussian gradient and paired second difference estimates.
+For larger marks use translation in phase and take the norm before
+integrating, at cost $C r^{-\sigma}\|m_r\|_q$.
+
+For clarity, the projection in that argument averages along
+characteristics over $r^\sigma$ with a smooth compact velocity
+test and a spatial Fourier multiplier on $|\xi|\asymp r^{-p}$.
+The averaging operator is bounded on $L^1$ and gains $r^{1/2}$
+on $L^2$ by slicing the velocity integral using
+$(1+r^\sigma|\tau+v\cdot\xi|)^{-2}$. Interpolation gains
+$r^{1-1/q}$ on $L^q$, and the transport derivative term comes
+with $r^\sigma$. Thus the cutoff projection gains a positive
+power of $r$ by \eqref{goal}. Undoing the velocity smoothing
+costs $O(r^{2-pd(1-1/q)})$, also decaying by our choice of $q$.
+Consequently Section 6 there gives a uniform $L^q$ bound on
+cutoff position occupations over $[1,2]$, and strong $L^1$
+compactness of full position occupations for tight starts.
+This applies on any rescaled observation band as well, since
+the kinetic rescaling preserves the class of annular rules.
+
+Section 7 there applies with this same $q$ and \eqref{maxvel}.
+It uses a single marked background jump with uniform absolute
+post-velocity in a ball of radius comparable to the reciprocal
+of a short observation duration. After a boost and kinetic
+rescaling on each velocity cube, the cutoff bound just verified
+keeps the normalized selected observations uniformly in $L^q$.
+It follows that each limit of the full time-position densities
+is positive almost everywhere on $(1,2)\times\R^d$. No lower
+bound on $q-1$ is required. If common mass tended to zero for
+a sequence of rules, simultaneous strong $L^1$ convergence on
+a subsequence would make the integrated minimum of two such
+limits zero, which is impossible. This proves Theorem~\ref{main}
+by [O]. \hfill$\square$
+
+\section*{Sources}
+\noindent Paths are relative to \texttt{research/}.\\[3pt]
+\relax [A] \emph{All finite ellipticity ratios near order two}.\\
+\texttt{2026-12-13-endpoint/proof/endpoint.tex}.\\
+\relax [O] \emph{A two-point test for kinetic H\"older estimates},
+Section 1 and Theorem 1.\\
+\texttt{2026-12-13-characterization/proof/overlap.tex}.\\
+\relax [E] \emph{Explicit ranges for H\"older regularity},
+Part II, Sections 6--7.\\
+\texttt{2026-12-13-explicit/proof/directional.tex}.\\
+\relax [T] \emph{Order and ratio thresholds},
+Section 6, for the terminology.\\
+\texttt{2026-12-13-thresholds/proof/thresholds.tex}.
+\end{document}
