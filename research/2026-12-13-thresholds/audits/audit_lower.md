@@ -1,0 +1,72 @@
+# Independent review of the lower positive interval
+
+**Verdict — NO_GAP_FOUND.** Condition (A), including equality, suffices for the marked classical estimate. The exponent and bound are existential at each fixed tuple. This review establishes no necessity or sharpness.
+
+**Signed by role** — Independent lower-interval mathematical reviewer, written AI review, version 1, 13 December 2026.
+
+## Versions and scope
+
+I recomputed the following blob IDs from the file bytes. The three numbered notes are in `research/2026-12-11-kinetic-continuation/notes/`.
+
+| Input | Blob ID |
+|---|---|
+| `nearzero_new.md` | `20edc478e18dcf0d86d8bafa6b92a6da011d0328` |
+| KOC39 v1, `kinetic_occupation_compactness.md` | `468ce0fb22a01da028b84de90ea0b6638959d55a` |
+| BFO39 v1, `broad_flight_original_holder.md` | `c7537e36a06818053277ed0b7b95f4f158860832` |
+| PPD39 v1, `positive_pair_duhamel_linear_sector.md` | `8bc9f0da47fb4b849a7bfe3dbdf44d73bc7526cc` |
+| Root `checkpoint.md` at review | `d779c8b0231a980265cfded2359f58b02c23e9ca` |
+
+The new note has SHA-256 `52ad77aea548727d693e0ebd1a855232419a9ac24622811c542216c6ff941cfd`. The marked problem including both markers, with no trailing newline, has SHA-256 `6471c5b268738d6b7e19b5de5acaef919cb66a382863228ea0baac238ef8ce64`. I used that problem directly. I read the three notes and checked the new argument independently. The numerical interval uses the new §§1–5, KOC39 §§3 and 5, and BFO39 §§1–3. Neither PPD39's qualitative absorption nor KOC39's older logarithmic restriction is a premise. This is a mathematical review without formal verification.
+
+## Paired laws and explicit constants
+
+Put $R=\Lambda/\lambda$, $\sigma=2s$, $p=1+\sigma$, $L=\sigma R$ and $\kappa=|\mathbb S^{d-1}|$. For $K=\lceil 2\log_2(32d)\rceil$, $H_d=24+K$, (A) gives $LH_d\le 1/128$ and $\sigma<1/2$. Changing time and position by $\kappa\lambda/\sigma$ divides the multiplier by that number. Equivalently on a fixed time horizon multiply both $X,V$ by $(\sigma/(\kappa\lambda))^{1/\sigma}$. This preserves integrated flight, multiplies the old row by $\sigma/(\kappa\lambda)$ at the corresponding arguments, and preserves spatial overlap by change of variables.
+
+I use $X_t=X_0+\int_0^t V_u\,du$ and velocity given by the sum of the actual jumps plus initial velocity. Sameness of the two marginal laws and independence give the nonnegative difference transform at each clock. Their predictable rows can depend on history. The fixed-clock law equals the left law almost everywhere in time. Restriction to finite annuli gives no simultaneous jumps of the copies. At fixed widths the paired test, its mark derivatives and relative transport are bounded. Small-mark variation has finite expectation and large marks have finite count in expectation. These suffice even with arbitrarily heavy initial tails.
+
+**Inner and outer jumps.** For the normalized direction $e$ the rank-one variance enlargement gives the ratio bound $\sqrt 2(1+u^2)e^{-u^2/4}\le 4\sqrt 2 e^{-3/4}<3$. Returning to the original coordinates preserves the positive semidefinite covariance increment. After bounding the absolute Taylor remainder and removing the row, Fourier positivity permits centering and dropping that increment. Pairing at each sender, Taylor's half, $|e|^2\le 2/r^2$ and radial integration give $3L/(2-\sigma)\le2L$ per copy in units of $r^{-\sigma}$.
+
+The mixture integral over all widths in (B) is
+$$
+ \frac{\Gamma(d/2+\sigma/2)}{2\pi^{d/2}(2d)^{\sigma/2}}
+ |w|^{-d-\sigma}.
+$$
+The ratio to recover the stable density divided by $\kappa$ is bounded by $3\sqrt 2/2$ using concavity as in the note. For $|w|\ge r$ the retained gamma mass is at least $1-(d/2+\sigma/2)/(2d)\ge5/8$. The quotient is below four even at $d=1$. Convolution at fixed $Y$ contributes the multiplier in $\eta$ alone. Monotonicity in the added width and $\log 2<1$ give (C) with coefficient $8L$. The two lower rows give loss $2r^{-\sigma}$.
+
+**Matching widths.** Independent partial differentiation in the two widths gives the Gaussian-weighted second moments bounded by $d$ times the energy in each normalized block. Thus transport costs at most $dr/a=r^{-\sigma}/8$. With $P_0=(p+1)d$, differentiation of the time weight costs $O_*(r^{(N+1)\sigma-P_0})$ early after multiplication by $r^\sigma$, and at most $2Nr^{\sigma/2}F(r)$ late. The latter is at most $F(r)/4$ below a fixed cutoff. Above the cutoff the absolute bound suffices. The initial term vanishes and the terminal term has the correct sign to discard. For $D=\lceil\log_2(2\sqrt d)\rceil$, the widths in (C) dominate $2^{k-D}r$ for $k\ge D$ and the convolution retains width at least $r$ for the other $D$ indices. The remaining coefficient $2-1/8-1/4-4L-8LD$ exceeds one, giving (D).
+
+**Transported widths.** In (E) the time derivative of the shear cancels the free flight. Averaging the starting lag contributes weight $1-\tau/h$ to the integral of jump bounds and $h=r^\sigma$ cancels $r^{-\sigma}$. The early terminal cost is $O_*(r^{(N+1/2)\sigma-P_0})$, independent of $j$. Late, the ratio of time weights is at most $(1-r^{\sigma/2}/2)^{-2N}\le 2$ for sufficiently small $r$. Translated times stay in $[0,1]$. Enlarging the interval is legitimate for these positive upper bounds. I get $2(1+4L)$ and $16L$ in (E).
+
+For the low-frequency part of (F), $r'\tau|\xi|\le\delta=1/(8d)$ and $r'\le b$. Applying the weighted square inequality with weights $1-\delta,\delta$ gives the stated additive $\delta$. The cost of restoring the narrowed Gaussian after extending the frequency region is at most $(1-\delta)^{-d/2}\le e^{1/14}$. Including $e^{(1+\delta)/2}$ still costs less than two. For high frequencies $2r^2\le b^2/2$ and $2r^2\tau^2\le\delta a^2$, leaving half the sheared velocity exponent. Its one-dimensional average is at most $\min(1,2\sqrt\pi/(hb|\xi|))\le m_j$. The unsheared $M^2|\eta|^2$ survives both bounds. This proves (F) without any signed Fourier comparison of the actual row. For $k\ge j+D$, $R_k\ge2^{k-j-D}r'$, and replacing the weight by $2^{-(k-j-D)\sigma}$ increases it. The other $j+D$ terms give (G).
+
+**Absorption.** The truncated suprema are finite since $S(r)\le F(r)/(1-2^{-\sigma})$ and $F(r)\le C_*r^{-P_0}$. For $j\ge1$, $(r/r')^{1/4}\le2^{-j/12}$. The sums and first moments of this latter sequence are below $18$ and $320$. The tail of $m_j$ beyond $K$ is bounded in index $j-K$ by a geometric sequence with sum below $3$ and first moment below $9$. Hence $H_d,H_d^2$ suffice. Keeping $2^{-j\sigma}$ on the additive cost and counting $j=0$ once gives the $M_F$ coefficient $1+4(1+4L)H_d+64LH_d^2\le6H_d$. Substitution of (D) yields $80LH_d\le5/8$ on $M_S$. No additive fixed-tuple constants enter this coefficient. This justifies removal of the lower cutoff.
+
+## Projection and positive limiting occupations
+
+The transported exponential in KOC39 §3 cancels flight before integration, avoiding a first-moment assumption. For each mark the weighted left-state measure is dominated by $(L/\kappa)\mu_t$ almost everywhere. Majorizing the frequency box by the Gaussian and using its nonnegative inverse transform bounds the squared transform integral by $C_*(L/\kappa)^2 e_t(a,r)$. Minkowski and evenness then give collision norm at most $C_*r^{-\sigma}\sqrt{F(r)}$. For the differentiated weight the early squared cost after multiplication by $r^{2\sigma}$ is $O_*(r^{(N+3/2)\sigma-P_0})$. Extension by zero creates no initial atom. On a spatial frequency band, the characteristic intersection length $4ar^{-1/4}$ divided by $r^\sigma$ gives $4A r^{3/4}$. The squared cost is $O_*(r^{1/2})$ after (7). Rapid velocity Fourier decay absorbs $a^{-d}$ in the complement. Plancherel and division by the weight on positive-age bands yield the stated projected density.
+
+Counting marks above $B$ and controlling absolute variation below it gives the conditional excursion bound $L(1/\sigma+1/(1-\sigma))hB^{-\sigma}$. Tight starts therefore give tight positions and velocities. On bounded spatial frequencies, the velocity cutoff bounds transport and the jump integral, giving time equicontinuity. Tightness gives frequency equicontinuity. The summable tail gives strong $L^2$ compactness, and truncation in position and velocity gives strong $L^1$ compactness of full spatial occupations.
+
+BFO39 needs only full additive backgrounds plus finite-rate excess proposals. They exist by successive acceptance at the left state. A marked thinning of the background from bounded pre-states gives the uniform absolute postvelocity on $B_{D_0/h}$ at rate $c h^\sigma$. The preceding-selection probability is at most $c h^\sigma$. The first selection therefore has time intensity at least $c h^\sigma/4$. Inserting the atom with its predictable eligibility leaves the subsequent driving increments independent. The conditional excursion bound gives retained probability at least $1/2$ for a sufficiently large fixed multiple of $r=h^{1/\sigma}$. The retained occupation is dominated by the unrestricted one. Only the latter is used for the projection bound.
+
+Dividing velocity, position relative to the cube flight, and elapsed time by $r,hr,h$ preserves the row bounds since $hr^{-\sigma}=1$. A fixed further kinetic dilation covers ages $[1,2]$. Each velocity cube has probability $p_j\le C_*(hr)^d$. Bounded tube overlap for $1\le\tau\le2$ gives squared norm at most $C_*(hr)^{-d}\sum_j p_j^2\le C_*$. The map $(s,\tau)\mapsto(s+h\tau,\tau)$ has unit determinant, so the same estimate survives launch averaging. The single record and time density $1/h$ give domination of $ch^{1+\sigma}\zeta_h$ by the original occupation. Ideal endpoints cover the trimmed box with uniform positive density. Approximate a fixed positive-measure set first in $L^1,L^2$, then choose $h$ for the modulus error, then pass to the sequence limit. This excludes a positive-measure zero set of any limit. Two simultaneous strong limits have positive overlap already on a finite box.
+
+## Return to the marked classical problem
+
+The target does not separately define classical regularity. BFO39 uses the usual interior classical meaning, in particular continuity of transport and compact local first derivative bounds for each input. These suffice for absolute small-mark integrability since $\sigma<1$. Essential bounds control the continuous interior pointwise. Fubini bounds the full exterior tail for almost every sender, with the source bounded there as well. The paired inner extremals are continuous by domination, so the buffered inequalities extend to all interior senders. No continuity of the original kernel or values of the source on exceptional sets is needed.
+
+A slice estimate on the larger patch yields a characteristic estimate with the penalty in BFO39. Since $\alpha<q<\sigma$, winners are interior at scales $r^p,r$. Transport costs $O(r r^{\alpha-p})$ and the velocity integral costs $O(r^{\alpha-\sigma})$. Integration for $r^\sigma$ gives the time exponent $\alpha/\sigma$. The equal-time comparison for the residual displacement, including the central flight, gives Euclidean exponent $\alpha/p$ on the required open patch. Thus failure supplies the diverging weighted slice quotients. The time caps are strictly below one. Near maximization with $A_n\le2$ gives $R_n\to\infty$ and
+$$
+ A_n^{-2}R_n^{-\sigma}\le (1-o(1))^{-2} S_n^{-2}R_n^{2\alpha_n-\sigma}\longrightarrow0 .
+$$
+The time and central flight use $O(b_n R_n^{-\sigma})$ of the buffer. The velocity displacement is at most $c b_n^{1/\sigma}\le c b_n$ and the extra spatial displacement is smaller. This validates the coefficient $2^{\alpha_n/\sigma}/(1-o(1))$.
+
+The backward reflected coordinates give transport factor $-r_n^\sigma/A_n$ and collision factor $+r_n^\sigma/A_n$. Original and replacement tails cost $O(A_n^{-1}R_n^{-\sigma})$ in total, and the source costs $r_n^\sigma/A_n$. All vanish. Inner receivers from the quarter box remain in the unchanged half box. Removing a sufficiently small ball at each individual stage costs $o(1)$. On the finite annulus the sign of the paired increment supplies the two measurable even extreme rows. Interpolation realizes the nearest allowable value including the fixed background. This construction makes no demand on existence of a law for the original measurable coefficient.
+
+The stopped formula uses the actual overshoot. The expected squared cost on either exit is $O(A_n^{-2}R_n^{-\sigma})$. Off exit, $\mathbb E(1+\rho)^{3\sigma/4}\le C_*$ by integrated flight and the excursion bound. Raising this bound to $8\alpha_n/(3\sigma)$ bounds the required moment by $1+o(1)$. The mean terminal gap tends to one, so independence forces both variances to vanish. Isometry through the stopping jump gives (6). For $|V|\le B$, Jensen and clipping bound the common average's squared error by twice the sender error plus $2(1+B)^{d+\sigma}/(\lambda |B_1|)$ times the jump energy density in physical units. Prior exits and the velocity tail cost $o(1)+O(B^{-\sigma})$. Taking $n\to\infty$ before $B\to\infty$ forces zero overlap, the contradiction.
+
+### Regularity check
+
+The argument also tolerates continuous transport derivative and locally uniform velocity Hölder regularity of order $\gamma>\sigma$ with $\gamma\le1$, assuming continuity of the solution inside. At a penalty winner compare the envelope to its value a short time earlier along that winner's free flight. The upper left derivative bound integrates by the maximum principle for a continuous function of one variable. Replace the quotient denominator by $(\rho+\delta_n)^{\alpha_n}$ with $0<\delta_n$ at most the offending distance, and use the chosen distance plus $\delta_n$ as $r_n$. The loss is at most $2^{\alpha_n}$ and the terminal comparison uses $(1+\rho)^{\alpha_n}$. This removes any need for an individual spatial Hölder seminorm.
+
+If needed, smooth the cutoff function before row selection, first in time and position, then in velocity at a much smaller scale. There is an interior time margin for each stage. The first smoothing commutes with transport. The second commutator costs at most the velocity smoothing radius times the smoothed spatial gradient bound. Uniform velocity Hölder control on this stage makes the inner extremals converge uniformly by splitting off a small mark ball. Thus the function, transport and extremal errors can all be made $o(1)$ before selecting the annular row. This preserves the terminal argument and anchor values up to $o(1)$. No conclusion about merely almost-everywhere or distributional solutions is required.

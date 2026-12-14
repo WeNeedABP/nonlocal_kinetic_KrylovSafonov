@@ -1,0 +1,1682 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={Which orders admit a uniform estimate?}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}Certified finite tests}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newcommand{\op}{\mathcal A}
+\newcommand{\Om}{\mathcal P}
+\newcommand{\ov}{\operatorname{ov}}
+\newcommand{\Tf}{\mathcal T}
+\newcommand{\bb}{\mathcal B}
+\begin{document}
+\fancyhead[R]{\small\color{ink}The order question}
+\pdfbookmark[1]{Conclusions}{conclusions}
+\begin{center}
+{\LARGE\bfseries\color{ink}Which orders admit a uniform estimate?}\\[6pt]
+{\large Finite certificates and the obstruction for individual kernels}\\[4pt]
+{\small 13 December 2026}
+\end{center}
+
+\noindent
+Fix $d\ge1$, $0<s<1$ and $R=\Lambda/\lambda\ge1$. For bounded
+classical solutions of the kinetic equation with measurable kernels
+even in the velocity increment, consider the interior Euclidean
+H\"older estimate stated on page~\pageref{partF}. The general
+assertion is false. A finite critical ratio fails at equality.
+The question here is whether the failing orders at fixed $d,R$
+always form a single interval when nonempty.
+
+\para{An exact test with certified errors}
+Start at rest at positions $0$ and $e_1$. Observe position and
+velocity at time two. Minimize the common mass of the two laws
+over common normalized jump multipliers in $[1,R]$ equal to $1$
+off a finite annulus, allowing the annulus to vary. Write $P_d(s,R)$
+for this infimum. By the earlier overlap theorem the desired
+estimate holds precisely when $P_d(s,R)>0$.
+
+Part C, page~\pageref{partC}, shows how to compute $P_d$ to any
+prescribed absolute accuracy. For each fixed annulus the optimizer
+has a binary rule given by two signs. To bound what smaller jumps
+can change, one first tests a whole box of nearby starting points.
+Rescaling at a maximum of a spatial quotient proves that a single
+strict finite test certifies a modulus. Every good tuple passes
+such a test. The calculation can be very large. Positive answers
+have finite certificates, while exact equality to zero has no
+general finite decision in this proof.
+
+\[
+ \color{accent}
+ \boxed{\displaystyle R_c(d,s)=1+\lim_{j\to\infty}
+   \int_1^{j+1}\min\{1,jP_d(s,r)\}\,dr .}
+\]
+These lower bounds are continuous, computable and increasing to
+the threshold, including $+\infty$. The structural error for the
+terminal overlap on marks $1/N\le|w|\le N$ is uniformly
+$O(\log\log N/\log N)$ on compact parameter ranges. The independent
+stopping proof in C requires no numerical value of the implied constant.
+
+\para{A restriction on possible gaps}
+Part B, page~\pageref{partB}, improves the annular upper bound to
+$C/\log N$ at failure. More importantly, if $s_1<s_2<s_3$
+and the two outer orders fail at ratio $R$, then for any $R'>R$,
+\[
+ P_d(s_2,R')\log(R'/R)\le C\min(s_2-s_1,s_3-s_2)
+\]
+on compact parameter blocks. This quantitative comparison works
+with separately chosen optimal rules. It still allows a positive
+middle value.
+
+\para{One coefficient for every tuple}
+Part F, page~\pageref{partF}, gives a different exact characterization.
+There is a single function $a(t,x,v,w)$ in each dimension.
+Take the multiplier $\lambda+(\Lambda-\lambda)a$, with the
+time and position reflection for the PDE. The estimate for
+this individual multiplier is equivalent to that for the whole
+class. Badness is equivalent to mutual singularity of the
+time-position observations from two fixed launches. The companion
+\texttt{effective.md} gives an algorithm to construct such a
+pattern, independent of $s,\lambda,\Lambda$.
+
+\para{A limit of interpolation}
+Part I, page~\pageref{partI}, shows that an individual coefficient
+can fail at just two orders and work at all orders strictly between
+them. In fact any countable intersection of relatively open sets
+contained in the full bad locus can be prescribed. This refutes
+interpolation for arbitrary individual patterns. It leaves the
+interval question for the full measurable class open.
+
+\newpage
+\pdfbookmark[1]{Explicit bounds and remaining question}{ranges}
+\titleline{How far the explicit estimates go}
+
+\noindent A new sufficient condition in every dimension, including
+equality, is
+\[
+ \color{accent}\boxed{\displaystyle s(2R-3)\le 26/25.}
+\]
+It follows from two Gaussian moment estimates and fourteen projections
+in \texttt{extra.md} and \texttt{addon.md}. The last arithmetic step
+uses exact rational bounds on 33,180 cells. Together with the
+high-order criterion $R\le 3/4+1/(3d(1-s))$ it gives the following
+range for \emph{every} order. Put $c_d=381d-100$. Then
+\[
+ R\le\frac{101}{50}+\frac{104}{c_d+\sqrt{c_d^2+62400d}}
+ \quad\Longrightarrow\quad \text{the bad set is empty}.
+\]
+Indeed failure requires $y=R-101/50>0$,
+$s>26/(26+50y)$ and $300dy^2+c_d y>52$. Thus the minimum
+critical ratio in each fixed dimension lies strictly above the
+displayed bound, since it is finite and attained.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lll@{}}\toprule
+Dimension & All orders good through & Failure at large ratio on\\
+\midrule
+$1$&$2.17830$&$(0,8/(5+\sqrt{89}))$\\
+$2$&$2.09363$&$(0,9/14)$\\
+$3$&$2.06787$&$(0,7/10)$\\
+$d\ge 2$&$2.02$&$(0,(5d-1)/(6d+2))$\\
+\bottomrule\end{tabular}
+\end{center}
+
+\noindent Each entry in the last column means that a single sufficiently
+large finite ratio works for any chosen compact subinterval at that
+dimension. The counterexamples are from the preceding investigation.
+One ratio gives failure on $[1/4,11/20]$ simultaneously in every
+dimension. Conversely every finite ratio works if
+$d(1-s)\log(\max(32,2d+1))\le1/4000$. Thus even the whole unbounded
+range of finite ratios is covered sufficiently close to one at fixed
+dimension. The exponent can depend on the ratio.
+
+\para{The outstanding implication}
+It suffices and is necessary to show
+\[
+ P_d(s_1,R)=P_d(s_3,R)=0
+ \quad\Longrightarrow\quad P_d(s_2,R)=0
+ \qquad(0<s_1<s_2<s_3<1).
+\]
+Part C reduces the assertion in each dimension to the vanishing
+of a limit of computable finite maxima. The missing bound has to
+compare separately optimized laws. Neither continuity of $P_d$ nor
+the existence of a single pattern in F decides it.
+
+\para{Proof map}
+Parts C, B, F and I reproduce the four manuscripts with separate
+numbering. Their supporting proofs, the finite optimization and
+structural rates, the effective construction and the arithmetic
+programs are indexed in \texttt{SOURCE\_INDEX.md}. For the earlier
+ranges see \texttt{2026-12-13-order2/proof/paper.pdf} and the
+references in the checkpoint. The individual arithmetic checks
+and independent written reviews do not amount to formal verification.
+
+\clearpage
+\pdfbookmark[1]{C. A finite certificate}{PartC}
+\setcounter{section}{0}\setcounter{theorem}{0}\setcounter{equation}{0}
+\renewcommand{\theHtheorem}{C.\arabic{theorem}}
+\renewcommand{\theHsection}{C.\arabic{section}}
+\renewcommand{\theHequation}{C.\arabic{equation}}
+\fancyhead[R]{\small\color{ink}C · A finite certificate}\phantomsection\label{partC}
+\begin{center}
+{\LARGE\bfseries\color{ink}A finite certificate for the good parameters}\\[5pt]
+{\large Computing the full terminal overlap with a stopping rule}\\[5pt]
+{\small 13 December 2026}
+\end{center}
+
+\begin{abstract}
+We give a uniform algorithm for the optimized two-point terminal
+overlap to any absolute accuracy. It does not require input of
+a H\"older exponent, a decision about goodness, or unknown constants
+in a convergence rate. There is a terminating certificate search
+at every good tuple. The search uses rescaling at a maximal
+equal-time quotient of a whole-space payoff and a quantitative
+comparison on just one time strip. This also gives a criterion for
+the interval conjecture in terms of a sequence of finite checks.
+\end{abstract}
+
+\section{Statement and finite inputs}
+
+Fix $d\ge1$, $\theta=(\sigma,\lambda,\Lambda)$, $\sigma=2s$,
+$0<\sigma<2$, $0<\lambda\le\Lambda$. Use [O] for the estimate,
+classical interpretation, whole-space evolution, operator conventions
+and annular rules. Write $Z=(x,v)$, $J_\sigma(dy)=|y|^{-d-\sigma}dy$,
+$D_y f=[f(x,v+y)+f(x,v-y)]/2-f(x,v)$,
+$L_k f=\int k D_y f\,J_\sigma(dy)$ and $\Tf=\partial_t+v\cdot\nabla_x$.
+Use common Borel even multipliers in $[\lambda,\Lambda]$ equal
+to $\lambda$ off $K_N=\{1/N\le |y|\le N\}$. Write
+\[
+ D_N(T;Z,Z')=\sup_k\ \sup_{0\le g\le1}
+ \big(\E_Z^k g(Z_T)-\E_{Z'}^k g(Z_T)\big)
+\]
+for terminal phase observation from time zero. Write $D_\infty$
+for the supremum over these annuli. Equivalently use smooth compact
+excess and smooth compact tests for $D_\infty$ by [O], Lemma 2.
+Let $E=(e_1,0)$ and $P=1-D_\infty(2;0,E)$. By [O], Theorem 1,
+the desired uniform estimate holds exactly when $P>0$.
+
+\begin{theorem}\label{comp}
+The real $P$ is computable uniformly from $d,\theta$. In particular
+the good set is effectively open. For each $d$ there is an increasing
+sequence of computable continuous lower bounds for $R_c(d,s)$
+converging pointwise in the extended reals. These conclusions do
+not supply a terminating test of equality to zero.
+\end{theorem}
+
+Computability means arbitrary certified absolute precision for a
+real given the inputs to requested accuracies. We work on rational
+blocks $0<a\le\sigma\le c<2$, $0<\lambda_-\le\lambda\le
+\Lambda\le\Lambda_+$. A containing block can always be found from
+the input promises. All choices below can be made with slack.
+
+\para{Finite routines}
+We use [M] \S\S1--2, [U] \S4. For rational $T\in[1,2]$ and
+integer $N\ge2$ one can compute $D_N$ and its maximum over any
+rational box of starting states in a fixed bounded region.
+For clarity, those proofs apply without change of substance.
+Replace the final time two by $T$ and restrict the last grid
+cells to this interval, or use dyadic $T$ throughout. In the
+sign identity, choose the sign of the signed phase occupation
+and the positive set of the terminal signed density. The grid
+errors are bounded by the $L^1$ translation and tail estimates
+for these two densities times $1+2H$, with
+$H=(\Lambda-\lambda)J_\sigma(K_N)$. All are uniform on bounded
+launch sets. Translations of the deterministic free flight do not
+affect its gradient estimates, and the tail bounds need only add
+the bounded launch and its flight to the truncation radii.
+
+Here is also a way to obtain the needed effective grid errors without
+a quantitative bound for any Schwartz seminorm. Given desired
+accuracy, ignore excess proposals during the last $\eta$ before
+observation, at variation cost $\le2H\eta$, dropping the time interval
+$[0,\eta]$ for occupations. For time translations $0\le h\le\eta$
+ignore them on the common interval $[t-\eta,t+h]$ when comparing
+$t,t+h$. The two remaining distributions are mixtures from the
+same law at $t-\eta$ of free densities of durations $\eta,\eta+h$.
+Truncate that law and the outputs to large boxes by the explicit
+tail bound below. On those boxes the free density is effectively
+uniformly continuous in time and phase for durations in
+$[\eta,2]$ by the Fourier integral of [M] \S2. Thus multiplication
+by the output volume gives a computable translation tolerance for
+the two densities, with the omitted probability counted separately.
+For translations in phase enlarge the output box by one.
+Take first $\eta$ small and then the grid mesh sufficiently small,
+allowing the time boundary strips and the factor $2^{2d+1}$ in
+cell averaging. The sign argument in [M] then gives arbitrary
+accuracy. In the iteration of [U] \S4 the trimmed free integrals
+are uniformly computable continuous in the launch on compact sets.
+This allows a finite maximum over a sufficiently fine launch grid.
+All finite approximations used here can have an explicit error
+budget. No approximation of an unknown optimal feedback is input.
+
+Indeed for all annular rules and any $t\le2$, counting larger
+marks and using the martingale maximal inequality gives
+\begin{equation}\label{tail}
+ \Prob\left(\sup_{r\le t}|V_r-V_0|>h\right)
+ \le C_0 t h^{-\sigma},\quad
+ C_0=\Lambda_+|\mathbb S^{d-1}|(1/a+4/(2-c)).
+\end{equation}
+The position deviation from free flight is bounded by twice this
+velocity supremum. This also gives explicit moment bounds of
+any fixed order below $a$.
+
+\section{A computable comparison radius}
+
+Put $q=\min(1,a)/2$. Fix a rational $0<\gamma<q/3$ and write
+$\nu=\gamma/(1+c)$, $\langle Z\rangle=(1+|Z|^2)^{1/2}$.
+
+\begin{lemma}\label{approx}
+Let $1\le T\le2$, $B\ge1$. Suppose a bounded classical
+whole-space solution $F$ of $\Tf F=L_\ell F$ for any annular
+rule has on $[0,T]$ the bounds
+\[
+ |F(t,Z)|\le B\langle Z\rangle^\gamma,\qquad
+ |F(t,Z)-F(t,Z')|\le B |Z-Z'|^\nu\quad(|Z-Z'|\le1).
+\]
+Assume the smooth phase and transport regularity of the payoffs
+in [O] \S2. Given $0<\eps\le1$ we can compute an integer $N$
+such that some solution $W$ on a rule with excess in $K_N$
+is within $\eps$ of $F$ on $[0,T]\times\{|Z|\le2\}$.
+Moreover $|W|\le M_\eps$ globally with $M_\eps$ computable
+and $M_\eps\le C(B)\eps^{-1}$ for fixed block and $d$.
+If $0\le F\le1$ one can keep $0\le W\le1$.
+\end{lemma}
+
+\begin{proof}
+Write $A_d=|\mathbb S^{d-1}|$. Choose $C>0$ so
+$\Psi=\delta e^{Ct}\langle Z\rangle^q$ satisfies
+\[
+ \Tf\Psi\ge\delta+\Lambda_+\int |D_y\Psi| J_\sigma(dy).
+\]
+For example take $C>2+q+\Lambda_+ A_d(2/(2-c)+1/(a-q))$.
+The Hessian of $\langle Z\rangle^q$ has norm at most four and
+the large increments have absolute value at most $|y|^q$ by
+subadditivity. The transport contribution has modulus at most
+$q\Psi$ apart from the time derivative.
+Take $\delta=\eps e^{-2C}/32$ and
+\[
+ R=\big(100(1+B)^2/\delta\big)^{1/(q-\gamma)},\qquad
+ M_\eps=5B R^\gamma .
+\]
+This gives the asserted growth since $\gamma/(q-\gamma)<1$.
+Choose a smooth compact-in-phase guide $G$ within $\delta$ of $F$
+for $|Z|\le R$, of absolute value at most $M_\eps$ and respecting
+the indicated range in the unit case. Use a cutoff on a slightly
+larger ball and nonnegative mollification after time extension
+by the endpoint values. The algorithm needs no access to $G$.
+
+With $e=1/N$ and a smooth switch $d_0$ from zero on
+$(-\infty,0]$ to one on $[1,\infty)$, valued in $[0,1]$, put
+\[
+ p(r)=r d_0(r/e^{1+\sigma}),\quad
+ B^\pm W=\lambda L_1 W\ \pm(\Lambda-\lambda)
+                      \int_{K_N}p(\pm D_y W)J_\sigma(dy).
+\]
+Here $L_1$ denotes the unit multiplier. Use [T] \S4.1 as in
+[M] \S3 to solve
+\[
+ \Tf W=\chi B^+W+(1-\chi) B^-W,\quad
+ \chi=d_0((G-W)/e),\quad W(0)=G(0).
+\]
+This has a bounded classical solution by the finite-measure
+iteration in sheared coordinates. The resulting linear multiplier
+at $W$ is an annular Borel rule on $K_N$. The backward representation
+after time and position reflection gives the range bounds by the
+jump formula of [O]. In particular this solution can be used in
+$D_N$ after those reflections and affine normalization of the test.
+
+For $k\ge1$ consider the maximum of
+\[
+ W(t,Z)-F(t,Z')-\Psi(t,Z)-k|Z-Z'|^2/2.
+\]
+It is attained. At a positive maximum $|Z|<R$, since for
+$r=|Z-Z'|$,
+$B\langle Z'\rangle^\gamma\le
+ B\langle Z\rangle^\gamma+r^2/4+(1+B)^2$.
+Comparing with $Z'=Z$ gives
+$kr^2/2\le F(t,Z)-F(t,Z')\le 2B(1+R)^\gamma+B r^\gamma$.
+Choose $k$ so large that $r<1$ and $B r^\nu<\delta/8$.
+For example first use $B r^\gamma\le r^2/4+(1+B)^2$ to
+get the requisite computable upper bound on $r$.
+Thus the penalty is below $\delta/8$.
+If the maximum exceeds $4\delta$ and $e<\delta$ then $t>0$
+and $W>G+e$, hence the lower operator is active.
+
+Differentiate along the two flights, from the left at the final
+time. The extra term $k(v-v')\cdot(x-x')$ costs at most the
+penalty. For $|y|<e$, separate translations give
+$D_yW\le D_y\Psi+k|y|^2/2$ and $D_yF\ge-k|y|^2/2$.
+For all other marks, simultaneous translation gives
+$D_yW-D_yF\le D_y\Psi$. On $K_N$ the lower operator at $W$
+is bounded above using the multiplier of $F$ up to smoothing
+error $(\Lambda-\lambda)e^{1+\sigma}$ per mark. Above $N$ use
+the bound $|D_y F|\le B(2(R+2)^\gamma+|y|^\gamma)$ at $Z'$.
+Subtracting the barrier inequality gives
+\[
+ \frac{7\delta}8\le\Lambda_+ A_d\left(
+ \frac{k e^{2-c}}{2-c}+\frac e a+
+ \frac{2B(R+2)^\gamma N^{-a}}a+
+ \frac{B N^{\gamma-a}}{a-\gamma}\right).
+\]
+Choose $N$ making this impossible. For the other sign apply
+the argument to the negatives, since at such a maximum
+$W<G-e$ and $-B^+W=B^-(-W)$. Thus on the prescribed ball
+$|W-F|\le4\delta+\delta e^{2C}5^{q/2}<\eps$.
+\end{proof}
+
+\section{A search that certifies a modulus}
+
+For smooth compact excess and smooth compact terminal data in $[0,1]$
+at time two, let $u$ be the backward payoff. Define
+\[
+ d_0(Z,Z')=\max\{|v-v'|,|x-x'|^{1/(1+\sigma)}\},\qquad
+ S(u)=\sup_{\substack{0\le t<2\\Z\ne Z'}}
+ (2-t)^{\gamma/\sigma}
+ \frac{|u(t,Z)-u(t,Z')|}{d_0(Z,Z')^\gamma}.
+\]
+Here $d_0$ denotes distance only. This is finite for each such $u$
+by the individual derivative bounds and boundedness.
+Let $0<l<1/4$ be dyadic. We will test the bound
+\begin{equation}\label{mod}
+          S(u)\le 4 l^{-\gamma}\qquad\text{for every such }u .
+\end{equation}
+
+Suppose \eqref{mod} fails. Choose a pair at $t$ realizing more
+than half of $S=S(u)$ in the quotient. Let $r=d_0(Z,Z')/l$ and
+$L=(2-t)/r^\sigma$. Since the gap is at most one,
+$L^{\gamma/\sigma}>S l^\gamma/2>2$, so $L>2$.
+Set $D=S L^{-\gamma/\sigma}$ and form the forward function
+\[
+ F(h,y,w)=D^{-1}\left[
+ u(t+r^\sigma(1-h),\ x+r^\sigma(1-h)v-r^{1+\sigma}y,\
+                   v+rw)-u(t,Z)\right],\qquad 0\le h\le1 .
+\]
+The transformed multiplier uses mark $r$ times the new mark and
+the original bounds. At $h=1$ the value at zero is zero and
+there is a gap greater than $l^\gamma/2$ to a point $Z_1$ with
+$|x_1|\le l^{1+\sigma}$, $|v_1|\le l$. Throughout the strip
+the equal-time oscillation is at most
+\[
+ (L/(L-1))^{\gamma/\sigma} d_0^\gamma\le2 d_0^\gamma.
+\]
+In particular $F$ has the local modulus of Lemma~\ref{approx}.
+A uniform growth bound follows by starting the rescaled backward
+process at zero at $h=1$ and running it to $h$. Its expected
+$F(h,\cdot)$ is zero, so
+\[
+ |F(h,0)|\le2\E d_0(0,Z_{1-h})^\gamma
+ \le 2(1+C_0\gamma/(a-\gamma)).
+\]
+Indeed for velocity supremum $Y$ on duration at most one,
+$d_0(0,Z_{1-h})\le\max(1,Y)$, so integrate \eqref{tail}.
+We can thus use $B=6+2 C_0\gamma/(a-\gamma)$.
+
+Take $\eps=l^\gamma/16$ in Lemma~\ref{approx}, and use its
+computable $N,M_\eps$. The gap for $W$ exceeds $l^\gamma/4$.
+Translate the range $[-M_\eps,M_\eps]$ to $[0,1]$ by the increasing
+affine map and reflect time and position. Either orientation of
+the gap works by complementing the test. We conclude that the
+strict finite condition
+\begin{equation}\label{check}
+ \max_{Z'\in[-l,l]^{2d}}D_N(1;0,Z')<
+                       \frac{l^\gamma}{8M_\eps}
+\end{equation}
+certifies \eqref{mod}. The reflected point belongs to the box,
+and the approximation was required only at points of norm below two.
+
+At every good tuple this search succeeds for some $\gamma,l$.
+Indeed the original estimate with exponent $\alpha>0$ gives an
+upper bound $C_d l^\alpha$ on the left uniformly in $N$ for all
+sufficiently small $l$, with tuple-dependent constant. Apply it
+to reflected payoffs for smooth compact excesses, up to the top
+by continuity, then use [O], Lemma 2. Choose
+$0<\gamma<\min(q/3,\alpha/2)$ rational. The right side is bounded
+below by a positive constant times $l^{2\gamma}$. Dovetail
+all rational $\gamma$ and dyadic $l$, testing strict inequalities
+with increasing precision. No conclusion from an equality is needed.
+
+\section{Certified bounds for the full optimum}
+
+\begin{proof}[Proof of Theorem~\ref{comp}]
+Requested error may be taken dyadic, $0<\eta<1$. First, by increasing
+$N$ we get upper bounds $1-D_N(2;0,E)$ on $P$ tending to $P$,
+computable to arbitrary precision. If some upper bound is certified
+below $\eta$, return zero. This branch succeeds at every bad tuple.
+
+In parallel run the search \eqref{check}. Upon success put
+$S_*=4l^{-\gamma}$. The certified bound \eqref{mod} at any fixed
+time and pair also bounds the corresponding variation for arbitrary
+annular rows with that remaining duration by [O], Lemma 2.
+In particular \eqref{check} alone implies goodness. At time one
+the remaining terminal differences at time two are bounded by
+$S_*d_0^\gamma$, hence by $1/2$ for pairs in a fixed sufficiently
+small neighborhood of zero. From each prescribed start the probability
+of that neighborhood is uniformly positive by [O] \S4, so averaging
+over independent states gives $P>0$.
+
+For dyadic $\tau>0$ small take $T=2-\tau$, $r=(T/2)^{1/\sigma}$.
+The change $(t,x,v)\mapsto(r^\sigma t,r^{1+\sigma}x,rv)$
+turns a duration-$T$ experiment into a duration-two one, moving
+the second starting point to $r^{-(1+\sigma)}E$ in the new frame.
+Annular rules stay annular with unchanged bounds. By \eqref{mod}
+at launch,
+\[
+ D_\infty(T;0,E)\le D_\infty(2;0,E)
+       +S_*\big|r^{-(1+\sigma)}-1\big|^{\gamma/(1+\sigma)} .
+\]
+Choose $\tau$ so this extra term is less than $\eta/4$.
+For any smooth payoff $u$ as before, put
+$F(t,x,v)=u(T-t,-x,v)$ for $0\le t\le T$.
+It has values in $[0,1]$ and satisfies Lemma~\ref{approx} with
+$B=1+S_*\tau^{-\gamma/a}$ by \eqref{mod}.
+With $\eps=\eta/8$ compute the corresponding $N$. Comparison
+at $t=T$ gives the other direction, after taking the supremum,
+\[
+ D_\infty(2;0,E)\le D_N(T;0,E)+\eta/4.
+\]
+Thus $1-D_N(T;0,E)$ computed to accuracy $\eta/4$ suffices in
+this branch. At good parameters this second branch terminates.
+
+Effective openness follows by testing positivity. For explicit
+lower approximations to $R_c$, let $R\ge1$ and use the normalized
+tuple $\theta=(2s,1,R)$. For integers $j\ge1$ set
+\[
+ L_j(d,s)=1+\int_1^{j+1}\min(1,j P(d,2s,1,R))\,dR .
+\]
+These functions are continuous and computable by integration on
+a compact interval. To see the uniformity directly, the finite
+strict tests and precision bounds used by the algorithm can be
+certified over sufficiently small rational parameter boxes around
+each point by interval bounds and the finite routine moduli.
+A finite subcover exists at each prescribed precision and can be
+found by enumeration. This gives uniform quadrature. By [T],
+$P>0$ exactly below $R_c$, so monotone convergence gives the
+claimed limit.
+\end{proof}
+
+\section{A sequence of finite checks for the shape question}
+
+For a fixed $d$ use $P(s,R)$ for the normalized quantity.
+For an integer $k\ge3$ let $\mathcal C_k$ denote the compact set
+$1/k\le s_1\le s_2\le s_3\le1-1/k$, $1\le R\le k$.
+Define for integers $n\ge1$
+\[
+ H_{k,n}=\max_{\mathcal C_k}
+  \big(P(s_2,R)-n[P(s_1,R)+P(s_3,R)]\big)_+ .
+\]
+Each number is uniformly computable, by the same finite-cover
+argument on rational compact sets. These numbers decrease in $n$ to
+the largest middle overlap between two bad orders in the block,
+taken as zero if the feasible set is empty. Indeed feasible triples
+give the lower bound. If the limit is positive, take a converging
+subsequence of maximizers. The two outer overlaps must tend to zero
+and the middle value of the limit is at least the claimed limit.
+This uses continuity also at the critical ratio. In particular
+connectedness for all ratios in dimension $d$ is equivalent to
+\[
+ \lim_{n\to\infty}\sum_{k=3}^{n+2}2^{-k}H_{k,n}=0 .
+\]
+This follows by domination by $2^{-k}$, and computing each displayed
+finite sum to accuracy $1/n$ preserves the test. Unlike a search
+through rational orders for actual outer zeros, this handles isolated
+irrational bad orders as well. The proof does not determine the
+value of the limit. In particular, a small positive finite sum does
+not certify disconnection.
+
+\para{Repository inputs}
+The following Git blobs pin the sources.\par
+\smallskip\noindent\begin{tabular}{@{}ll@{}}
+[O] \texttt{overlap.tex} & \texttt{bff14ffdcaf62b8cfa62d87f78c7cace50dd566c}\\
+{}[T] \texttt{thresholds.tex} & \texttt{50b7746bb5cd83f07008a261c2822928fb35a93c}\\
+{}[M] \texttt{optimal.md} & \texttt{62410b9bdfd18498ebffd3bb4477208f20a30f89}\\
+{}[U] \texttt{limit.md} & \texttt{f27170cce595bb061b140294373cf084a4ee3cdc}
+\end{tabular}\par\smallskip
+For [U] only the finite test adaptation in \S4 is used. The structural
+rates in [M] and [U] are not needed as computational inputs.
+\clearpage
+\pdfbookmark[1]{B. A logarithmic test for failure}{PartB}
+\setcounter{section}{0}\setcounter{theorem}{0}\setcounter{equation}{0}
+\renewcommand{\theHtheorem}{B.\arabic{theorem}}
+\renewcommand{\theHsection}{B.\arabic{section}}
+\renewcommand{\theHequation}{B.\arabic{equation}}
+\fancyhead[R]{\small\color{ink}B · A logarithmic test for failure}\phantomsection\label{partB}
+\begin{center}
+{\LARGE\bfseries\color{ink}A logarithmic test for failure}\\[5pt]
+{\large Order transfer with a change in ellipticity ratio}\\[5pt]
+{\small 13 December 2026}
+\end{center}
+
+\begin{abstract}
+At bad parameters the optimal terminal common mass on marks
+$1/N\le |w|\le N$ is $O(1/\log N)$. This removes a factor
+$\log\log N$ from the previous bound there. With any fixed positive
+increase in contrast, the full common mass grows at most linearly
+with distance in order from the original failure set. We obtain
+these estimates by using one finite overlap repeatedly at expanding
+scales. No change of contrast is required in the first bound.
+\end{abstract}
+
+\section{Estimates}
+
+Use the notation of [C]. The order is $b=2s$, $0<b<2$.
+Write $K_N=\{1/N\le|w|\le N\}$ and
+$P_N(b,\lambda,\Lambda)=1-D_N(2;0,(e_1,0))$ for the smallest
+terminal phase common mass at time two from positions $0,e_1$
+at rest, with one common Borel even multiplier in
+$[\lambda,\Lambda]$ equal to $\lambda$ off $K_N$.
+Let $P=\inf_N P_N$. The original uniform estimate fails exactly
+when $P=0$ by [O]. Fix $d$ and compact bounds
+\[
+ 0<a\le b,b'\le c<2,\qquad
+ 0<\lambda_-\le\lambda\le\Lambda\le\Lambda_+ .
+\]
+Constants throughout are uniform on such blocks. When writing
+$P_N(b,R)$ or $P(b,R)$ with two arguments we use bounds $1,R$.
+
+\begin{theorem}\label{log}
+If the tuple is bad, then
+\begin{equation}\label{same}
+             P_N(b,\lambda,\Lambda)\le C/\log N
+                \qquad(N\ge2).
+\end{equation}
+For $1\le R<R'\le R_{\max}$ and $P(b,R)=0$ one has
+\begin{equation}\label{slack}
+ P_N(b',R')\le C\left(\frac{1}{\log N}
+                    +\frac{|b'-b|}{\log(R'/R)}\right).
+\end{equation}
+Here the constant may depend on $R_{\max}$, independently of how
+close $R'$ is to $R$. In particular $P(b',R')$ is bounded by the
+second term alone with its constant.
+\end{theorem}
+
+The position-time overlap with the same annulus is at most
+$C/\sqrt{\log N}$ on bad tuples by the square-payoff argument
+[O] \S4 as applied at fixed annulus in [M] \S3. By the finite
+parameter modulus [U] (8), if the distance of a tuple in the
+block from a bad tuple of that block is $\delta\le1/16$, then
+$P\le C/\log(1/\delta)$ for $\delta>0$. Indeed take $N$ of size
+$\delta^{-\varepsilon}$ with sufficiently small fixed
+$\varepsilon>0$ to make the modulus error a positive power of
+$\delta$. This last comparison allows either sign of change in
+each intensity.
+
+\section{Reusing one terminal common mass}
+
+For phase points $z=(x,v)$ and $z'=(x',v')$ put
+$d_b(z,z')=\max(|v-v'|,|x-x'|^{1/(1+b)})$.
+\begin{lemma}\label{chain}
+There are $C_1,C_2>1$, $\kappa>0$ such that for any rule with
+excess in $K_M$, $M\ge2$, any terminal payoff in $[0,1]$ at
+time one, and its backward expectations $u$,
+\[
+ |u(0,z)-u(0,z')|\le
+ C_1\max\{d_b(z,z'), C_2 M/N\}^{\kappa P_N(b,\lambda,\Lambda)}
+ \qquad(N\ge C_2 M).
+\]
+\end{lemma}
+\begin{proof}
+We first give a coupling step. Put $\rho=C_2 M/N$. Given
+$\rho\le r\le1$ and $d_b(z,z')\le r$, compare the laws after
+duration $L r^b$ whenever it fits in the remaining time.
+Here $L>3$ is a large structural constant. Translate the first
+launch and its flight to zero. Use velocity scale $r$, time
+scale $r^b$ and position scale $r^{1+b}$. The second launch in
+these coordinates has both components of norm at most one.
+The multiplier sees marks $r w$. We claim the two laws at the
+end of the step have common mass at least $m_* P_N$ for a
+structural $m_*>0$.
+
+Use [O] \S5.2. During $[2,3]$ flag each background jump from
+velocity $v$ with probability
+$\ind_{\{v+w\in B_1\}} |w|^{d+b}/(1+|v|)^{d+b}$,
+using independent uniform marks. Stop at the first flag or time
+three. For successful flags the joint law of time, position and
+post-velocity is
+\[
+ \lambda\,dt\,\E\big[\ind_{\{\text{no preceding flag}\}}
+    (1+|V_{t-}|)^{-d-b}\delta_{X_t}(dx)\big]\ind_{B_1}(u)\,du .
+\]
+We need a lower \emph{and} upper bound on the spatial separation,
+to keep the annulus under control. For the first launch restrict
+positions to $|X_t|\le1$ and for the second to
+$5\le |X_t|\le50$. For $2\le t\le3$ each restriction together
+with $|V_{t-}|\le30$ has probability bounded below by some
+$p_0>0$ uniformly. Indeed prescribe no large marks from the
+first launch and one background mark within $1/10$ of $12e_1$
+in $[1/4,1/2]$ from the second, excluding all others above
+a small fixed cutoff through time three. This includes excluding
+all excess proposals above the cutoff, with probability bounded
+below even using the entire allowed excess intensity there.
+The deterministic flights satisfy the restrictions with room to
+spare. Conditional on these larger drivers the smaller jumps
+give a martingale whose supremum is below $1/10$ with probability
+at least $1/2$ by choosing the cutoff small, as in [O] \S4.
+The unconditioned probability of a preceding flag by $2+h$ is
+at most $\Lambda_+ |B_1|h$.
+
+Choose $0<h<1$ making this last bound less than $p_0/2$.
+The restricted successful laws therefore have a common positive
+submass in $(t,u)$ on $[2,2+h]\times B_1$. Couple this submass
+with equal times and equal post-velocities, sampling positions
+by disintegration. On it the separation $D$ is in $[4,51]$.
+With $p=1+b$ and $r_1=D^{1/p}$ the two launches at this stop
+are transforms of the prescribed unit experiment by the common
+flight, rotation and dilation $r_1$.
+Use $L\ge 3+2\sup r_1^b$. The pulled-back rule has excess at
+radii between $1/(M r r_1)$ and $M/(r r_1)$, within $K_N$ for
+$C_2\ge51$. This follows from $r\ge C_2 M/N$, $r\le1$ and
+$1\le r_1\le51$. Thus over the next $2r_1^b$ normalized time
+units the common mass is at least $P_N$, and any remaining
+common evolution to $L$ preserves this lower bound.
+One may integrate the bound on differences of arbitrary
+$[0,1]$-valued terminal tests over the coupled stops. This
+avoids any choice of a measurable family of optimal couplings.
+Restarting at a flag uses independent future drivers, valid
+by the stopping-time property of the Poisson inputs. This
+proves the claim, with $m_*$ the matched submass.
+
+Write $p_N=P_N(b,\lambda,\Lambda)$. If it is zero the result
+is immediate. Put $\gamma=\kappa p_N$ and
+\[
+ S=\sup_{0\le t<1,\ z,z'}
+  (1-t)^{\gamma/b}\,
+ \frac{|u(t,z)-u(t,z')|}{\max\{\rho,d_b(z,z')\}^\gamma}.
+\]
+This is finite since $\rho>0$. With $r=\max\{\rho,d_b(z,z')\}$,
+if $1-t\le 2L r^b$ the quotient is at most $(2L)^{\gamma/b}$.
+Otherwise take the step above and couple the two new states
+$Y,Y'$ with equality probability at least $m_*p_N$. For
+$W=\max(1,d_b(Y,Y')/r)$, the uniform excursion estimate in
+the normalized frame up to $L$ gives $\E W^{a/2}\le C$ under
+any coupling. Indeed both normalized positions and velocities
+are controlled by their initial bounds and the suprema of
+velocity excursions. Consequently $\E(W^\gamma-1)\le C\gamma$
+for $\gamma\le a/4$, by integrating the exponent derivative.
+The Markov property bounds the quotient in this case by
+\[
+ S\,2^{\gamma/a}\E[\ind_{Y\ne Y'}W^\gamma]
+ \le S\,2^{\gamma/a}(1-m_*p_N+C\gamma).
+\]
+For sufficiently small structural $\kappa>0$ the last factor
+multiplying $S$ is strictly below one. Taking the supremum
+gives $S\le (2L)^{\gamma/b}$, as required.
+\end{proof}
+
+\section{A fixed gap at polynomial cost}
+
+\begin{lemma}\label{gap}
+There are structural constants $D>1$, $g>0$ such that at a bad
+tuple, for every sufficiently small $l>0$, a rule on $K_{l^{-D}}$
+and a terminal phase test in $[0,1]$ at time one give a difference
+at least $g$ between launches $0,Z'$ with $d_b(0,Z')\le l$.
+The same holds at $(b',1,R')$ if $(b,1,R)$ is bad and
+\begin{equation}\label{window}
+ 1\le R<R'\le R_{\max},\qquad
+ |b'-b|\log(1/l)\le \frac{\log(R'/R)}{2D}.
+\end{equation}
+In this assertion the launch distance is $d_{b'}(0,Z')\le C l$.
+\end{lemma}
+\begin{proof}
+In [C] \S3 use $\gamma=1/\log(1/l)$, small enough that
+$\gamma<q/3$ with $q=\min(1,a)/2$.
+The whole-space quotient bound (the display labeled
+\emph{mod} in the source of [C]) must fail. Otherwise the
+steering argument of [C] \S4 gives $P>0$. This implication
+uses only $\gamma>0$ sufficiently small and $l>0$, without
+rationality restrictions. The resulting rescaled $F$ on
+$[0,1]$ satisfies the hypotheses of [C], Lemma 2, with
+uniform growth constant $B$, equal-time exponent
+$\gamma/(1+c)$, and gap at least $\exp(-1)/2$ at time one
+from zero to a point at $d_b$ distance $l$.
+For \eqref{window} make this construction at the equally
+bad bounds $\lambda_0=\sqrt{R'/R}$, $\Lambda_0=\lambda_0 R$
+by [T]. They lie in a fixed compact range.
+
+Apply [C], Lemma 2 at fixed precision $\eps=\exp(-1)/16$.
+Here the radius $R$ in that lemma (unrelated to contrast),
+the barrier parameters, and the bound on $W$ are uniform in $l$
+since $q-\gamma\ge 2q/3$. Its penalty parameter $k$ may be
+chosen polynomial in $1/l$. Indeed the estimate there first
+gives $|Z-Z'|\le C k^{-1/2}$ at a positive maximum, and then
+$B(C k^{-1/2})^{\gamma/(1+c)}<\delta/8$ follows with
+$k=l^{-D_0}$ for sufficiently large fixed $D_0$.
+The comparison error involving $k$ is bounded by
+$Ck l^{D(2-c)}$ on taking the annulus $K_{l^{-D}}$, so the
+argument works at the same order for all small $l$ once
+$D>D_0/(2-c)$. Real annulus radii work throughout.
+
+For the changed order run the guide equation of [C] with $b'$
+and bounds $1,R'$, leaving $F$ unchanged. On the common annulus
+a multiplier $k_F$ of $F$ at order $b$ is represented exactly
+at order $b'$ by $k_F|y|^{b'-b}$, lying in $[1,R']$ by
+\eqref{window}. Thus simultaneous translations give the same
+comparison on this annulus. For smaller marks the two separate
+bounds on paired differences in [C] cost the barrier integral
+at the new order and at most $C k l^{D(2-c)}$ from the two
+quadratic penalties. For larger marks use directly the uniform
+bound on $W$ and growth of $F$ at the bounded maximizing points
+to get $C l^{D(a-\gamma)}$. The transport and smoothing costs
+are unchanged, using smoothing parameter $(l^D)^{1+b'}$.
+These bounds yield the identical approximation, for either sign.
+
+Time and position reflection and normalization of the bounded
+terminal payoff now give the required positive gap by [C].
+For the changed order the original coordinate bounds $|v'|\le l$,
+$|x'|\le l^{1+b}$ give distance at most
+$l\max(1,l^{(b-b')/(1+b')})\le C l$ by \eqref{window}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{log}]
+Take $l=\exp(-u)$, where in the same-order case
+$u=\log N/(2(D+1))$. In the changed-order case take the smaller
+of this value and $\log(R'/R)/(2D|b'-b|)$, using infinity
+when $b'=b$. It suffices to treat large $u$ since the proposed
+upper bounds otherwise dominate a positive structural constant.
+Then $C_2 l^{-D}/N\le l$. Apply Lemma~\ref{chain} at the target
+tuple to the experiment of Lemma~\ref{gap}. Thus
+$g\le C_1(C l)^{\kappa P_N}$ with the target $P_N$, giving
+$P_N\le C/u$. This gives both conclusions.
+\end{proof}
+
+\section{Consequences for the shape question}
+
+On any compact full-order block $[a,c]$ and for $1<R\le R_{\max}$,
+a positive value $P(b,R)$ gives the following lower bound
+at every $t\in[a,c]$:
+\begin{equation}\label{cone}
+ \log R_c(d,t/2)\ \ge\
+ \log R-C\,\frac{|t-b|}{P(b,R)} .
+\end{equation}
+Indeed this is automatic unless $R_c(d,t/2)<R$. In that
+case apply \eqref{slack} from that bad critical ratio to $R$
+and send $N$ to infinity. Thus the clipped function
+$\min(\log R_c(d,t/2),\log R_{\max})$ is exactly the supremum
+of the right sides and zero, allowing rational good $b,R$
+in the block with $R\le R_{\max}$. For the lower approximation
+take rational $R$ strictly below the clipped threshold in ratio,
+then $b\to t$ using continuity of $P$ by [C].
+Here $a<c$ and a nontrivial ceiling are understood.
+
+If $b_1<b_2<b_3$ and $P(b_1,R)=P(b_3,R)=0$, the same argument
+implies for every $R<R'\le R_{\max}$
+\[
+ P(b_2,R')\,\log(R'/R)\le
+ C\min\{b_2-b_1,b_3-b_2\}.
+\]
+A good middle order at the original ratio would stay good at some
+strictly larger ratio by [T]. Thus the interval conjecture is
+equivalent to vanishing of the left side for all such choices.
+The distance on the right is positive for a fixed triple. The
+estimate controls the size of a possible gap but does not exclude it.
+
+\para{Sources}
+[C] is \texttt{certificate.tex}, Git blob
+\texttt{0015b6a658b8df3c19283cf6ecf53b4b3eb2a5e4}, with
+[O], [T], [M], [U] as identified there. The change of intensity
+in \eqref{window} follows the controlled-profile construction in
+the characterization note \texttt{connected.md}, Theorem 2.
+\clearpage
+\pdfbookmark[1]{F. One coefficient pattern}{PartF}
+\setcounter{section}{0}\setcounter{theorem}{0}\setcounter{equation}{0}
+\renewcommand{\theHtheorem}{F.\arabic{theorem}}
+\renewcommand{\theHsection}{F.\arabic{section}}
+\renewcommand{\theHequation}{F.\arabic{equation}}
+\fancyhead[R]{\small\color{ink}F · One coefficient pattern}\phantomsection\label{partF}
+\begin{center}
+{\LARGE\bfseries\color{ink}One coefficient pattern for all orders and contrasts}\\[5pt]
+{\large A fixed linear test for kinetic H\"older estimates}\\[5pt]
+{\small 13 December 2026}
+\end{center}
+
+\begin{abstract}
+For each dimension we construct one smooth function away from the
+jump diagonal. Affinely renormalizing it to any ellipticity bounds
+and multiplying by the desired radial power gives a single kinetic
+operator. Its uniform H\"older property is equivalent to that of
+the entire measurable class. Two linear forward equations for this
+coefficient have unique probability solutions. The parameter is bad
+precisely when their time-position measures are mutually singular.
+At every bad tuple the same kernel has bounded classical solutions
+with sources tending uniformly to zero and gaps tending to one at
+arbitrarily close interior points. The construction is existential.
+It does not determine connectedness of the singularity set.
+\end{abstract}
+
+\section{The fixed test}
+
+Write $\theta=(\sigma,\lambda,\Lambda)$ with
+$\sigma=2s\in(0,2)$ and $0<\lambda\le\Lambda<\infty$.
+Let $z=(x,v)\in\R^{2d}$ and
+\[
+ J_\sigma(dw)=|w|^{-d-\sigma}dw,\qquad
+ D_w f=\tfrac12(f(x,v+w)+f(x,v-w))-f(x,v).
+\]
+For a pattern $0\le a(t,z,w)\le1$, even in $w$, write
+\[
+ k_\theta^a=\lambda+(\Lambda-\lambda)a,\quad
+ L_\theta^a f=\int D_w f\,k_\theta^a\,J_\sigma(dw),\qquad
+ \Tf=\partial_t+v\cdot\nabla_x .
+\]
+A tuple is good when the uniform estimate in the original problem
+holds. Namely, on $D=[0,1]\times B_1\times\R^d$ take bounded
+classical solutions of $\Tf f=L_\theta^a f+h$ in
+$Q=(0,1]\times B_1\times B_1$ with arbitrary measurable patterns
+and the full receiving velocity range. The Euclidean
+$C^\alpha$ norm on $Q_*=(1/2,1)\times B_{1/2}^2$ must be at most
+a fixed multiple of $\|f\|_{\infty,D}+\|h\|_{\infty,Q}$ for some
+$\alpha>0$, with both constants depending only on the tuple and
+dimension. Use the local classical convention in [O] \S1, for
+example continuous first derivatives in time and space and two
+in velocity. Otherwise call the tuple bad.
+
+A forward solution launched at $z_*$ is a narrowly continuous
+family of probabilities $\mu_t$, $0\le t\le2$, with $\mu_0=\delta_{z_*}$
+and
+\begin{equation}\label{forward}
+ \mu_t f(t)- f(0,z_*)=\int_0^t\mu_l
+               (\Tf f+L_\theta^a f)(l)\,dl
+\end{equation}
+for smooth tests with compact phase support. We use $\mu f$ for
+integration. Let $\pi_x(x,v)=x$.
+
+\begin{theorem}\label{fixed}
+For each $d$ there exists a single pattern $a$ on
+$[0,2]\times\R^{2d}\times(\R^d\setminus\{0\})$, smooth there,
+supported in $|w|\le1$ relative to the punctured mark space, with
+the following properties simultaneously for every $\theta$.
+\begin{enumerate}
+\item For every launch \eqref{forward} has exactly one solution.
+Let $\mu_t^0,\mu_t^1$ be those for $(0,0),(e_1,0)$.
+Define $\xi^i(dt,dx)=\ind_{[1,2]}(t)\,dt\,(\pi_x)_\#\mu_t^i(dx)$.
+Then
+\[
+ \theta\text{ is bad}\quad\Longleftrightarrow\quad
+ \xi^0\perp\xi^1\quad\Longleftrightarrow\quad\mu_1^0\perp\mu_1^1 .
+\]
+\item Goodness is equivalent to the original estimate restricted to
+the single multiplier $k_\theta^a(1-t,-x,v,w)$. At each
+bad tuple there are whole-space classical solutions on $[0,1]$ for
+this multiplier with $0\le f_j\le1$, $\|h_j\|_\infty\to0$, and
+\[
+ f_j(t_j,0,0)-f_j(t_j,-e_1/j,0)\longrightarrow1,\qquad 1/2<t_j<1 .
+\]
+\end{enumerate}
+\end{theorem}
+
+A finite collection of oscillatory rules at tiny marks makes the
+current state reveal the parameters up to a prescribed error in
+occupation. This permits different experiments to run on a common
+annulus. Comparison of probabilities at larger marks lets several
+such annuli coexist. Its cost can be arbitrarily large but is known
+before the next experiment is chosen.
+
+\section{Annular estimates}
+
+Use [O], Theorem 1, Lemma 2 and \S\S2,4, and [T], Theorem 1,
+identified at the end. The good set is open in tuple space and
+includes equal bounds. For an annular pattern (Borel, even, zero
+off some $0<e\le|w|\le E<\infty$), the Markov evolution has
+$\dot X=V$ and jump multiplier $k_\theta^a$. One interlaces additive
+symmetric noise $\lambda J_\sigma$ with the finitely many extra
+proposals, thinning at the current pre-state. For $h>0$ the
+probability of $\sup_{0\le t\le 2}|V_t-V_0|>h$ is at most
+$C h^{-\sigma}$. Count jumps above $h$ and use the square-integrable
+martingale maximal inequality below $h$, with zero annular drift.
+These estimates are uniform on compact tuple blocks $H$ and
+independent of the annular cutoffs. Write
+$m=\min_H\sigma>0$, $M=\max_H\sigma<2$.
+
+For starts $(0,0),(b e_1,0)$, $b>0$, write $\E_0,\E_b$ for expectations.
+Let $g\in C_c^\infty((1,2)\times\R^d)$ have values in $[0,1]$ and put
+\[
+ {\cal E}_\theta(a,b,g)=
+ \E_0[1-g(U,X_U)]+\E_b[g(U,X_U)]
+\]
+where $U$ is independent uniform on $[1,2]$. The infimum over $g$
+equals common mass (one minus the supremal difference in probabilities)
+by regular approximation, since endpoints have zero mass. For bad tuples
+[O] gives infimum zero over annular patterns and tests at every $b$.
+For good tuples at $b=1$ common mass has a positive uniform
+lower bound, as does full phase common mass at time one. For the
+latter apply the steering proof in [O] \S4 with two intervals of
+length $1/2$, steering marks $-4e_1,4e_1$ near
+times $1/8,3/8$ and the final local comparison rescaled by
+$(1/2)^{1/\sigma}$.
+
+\begin{lemma}[Changing the larger marks]\label{coarse}
+For fixed $r>0$, annular patterns agreeing on $|w|<r$ satisfy
+\[
+ {\cal E}_\theta(a',b,g)\le C_{H,r}\sqrt{{\cal E}_\theta(a,b,g)} .
+\]
+Consequently, at every bad tuple the infimum remains zero over
+smooth compact patterns supported in $0<|w|<r$ and the same tests.
+\end{lemma}
+\begin{proof}
+On $|w|\ge r$ use proposals of intensity $2\Lambda J_\sigma$
+and accept with probability $k/(2\Lambda)$. Both coin probabilities
+are bounded away from zero on $H$. Conditional on proposals, $U$
+and the independent drivers for smaller marks, any
+given sequence of decisions produces the same path in both models.
+Its probabilities have ratio at most $C_H^N$, by multiplying
+conditional coin probabilities, where $N$ is the Poisson number of
+large proposals. The second moment of this bound is uniformly finite.
+Cauchy--Schwarz applied to each loss in $[0,1]$ gives the claim.
+First reset all marks of size at least $r/2$ to baseline in a
+near-perfect experiment. Then approximate by a smooth compact
+pattern in a slightly enlarged annulus as in [O], Lemma 2,
+with arbitrarily small loss in variation.
+\end{proof}
+
+\para{Backward comparison}
+For fixed smooth compact annular $p$, a smooth compact phase terminal
+test at $T\le2$ and a smooth phase-compact running test $q$,
+let $u$ denote expected terminal value plus running integral.
+By [O] \S2, $(\Tf+L_\theta^p)u=-q$ classically. Its supremum and
+phase derivatives through any fixed order are bounded uniformly
+on $H$ and in $T$ for fixed data. Indeed in the shear $(x-tv,v)$
+the free propagator contracts each bounded derivative norm. The
+excess operator has norm bounded uniformly on each such space by
+the finite annulus and smooth derivatives of $p$. Its iterates in
+the integral equation have the simplex bound $C^n2^n/n!$.
+In particular $|D_wu|\le C\min(|w|^2,1)$ uniformly. Changes in tuple
+for fixed $p$ therefore change each expectation continuously, by the
+jump formula applied to the original $u$ under the changed law and
+dominated convergence of the weighted kernel difference. For an
+alternative annular pattern $p'$ at the same tuple the error is bounded by
+\begin{equation}\label{stab}
+ C\left(r^{2-M}+r^{-M}\int_0^T
+       \Prob^{p'}(\text{a mismatch on }|w|\ge r\text{ at }(t,Z_{t-}))\,dt
+ \right),\quad 0<r<1 ,
+\end{equation}
+where the mismatch event may be any measurable event outside of
+which the two mark functions agree there. The first term also bounds
+the uniform generator error if there is no such mismatch anywhere.
+This follows by integrating the bound on $D_wu$ against $J_\sigma$.
+For time-position tests use $q=g(t,x)\chi(v/A)$ with a smooth cutoff
+in $[0,1]$ equal to one on the unit ball. Removing this cutoff costs
+$O(A^{-m})$ for $A\ge1$ and starts at rest by the excursion bound.
+Thus the original losses are continuous in the tuple and can be
+compared to any desired accuracy by first fixing $A$ and then
+using \eqref{stab}.
+
+\section{Reading the parameters from the current velocity}
+
+\begin{lemma}\label{sense}
+Let $H$ be a nonempty compact tuple set with strict inequality of
+the bounds. Fix $\delta,\eps>0$, $r_*>0$. One can specify the
+pattern on finitely many disjoint closed radial bands in
+$0<|w|<r_*$, smoothly and with a smooth extension by zero, and
+choose a smooth function $\widehat\theta(t,v_1)\in\R^3$, so that
+\begin{equation}\label{risk}
+ \int_0^2\Prob_\theta\big(
+ |\widehat\theta(t,V_{t-,1})-\theta|>\delta\big)\,dt<\eps
+\end{equation}
+for every $\theta\in H$, every start at time zero and every
+annular pattern respecting these specifications. For bounded starts
+the specified patterns can be taken compact in phase.
+\end{lemma}
+
+\begin{proof}
+Put
+\[
+ c=(\Lambda+\lambda)/2,\quad \rho=(\Lambda-\lambda)/(2c),\quad
+ C_\sigma=\int(1-\cos w_1)J_\sigma(dw),\qquad A=cC_\sigma .
+\]
+Here $\rho$ ranges in a compact subinterval of $(0,1)$ and $C_\sigma$
+is smooth and positive by the quadratic bound at zero, also with
+any fixed power of $|\log |w||$ in the domination.
+
+\para{Oscillations}
+For each frequency $n>1$ and drive $b\in[m/2,3]$ used below, set
+$\phi_n=n v_1+n^b t$ and $\zeta_n=\exp(i\phi_n)$, suppressing $b$.
+Prescribe $a=(1-\cos\phi_n)/2$ on
+$1/(Ln)\le|w|\le L/n$, $L>1$, cutting it off smoothly within
+$[1/(2Ln),2L/n]$ in radius. The plateau multiplier is
+$c(1-\rho\cos\phi_n)$. For one batch of $N$ frequencies at the
+same drive let
+\[
+ B_n=n^\sigma+n^b,\qquad
+ H_{n,l}=
+ \frac{i l n^b\zeta_n^l-A l^\sigma n^\sigma
+   [\zeta_n^l-\rho(\zeta_n^{l+1}+\zeta_n^{l-1})/2]}{B_n},
+ \qquad l=1,2.
+\]
+Write $\langle\cdot\rangle$ for the batch average, evaluated on
+the same current state. Uniformly on $H$ we can make
+\begin{equation}\label{L2}
+ \E\int_0^2|\langle H_{n,l}\rangle|^2\,dt
+\end{equation}
+arbitrarily small for both $l$, independently of all other bands.
+
+Indeed $(\Tf+L_\theta^a)\zeta_n^l/B_n$ equals $H_{n,l}$ up to
+$C(L^{-m}+L^{M-2})$, by scaling $y=nw$ and estimating the omitted
+symbol with $\min(|y|^2,1)$. For a lower frequency $n'<n$ in
+the batch, the same generator on
+$\zeta_n^l\overline{H_{n',l}}$, divided by $B_n$, gives
+\[
+ H_{n,l}\overline{H_{n',l}}
+       +O\big(L^{-m}+L^{M-2}+\omega(n'/n)\big)
+\]
+with $\omega(h)\to0$ uniformly as $h\downarrow0$.
+The second factor is a bounded linear combination of harmonics of
+degrees zero through three. Its time derivative costs $C(n'/n)^b$
+after division. Each symbol change is bounded by a constant times
+\[
+ \int\!|\cos((l-j n'/n)y_1)-\cos(l y_1)|\,J_\sigma(dy),
+ \qquad 0\le j\le3,
+\]
+which tends to zero uniformly by the same domination. The jump
+formula for the product now bounds the absolute integrated expected
+cross term by the displayed error plus $C/B_n$ from the endpoints.
+The diagonal terms contribute at most $C/N$ to \eqref{L2}. Hence
+we may choose $N$, then $L$, then a geometric frequency ratio
+$D>4L^2$ sufficiently large and a sufficiently high initial
+frequency, all independent of the particular drive. Larger initial
+frequencies work as well.
+
+\para{Identifying the three coordinates}
+Let $z_j=\langle\zeta_n^j\rangle$ for $j=0,1,2,3$, and
+$Z_l=z_l-\rho(z_{l+1}+z_{l-1})/2$. These moments lie in the compact
+convex hull of $(1,\zeta,\zeta^2,\zeta^3)$ on the unit circle.
+With $r_n=n^{b-\sigma}$, the following are the limiting equations
+for small averages of both $H_{n,l}$ when all the $r_n$ are close
+to the indicated value:
+\[
+\begin{array}{ccl}
+ 0 &:& Z_1=Z_2=0,\\
+ \infty &:& z_1=z_2=0,\\
+ 1 &:& i l z_l=A l^\sigma Z_l,\quad l=1,2 .
+\end{array}
+\]
+These follow directly by dividing numerator and denominator by
+$n^\sigma$. In the first and third systems $z_1=0$ would force
+$z_2=-1$. A representing measure would then be supported on
+$\{i,-i\}$, so $z_3=-z_1=0$, contradicting the second equation.
+In the first system recover $\rho$ as $2z_1/(1+z_2)$ and in the
+third recover $A$ as $i z_1/Z_1$. All denominators here are bounded
+away from zero in their respective systems, uniformly by compactness.
+
+A smooth switch in $[0,1]$ of $|z_1|^2$ returns one near the first
+system and zero near the second. A separate readout estimates $\rho$
+near the first system. Given an accurate $\rho$ estimate, the third
+system gives an accurate $A$ estimate. Use real parts of the ratios
+and smooth cutoffs away from their valid denominator ranges. By
+compactness, errors are arbitrarily small when the averages have
+sufficiently small moduli and all $r_n$ are sufficiently close to
+the specified values. For each batch the time-integrated probability
+of failure of the average bounds can be made arbitrarily small
+by \eqref{L2} and Chebyshev's inequality.
+
+\para{Covering the resonant drives}
+Fix errors for $A,\rho,\sigma$ sufficient
+to recover $\theta$ within $\delta$ by
+$\lambda=A(1-\rho)/C_\sigma$, $\Lambda=A(1+\rho)/C_\sigma$,
+allowing for the $\rho$ error in the $A$ readout.
+Use smooth extensions of the final formulas from a neighborhood
+of the compact parameter ranges. Choose $\eta>0$ so
+$|\log r_n|<\eta$ suffices for the third system with the chosen
+average tolerances. Fix the batch parameters above for integrated
+failure probability less than $\eps/10$ per resonant batch
+(including both harmonics). Use consecutive disjoint batches of
+length $N$ along a geometric sequence, above all necessary starting
+frequencies. If $n_j$ is the last frequency of batch $j$, it is
+enough that
+\[
+ |\sigma-b_j|<h_j=\eta/\log n_j .
+\]
+Although $h_j$ decrease, $\sum_j h_j=\infty$. Cover $[m,M]$ with
+finitely many closed intervals of radii $h_j/2$ by placing them
+end to end starting at $m$ and taking centers as the drives.
+Start high enough to keep these drives in $[m/2,3]$.
+Enlarge these intervals by a sufficiently small common positive
+amount twice, retaining multiplicity at most two and staying inside
+the required open intervals. This is possible by finiteness and
+the positive lengths. Use smooth nonnegative weights subordinate to
+the first enlargements, summing to one near $[m,M]$.
+If the order estimate is sufficiently accurate, every weight
+active at that estimate has the true $\sigma$ in its second
+enlargement. Thus for each fixed tuple only two predetermined
+batches at most need satisfy their average bounds. Use the weighted
+sum of the $A$ readouts.
+
+\para{Obtaining that order accuracy}
+Now put further bands below all previous bands. One batch driven
+at $m/2$ gives the first system uniformly to the required precision
+by taking the frequencies sufficiently high. This supplies $\rho$.
+To estimate $\sigma$, take equal subintervals of $[m,M]$ of fine
+mesh $\Delta$ and use their midpoints as drives, one batch each.
+For $m=M$ use this known value directly. With all average bounds
+satisfied, the switches return $\ind_{\{b<\sigma\}}$ whenever
+$|b-\sigma|\ge\Delta$ by taking the initial frequency sufficiently
+large. Thus $m$ plus $\Delta$ times the sum of the switches has
+error at most $4\Delta$. The mesh can be fixed after the resonant
+cover, small enough for both the accuracy and the enlargement margin.
+Make the total integrated failure probability for this finite
+additional list less than $\eps/4$ by a union bound. Together
+these smooth functions give \eqref{risk} with room to spare.
+
+Finally for bounded starts one may multiply the specifications by a
+smooth phase cutoff on a very large ball. Couple the two processes
+with identical other bands and drivers until exit from this ball.
+By the excursion estimate and $X_t=X_0+\int_0^t V_l\,dl$, the
+additional integrated error is arbitrarily small uniformly.
+\end{proof}
+
+\section{Putting experiments on disjoint annuli}
+
+\begin{lemma}\label{layer}
+Let $B$ be a compact subset of the bad tuples, $b>0$, $\eps>0$,
+and $p$ a smooth compact annular pattern vanishing on $|w|\le r_0$,
+$0<r_0<1$. There is a smooth compact annular pattern $p'$ obtained
+by adding to $p$ only inside $0<|w|<r_0$, and a finite list of
+time-position tests such that
+$\min_g{\cal E}_\theta(p',b,g)<\eps$ for every $\theta\in B$.
+\end{lemma}
+\begin{proof}
+Take $B$ nonempty. It avoids equal bounds. Prepare eight layers
+in order. Given $r_{j-1}$ choose $\eta_j>0$ so
+$C_{B,r_{j-1}}\sqrt{2\eta_j}<\eps$ in Lemma~\ref{coarse}.
+By that lemma and continuity, there is a finite relatively open
+cover of $B$ by sets with assigned smooth compact annular patterns
+supported in $|w|<r_{j-1}$ and tests with loss less than $\eta_j$
+throughout the corresponding set. Choose $r_j>0$ below all their
+inner radii and less than $r_{j-1}/2$. By \eqref{stab} choose it
+so small, and then a number $\tau_j>0$ so small, that the loss
+changes by less than $\eta_j$ for any such pattern and test under
+the following perturbation. Below $r_j$ all changes are allowed,
+and on $|w|\ge r_j$ the integrated mismatch probability under the
+perturbed law must be below $\tau_j$ for each start.
+Use velocity cutoffs before choosing the two numbers.
+This completes the recursive preparation.
+
+Only now take closed cubes of a common grid of $\R^3$ meeting $B$,
+with diameter below the Lebesgue numbers of all eight covers.
+Color them by their three index parities, assigning colors to layers.
+In each color the cubes have positive separation. For each cube
+select a candidate from its layer whose open set contains the
+intersection with $B$. Take a smooth weight in $[0,1]$ equal to
+one on a closed $\delta$-neighborhood of the cube and supported
+on its $2\delta$-neighborhood, with $\delta>0$ small enough for
+disjoint supports within each color.
+
+Apply Lemma~\ref{sense} on $B$ below $r_8$, with this $\delta$
+and integrated error smaller than all $\tau_j$, using compact
+phase support for the two starts. Add to $p$ those specifications
+and the sum of the selected patterns times their weights evaluated
+at $\widehat\theta(t,v_1)$. This is smooth and in $[0,1]$ by the
+radial separation between layers and disjointness within colors.
+
+For $\theta\in B$ choose a cube containing it, say of color $j$.
+Temporarily reset $|w|\ge r_{j-1}$ to baseline in the assembled rule.
+The detector still works under this changed law. On $|w|\ge r_j$
+this rule agrees with the selected candidate whenever the estimate
+is within $\delta$ of $\theta$. Thus the loss for its test is less
+than $2\eta_j$ by the perturbation guarantee. Restoring the larger
+marks gives loss less than $\eps$ by Lemma~\ref{coarse}.
+\end{proof}
+
+\section{A limit with unique forward laws}
+
+\begin{proof}[Proof of Theorem~\ref{fixed}]
+Take nested compact blocks
+$H_j=\{1/(j+1)\le\sigma\le2-1/(j+1),\
+1/(j+1)\le\lambda\le\Lambda\le j+1\}$, $j\ge1$,
+and their compact bad parts $B_j$. Starting with the zero pattern
+and cutoff $1/2$, at stage $j$ use Lemma~\ref{layer} for $B_j$
+first with $b=1$ and then with $b=1/j$, with loss below
+$\eps_j=2^{-j}$. Between applications leave so small a cutoff
+that all subsequent annular additions change each first-list loss
+by less than $\eps_j$ on $H_j$, using \eqref{stab}. Denote the
+result after both applications by $p_j$. Omit empty requirements.
+
+For either separation the full phase laws at time one for $p_j$
+then have common mass below $2\eps_j$ on $B_j$, since the subsequent
+observation is a common Markov transition. Choose finite lists of
+smooth compact phase tests in $[0,1]$ witnessing differences
+(first minus second) greater than $1-2\eps_j$ there. This uses
+regularity of finite measures and a finite subcover by continuity.
+
+Fix also a countable dense family in $C_0(\R^{2d})$ of smooth
+compactly supported functions. Choose the cutoff after stage $j$
+below $2^{-j}$ and below the inner radius of $p_j$. Impose the
+following two requirements for arbitrary changes below the cutoff.
+\begin{enumerate}
+\item For annular continuations both finite lists of time-position
+losses change by at most $\eps_j$ on $H_j$.
+\item For the backward payoffs $u$ of $p_j$ with terminal tests
+from the two phase lists at time one, or the first $j$ dense tests
+at any $T\le2$, all with zero running test, require
+\[
+ \|(L_\theta^{a'}-L_\theta^{p_j})u\|_\infty\le\eps_j
+\]
+for every continuation $a'$ and $\theta\in H_j$.
+\end{enumerate}
+Both follow from the backward bounds. Continue recursively, always
+preserving the preceding cutoff. The resulting pointwise limit $a$
+is smooth away from $w=0$ by local stabilization.
+
+For fixed tuple and launch, the phase laws of $p_j$ converge
+uniformly in time against each dense test. Indeed for all sufficiently
+large $j$ comparison with any later prefix costs at most $2\eps_j$
+by the second requirement and the jump formula. Uniform tightness
+follows from the excursion bound. Hence the limit at each time is
+a probability and the curve is narrowly continuous, by uniform
+convergence on $C_0$ and narrow continuity for the annular rules.
+For smooth compact tests $f$, $L_\theta^{p_j} f$ converges uniformly
+to the bounded continuous $L_\theta^a f$ by the quadratic bound
+and dominated convergence. Passing in the integrated identities
+gives \eqref{forward}.
+
+Every solution of \eqref{forward} admits the above backward payoffs
+as tests. First multiply by $\chi(z/R)$, with $\chi$ smooth and
+compactly supported, one near zero. Approximate on compact sets
+through first time and second phase derivatives by smoothing, using
+one-sided approximation at time boundaries. For example, contract
+the time interval slightly into its interior before smoothing.
+For payoffs up to $T<2$ one may use the identity first up to times
+strictly below $T$ and pass by continuity. As $R\to\infty$ the
+additional transport term is bounded uniformly because
+$|v|/R$ is bounded on the cutoff derivative support, and it vanishes
+pointwise. The uniform second derivative and supremum bounds for
+the products dominate the paired integrals. Thus dominated convergence
+applies. Comparing any solution to $p_j$ on the first $j$ dense
+tests now costs at most $2\eps_j$, proving uniqueness.
+
+For a bad tuple, the unit-separation losses for the limit have
+infimum zero by the first requirement and weak convergence of
+the observations (integrate bounded continuous tests in time).
+The phase lists and the second requirement give the same conclusion
+at time one for full phase laws. This proves both singularities.
+At good tuples the positive uniform overlap bounds pass to the
+limit by testing against continuous functions with values in $[0,1]$.
+
+Finally for a bad tuple and all sufficiently large $j$ choose the
+backward payoff for the phase test witnessing the gap at separation
+$1/j$ for $p_j$. The function $f_j(t,x,v)=u(1-t,-x,v)$ takes values
+in $[0,1]$, has the asserted gap up to $2\eps_j$ at time one, and
+solves the equation for the fixed reflected pattern with residual
+at most $\eps_j$ by the second requirement. Indeed the reflected
+transport derivative is $-(\Tf u)(1-t,-x,v)$. Move the times slightly
+inside by continuity, losing at most $\eps_j$, and fill the finitely
+many initial indices by zero solutions. Any positive uniform
+exponent is contradicted. For a good tuple the restricted estimate
+is immediate.
+\end{proof}
+
+\para{Remaining order question}
+For fixed bounds the conjecture is precisely that singularity of
+these two observation measures at two orders implies their
+singularity at every intermediate order. The construction makes
+the coefficient pattern independent of order. It gives no
+interpolation inequality for its forward solutions.
+
+\para{Repository dependencies}
+[O] is \texttt{overlap.tex} in the 13 December characterization
+directory, Git blob \texttt{bff14ffdcaf62b8cfa62d87f78c7cace50dd566c}.
+[T] is \texttt{thresholds.tex} in the 13 December thresholds
+directory, Git blob \texttt{50b7746bb5cd83f07008a261c2822928fb35a93c}.
+\clearpage
+\pdfbookmark[1]{I. Prescribing the orders}{PartI}
+\setcounter{section}{0}\setcounter{theorem}{0}\setcounter{equation}{0}
+\renewcommand{\theHtheorem}{I.\arabic{theorem}}
+\renewcommand{\theHsection}{I.\arabic{section}}
+\renewcommand{\theHequation}{I.\arabic{equation}}
+\fancyhead[R]{\small\color{ink}I · Prescribing the orders}\phantomsection\label{partI}
+\begin{center}
+{\LARGE\bfseries\color{ink}Prescribing the orders of failure}\\[5pt]
+{\large A realization theorem for individual kinetic coefficients}\\[5pt]
+{\small 13 December 2026}
+\end{center}
+
+\begin{abstract}
+For a fixed jump pattern we can prescribe the exceptional set to be
+any relative $G_\delta$ subset of the bad parameters for the full
+class. On that set bounded solutions with tiny sources have nearly
+unit gaps at vanishing distances. Off it, even the individual
+estimate holds. The same set is the singularity locus of two
+forward probability laws. This classifies such singularity loci
+under smoothness away from zero and uniqueness of the forward laws.
+It rules out an interpolation principle for arbitrary fixed patterns.
+The connectedness question for the full class is different.
+\end{abstract}
+
+\section{What can be prescribed}
+
+Use the notation, definitions and proof of [F], \emph{One
+coefficient pattern for all orders and contrasts}. Fix $d\ge1$,
+write $\theta=(\sigma,\lambda,\Lambda)$, $0<\sigma=2s<2$,
+$0<\lambda\le\Lambda$, and give this parameter space $\Theta$
+its relative topology. Let $\mathcal B\subset\Theta$ be the bad
+set for the original estimate. For a pattern $a(t,x,v,w)\in[0,1]$
+even in $w$ on $0\le t\le2$, the forward multiplier is
+$\lambda+(\Lambda-\lambda)a$. For the original PDE use the
+reflection $a(1-t,-x,v,w)$. As in [F], let $\mu^0_t,\mu^1_t$ be
+the two phase laws from $(0,0),(e_1,0)$ and $\xi^0,\xi^1$ the
+corresponding joint observations of time and position over $[1,2]$.
+
+\begin{theorem}\label{inv}
+For any $G_\delta$ set $S\subset\Theta$ with $S\subset\mathcal B$
+there exists a pattern $a$, smooth off $w=0$ and zero for $|w|>1$,
+with unique forward probability solutions as in [F], such that
+simultaneously for all $\theta$,
+\begin{align*}
+ \theta\in S
+ &\quad\Longleftrightarrow\quad\mu^0_1\perp\mu^1_1
+ \quad\Longleftrightarrow\quad \xi^0\perp\xi^1\\
+ &\quad\Longleftrightarrow\quad
+ \text{the estimate fails for the single reflected multiplier}.
+\end{align*}
+In the last condition one tests all classical solutions for that
+coefficient with a common exponent and constant at the fixed tuple.
+On $S$ the witnesses have values in $[0,1]$, uniformly vanishing
+sources and gaps tending to one at arbitrarily close points of the core.
+\end{theorem}
+
+Conversely, either singularity locus of any such smooth-off-zero
+pattern with unique forward probability solutions is a relative
+$G_\delta$ subset of $\mathcal B$. We prove this last claim in
+\S\ref{necess}. We do not need a converse on the descriptive
+complexity of arbitrary individual PDE failure sets.
+
+\section{Localized selection}
+
+Use a nested compact exhaustion of $\Theta$ away from equal bounds,
+for instance
+\[
+ H_j=\{1/(j+1)\le\sigma\le2-1/(j+1),\
+ \lambda\ge 1/(j+1),\ \lambda+1/(j+1)\le\Lambda\le j+1\}.
+\]
+Every strictly unequal tuple eventually belongs to all $H_j$.
+In that open space there are compact sets $B_j\subset\mathcal B$
+and open neighborhoods $U_j\supset B_j$ such that
+\begin{enumerate}
+\item every point of $S$ belongs to infinitely many $B_j$,
+\item every point outside $S$ belongs to only finitely many $U_j$.
+\end{enumerate}
+Indeed write $S$ as the intersection of decreasing open sets $V_n$
+in that space. For each $n$ exhaust $V_n$ by compact sets
+$K_i\subset\operatorname{int} K_{i+1}$ with interiors covering
+$V_n$, taking $K_i=\varnothing$ for $i\le0$.
+For $i\ge1$ use the pairs
+\[
+ \left(\mathcal B\cap(K_i\setminus\operatorname{int}K_{i-1}),
+ \quad\operatorname{int}K_{i+1}\setminus K_{i-2}\right).
+\]
+The first entries are compact by [T]. For each $n$ the open
+entries contain any given point only finitely often and only
+within $V_n$. Enumerate all pairs $(n,i)$ once in any order.
+Empty first entries need no action.
+
+\para{Modification of [F], Lemma 4}
+At stage $j$ take $B_j$ as the compact target. Keep the prefix
+and use the eight layers in that lemma, but require all weights,
+as functions of the estimated tuple, to have supports a fixed
+positive distance from the complement of $U_j$. This is possible
+by shrinking the common grid and the neighborhood widths after
+all eight covers have been chosen. Use the detector on
+$H_j\cup B_j$ with requested precision smaller than that distance
+and than the margin required in [F]. We will require the following
+two additional properties.
+
+First, the detector part of the pattern has values at most $2^{-j}$.
+Indeed apply [F], Lemma 3 to
+\[
+ (\sigma,\lambda,\Lambda')=
+ (\sigma,\lambda,\lambda+2^{-j}(\Lambda-\lambda)).
+\]
+Multiply the specified normalized pattern there by $2^{-j}$ and
+invert this linear parameter change in the estimator, asking for
+sufficiently fine precision. This use of Lemma 3 is local to its
+specified bands. In its proof all bounds on the remaining marks
+are valid with the original $\Lambda$ as upper bound, by increasing
+the uniform constants. The plateau calculation uses $\Lambda'$
+exactly. The smaller positive contrast is bounded away from zero
+on the compact set for each individual stage.
+
+Second, denote by $p_j$ the complete prefix through stage $j$.
+Call the eight weighted layers of this stage $A_j$ and its detector
+$D_j$, so $p_j=\sum_{i\le j}(A_i+D_i)$. The radial supports are
+disjoint between these summands. Fix $\nu_j\ge1$ bounding
+\[
+ 2(\Lambda-\lambda)\int_{\text{eight radial layers}} J_\sigma(dw)
+       \quad(\theta\in H_j).
+\]
+This is finite and chosen before the detector is built. Let $E_j$
+be the event that the current estimate lies in the union of the
+supports of the weights. If no action is needed take $E_j$ empty,
+$\nu_j=1$. For any $\theta\in H_j\setminus U_j$ arrange
+\begin{equation}\label{small}
+ \E\int_{\tau}^{2}\ind_{E_j(t,Z_{t-})}\,dt
+     \le 4^{-j}/\nu_j^2
+\end{equation}
+from every deterministic launch at time $\tau\in[0,2]$ with
+phase norm at most four, for any annular law respecting just
+the detector bands of this stage with the original bounds.
+Indeed $E_j$ requires an estimation error larger than the requested
+precision. The proof of [F], Lemma 3 applies on every interval
+$[\tau,2]$ with unchanged bounds since the integrated product
+identity still costs only the two endpoints and length at most
+two. Take the smaller of the accuracy budgets for \eqref{small}
+and the original gluing argument, using the large phase cutoff for
+all these starts. Outside $E_j$ the weighted layers vanish.
+Crucially \eqref{small} holds under a rule with the weighted
+layers entirely deleted.
+
+\para{Choice of prefixes}
+At each stage use two applications of this modified lemma
+with $b=1$ and $b=1/j$, each with loss below $2^{-j}$ on $B_j$.
+As in [F], use
+a sufficiently small cutoff between them to retain the first
+loss within $2^{-j}$. In the notation above $A_j,D_j$ now mean the sums for that
+stage. Use separate $\nu_{j,l}$ and $E_{j,l}$ satisfying
+\eqref{small} for $l=1,2$, one for each application, since
+the second list of radial ranges is chosen later.
+
+After the stage impose exactly the two cutoff requirements in
+the last section of [F] on a nested exhaustion of the entire
+parameter space including equal bounds, enlarged to contain $B_j$
+at each stage. This uses $B_j$ only for the choices of observation
+tests, not for the dense-test comparisons. Thus the stabilized
+limit $a$ has unique forward solutions at every tuple, the prefix
+laws converge weakly at all times, and the conclusions on $S$
+hold along the infinite subsequence with $\theta\in B_j$.
+In particular the small-separation solutions are obtained from the
+terminal phase tests of those stages with residual at most $2^{-j}$.
+
+\section{An estimate off the prescribed set}
+
+Fix a tuple outside $S$ with unequal bounds. The equal case is
+automatic from [O] and [T]. Choose $j_0$ so large that for $j\ge j_0$
+\[
+ \theta\in H_j\setminus U_j,\qquad
+ (\Lambda-\lambda)2^{-j}\le\lambda .
+\]
+For any finite prefix ending at stage $J$ define the comparison
+pattern $d_J=\sum_{j_0\le j\le J}D_j$. Its multiplier lies in
+$[\lambda,2\lambda]$, a good class by [L] (even its linear test
+suffices). For the finitely many earlier stages the integral of
+the absolute multiplier change against $J_\sigma$ is bounded
+by a constant $C_*$, depending on the tuple and the pattern.
+For later stages the corresponding bound for twice this integral is
+\[
+       \sum_{j_0\le j\le J}\ \sum_{l=1}^2
+                     \nu_{j,l}\ind_{E_{j,l}} .
+\]
+The comparison process respects all these detector specifications.
+For any time interval of length $h\le1$ from the allowed launches
+the expected integral of this last display under $d_J$ is at most
+\begin{equation}\label{gain}
+ \sum_{j,l}\nu_{j,l}\min(h,4^{-j}/\nu_{j,l}^2)
+ \le 2\sqrt h\sum_{j\ge j_0}2^{-j}.
+\end{equation}
+We used the geometric mean of the two bounds. The constants are
+independent of $J$. No independence of the events is needed.
+
+\para{One short step for the PDE}
+Take any solution for the single reflected $a$ with data norm at
+most one, and write $u(t,x,v)=f(1-t,-x,v)$ for $0\le t<1$.
+Multiply by a smooth phase cutoff between zero and one, equal to
+one on $B_{3/4}^2$ and supported in $B_{7/8}^2$, denoting the
+product by $w$ (here $B_r^2=B_r\times B_r$).
+On $[0,3/4]\times\overline{B_{2/3}^2}$,
+\[
+ |(\Tf+L_\theta^a)w|\le C.
+\]
+Indeed the cutoff costs only marks of size at least $1/12$ there.
+This argument holds almost everywhere by Fubini for exterior
+essential bounds. The left side is continuous by the local
+classical convention of [O], uniform paired small tails, the smooth
+cutoff and continuity away from zero, hence the bound holds
+everywhere. The same uniform tails for this individual solution
+give the bound with $C+1$ and $p_J$ in place of $a$ for all
+sufficiently large $J$, depending on the solution. No control of
+that index will enter.
+
+Start at $(t,z)$ with $0\le t\le1/2$, $z\in B_{1/2}^2$, and
+take $T\in(t,t+1/4]$. Stop the $d_J$ process at $T$ or exit from
+$B_{2/3}^2$, whichever comes first. Apply the jump formula of [O]
+to $w$. Its cutoff extension is bounded by one and is admissible
+by the same local classical convention and the approximation in
+[O] \S2. The generator change up to the stop costs at most
+$2C_*(T-t)$ plus \eqref{gain}, since paired half differences have
+modulus at most two. Removing the stop costs at most twice the
+exit probability, which is $O(T-t)$ by the excursion bound and
+the position equation. Consequently
+\begin{equation}\label{short}
+ |u(t,z)-\E^{d_J}_{t,z} w(T,Z_T)|\le C'\sqrt{T-t}.
+\end{equation}
+The same estimate holds for every finite prefix equation with the
+corresponding $J$, directly with no tail approximation.
+
+\para{Two starts}
+For two such points at Euclidean distance $l>0$ set
+$p=1+\sigma$, $h=l^{\sigma/(2p)}$, $T=\min(t,t')+h$.
+Consider first $l$ sufficiently small so $h\le1/4$ and
+$|t-t'|<h/2$. The two comparison expectations of the common
+terminal test differ by at most
+\[
+ C(l h^{-p/\sigma})^\alpha=C l^{\alpha/2}
+\]
+for some $\alpha>0$ for the good class $[\lambda,2\lambda]$.
+Indeed approximate the continuous compact terminal test uniformly
+by smooth ones bounded by one. The backward payoffs are classical
+by [O] and bounded by one. For $t\le t'$ the map from the original
+unit cylinder to their strip is
+\[
+ (s,y,q)\longmapsto
+ (t+h(1-s),\,x+h(1-s)v-h^{p/\sigma} y,\,v+h^{1/\sigma}q).
+\]
+It gives the target sign and the same bounds. The first point is
+at the top center by continuity. The second has distance at most
+$C l h^{-p/\sigma}$ there, so lies in the core or at its top for
+small $l$. Taking the uniform approximation limit gives the bound.
+Combining with \eqref{short} proves the estimate with exponent
+$\min(\alpha/2,\sigma/(4p))$, using boundedness at larger distances.
+The argument also bounds the entire sequence of finite prefix
+equations uniformly with that exponent.
+
+\para{From comparison to overlap}
+For either prefix launch, give its phase at time $1/4$ a
+uniform positive probability of lying in a fixed sufficiently
+small neighborhood of $(0,0)$. This is [O] \S4 steering on a
+shorter interval. From $e_1$ prescribe background marks near
+$-8e_1,8e_1$ at times near $1/16,3/16$ and from the origin none.
+Exclude other marks above a fixed small cutoff, dominating all
+excess proposals by the full allowed excess there. Conditional
+on those drivers the small-jump martingale stays sufficiently
+small with probability at least $1/2$. The resulting lower bound
+depends on the neighborhood but is uniform in $J$.
+For smooth compact terminal phase tests in $[0,1]$ at time one,
+the backward payoffs for $p_J$ solve the reflected prefix problem
+upon reversing time and space as above. Hence their oscillation
+at time $1/4$ on that neighborhood is at most $1/2$ by the just
+proved uniform bound. Averaging over independent intermediate
+states gives a uniformly positive lower bound for phase common mass
+at time one. The same bound holds for the subsequent time-position
+observation by Markov contraction. Both pass to the weak limits by
+testing continuous functions. This completes Theorem~\ref{inv}.
+
+\section{Necessity for the singularity loci}\label{necess}
+
+For any pattern as in the converse statement, smoothly cut off
+near zero and outside growing phase and mark balls. Each approximation
+is a smooth compact annular pattern. For tuples $\theta_j\to\theta$
+and cutoffs tending to the full domain, the corresponding phase
+laws are tight uniformly in time by the excursion estimate.
+Against a countable dense list of smooth compact tests, they are
+uniformly Lipschitz in time for each test by the jump formula and
+the quadratic bound. Diagonal extraction and tightness give
+a subsequential narrowly continuous limit, with weak convergence
+at every time. For any smooth compactly phase-supported test the
+generators converge locally uniformly by dominated small and large
+tails and continuity in the remaining region. They stay uniformly
+bounded globally. The integrated identity passes to the limit by
+tightness and dominated convergence. Hence the limit is the unique
+law at $\theta$. In particular at fixed tuple the approximations
+converge, and the positive uniform overlaps on good tuples in
+[F] apply. This puts both singularity sets in $\mathcal B$.
+The same convergence gives continuity of both pairs of laws in
+the tuple. Indeed at every $\theta_j$ choose an approximation within
+$1/j$ in a metric for weak convergence of the four probabilities,
+taking cutoffs also tending to the full domain. For the observations
+use integration in time. For either pair the supremum over continuous
+$[0,1]$-valued tests of the difference of integrals is lower
+semicontinuous. Singularity means that this supremum exceeds
+$1-1/n$ for every integer $n\ge2$, as claimed.
+
+\section{Implication for the conjecture}
+
+For example, fix $d\ge1$ and a single large enough $R$ that the
+entire interval $[1/4,11/20]$ is bad at bounds $1,R$ by [A].
+Apply Theorem~\ref{inv} with $S$ consisting of just its two endpoints
+at those bounds, using $\sigma=2s$. For the resulting one pattern
+the estimate fails at the two outer orders and holds at every
+intermediate order. The two forward pairs likewise lose all common
+mass at the endpoints and have positive common mass between them.
+One may even prescribe a countable intersection of open sets within
+that closed interval, for instance all its irrational orders.
+The full class still fails on the entire interval in this example.
+Thus any proof of connectedness for the full class must account for
+the freedom to choose different patterns across orders.
+
+\para{Sources}
+[F] is \texttt{fixed.tex}, Git blob
+\texttt{1a440b1d5b5b031bb5c47538196e085689e5f785}, with [O] and
+[T] as identified there. [L] is \texttt{linear.tex} in the
+13 December entropy directory. [A] is the failure interval from
+\texttt{recovery.tex} and \texttt{forecast.md} in the 13 December
+order2 directory. [A] is used only in this illustration.
+\end{document}

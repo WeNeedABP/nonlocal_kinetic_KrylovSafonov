@@ -1,0 +1,4 @@
+XW-Y on 0 to 2/5 positive coefficients 12 minimum 186154960923477/88134765625000 > 2
+W-X on 2/5 to 1/2 positive coefficients 13 minimum 41460093729/4638671875 > 8
+(X+W)^2-4Y on 2/5 to 1/2 positive coefficients 13 minimum 2295083420759797197849/21517276763916015625 > 106
+All three sign tests passed.

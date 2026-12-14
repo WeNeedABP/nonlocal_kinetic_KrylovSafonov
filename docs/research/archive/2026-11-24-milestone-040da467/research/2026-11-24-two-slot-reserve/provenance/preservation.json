@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "date": "2026-11-24",
+  "archives": [
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-24-before-reserve/README.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "9ff8844355ea1cc2aad0b40e9d92e067d3fa6fa9",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3176,
+      "reason": "Exact preceding published version before the 24 November window"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-24-before-reserve/SUMMARY.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "0179ebafd5cb17dd28ccf889d91c3aa86a8cdc2f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 168058,
+      "reason": "Exact preceding published version before the 24 November window"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-24-before-reserve/checkpoint.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "7dfb94d6c30d4ecfe4e627c6639566a4538f914c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11262,
+      "reason": "Exact preceding published version before the 24 November window"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-24-before-reserve/docs/research/CURRENT_STATE.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "87990dddfd0c5265b83d6be4805678acc7d1ad29",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 196472,
+      "reason": "Exact preceding published version before the 24 November window"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-24-before-reserve/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "93f394088d9a917408e4b515908a31b2d3a21ba7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 111642,
+      "reason": "Exact preceding published version before the 24 November window"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-24-before-reserve/docs/research/APPROACHES.md",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "48ab4c3b2fe5d4d328d58b5757967ed49613b57f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 115004,
+      "reason": "Exact preceding published version before the 24 November window"
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-24-before-reserve/tools/repository_layout.py",
+      "source_commit": "283c0619b5784d87797c70af86496948dce2b792",
+      "git_blob_sha": "1206a73c1cf1e8a9a15314aa8ad2c9a0d8b01adc",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 28001,
+      "reason": "Exact preceding published version before the 24 November window"
+    }
+  ]
+}

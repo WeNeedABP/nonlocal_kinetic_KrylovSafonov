@@ -1,0 +1,138 @@
+[
+  {
+    "p": 0.0025,
+    "k": 66.28908034679972,
+    "weight": 0.01508544084136291,
+    "distance": 1.0,
+    "parallel_cosine": 0.7,
+    "vectors": [
+      [
+        0.091028210151304,
+        0.9958483142309627
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "optimized_sources": [
+      [
+        0.05664490346432046,
+        0.9810487611816642
+      ],
+      [
+        0.0,
+        0.9851387477010218
+      ]
+    ],
+    "optimizer": [
+      {
+        "success": true,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "gradient_max": 1.3877787807814457e-17,
+        "objective": 0.0031298508667994733,
+        "iterations": 1
+      },
+      {
+        "success": true,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "gradient_max": 6.8833827526759706e-15,
+        "objective": 0.9850156053575597,
+        "iterations": 0
+      }
+    ],
+    "V_Q": 0.3769210042944206,
+    "pV_Q": 0.0009423025107360515,
+    "gaussian_current": 0.00017849275392795054,
+    "gaussian_best_row": 0.0007139710157118022,
+    "gaussian_adverse_row": 0.00017849275392795054,
+    "per_source": [
+      {
+        "current": 0.008699194258083827,
+        "best": 0.03479677703233531,
+        "adverse": 0.008699194258083827
+      },
+      {
+        "current": 4.798545532769487e-05,
+        "best": 0.00019194182131077947,
+        "adverse": 4.798545532769487e-05
+      }
+    ],
+    "current_over_pV": 0.1894219233147604,
+    "best_over_pV": 0.7576876932590416,
+    "adverse_over_pV": 0.1894219233147604,
+    "mark_order": 40,
+    "mark_variance_constant": 4.0,
+    "observation_order": 240,
+    "logB_relative_tolerance": 2e-10,
+    "scope": "Numerical static Gaussian diagnostic; no certified bound or native history."
+  },
+  {
+    "p": 0.000625,
+    "k": 174.93793183092444,
+    "weight": 0.005716313149091581,
+    "distance": 1.0,
+    "parallel_cosine": 0.7,
+    "vectors": [
+      [
+        0.05228197762956365,
+        0.9986323621909826
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "optimized_sources": [
+      [
+        0.03253336421348613,
+        0.9929563129627204
+      ],
+      [
+        0.0,
+        0.9943161773609969
+      ]
+    ],
+    "optimizer": [
+      {
+        "success": true,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "gradient_max": 6.938893903907228e-18,
+        "objective": 0.0010324965648342657,
+        "iterations": 1
+      },
+      {
+        "success": true,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "gradient_max": 3.9968028886505635e-15,
+        "objective": 0.9943006411707259,
+        "iterations": 0
+      }
+    ],
+    "V_Q": 0.5015064609148941,
+    "pV_Q": 0.00031344153807180887,
+    "gaussian_current": 3.070561167095277e-05,
+    "gaussian_best_row": 0.00012282244668381108,
+    "gaussian_adverse_row": 3.070561167095277e-05,
+    "per_source": [
+      {
+        "current": 0.004740700615867059,
+        "best": 0.018962802463468237,
+        "adverse": 0.004740700615867059
+      },
+      {
+        "current": 3.627015561310423e-06,
+        "best": 1.4508062245241692e-05,
+        "adverse": 3.627015561310423e-06
+      }
+    ],
+    "current_over_pV": 0.09796280307914446,
+    "best_over_pV": 0.3918512123165778,
+    "adverse_over_pV": 0.09796280307914446,
+    "mark_order": 40,
+    "mark_variance_constant": 4.0,
+    "observation_order": 240,
+    "logB_relative_tolerance": 2e-10,
+    "scope": "Numerical static Gaussian diagnostic; no certified bound or native history."
+  }
+]

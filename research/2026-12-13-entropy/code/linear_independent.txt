@@ -1,0 +1,6 @@
+moment 3/4 checked 16 subintervals and monotone tail
+moment 1 checked 16 subintervals and monotone tail
+region 0 leaves 285 max denominator 16000 squared gap at least 201061277921 / 10^12
+region 1 leaves 642 max denominator 16000 squared gap at least 58604038460 / 10^12
+region 2 leaves 86 max denominator 16000 squared gap at least 24964582875 / 10^12
+region 3 leaves 1316 max denominator 16000 squared gap at least 20543273097 / 10^12

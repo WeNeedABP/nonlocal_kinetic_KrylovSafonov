@@ -1,0 +1,11 @@
+[U] (3) normalized slack on 1100 intervals, floor in 1e-9 units: 1990648
+Closed intervals: 660
+Global lower bounds, floor in 1e-9 units:
+B 1397334873 on 7/10 to 113/160
+Dbar 366629040 on 3999/4000 to 1
+X(Dbar) 583863587 on 7/10 to 113/160
+H(Dbar) 94514282 on 7/10 to 113/160
+Y(Dbar) 551008338 on 7/10 to 113/160
+Y'(Dbar) 487062317 on 7/10 to 113/160
+squared slack 23003614 on 6153/6400 to 984603/1024000
+Certified squared slack > 23/1000 on [7/10,1]

@@ -1,194 +1,172 @@
-# Selected-repair research checkpoint — 23 November 2026
+# Research checkpoint · Order dependence · 13 December 2026
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window
-07:25:45–17:25:45 UTC, 23 November 2026.
-Preceding fully verified publication: ec7d93fdb444ed2d8a2d597f71f5418d5dcb804c.
-This is an intermediate snapshot; research continues within the same deadline.
+**DISPROVED** for the unrestricted question. **OPEN** for the
+single-interval conjecture and the sharp explicit boundary.
+[22-page guide and proofs](research/2026-12-13-shape/proof/paper.pdf) ·
+[Source index](research/2026-12-13-shape/SOURCE_INDEX.md) ·
+[Review record](research/2026-12-13-shape/audits/author_review.md)
 
-Observed start: 2026-11-23 07:25:45 UTC (08:25:45 CET).
-Fixed deadline: 2026-11-23 17:25:45 UTC (18:25:45 CET).
-The explicit PROJECT_WINDOW_BUDGET=10 hours controls over four-hour template
-references. This deadline is fixed across resumptions. Compaction is not
-an execution boundary. Continue while unresolved and tools permit work.
+## Exact setting
 
-## Repository and exact target
+The marked text below is from [launch_message.txt](launch_message.txt),
+Git blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, also preserved
+in [the saved target](docs/research/TARGET.md). Keep the entire receiving
+velocity space, increment symmetry at each sender and the Euclidean
+interior norm. The local classical convention in
+[O §1](research/2026-12-13-characterization/proof/overlap.tex) uses
+individual local first derivative bounds, continuous transport
+derivative and locally uniform paired absolute small-tail convergence.
+Continuous first derivatives in time and space and two in velocity
+suffice. No quantitative derivative bound or kernel regularity is added.
 
-Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
-Main: fb881e69d8a65f99c6d090b5c3767608730d6bb9.
-Main tree: 3d3c58ac63e52405448cb83ee15d9c47f0a429c4.
-Task branch: research/2026-11-23-selected-repair.
-Preceding verified milestone M8: ec7d93fdb444ed2d8a2d597f71f5418d5dcb804c.
-M8 tree: 8810839477c60c1a0dc241a7f2bf1f5e727cc181.
-Authoritative target: launch_message.txt, blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50.
-Readable contract: docs/research/TARGET.md, blob 7cec0ec9965a2ec783f4c80b2af915ee29632f24.
-The complete exact marked target is retained below without alteration.
+At fixed $d,s$, [T](research/2026-12-13-thresholds/proof/thresholds.tex)
+gives validity exactly when $1\le R=\Lambda/\lambda<R_c(d,s)$.
+A finite critical ratio fails. The bad set is compact in order at
+fixed $d,R$, and $R_c$ is lower semicontinuous in $s$. The conjecture
+in the continuation is that this compact set is always empty or an
+interval, equivalently
+$$
+ R_c(d,s_2)\le\max(R_c(d,s_1),R_c(d,s_3))
+ \qquad(0<s_1<s_2<s_3<1).
+$$
 
-## Current mathematical state
+## New results
 
-Snapshot preparation observed at 2026-11-23 15:53:28 UTC.
+Let $b=2s$ and $P_N$ be the infimum of the common mass of the
+two phase laws at time two. The starts are $(0,0),(e_1,0)$.
+Use a single Borel multiplier within bounds and equal to the lower
+bound off $1/N\le |w|\le N$. Let $P=\inf_N P_N$. Use $P_d(s,R)$
+for $P$ with normalized bounds $1,R$. Normalization preserves
+positivity, and the numerical value can change.
 
-The unrestricted target remains OPEN. No completed regularity parameter
-sector is enlarged. The exact original increment-even kernel assumptions,
-full velocity tails, bounded classical solution convention and Euclidean
-Holder conclusion are unchanged.
+* [C](research/2026-12-13-shape/proof/certificate.tex) gives a
+  **finite positive certificate** at every good tuple. The full
+  $P$ is uniformly computable to absolute precision without unknown
+  rate constants, using [finite sign tests](research/2026-12-13-shape/proof/optimal.md)
+  and their [terminal adaptation](research/2026-12-13-shape/proof/limit.md).
+  Its positivity is equivalent to the original estimate by O.
+  Approximating zero is different from certifying it. The structural
+  bound on compact blocks is $0\le P_N-P\le C N^{-\zeta P_N}$,
+  uniformly $O(\log\log N/\log N)$. C §4 gives
+  $R_c(d,s)=1+\lim_j\int_1^{j+1}\min(1,jP_d(s,r))\,dr$,
+  a monotone limit of continuous computable lower bounds.
+* [B](research/2026-12-13-shape/proof/rate.tex) improves this to
+  $P_N\le C/\log N$ at bad parameters. It couples through a common
+  velocity while keeping the positions a controlled distance apart.
+  Both a lower and an upper separation bound are needed to reuse
+  one annulus across scales. The [modulus consequence](research/2026-12-13-shape/proof/modulus.md)
+  gives the original estimate at exponent $\kappa P/(1+b)$ with
+  common $C,\kappa>0$ on compact blocks of good and bad parameters,
+  using this exponent only where $P>0$.
+* [F](research/2026-12-13-shape/proof/fixed.tex) gives one smooth
+  pattern off the jump diagonal independent of all orders and bounds,
+  detecting the full class for both the estimate and singularity of
+  time-position observations. Its forward probability solutions
+  are unique. [The effective version](research/2026-12-13-shape/proof/effective.md)
+  computes a pattern and its weak laws, and on a promised bad input
+  computes classical witnesses with gaps above $1-2^{-i}$ at spatial
+  distance $1/i$ and sources of norm at most $2^{-i}$.
+* [I](research/2026-12-13-shape/proof/inverse.tex) realizes any
+  relative $G_\delta$ subset of the full bad locus as the exceptional
+  set for one pattern, simultaneously for the estimate and the two
+  singularity tests. This is an exact classification of the possible
+  singularity loci under the stated smoothness and forward uniqueness.
+  For example, one individual coefficient can fail only at $1/4,11/20$
+  at fixed sufficiently large contrast. The full class fails throughout
+  that interval. This does **not** disprove the conjecture.
+* [The periodic bit](research/2026-12-13-shape/proof/bit.md) attains
+  optimized terminal variation with one universal Borel observation
+  of the first position coordinate at strict contrast. Arbitrary
+  [prescribed smooth tests](research/2026-12-13-shape/notes/interpolation.md)
+  can be asymptotically optimal at both outer orders and useless
+  at the middle. Independent clocks also fail for general rule replay
+  by the [signed-measure analysis](research/2026-12-13-shape/proof/dual.md).
+  Its defect formula permits independently chosen policies but charges
+  inconsistent conditional actions.
 
-## Established analytic core
+## Explicit regions
 
-BRH37 proves the general-prior finite-p relaxed Gaussian/Fisher reserve,
-including rare and nonbinary sources. Its full-stable lower bound is
+[Joint moments](research/2026-12-13-shape/proof/extra.md) and the
+[sharpened arithmetic](research/2026-12-13-shape/proof/addon.md)
+prove goodness for $s(2R-3)\le26/25$, including equality.
+Together with [the high-order test](research/2026-12-13-endpoint/proof/clean.tex)
+this gives all orders at
+$$
+ R\le \frac{101}{50}+\frac{104}{c_d+\sqrt{c_d^2+62400d}},
+ \qquad c_d=381d-100 .
+$$
+This covers $2.17830,2.09363,2.06787$ for dimensions one to three.
+Keep also the [pairing bound](research/2026-12-13-explicit/proof/pairing.tex)
+$R\le5/6+2/(3s)$ and [moving covariance](research/2026-12-13-endpoint/proof/gramian.md)
+$d(1-s)(57R-20)\le20$.
 
-    int Bcal(Lw)nu_sigma(dw)
-      >=c p^(sigma/2)kappa^(sigma-2)V
-                       -C p^(1+sigma/2)kappa^sigma G_max^p M.
+The [previous paper](research/2026-12-13-order2/proof/paper.pdf)
+gives failure in every dimension for $s<8/(5+\sqrt{89})$ at
+sufficiently large contrast and for $d\ge2$ also at
+$s<(5d-1)/(6d+2)$, uniformly on compact subintervals.
+One fixed finite contrast gives failure throughout $[1/4,11/20]$
+in every dimension. All finite ratios work near one by
+[the four-level test](research/2026-12-13-order2/proof/entropy2.md)
+$d(1-s)\log(\max(32,2d+1))\le1/4000$. The
+[prior checkpoint](docs/research/archive/2026-12-13-before-shape/checkpoint.md)
+records quantitative sufficient contrasts for failure near zero.
 
-The complete exact proof and two independent audits are in the source
-index. This remains the principal unconditional general analytic theorem.
-The original powered-cap actual law VSL retains full curvature and convex
-chain birth. NPR/NEL fix the legal native stage order and initial layer.
-NPP/NBO/NWC/GCT/MDI/ACT prove the polynomial price, bounded obstacle,
-all-order weighted physical contact and exact material/source transfer.
-Those results do not give the sign of the selected rough current.
+## What is missing
 
-The own-output posterior row can now be made exactly source feasible
-by honest reference mixing. BPR keeps signed material capacity and
-mixed slack; its reference debit is uniformly bounded at a fixed native
-stage. CTP proves price-weighted concentration at the actual contact
-phase F=z-(2-p)Sigma grad log v, not at the sender. ECR and PEC prove
-full native cost-gap and noise moments under the old Euler and actual
-price joints. PTO identifies the exact output/base-source margins and
-pays the pooled native action there. The source commutator and raw
-shadow multiplier remain explicit. The four reconstructed BPR/CTP/ECR/PEC
-versions received a fresh independent review after executor loss.
+For $P_d(s_1,R)=P_d(s_3,R)=0$ and $s_1<s_2<s_3$, B proves
+$$
+ P_d(s_2,R')\log(R'/R)\le C\min\{s_2-s_1,s_3-s_2\}
+ \qquad (R<R'\le R_{\max})
+$$
+on compact order and contrast ranges. Its one-sided form gives
+a lower bound for $\log R_c$ by explicit cones, with exact
+supremum after clipping. The right side stays positive at fixed
+separation. Prove the left side vanishes for every $R'>R$ or
+exhibit a positive example. Take ceilings strictly above $R$.
+By openness at a good middle parameter this is equivalent to the
+interval conjecture. Equivalently determine whether C §5's
+weighted limit is zero. No computable complexity bound for the
+finite sign search, stopping test for exact zero, or sharp
+formula for the largest all-contrasts interval is claimed.
 
-## New quadratic-envelope route
+**Next executable experiment.** Use the raw Poisson variables of
+dual.md §1 to drive two shadow trajectories with optimal outer
+feedback from optimal.md §1, using separate histories per label.
+On the middle trajectory test a choice of which shadow controls each
+mark as a function of its rank and remaining flight time.
+Compute the projected discrepancy in dual.md (3) before taking
+the annulus limit. To certify failure it suffices that both the
+observed overlap and the integrated conditional-action defect tend
+to zero. In particular a pathwise near-match of trajectories alone
+does not justify the change of order. An alternative is to strengthen
+B's one-step bound to a transfer across a whole interval at fixed
+contrast slack, with a cost summable over scales.
 
-QSE/QSL introduce a genuinely new actual law. For v=u^alpha, m=2/p,
-k>=1 and c=(k+1)/k, the same-prior optimized source is
+## Execution and audit
 
-    Q_k(v)=c inf_s>=0 {N_p(s)+k int(v-s)^2dmu},
-    N_p(s)=int P^(1-p)[K(s^m mu)]^p,
-    s+(B/k)s^(m-1)=v.
+The [packet](research/2026-12-13-shape/audit_packet.md) and
+[review map](research/2026-12-13-shape/audits/author_review.md)
+identify written AI checks and computational reproduction. These
+do not constitute machine proof or external peer review.
 
-The canonical optimum is unique; its actual-law construction, weak-prior
-continuity, zero-slot continuation and coarse positive cohort band are
-proved. Its effective material price is bounded:
-pi_eff=2c k(v-s)<=2(k+1)v, with integral at most 2M per slot.
-The full physical completion is exactly
-c P_power,s+c k[Delta(v-s)]^2; the original covariance term occurs once.
+The original AUTO window began 11 December 2026 at 22:19:42 UTC
+with fixed deadline 12 December at 08:19:42 UTC. It closed early
+with the unrestricted disproof. The present interactive continuation
+began 13 December at 20:44:49 UTC (21:44:49 CET). It does not
+renew the prior window. At 21:35:18 UTC (50 min 29 s into this
+continuation), the four manuscript bodies matched the combined
+guide, all seventeen written reviews were available and all three
+arithmetic programs had reproduced. This is the reviewed mathematical
+handoff for the remaining interval problem. Repository checks and
+publication follow.
 
-Let g0=(1-p)J+pC-s^2 and D=pi_s/2-s. The exact nonnegative gap is
+Parent [f49bc1a](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/f49bc1adb8adac824e5021961ed22b3716dbc060),
+branch `research/2026-12-11-kinetic-continuation`. Use the verified
+GitHub tree overlay, with the [preservation map](research/2026-12-13-shape/provenance/preservation.json)
+for all replaced paths. The commit containing this record identifies
+the publication. The local working folder is not a target Git checkout.
 
-    g=Psi-v^2=c g0+D^2/k,     int g=Q_k-int v^2.
-
-A coefficient typo in the original QRR R1 was corrected and the exact
-old version preserved. The corrected receiving regularization gives
-
-    P_Q>=-2g-(k+1)|Delta v|^2.
-
-The native energy term has an actual QSL history budget. The gap term
-has no small-mark factor and therefore is not by itself a stable-current
-estimate. QER/QGK give uniform growing-k relative Euler entropy, full
-noise second moments and an implicit-source gradient estimate; their
-gray debit is proportional to k times the original native gray defect.
-
-MTC gives weighted contact O(p log(e k)) without native polynomial
-support and an exact source/output/base-source triple. Its output and
-base-source margins are at most 2 times the original Gaussian/base law;
-the sending price is at most 2(k+1)v. Both native action ends can be
-paid on the actual history, with the displayed k factor. Its raw
-comparison still contains the unbounded shadow-price feasibility debit.
-
-QPD proves that the TWO optimized squared slots omit at most
-2G+4M/(k+1) of the actual prior. This yields finite value and bounded-row
-comparisons, not an unbounded current/Fisher transfer. QGK also bounds
-the true receiver overshoot by C p M(1+log k) at every mark, but this
-requires a separate small-mark factor before stable integration.
-
-## Most promising remaining bridge
-
-The candidate is an enhanced reserve for the complete TWO-slot QSL
-current, using the literal positive receiving penalty and allowing an
-honest k times native-energy debit. A sufficient form is
-
-    P_Q(full stable)+C0 k E_native
-      >=a0 (p k)^(sigma/2)kappa^(sigma-2)V_Q
-                                     -C1 p kappa^sigma M.
-
-Uniformity in the native stage, k, all original priors and every physical
-tail is an UNPROVED premise, not an established theorem. QPW proves that
-if this full estimate holds, k=p^(-a), H=p^(-b) can satisfy
-0<a<b<1-sigma/2+a sigma/2. Then k/H and the normalized adverse integral
-vanish, with the observer covariance on the pk scale. The old
-fixed-stage contact estimates cannot justify this uniform premise.
-
-The local regularized receiver Hessian identifies the response ratio
-chi=B s^(m-2)=k(v/s-1): the useful penalty is K/chi, and chi is
-unbounded. Low response is tractable; the chi comparable to or above k
-sector needs a two-slot incoming credit. Discarding the complementary
-color can create a false obstruction. New rigorous static rare/common
-calibrations and converged numerical probes support a positive
-complementary penalty, including at the smaller Gaussian scale.
-Those new calibrations retain their exact static scope and their
-version-specific review status; they are not native histories or a
-general proof.
-
-The next executable action is a multiscale allocation of this exact
-two-slot receiver credit, controlling high response with the original
-source/output/base-source triple. Keep the native gray term, source J,
-actual raw selector, true receiving remainders and full tails.
-
-## Next executable actions
-
-1. Prove or sharply delimit the proposed full two-slot enhanced reserve.
-   Split by chi/k only with the actual Euler weight. A small unweighted
-   base defect does not control a large Fisher/current weight.
-2. Retain the opposite native slot when testing rare-sheet mechanisms.
-   Extract its literal quadratic receiving penalty at the relevant marks;
-   the full stable tails remain. Static probes are not native histories.
-3. Pay the exact raw shadow-multiplier feasibility debit or find a
-   genuinely source-feasible comparison under the same QSL selector.
-   Bounded material price does not bound that multiplier.
-4. Keep the literal deterministic covariance copy once. If combining
-   transferred-current identities with receiver resources, specify a
-   convex allocation and do not double spend either term.
-5. Audit a complete candidate, including uniform parameter order, before
-   claiming a new regularity sector or invoking the contradiction closure.
-
-## Execution and preservation
-
-The local execution environment became unavailable at 15:34:52 UTC,
-reporting "No usable execution environment is available." This did NOT
-end research: the clock, GitHub connector, JavaScript orchestration and
-collaborating analysts remain operational. No idle wait is counted as
-research, and no background continuation after a final response is claimed.
-
-M8 was pushed at 14:46:16 UTC. Its complete 11,863-file published inventory,
-eight preservation checks, eleven layout tests and eighteen ancestry
-comparisons passed. Every remote leaf matched the candidate.
-Those executor tests are historical; they were not rerun after its loss.
-
-This intermediate milestone attaches exact recovered proof/audit blobs and
-clearly labeled reconstructed proofs to a new Git tree based on M8.
-The central QSE/QSL/QER/QPW/MTC/PCM/PTO proofs were recovered with matching
-Git hashes. Several earlier unpublished local source/audit texts are no
-longer accessible; their known hashes and replacement proofs are recorded
-honestly in provenance/executor_loss_recovery.json. They are not presented
-as exact-byte recoveries. Fresh reviews govern reconstructed versions.
-
-Every changed published navigation/source file is preserved under
-docs/research/archive/2026-11-23-selected-repair-milestone-ec7d93fd/.
-The preservation manifest records source commit, mode, type and exact SHA.
-The complete previous inventory is retained without deletions.
-Pure JavaScript Git object hashing was validated against known vectors
-and the complete M8 tree before preparing this snapshot. Publication
-uses a nonforce expected-head update. Its subsequent remote-verification
-receipt will identify the new commit; this text does not claim an
-unperformed executor test or an already completed new push.
-
-The containing Git commit identifies this exact snapshot. The fixed
-deadline remains 17:25:45 UTC. Research remains active.
-
-## Exact authoritative target
+## Exact target
 
 <TARGET_PROBLEM_BEGIN>
 

@@ -1,58 +1,50 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** This is the concise overview. The complete
-authoritative problem is [TARGET.md](docs/research/TARGET.md), preserved from
-[launch_message.txt](launch_message.txt). It asks for uniform positive
-Euclidean interior Holder regularity for every stated measurable,
-increment-even, stable-comparable kinetic kernel, or a refutation at one
-fixed structural tuple. Full velocity tails remain part of the target.
+**13 December 2026 · Finite certificates and order dependence**  
+[Guide and four proofs](research/2026-12-13-shape/proof/paper.pdf) ·
+[Checkpoint](checkpoint.md) · [Source index](research/2026-12-13-shape/SOURCE_INDEX.md)
 
-The active ten-hour window is **07:25:45–17:25:45 UTC, 23 November 2026**.
-Task branch: `research/2026-11-23-selected-repair`.
-Preceding verified publication: `ec7d93fdb444ed2d8a2d597f71f5418d5dcb804c`.
+The [exact problem](docs/research/TARGET.md) asks for a uniform interior
+Euclidean Hölder estimate for bounded classical solutions with measurable
+kernels even in the velocity increment. The general assertion is false.
+For fixed $d,s$ the [threshold theorem](research/2026-12-13-thresholds/proof/thresholds.tex)
+gives validity exactly at $1\le R=\Lambda/\lambda<R_c(d,s)$.
 
-## Research map
+## Computing the criterion
 
-- [Current state](docs/research/CURRENT_STATE.md) and [open obligations](docs/research/OPEN_PROBLEMS.md).
-- [Checkpoint](checkpoint.md), with the complete exact target and fixed clock.
-- [Current window](research/2026-11-23-selected-repair/README.md) and [exact proof/audit index](research/2026-11-23-selected-repair/SOURCE_INDEX.md).
-- [Summary index](SUMMARY.md) for inherited results, failed routes and recoveries.
+Let $P_d(s,R)$ be the infimum of terminal phase common mass in
+[O](research/2026-12-13-characterization/proof/overlap.tex) at bounds $1,R$.
+Start at rest at $0,e_1$, observe at time two and use one common rule.
+Goodness is equivalent to $P_d>0$. [Part C](research/2026-12-13-shape/proof/certificate.tex)
+gives a finite certificate at every good tuple and computes $P_d$ to
+arbitrary absolute accuracy. Exact zero may remain undecided.
+The increasing computable lower bounds
+$1+\int_1^{j+1}\min(1,jP_d(s,r))\,dr$ tend to $R_c$.
+[Part B](research/2026-12-13-shape/proof/rate.tex) bounds the annular
+overlap on $[1/N,N]$ by $C/\log N$ at failure.
 
-## Strongest supported results
+## Explicit bounds
 
-**BRH37 proves the general-prior finite-p relaxed Gaussian/Fisher reserve**,
-with rare/nonbinary priors and a full-stable defect of order
-p^(1+sigma/2). Two independent audits support it.
-**The native contact/material interface works for every sigma<2** on
-the original actual powered-cap law. Honest own-output row repair,
-price-weighted contact-phase concentration and full native cost moments
-are now available. They leave the sender commutator explicit.
+The [improved linear test](research/2026-12-13-shape/proof/addon.md)
+gives validity for $s(2R-3)\le26/25$, including equality.
+All orders work through $R=2.02$ in every dimension, and through
+$2.17830,2.09363,2.06787$ respectively in dimensions $1,2,3$.
+[All finite ratios work](research/2026-12-13-order2/proof/entropy2.md)
+when $d(1-s)\log(\max(32,2d+1))\le1/4000$.
+[Failure at large contrast](research/2026-12-13-order2/proof/paper.pdf)
+holds on compact subintervals of $(0,8/(5+\sqrt{89}))$ in every
+dimension and of $(0,(5d-1)/(6d+2))$ for $d\ge2$.
 
-**The new quadratic envelope has its own actual law and bounded material
-prices.** Its exact physical current retains a positive receiving square.
-Its relative gap, entropy, native-energy debit and weighted contact
-identities are proved and audited. Both optimized squared native slots
-nearly partition the original prior; an unbounded current transfer is
-not inferred from that mass estimate.
+## What remains
 
-No completed regularity parameter sector is yet enlarged. The inherited
-small-order, near-local, small-contrast and structured results keep their
-exact hypotheses.
-
-## Bottleneck and next action
-
-The promising remaining step is an enhanced full two-slot stable reserve
-from the receiving square, with an honest k times native-energy debit.
-Its complete uniform estimate is **unproved**. The precise local obstacle
-is the large response ratio chi=k(v/s-1). A rare slot must be considered
-together with the complementary native slot: static calibrations show
-positive receiving credit that a one-slot test deletes. The next task is
-a multiscale proof using the actual Gaussian triple and all tails.
-The raw selector's shadow-price feasibility term also remains unpaid.
-
-The conditional parameter window is nonempty if this stronger estimate
-is proved. Fixed-stage contact estimates alone do not establish it.
-All prior exact published versions are archived. After the executor
-became unavailable at 15:34:52 UTC, research continued through the
-GitHub and JavaScript tools. Exact recoveries and newly reviewed
-reconstructions are distinguished in the recovery record.
+Is the compact set of bad orders connected when nonempty?
+[One computable pattern](research/2026-12-13-shape/proof/effective.md)
+detects the full bad set. But [individual patterns](research/2026-12-13-shape/proof/inverse.tex)
+can fail at just two orders. Interpolating arbitrary fixed coefficients
+or [terminal tests](research/2026-12-13-shape/notes/interpolation.md)
+therefore misses the optimization. If $s_1<s_2<s_3$ and the outer orders
+fail at $R$, B bounds $P_d(s_2,R')\log(R'/R)$ for $R'>R$ by
+$C\min(s_2-s_1,s_3-s_2)$. To finish, prove it vanishes or exhibit a
+positive instance. Next test a common intermediate annulus using both
+outer optimized signed occupations in the [defect formula](research/2026-12-13-shape/proof/dual.md),
+charging only disagreement of their conditional actions.

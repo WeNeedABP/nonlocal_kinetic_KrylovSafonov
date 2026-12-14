@@ -1,0 +1,2 @@
+Intervals 2048
+Minimum lower bound at index 0 rounded down 607231603/50000000000

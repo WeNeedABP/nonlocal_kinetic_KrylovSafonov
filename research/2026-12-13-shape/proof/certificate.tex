@@ -1,0 +1,422 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={A finite positive certificate}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}Certified finite tests}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newcommand{\op}{\mathcal A}
+\newcommand{\Om}{\mathcal P}
+\newcommand{\ov}{\operatorname{ov}}
+\newcommand{\Tf}{\mathcal T}
+\newcommand{\bb}{\mathcal B}
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries\color{ink}A finite certificate for the good parameters}\\[5pt]
+{\large Computing the full terminal overlap with a stopping rule}\\[5pt]
+{\small 13 December 2026}
+\end{center}
+
+\begin{abstract}
+We give a uniform algorithm for the optimized two-point terminal
+overlap to any absolute accuracy. It does not require input of
+a H\"older exponent, a decision about goodness, or unknown constants
+in a convergence rate. There is a terminating certificate search
+at every good tuple. The search uses rescaling at a maximal
+equal-time quotient of a whole-space payoff and a quantitative
+comparison on just one time strip. This also gives a criterion for
+the interval conjecture in terms of a sequence of finite checks.
+\end{abstract}
+
+\section{Statement and finite inputs}
+
+Fix $d\ge1$, $\theta=(\sigma,\lambda,\Lambda)$, $\sigma=2s$,
+$0<\sigma<2$, $0<\lambda\le\Lambda$. Use [O] for the estimate,
+classical interpretation, whole-space evolution, operator conventions
+and annular rules. Write $Z=(x,v)$, $J_\sigma(dy)=|y|^{-d-\sigma}dy$,
+$D_y f=[f(x,v+y)+f(x,v-y)]/2-f(x,v)$,
+$L_k f=\int k D_y f\,J_\sigma(dy)$ and $\Tf=\partial_t+v\cdot\nabla_x$.
+Use common Borel even multipliers in $[\lambda,\Lambda]$ equal
+to $\lambda$ off $K_N=\{1/N\le |y|\le N\}$. Write
+\[
+ D_N(T;Z,Z')=\sup_k\ \sup_{0\le g\le1}
+ \big(\E_Z^k g(Z_T)-\E_{Z'}^k g(Z_T)\big)
+\]
+for terminal phase observation from time zero. Write $D_\infty$
+for the supremum over these annuli. Equivalently use smooth compact
+excess and smooth compact tests for $D_\infty$ by [O], Lemma 2.
+Let $E=(e_1,0)$ and $P=1-D_\infty(2;0,E)$. By [O], Theorem 1,
+the desired uniform estimate holds exactly when $P>0$.
+
+\begin{theorem}\label{comp}
+The real $P$ is computable uniformly from $d,\theta$. In particular
+the good set is effectively open. For each $d$ there is an increasing
+sequence of computable continuous lower bounds for $R_c(d,s)$
+converging pointwise in the extended reals. These conclusions do
+not supply a terminating test of equality to zero.
+\end{theorem}
+
+Computability means arbitrary certified absolute precision for a
+real given the inputs to requested accuracies. We work on rational
+blocks $0<a\le\sigma\le c<2$, $0<\lambda_-\le\lambda\le
+\Lambda\le\Lambda_+$. A containing block can always be found from
+the input promises. All choices below can be made with slack.
+
+\para{Finite routines}
+We use [M] \S\S1--2, [U] \S4. For rational $T\in[1,2]$ and
+integer $N\ge2$ one can compute $D_N$ and its maximum over any
+rational box of starting states in a fixed bounded region.
+For clarity, those proofs apply without change of substance.
+Replace the final time two by $T$ and restrict the last grid
+cells to this interval, or use dyadic $T$ throughout. In the
+sign identity, choose the sign of the signed phase occupation
+and the positive set of the terminal signed density. The grid
+errors are bounded by the $L^1$ translation and tail estimates
+for these two densities times $1+2H$, with
+$H=(\Lambda-\lambda)J_\sigma(K_N)$. All are uniform on bounded
+launch sets. Translations of the deterministic free flight do not
+affect its gradient estimates, and the tail bounds need only add
+the bounded launch and its flight to the truncation radii.
+
+Here is also a way to obtain the needed effective grid errors without
+a quantitative bound for any Schwartz seminorm. Given desired
+accuracy, ignore excess proposals during the last $\eta$ before
+observation, at variation cost $\le2H\eta$, dropping the time interval
+$[0,\eta]$ for occupations. For time translations $0\le h\le\eta$
+ignore them on the common interval $[t-\eta,t+h]$ when comparing
+$t,t+h$. The two remaining distributions are mixtures from the
+same law at $t-\eta$ of free densities of durations $\eta,\eta+h$.
+Truncate that law and the outputs to large boxes by the explicit
+tail bound below. On those boxes the free density is effectively
+uniformly continuous in time and phase for durations in
+$[\eta,2]$ by the Fourier integral of [M] \S2. Thus multiplication
+by the output volume gives a computable translation tolerance for
+the two densities, with the omitted probability counted separately.
+For translations in phase enlarge the output box by one.
+Take first $\eta$ small and then the grid mesh sufficiently small,
+allowing the time boundary strips and the factor $2^{2d+1}$ in
+cell averaging. The sign argument in [M] then gives arbitrary
+accuracy. In the iteration of [U] \S4 the trimmed free integrals
+are uniformly computable continuous in the launch on compact sets.
+This allows a finite maximum over a sufficiently fine launch grid.
+All finite approximations used here can have an explicit error
+budget. No approximation of an unknown optimal feedback is input.
+
+Indeed for all annular rules and any $t\le2$, counting larger
+marks and using the martingale maximal inequality gives
+\begin{equation}\label{tail}
+ \Prob\left(\sup_{r\le t}|V_r-V_0|>h\right)
+ \le C_0 t h^{-\sigma},\quad
+ C_0=\Lambda_+|\mathbb S^{d-1}|(1/a+4/(2-c)).
+\end{equation}
+The position deviation from free flight is bounded by twice this
+velocity supremum. This also gives explicit moment bounds of
+any fixed order below $a$.
+
+\section{A computable comparison radius}
+
+Put $q=\min(1,a)/2$. Fix a rational $0<\gamma<q/3$ and write
+$\nu=\gamma/(1+c)$, $\langle Z\rangle=(1+|Z|^2)^{1/2}$.
+
+\begin{lemma}\label{approx}
+Let $1\le T\le2$, $B\ge1$. Suppose a bounded classical
+whole-space solution $F$ of $\Tf F=L_\ell F$ for any annular
+rule has on $[0,T]$ the bounds
+\[
+ |F(t,Z)|\le B\langle Z\rangle^\gamma,\qquad
+ |F(t,Z)-F(t,Z')|\le B |Z-Z'|^\nu\quad(|Z-Z'|\le1).
+\]
+Assume the smooth phase and transport regularity of the payoffs
+in [O] \S2. Given $0<\eps\le1$ we can compute an integer $N$
+such that some solution $W$ on a rule with excess in $K_N$
+is within $\eps$ of $F$ on $[0,T]\times\{|Z|\le2\}$.
+Moreover $|W|\le M_\eps$ globally with $M_\eps$ computable
+and $M_\eps\le C(B)\eps^{-1}$ for fixed block and $d$.
+If $0\le F\le1$ one can keep $0\le W\le1$.
+\end{lemma}
+
+\begin{proof}
+Write $A_d=|\mathbb S^{d-1}|$. Choose $C>0$ so
+$\Psi=\delta e^{Ct}\langle Z\rangle^q$ satisfies
+\[
+ \Tf\Psi\ge\delta+\Lambda_+\int |D_y\Psi| J_\sigma(dy).
+\]
+For example take $C>2+q+\Lambda_+ A_d(2/(2-c)+1/(a-q))$.
+The Hessian of $\langle Z\rangle^q$ has norm at most four and
+the large increments have absolute value at most $|y|^q$ by
+subadditivity. The transport contribution has modulus at most
+$q\Psi$ apart from the time derivative.
+Take $\delta=\eps e^{-2C}/32$ and
+\[
+ R=\big(100(1+B)^2/\delta\big)^{1/(q-\gamma)},\qquad
+ M_\eps=5B R^\gamma .
+\]
+This gives the asserted growth since $\gamma/(q-\gamma)<1$.
+Choose a smooth compact-in-phase guide $G$ within $\delta$ of $F$
+for $|Z|\le R$, of absolute value at most $M_\eps$ and respecting
+the indicated range in the unit case. Use a cutoff on a slightly
+larger ball and nonnegative mollification after time extension
+by the endpoint values. The algorithm needs no access to $G$.
+
+With $e=1/N$ and a smooth switch $d_0$ from zero on
+$(-\infty,0]$ to one on $[1,\infty)$, valued in $[0,1]$, put
+\[
+ p(r)=r d_0(r/e^{1+\sigma}),\quad
+ B^\pm W=\lambda L_1 W\ \pm(\Lambda-\lambda)
+                      \int_{K_N}p(\pm D_y W)J_\sigma(dy).
+\]
+Here $L_1$ denotes the unit multiplier. Use [T] \S4.1 as in
+[M] \S3 to solve
+\[
+ \Tf W=\chi B^+W+(1-\chi) B^-W,\quad
+ \chi=d_0((G-W)/e),\quad W(0)=G(0).
+\]
+This has a bounded classical solution by the finite-measure
+iteration in sheared coordinates. The resulting linear multiplier
+at $W$ is an annular Borel rule on $K_N$. The backward representation
+after time and position reflection gives the range bounds by the
+jump formula of [O]. In particular this solution can be used in
+$D_N$ after those reflections and affine normalization of the test.
+
+For $k\ge1$ consider the maximum of
+\[
+ W(t,Z)-F(t,Z')-\Psi(t,Z)-k|Z-Z'|^2/2.
+\]
+It is attained. At a positive maximum $|Z|<R$, since for
+$r=|Z-Z'|$,
+$B\langle Z'\rangle^\gamma\le
+ B\langle Z\rangle^\gamma+r^2/4+(1+B)^2$.
+Comparing with $Z'=Z$ gives
+$kr^2/2\le F(t,Z)-F(t,Z')\le 2B(1+R)^\gamma+B r^\gamma$.
+Choose $k$ so large that $r<1$ and $B r^\nu<\delta/8$.
+For example first use $B r^\gamma\le r^2/4+(1+B)^2$ to
+get the requisite computable upper bound on $r$.
+Thus the penalty is below $\delta/8$.
+If the maximum exceeds $4\delta$ and $e<\delta$ then $t>0$
+and $W>G+e$, hence the lower operator is active.
+
+Differentiate along the two flights, from the left at the final
+time. The extra term $k(v-v')\cdot(x-x')$ costs at most the
+penalty. For $|y|<e$, separate translations give
+$D_yW\le D_y\Psi+k|y|^2/2$ and $D_yF\ge-k|y|^2/2$.
+For all other marks, simultaneous translation gives
+$D_yW-D_yF\le D_y\Psi$. On $K_N$ the lower operator at $W$
+is bounded above using the multiplier of $F$ up to smoothing
+error $(\Lambda-\lambda)e^{1+\sigma}$ per mark. Above $N$ use
+the bound $|D_y F|\le B(2(R+2)^\gamma+|y|^\gamma)$ at $Z'$.
+Subtracting the barrier inequality gives
+\[
+ \frac{7\delta}8\le\Lambda_+ A_d\left(
+ \frac{k e^{2-c}}{2-c}+\frac e a+
+ \frac{2B(R+2)^\gamma N^{-a}}a+
+ \frac{B N^{\gamma-a}}{a-\gamma}\right).
+\]
+Choose $N$ making this impossible. For the other sign apply
+the argument to the negatives, since at such a maximum
+$W<G-e$ and $-B^+W=B^-(-W)$. Thus on the prescribed ball
+$|W-F|\le4\delta+\delta e^{2C}5^{q/2}<\eps$.
+\end{proof}
+
+\section{A search that certifies a modulus}
+
+For smooth compact excess and smooth compact terminal data in $[0,1]$
+at time two, let $u$ be the backward payoff. Define
+\[
+ d_0(Z,Z')=\max\{|v-v'|,|x-x'|^{1/(1+\sigma)}\},\qquad
+ S(u)=\sup_{\substack{0\le t<2\\Z\ne Z'}}
+ (2-t)^{\gamma/\sigma}
+ \frac{|u(t,Z)-u(t,Z')|}{d_0(Z,Z')^\gamma}.
+\]
+Here $d_0$ denotes distance only. This is finite for each such $u$
+by the individual derivative bounds and boundedness.
+Let $0<l<1/4$ be dyadic. We will test the bound
+\begin{equation}\label{mod}
+          S(u)\le 4 l^{-\gamma}\qquad\text{for every such }u .
+\end{equation}
+
+Suppose \eqref{mod} fails. Choose a pair at $t$ realizing more
+than half of $S=S(u)$ in the quotient. Let $r=d_0(Z,Z')/l$ and
+$L=(2-t)/r^\sigma$. Since the gap is at most one,
+$L^{\gamma/\sigma}>S l^\gamma/2>2$, so $L>2$.
+Set $D=S L^{-\gamma/\sigma}$ and form the forward function
+\[
+ F(h,y,w)=D^{-1}\left[
+ u(t+r^\sigma(1-h),\ x+r^\sigma(1-h)v-r^{1+\sigma}y,\
+                   v+rw)-u(t,Z)\right],\qquad 0\le h\le1 .
+\]
+The transformed multiplier uses mark $r$ times the new mark and
+the original bounds. At $h=1$ the value at zero is zero and
+there is a gap greater than $l^\gamma/2$ to a point $Z_1$ with
+$|x_1|\le l^{1+\sigma}$, $|v_1|\le l$. Throughout the strip
+the equal-time oscillation is at most
+\[
+ (L/(L-1))^{\gamma/\sigma} d_0^\gamma\le2 d_0^\gamma.
+\]
+In particular $F$ has the local modulus of Lemma~\ref{approx}.
+A uniform growth bound follows by starting the rescaled backward
+process at zero at $h=1$ and running it to $h$. Its expected
+$F(h,\cdot)$ is zero, so
+\[
+ |F(h,0)|\le2\E d_0(0,Z_{1-h})^\gamma
+ \le 2(1+C_0\gamma/(a-\gamma)).
+\]
+Indeed for velocity supremum $Y$ on duration at most one,
+$d_0(0,Z_{1-h})\le\max(1,Y)$, so integrate \eqref{tail}.
+We can thus use $B=6+2 C_0\gamma/(a-\gamma)$.
+
+Take $\eps=l^\gamma/16$ in Lemma~\ref{approx}, and use its
+computable $N,M_\eps$. The gap for $W$ exceeds $l^\gamma/4$.
+Translate the range $[-M_\eps,M_\eps]$ to $[0,1]$ by the increasing
+affine map and reflect time and position. Either orientation of
+the gap works by complementing the test. We conclude that the
+strict finite condition
+\begin{equation}\label{check}
+ \max_{Z'\in[-l,l]^{2d}}D_N(1;0,Z')<
+                       \frac{l^\gamma}{8M_\eps}
+\end{equation}
+certifies \eqref{mod}. The reflected point belongs to the box,
+and the approximation was required only at points of norm below two.
+
+At every good tuple this search succeeds for some $\gamma,l$.
+Indeed the original estimate with exponent $\alpha>0$ gives an
+upper bound $C_d l^\alpha$ on the left uniformly in $N$ for all
+sufficiently small $l$, with tuple-dependent constant. Apply it
+to reflected payoffs for smooth compact excesses, up to the top
+by continuity, then use [O], Lemma 2. Choose
+$0<\gamma<\min(q/3,\alpha/2)$ rational. The right side is bounded
+below by a positive constant times $l^{2\gamma}$. Dovetail
+all rational $\gamma$ and dyadic $l$, testing strict inequalities
+with increasing precision. No conclusion from an equality is needed.
+
+\section{Certified bounds for the full optimum}
+
+\begin{proof}[Proof of Theorem~\ref{comp}]
+Requested error may be taken dyadic, $0<\eta<1$. First, by increasing
+$N$ we get upper bounds $1-D_N(2;0,E)$ on $P$ tending to $P$,
+computable to arbitrary precision. If some upper bound is certified
+below $\eta$, return zero. This branch succeeds at every bad tuple.
+
+In parallel run the search \eqref{check}. Upon success put
+$S_*=4l^{-\gamma}$. The certified bound \eqref{mod} at any fixed
+time and pair also bounds the corresponding variation for arbitrary
+annular rows with that remaining duration by [O], Lemma 2.
+In particular \eqref{check} alone implies goodness. At time one
+the remaining terminal differences at time two are bounded by
+$S_*d_0^\gamma$, hence by $1/2$ for pairs in a fixed sufficiently
+small neighborhood of zero. From each prescribed start the probability
+of that neighborhood is uniformly positive by [O] \S4, so averaging
+over independent states gives $P>0$.
+
+For dyadic $\tau>0$ small take $T=2-\tau$, $r=(T/2)^{1/\sigma}$.
+The change $(t,x,v)\mapsto(r^\sigma t,r^{1+\sigma}x,rv)$
+turns a duration-$T$ experiment into a duration-two one, moving
+the second starting point to $r^{-(1+\sigma)}E$ in the new frame.
+Annular rules stay annular with unchanged bounds. By \eqref{mod}
+at launch,
+\[
+ D_\infty(T;0,E)\le D_\infty(2;0,E)
+       +S_*\big|r^{-(1+\sigma)}-1\big|^{\gamma/(1+\sigma)} .
+\]
+Choose $\tau$ so this extra term is less than $\eta/4$.
+For any smooth payoff $u$ as before, put
+$F(t,x,v)=u(T-t,-x,v)$ for $0\le t\le T$.
+It has values in $[0,1]$ and satisfies Lemma~\ref{approx} with
+$B=1+S_*\tau^{-\gamma/a}$ by \eqref{mod}.
+With $\eps=\eta/8$ compute the corresponding $N$. Comparison
+at $t=T$ gives the other direction, after taking the supremum,
+\[
+ D_\infty(2;0,E)\le D_N(T;0,E)+\eta/4.
+\]
+Thus $1-D_N(T;0,E)$ computed to accuracy $\eta/4$ suffices in
+this branch. At good parameters this second branch terminates.
+
+Effective openness follows by testing positivity. For explicit
+lower approximations to $R_c$, let $R\ge1$ and use the normalized
+tuple $\theta=(2s,1,R)$. For integers $j\ge1$ set
+\[
+ L_j(d,s)=1+\int_1^{j+1}\min(1,j P(d,2s,1,R))\,dR .
+\]
+These functions are continuous and computable by integration on
+a compact interval. To see the uniformity directly, the finite
+strict tests and precision bounds used by the algorithm can be
+certified over sufficiently small rational parameter boxes around
+each point by interval bounds and the finite routine moduli.
+A finite subcover exists at each prescribed precision and can be
+found by enumeration. This gives uniform quadrature. By [T],
+$P>0$ exactly below $R_c$, so monotone convergence gives the
+claimed limit.
+\end{proof}
+
+\section{A sequence of finite checks for the shape question}
+
+For a fixed $d$ use $P(s,R)$ for the normalized quantity.
+For an integer $k\ge3$ let $\mathcal C_k$ denote the compact set
+$1/k\le s_1\le s_2\le s_3\le1-1/k$, $1\le R\le k$.
+Define for integers $n\ge1$
+\[
+ H_{k,n}=\max_{\mathcal C_k}
+  \big(P(s_2,R)-n[P(s_1,R)+P(s_3,R)]\big)_+ .
+\]
+Each number is uniformly computable, by the same finite-cover
+argument on rational compact sets. These numbers decrease in $n$ to
+the largest middle overlap between two bad orders in the block,
+taken as zero if the feasible set is empty. Indeed feasible triples
+give the lower bound. If the limit is positive, take a converging
+subsequence of maximizers. The two outer overlaps must tend to zero
+and the middle value of the limit is at least the claimed limit.
+This uses continuity also at the critical ratio. In particular
+connectedness for all ratios in dimension $d$ is equivalent to
+\[
+ \lim_{n\to\infty}\sum_{k=3}^{n+2}2^{-k}H_{k,n}=0 .
+\]
+This follows by domination by $2^{-k}$, and computing each displayed
+finite sum to accuracy $1/n$ preserves the test. Unlike a search
+through rational orders for actual outer zeros, this handles isolated
+irrational bad orders as well. The proof does not determine the
+value of the limit. In particular, a small positive finite sum does
+not certify disconnection.
+
+\para{Repository inputs}
+The following Git blobs pin the sources.\par
+\smallskip\noindent\begin{tabular}{@{}ll@{}}
+[O] \texttt{overlap.tex} & \texttt{bff14ffdcaf62b8cfa62d87f78c7cace50dd566c}\\
+{}[T] \texttt{thresholds.tex} & \texttt{50b7746bb5cd83f07008a261c2822928fb35a93c}\\
+{}[M] \texttt{optimal.md} & \texttt{62410b9bdfd18498ebffd3bb4477208f20a30f89}\\
+{}[U] \texttt{limit.md} & \texttt{f27170cce595bb061b140294373cf084a4ee3cdc}
+\end{tabular}\par\smallskip
+For [U] only the finite test adaptation in \S4 is used. The structural
+rates in [M] and [U] are not needed as computational inputs.
+\end{document}

@@ -1,0 +1,4 @@
+(3) lower slack after division by u^2 on (0,11/10], units 1e-8: 74185
+(5) strengthened to q = 2/11 on 7/25 through 1
+accepted closed intervals: 2274 maximum bisection depth: 15
+minimum certified squared slack in units 1e-10: 1016448

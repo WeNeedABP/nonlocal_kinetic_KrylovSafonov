@@ -1,0 +1,4 @@
+degree of P_0 84
+sign counts (-,0,+) 0 1 100
+first positive 371831328/25
+coefficient sha256 582d8bb038c35518ce80af5ac05464cf175615c2476c486aec4ebd33f5a6ec9c

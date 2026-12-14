@@ -1,0 +1,286 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={Continuity of the two-start tests}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}Parameter dependence}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+
+\newcommand{\coef}{\mathcal C}
+\begin{document}
+\begin{center}
+{\color{ink}\LARGE\bfseries Continuity of the two-start tests}\\[5pt]
+{\large Stability of every strictly suboptimal exponent}\\[7pt]
+{\small 13 December 2026}
+\end{center}
+\begin{abstract}
+For every fixed positive spatial spacing the occupation and terminal
+tests vary continuously with the order and both ellipticity bounds.
+They are locally H\"older on the good region. This gives lower
+semicontinuity of the optimal exponent, with locally uniform estimates
+at every strictly smaller positive exponent.
+\end{abstract}
+
+\section{Statement}
+
+Use the equation, data norm and Euclidean core of [O]. Fix $d$.
+Write $\pi=(\sigma,\lambda,\Lambda)$ with $0<\sigma=2s<2$ and
+$0<\lambda\le\Lambda$, and $\theta=\sigma/(1+\sigma)$.
+Write $N_\pi(b)$ and $F_\pi(b)$ for the tests of [S], with full
+variation norm and zero-velocity starts at $0,be_1$. They respectively
+use observation of time and phase at an independent uniform time in
+$[0,1]$, and observation of phase at time one. Write $\beta_*(\pi)$
+for the supremal exponent, taken as zero on the bad set.
+
+\begin{theorem}
+Both $N_\pi(b)$ and $F_\pi(b)$ are continuous jointly in $(\pi,b)$
+for $b>0$. In a neighborhood of any good $\pi$ they are jointly
+H\"older on bounded intervals of spacings, with constants uniform
+down to $b=0$, where both tests are zero.
+The function $\beta_*$ is lower semicontinuous. For each
+$0<\beta<\beta_*(\pi)$ the original estimate with exponent $\beta$
+holds with one constant throughout some neighborhood of $\pi$.
+\end{theorem}
+
+In particular at any fixed $b>0$ the failure set is the level set
+$F_\pi(b)=2$. The theorem gives no connectedness of this level set.
+
+\section{Smooth tests and uniform interior control}
+
+Use the annular approximation of [O], Lemma 2, and the classical
+construction there. After time and position reflection the two tests
+are suprema of absolute differences at $(1,0,0),(1,-be_1,0)$ for
+whole-space solutions
+\[
+ \TT U=L_k U+q,\qquad U(0)=g,\qquad 0\le t\le1.
+\]
+
+One may take $k=\lambda+(\Lambda-\lambda)h$ with $0\le h\le1$
+smooth, even and compactly supported away from mark zero.
+For $N$ take $g=0$, $q$ smooth compact in open time and phase,
+$|q|\le1$. For $F$ take $q=0$ and smooth compact $|g|\le1$.
+Indeed these tests realize variation by regularity of finite Borel
+measures, since the time marginal for $N$ gives endpoints zero mass.
+Always $|U|\le1$.
+
+For fixed $h,q,g$, keeping the solution at a reference parameter
+but evaluating its equation at a nearby one costs $o(1)$ in supremum
+residual. Use its bounded phase derivatives, the paired quadratic
+bound and dominated convergence of the full radial weights against
+$\min(1,|w|^2)$. Formula (4) in [O] with reflection gives uniform
+closeness to the corresponding nearby solution. In using the formula
+one may first stop in large phase balls, then remove the stops by
+bounded values and bounded transport and generator terms.
+Thus each test is jointly continuous, proving lower semicontinuity
+of both suprema. They equal their upper bound two at every bad
+parameter by [O]. This gives continuity there for $b>0$.
+
+In a neighborhood of a good parameter [T], Theorem 1, gives a
+common interior exponent $0<\alpha<1$ and constant. Indeed normalization
+to lower bound one uses the simultaneous phase dilation by
+$\lambda^{1/\sigma}$ on the argument of the solution, uniformly
+bounded and bounded away from zero locally. We need this step only
+for whole-space solutions. Work throughout in a bounded neighborhood
+with $0<\sigma_-\le\sigma\le\sigma_+<2$ and a positive lower bound
+on $\lambda$. Put $\theta_-=\sigma_-/(1+\sigma_-)$.
+
+At any one time the spatial and velocity variables jointly satisfy
+\begin{equation}\label{reg}
+ |U(t,Z)-U(t,Z')|\le H |Z-Z'|^\alpha,\qquad
+ H=C l^{-\alpha/\theta_-}\ge1,\quad l\le t\le1
+\end{equation}
+for $0<l\le1$. Translate to the first point moving with its
+velocity, and use a backward time interval of length $l$ with
+position and velocity scales $l^{1/\theta}$ and $l^{1/\sigma}$.
+
+The source costs at most one, the top follows by continuity,
+and use $|U|\le1$ for pairs beyond the scaled core. In the $N$
+case one can instead use $H=C$ on all of $[0,1]$, by extending
+by zero to negative time. In particular both suprema are uniformly
+$\alpha$-H\"older in $b$ at good nearby parameters.
+
+\section{Comparing two parameters}
+
+Take two parameters $\pi',\pi$ in this neighborhood, at small
+distance $D>0$. Start with any smooth-test solution $U$ at $\pi'$.
+On $[l,1]$ for $F$, or $[0,1]$ for $N$, construct a solution $W$
+at $\pi$ with the same initial data on that interval. Let $c=0$
+for $F$ and $c=1$ for $N$. We will have $|W|\le1$ and a source
+bounded by $c$.
+
+Here are the details of the feedback construction, adapted from
+[T], Section 4. Let $e=D^{1/4}$, $\eta=e^3$ and let $B$ be a smooth
+nondecreasing function equal to zero on $(-\infty,0]$ and one on
+$[1,\infty)$. Set $p_\eta(a)=aB(a/\eta)$, and, at the target order,
+\[
+ P^\pm W=L_\lambda W \ \pm\
+ \frac{\Lambda-\lambda}{2}\int_{e<|w|<1/e}
+ p_\eta(\pm\dn_w W)J_\sigma(dw),
+ \qquad \dn_w W=W(v+w)+W(v-w)-2W(v).
+\]
+Solve with $h=B((U-W)/e)$,
+\begin{equation}\label{eq}
+ \TT W=hP^+W+(1-h)P^-W+c(2h-1).
+\end{equation}
+Here $J_\sigma(dw)=|w|^{-d-\sigma}dw$ and $L_\lambda$ denotes
+the constant lower multiplier. This is an admissible annular rule
+at its solution, with acceptance probability
+$h B(\dn_w W/\eta)+(1-h)B(-\dn_w W/\eta)$ on the displayed annulus.
+
+For completeness, in the shear $y=x-tv$ the guide $U$ is continuous
+in time into the spaces of bounded uniformly continuous derivatives
+through every finite phase order by [O]'s construction (reflection
+changes the shear by a fixed linear map). The lower evolution is a
+contraction on each space by averaging translations. The remaining
+term in \eqref{eq} is locally Lipschitz there at fixed $e$ by the
+finite annulus and smooth compositions. Its supremum grows at most
+linearly in $\|W\|_\infty$ including the bounded source. At each
+higher order the derivatives grow at most linearly in the highest
+norm once lower norms are bounded, by the chain rule. Local contraction
+of the Duhamel map and successive Gronwall bounds thus give a solution
+on the interval in every such space. As in [T], differentiating
+with two more phase derivatives gives the classical equation.
+The reflected expectation formula then gives $|W|\le1$, since
+either the initial data or the source vanish.
+
+We prove for $k\ge1$ that
+\begin{equation}\label{bound}
+ \|W-U\|_\infty\le C\left(
+ H^{2/(2-\alpha)} k^{-\alpha/(2-\alpha)}
+ +e+k e^{2-\sigma_+}+ e^{\sigma_-}
+ +D e^{-\sigma_+}(1+|\log e|)\right).
+\end{equation}
+Here $k$ is a penalty coefficient. Write $Y=H^{2/(2-\alpha)}
+ k^{-\alpha/(2-\alpha)}$. For an arbitrarily small $\delta>0$
+take $\Psi(t,Z)=\delta\exp(C_0 t)\langle Z\rangle^\rho$ with
+$0<\rho<\min(1,\sigma_-)$ and $\langle Z\rangle=(1+|Z|^2)^{1/2}$.
+For $C_0$ large,
+$\TT\Psi\ge(\Lambda/2)\int |\dn_w\Psi|J_\sigma(dw)$
+by the bounded Hessian at small increments, polynomial growth on
+the tail and the transport derivative bound for the weight.
+
+Let $t_0$ be the initial time. Maximize
+\[
+ W(t,Z)-U(t,Z')-\Psi(t,Z)-k|Z-Z'|^2/2-L(t-t_0)
+\]
+on the strip in both phase variables. A maximum exists by coercivity.
+At the maximum comparison with $Z'=Z$ gives
+$k|Z-Z'|^2/2\le H|Z-Z'|^\alpha\le C Y$.
+If the maximum exceeds $C'Y+2e$ for a sufficiently large $C'$,
+then $t>t_0$ and $W(t,Z)>U(t,Z)$, so $P^-$ and source $-c$
+are active. Let $\mathcal M_{\pi'}^-$ be the pointwise minimum of
+the allowed velocity operators at $\pi'$. Differentiating along
+both flights (from the left at the top) gives
+\[
+ L+\TT\Psi\le P^- W(t,Z)-\mathcal M_{\pi'}^-U(t,Z')+C Y .
+\]
+The source contribution is nonpositive and the transport cross term
+is controlled by $k|Z-Z'|^2$.
+
+For $|w|\le e$, separate variations give
+$\dn_w W\le\dn_w\Psi+k|w|^2$ and $\dn_w U\ge-k|w|^2$.
+For $|w|\ge1/e$ the bounded functions cost $C e^{\sigma_-}$.
+On the intervening annulus replace the parameters of the minimum
+operator by $\pi$ at cost
+$C D e^{-\sigma_+}(1+|\log e|)$, by differentiating the radial
+power and using bounded increments. Smoothing the negative part
+costs $C\eta e^{-\sigma_+}\le Ce$. Simultaneous translation gives
+$\dn_w W-\dn_w U\le\dn_w\Psi$ and the minimum integrand before the
+factor $1/2$ is nondecreasing and $\Lambda$-Lipschitz. Thus the
+terms involving $\Psi$ are absorbed by $\TT\Psi$ and
+\[
+ L\le C(Y+k e^{2-\sigma_+}+e^{\sigma_-}
+                   +D e^{-\sigma_+}(1+|\log e|)+e).
+\]
+
+Taking $L$ larger by a fixed factor rules out this maximum.
+Apply the same proof to the negatives, since $U-W>e$ activates
+$P^+$ and $+c$, and $-P^+W=P^-(-W)$. Letting $\delta$ decrease
+to zero proves \eqref{bound}.
+
+Choose $k=e^{-(2-\sigma_+)/2}$ and in the terminal case take
+$l=e^\nu$ with $0<\nu<\theta_-(2-\sigma_+)/4$. Then
+\eqref{reg} and \eqref{bound} give $\|W-U\|_\infty\le C D^\kappa$
+for some $\kappa>0$ uniform in the neighborhood and independent of
+all smooth-test derivatives.
+
+For $N$, the difference of the two $W$ values is bounded by
+$N_\pi(b)$, using its bounded source and annular rule after reflection.
+For $F$ it is bounded by
+$F_\pi(b(1-l)^{-1/\theta})$ by rescaling the shorter strip to unit
+time. This is at most $F_\pi(b)+C l^\alpha$ on bounded spacing
+intervals by \eqref{reg}. Taking suprema, then interchanging
+$\pi,\pi'$, proves the claimed local H\"older bounds.
+
+\section{Exponents}
+
+The explicit constant $\coef$ in [L], Section 2, is locally bounded
+in the parameters. Use a common upper bound $C_*$ on a small
+neighborhood of a good point. The limit and supremum in [L] still
+coincide upon replacing that constant by $C_*$, since the iteration
+inequality remains valid and the logarithmic correction still vanishes
+in the limit. For any $0<\beta<\beta_*(\pi)$ choose $0<a<1$ with
+\[
+ C_*(1+|\log a|)\,N_\pi(a)< a^\beta .
+\]
+This strict inequality persists in a neighborhood. Iteration as
+in [L] gives $N_{\pi'}(b)\le2 a^{-\beta}b^\beta$ there.
+
+The constants for $\omega\le C N$ in [O, S] are locally bounded.
+In [O], Section 3, take the same small geometric radius throughout,
+and use the uniform excursion, cutoff and generator bounds on compact
+parameter ranges. In [S] the tube radii and Gaussian derivative
+bounds can be chosen uniformly by [L], Section 2. The time comparison
+uses $\int_0^1 y^{-\sigma/2}dy$, uniformly bounded here, and the
+two geometric sums have powers $1,1/\sigma$ bounded away from zero.
+Thus the original estimates hold locally uniformly at $\beta$.
+At bad points lower semicontinuity is automatic from nonnegativity.
+This completes the proof.\hfill$\square$
+
+\medskip
+\noindent [O] \emph{A two-point test for kinetic H\"older estimates}.\\
+\relax [S] \emph{A sharp modulus from spatial starts at rest}.\\
+\relax [L] \emph{The limiting exponent at small scales}.\\
+\relax [T] \emph{Order thresholds}, preceding research directory,
+\texttt{proof/thresholds.tex}, Theorem 1 and Section 4.
+\end{document}

@@ -1,0 +1,705 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[a4paper,margin=28mm,top=26mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153C52}
+\definecolor{accent}{HTML}{14655B}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={A two-point test for kinetic Holder estimates}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Kinetic equations with increment-even jump kernels}
+\fancyhead[R]{\small\color{ink}A two-point test}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tv}{\operatorname{TV}}
+\newcommand{\la}{\lambda}
+\newcommand{\vk}{\varkappa}
+\newcommand{\tor}[1]{\left\|#1\right\|_{\R/\mathbb Z}}
+\newcommand{\titleline}[1]{\noindent{\large\bfseries\color{ink}#1}\par}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1.}\enspace}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\bad}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\oscg}{\mathfrak d}
+\newcommand{\hn}{\mathcal H}
+\newcommand{\dn}{\delta^2}
+
+\newcommand{\va}{\mathrm{var}}
+\newcommand{\mk}{\mathcal K}
+\newcommand{\meet}{\operatorname{ov}}
+\newcommand{\hh}{\mathcal H}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\sph}{\mathbb S}
+\newcommand{\PP}{\mathcal P}
+\begin{document}
+\begin{center}
+{\color{ink}\LARGE\bfseries A two-point test for kinetic H\"older estimates}\\[5pt]
+{\large Position observations and the sharp modulus of continuity}\\[7pt]
+{\small 13 December 2026}
+\end{center}
+\begin{abstract}
+Fix the dimension, jump order and two ellipticity bounds. Start two particles at rest a unit distance apart, under one common rule for accepting extra jumps. Observe only position and the time of observation, chosen uniformly between one and two. The kinetic interior H\"older estimate holds exactly when the two observation laws have uniformly positive common mass. It suffices to test finite dyadic rules using the two endpoint intensities. We give a lower bound for the exponent and a separate two-sided formula for the entire optimal modulus, including the endpoint exponent. In the failure case, arbitrarily close spatial starts can be distinguished with error tending to zero on every fixed finite observation window.
+\end{abstract}
+
+\section{The equation and the observations}
+
+Write $\sigma=2s\in(0,2)$, $p=1+\sigma$, $d\ge1$, $0<\lambda\le\Lambda$,
+$J(dw)=|w|^{-d-\sigma}dw$ and
+\[
+ \TT=\partial_t+v\cdot\nabla_x,\quad
+ L_k u(t,x,v)=\mathrm{PV}\int [u(t,x,v+w)-u(t,x,v)]k(t,x,v,w)J(dw).
+\]
+All multipliers lie between $\lambda$ and $\Lambda$ and are even in $w$ at each sender. Let
+\[
+ D=[0,1]\times B_1\times\R^d,\quad
+ Q=(0,1]\times B_1^2,\quad Q_*=(1/2,1)\times B_{1/2}^2 ,
+\]
+where $B_a^2=B_a\times B_a$. The target concerns bounded classical
+solutions of $\TT f=L_k f+h$ on $Q$, with arbitrary measurable multipliers
+and data norm $\|f\|_{L^\infty(D)}+\|h\|_{L^\infty(Q)}$.
+Use the usual interior classical meaning, for instance continuous first
+derivatives in time and position and two in velocity. The proof uses individual local first derivative bounds, continuous transport derivative and locally uniform convergence of the paired absolute small-increment integrals to zero as the cutoff shrinks. No derivative bound enters any estimate. Receiving values outside the velocity domain need only the stated bound.
+
+Let $\omega(b)$ be the supremum of absolute differences for data norm at
+most one and pairs in $Q_*$ of Euclidean distance at most $b$. Call the tuple
+\emph{good} if $\omega(b)=O(b^\beta)$ for some $\beta\in(0,1)$, and
+\emph{bad} otherwise. The missing supremum norm in the seminorm formulation
+is automatic. All constants below may depend on the fixed tuple.
+
+\para{Binary rules}
+On whole phase space put $k=\lambda$ except on a finite union of dyadic
+boxes in $(t,x,v,w)$ and their reflections in $w$, where $k=\Lambda$.
+Use half-open cubes of a common mesh, bounded and separated from $w=0$,
+and reflect sets literally. Write $\mk$ for this countable class.
+A particle has $\dot X=V$ and additive symmetric stable velocity noise of
+measure $\lambda J$. Superpose independent proposals of measure
+$(\Lambda-\lambda)J$ in a finite annulus covering the extra marks.
+Keep the proposal at $(t,w)$ exactly when the rule at
+$(t,X_t,V_{t-},w)$ chooses the upper value. All laws compared for a
+single test use \emph{the same rule}.
+
+Write $\|\eta\|_{\va}=\sup_{|g|\le1}\int g\,d\eta$ for total variation.
+For probabilities $\meet(\mu,\nu)=1-\frac12\|\mu-\nu\|_{\va}$ is
+their common mass, obtained by taking the minimum of densities with
+respect to their sum. It is the largest probability of equality under
+a coupling, by sampling the common part first.
+
+\para{A fixed pair}
+At time zero start at $Z=(X,V)=(0,0)$ and $(e_1,0)$, where $e_1$
+is the first coordinate vector. For each rule compare the two laws of
+$Z_2$ and, separately, the two laws of $(U,X_U)$, with $U$ independent
+uniform on $[1,2]$. Define
+\[
+ P=\inf_{k\in\mk}\meet(\mathcal L_0(Z_2),\mathcal L_1(Z_2)),\qquad
+ A=\inf_{k\in\mk}\meet(\mathcal L_0(U,X_U),\mathcal L_1(U,X_U)).
+\]
+In particular the observation includes the time. Uniformly randomizing
+and then hiding the time would give a different test.
+
+\para{A variable pair}
+For $0<b<1/8$ start the first particle at time zero at $(0,0)$ and
+the second at time $a$ at $(y,w)$, where $0\le a\le b$,
+$|y|,|w|\le b$. Write $\mu_t^i$ for their phase laws at time $t$
+after their respective launches. Put
+\begin{equation}\label{eq:M}
+ M(b)=\sup_{k\in\mk,\,a,y,w}
+ \left(a+\int_a^1 D(t)\,dt\right),\qquad
+ D(t)=\|\mu_t^0-\mu_t^1\|_{\va}.
+\end{equation}
+This is the variation distance of the two space-time phase occupation
+measures, maximized over the indicated choices. Only the first law
+contributes before $a$. To see the identity, a countable uniformly dense
+family in the unit ball of $C_0$ gives the variation supremum at each
+time by regularity. Choose the first test within $\eps$ of that
+supremum measurably and let $\eps$ decrease to zero. In particular,
+$b\le M(b)\le2$.
+
+\begin{theorem}\label{th:main}
+There are structural constants $c,C>0$ with
+\[
+ c M(b)\le\omega(b)\le C M(b)\quad(0<b<1/8).
+\]
+In particular the supremal Euclidean exponent, taken as zero on bad
+tuples, is
+\[
+ \beta_*=\liminf_{b\downarrow0}\frac{\log M(b)}{\log b},
+ \qquad 0\le\beta_*\le \frac{\sigma}{1+\sigma}.
+\]
+For $\beta_*>0$ the estimate holds at $\beta_*$ exactly if
+$\sup_{0<b<1/8}b^{-\beta_*}M(b)<\infty$.
+Moreover
+\begin{equation}\label{eq:two}
+ \text{good}\quad\Longleftrightarrow\quad P>0
+ \quad\Longleftrightarrow\quad A>0,\qquad
+ \beta_*\ge cP,\quad P\ge c A^2 .
+\end{equation}
+For a bad tuple $M(b)=2$ at every such $b$. The infimum in the
+position test is then zero even with any prescribed distinct positions,
+zero velocities, and any fixed interval $[l,T]$, $0\le l<T<\infty$.
+\end{theorem}
+
+The tests are variational. At any fixed cutoff on grid size and extent
+the fixed-pair tests range over finitely many choices. Enlarging these
+families exhausts the infima. Positivity of every finite minimum alone
+does not show a uniform lower bound. In particular the theorem does
+not presume a shape for the set of bad orders.
+
+\section{Rules, approximation and the equation}\label{sec:rules}
+
+Allow also all Borel even multipliers in the same bounds with
+$k-\lambda$ supported in some fixed annulus $0<e\le|w|\le E<\infty$
+for each rule. Call these \emph{annular rules}. At a proposal use an
+independent uniform variable and acceptance probability
+$(k-\lambda)/(\Lambda-\lambda)$, omitting proposals at equality of the
+bounds. Interlacing the finitely many proposals with the additive
+background defines the time-inhomogeneous Markov evolution $P_{t,t'}$
+for each bounded horizon. Small background jumps are compensated, or
+equivalently obtained by a symmetric cutoff tending to zero in the
+square-integrable martingale part. At any launch the conditional bound
+\begin{equation}\label{eq:tail}
+ \Prob\left(\sup_{0\le u\le h}|V_{t+u}-V_t|>r\mid\mathcal F_t\right)
+ \le Ch r^{-\sigma}
+\end{equation}
+follows by counting marks larger than $r$ and the martingale maximal
+inequality on the rest. The predictable drift on each symmetric annulus
+vanishes, and the small-jump second moment is bounded by
+$C h r^{2-\sigma}$. This argument also works after a stopping time.
+Thus on every bounded horizon and for bounded starts, the suprema of
+both coordinates have uniformly bounded moments of every positive
+order below $\sigma$. For the position use the integral of velocity.
+
+The expectation formula up to a bounded stopping time $\tau$ is
+\begin{equation}\label{eq:dyn}
+ \E u(\tau,Z_\tau)-u(t,z)
+ =\E\int_t^\tau(\TT+L_k)u(r,Z_{r-})\,dr
+\end{equation}
+for smooth bounded functions with bounded derivatives and bounded
+transport derivative. This is the jump formula with small increments
+compensated. Indeed subtract $\nabla_v u\cdot w$ at small marks,
+whose compensated stochastic integral has mean zero by square
+integrability. The remaining second order remainder is absolutely
+integrable, and the linear compensator cancels annulus by annulus.
+Large marks have finite rate. Equivalently, truncate the small
+background first between proposals for the additive jump formula and
+sum up the actual proposal increments, using predictable thinning.
+For compactly supported classical extensions as above, smooth
+mollification passes to the formula by pairing opposite increments.
+The small paired tails converge uniformly to zero also for the
+mollifications, by averaging, and on the complement use uniform
+convergence. At time endpoints one may mollify from the interior,
+or use a time extension when defined on a larger strip.
+We will always pay the value at the actual exit, including overshoots.
+
+\begin{lemma}\label{lem:dense}
+In each of $P,A,M$ the same extremum is obtained using all annular
+rules, or using only rules with smooth compactly supported excess away
+from $w=0$. This holds also with arbitrary fixed starts and bounded
+observation windows.
+\end{lemma}
+\begin{proof}
+Fix an annular rule and the two starts. Use the finite measure
+\[
+  \sum_i dt\,\mathcal L_i(Z_{t-})(dz)\,J(dw)
+\]
+on the proposal annulus during the respective runs. Approximate the
+acceptance probability in its $L^1$ norm, allowing a slightly enlarged
+annulus and extending by zero. Smooth compact approximations valued
+in $[0,1]$ exist by regularity, continuous approximation followed by
+smoothing, and symmetrization. So do finite dyadic step functions
+with values in $[0,1]$, by uniform approximation of continuous
+compact functions. Reflection issues on mark faces concern a $J$-null
+set and are resolved by literal reflection. Under common drivers the
+probability of any discrepancy before the horizon is bounded by
+$\Lambda-\lambda$ times the corresponding integral of absolute error.
+Indeed the first differing decision occurs on the original path, so
+one can bound by counting all candidate discrepancies along that path.
+This gives approximation in variation of the observed laws, also for
+occupations.
+
+For a fractional step rule, refine its grid and independently set each
+cell together with its mirror to one with probability the step value
+and to zero otherwise. In each run until two proposals share a time
+slice the revealed bits have the required fresh conditional laws.
+The probability of any repeat is $O(\rho^2 T\Delta)$ for rate $\rho$,
+horizon $T$ and mesh $\Delta$ (enlarge $T$ by one if needed).
+Thus the two marginal laws averaged over the same random field
+converge to the two required laws. A signed difference evaluated
+against any fixed bounded test is linear in these marginals. Some
+deterministic choice gives at least the average. Take the supremum
+over tests to approximate variation from below, equivalently common
+mass from above. This proves every asserted extremal identity.
+\end{proof}
+
+\para{Realizing observations as classical solutions}
+For a smooth compact excess, smooth compact terminal data $g$ and
+smooth bounded source $q$ compactly supported in phase with bounded
+derivatives, the function
+\begin{equation}\label{eq:dual}
+ u(t,z)=\E_{t,z}\left[g(Z_T)+\int_t^T q(l,Z_l)\,dl\right]
+\end{equation}
+is classical with $(\TT+L_k)u=-q$. Here and below smooth data are
+taken up to the time endpoints. We give the construction to avoid
+any regularity assumption on general Markov solutions.
+
+In sheared coordinates $(y,v)=(x-tv,v)$, transport becomes the
+ordinary time derivative and a mark acts by translation
+$(-tw,w)$. The background propagator $S_{t,l}$ averages translations
+by the independent increments accumulated from $t$ to $l$, with
+these deterministic time-dependent directions. It is a contraction
+on functions with bounded uniformly continuous derivatives through
+each order $m$, with their sum norm. It is strongly continuous there
+by stochastic continuity and uniform continuity. Its generator
+$B_t$ uses the paired difference in the same directions, is bounded
+from order $m+2$ to $m$ and acts continuously in $t$ on each such
+function by small-tail domination and translation continuity on the
+rest. For a fixed such function $\phi$ the additive jump formula gives
+$S_{t,l}\phi-\phi=\int_t^l S_{t,r}B_r\phi\,dr$ in order $m$.
+The composition law, or the same identity on the first short
+interval, gives $\partial_t S_{t,l}\phi=-B_t S_{t,l}\phi$.
+
+In these coordinates the smooth excess operator $F_t$ is bounded on
+each order $m$, strongly continuous in time, by the finite annulus
+and bounded coefficient derivatives. Solve, with bars denoting the
+shear,
+\[
+ U_t=S_{t,T}\bar g+\int_t^T S_{t,l}(\bar q_l+F_l U_l)\,dl .
+\]
+Successive substitution converges in every order by the iterated
+simplex bound $C_m^n T^n/n!$. Differentiate using two more derivatives
+to obtain the equation. Undo the shear and use \eqref{eq:dyn} to
+obtain \eqref{eq:dual}. The transport derivative is bounded even if
+the ordinary time derivative in the original frame grows in velocity.
+Time reversal together with $x\mapsto-x$ takes this backward equation
+to the target sign with source $q$ in the reflected coordinates.
+
+\para{Passing from local solutions to annular rules}
+We detail once the localization used below. About a later point
+$(t_0,x_0,v_0)$ use the backward coordinates
+\begin{equation}\label{eq:zoom}
+ (t,x,v)\longmapsto
+ (t_0-r^\sigma t,\ x_0-r^\sigma t v_0-r^p x,\ v_0+rv).
+\end{equation}
+After subtracting a constant, optionally changing sign and dividing
+by $D_0>0$, the residual for $\TT+L_k$ is at most
+$r^\sigma\|h\|_\infty/D_0$ a.e., with the transformed multiplier.
+First clip the original $f$ to its essential bound, leaving interior
+values unchanged by continuity. This changes neither the equation
+nor the tail integrals a.e.\ by Fubini.
+
+Suppose on a closed interior sender region that a compact phase
+extension $u$, obtained by smooth cutoff inside the classical domain,
+agrees with the transformed function also for $|w|\le H$ at each
+receiver. Suppose both are bounded by $B$ where needed. The omitted
+receivers cost at most $CBH^{-\sigma}$. More precisely the distance
+of $-\TT u$ to the interval of possible values of $L_k u$ is at most
+\begin{equation}\label{eq:res}
+  r^\sigma\|h\|_\infty/D_0+CBH^{-\sigma}.
+\end{equation}
+This inequality extends from almost everywhere to every point by
+continuity of the two endpoints and of $\TT u$ (take regions that
+are closures of interiors). Indeed pair the increments and choose
+the upper or lower multiplier according to the sign of
+$\dn_w u=u(v+w)+u(v-w)-2u(v)$, reversing the choice for the
+other endpoint. Uniform small-tail convergence and the integrable
+large tail justify continuity.
+
+Keeping the full lower background, restrict the excess to a sufficiently
+large finite annulus. This moves both endpoints by at most any prescribed
+$\eps>0$, uniformly on the compact region. Project $-\TT u$ onto the
+new interval and linearly interpolate the two sign rules to attain
+the projection (take either when the endpoints coincide). This is a
+single Borel even annular rule with residual bounded by
+\eqref{eq:res} plus $\eps$ everywhere in the region. Elsewhere one
+can take just the background. No stochastic representation of the
+original measurable equation is assumed.
+
+\section{The sharp modulus}\label{sec:modulus}
+
+For smooth rules take $T=1$, $g=0$ and $|q|\le1$ in
+\eqref{eq:dual}. The reflected function $f(t,x,v)=u(1-t,-x,v)$
+has data norm at most two. The pair in \eqref{eq:M} maps into
+$\overline{Q_*}$ at distance at most $\sqrt3 b$, with top times
+handled by continuity and a common small shift. Smooth tests suffice
+for variation of finite Borel measures by regularity. Thus
+Lemma~\ref{lem:dense} gives $M(b)\le2\omega(\sqrt3 b)$.
+
+For the reverse bound take any normalized solution and pair at distance
+at most $b$ in $Q_*$. Apply \eqref{eq:zoom} about the later point with
+a fixed small $r$ so that the strip $[0,1]\times B_8^2$ maps strictly
+inside the classical domain. Take $D_0=1$ and no subtraction. Use a
+cutoff equal to one on $B_6^2$ supported in $B_8^2$. The preceding
+construction with $H=1$ gives $|u|\le1$ and
+$|(\TT+L_k)u|\le C$ on $[0,1]\times\overline{B_4^2}$ for an annular
+rule. The transformed starts in \eqref{eq:M} have parameters bounded
+by $K b$ for a fixed $K\ge1$. First suppose $K b<1/8$.
+
+Set $G=B_2^2$. For a step from $t$ to $t'=t+\Delta\le1$,
+\begin{equation}\label{eq:step}
+ |u(t,z)-P_{t,t'}u(t',\cdot)(z)|\le C\Delta,\qquad z\in G .
+\end{equation}
+Indeed stop at exit from $B_4^2$ in \eqref{eq:dyn}. Its probability
+before the end of the step is at most $C\Delta$ by \eqref{eq:tail}
+and the position equation (use the trivial bound for $\Delta\ge1/4$).
+Removing the stop costs at most twice that probability.
+
+\para{Controlling the total cost at the boundary}
+On a partition $a=t_0<\cdots<t_n=1$ write $\eta_t=\mu_t^0-\mu_t^1$,
+$P_i=P_{t_i,t_{i+1}}$, $\Delta_i=t_{i+1}-t_i$. At each step first
+cancel the signed mass, then discard what remains outside $G$:
+\[
+ \xi_0=\ind_G\eta_a,\qquad
+ \rho_{i+1}=\xi_i P_i,\qquad \xi_{i+1}=\ind_G\rho_{i+1}.
+\]
+Let $e_0=\|\eta_a-\xi_0\|_{\va}$, $e_{i+1}=\|\rho_{i+1}-\xi_{i+1}\|_{\va}$
+and $E_i=\sum_{j=0}^i e_j$. Markov contraction implies
+\begin{equation}\label{eq:diff}
+ \|\eta_{t_i}-\xi_i\|_{\va}\le E_i,\qquad
+ \|\xi_i\|_{\va}\le D(t_i)+E_i .
+\end{equation}
+Take a smooth $0\le q\le1$ vanishing on $B_1^2$ and equal to one
+off $G$. Its transport derivative and paired generators are uniformly
+bounded, so $P_i q\le q+C\Delta_i$ and
+$\int q\,d|\eta_a|\le Ca$, the second start contributing zero.
+Using $|\xi_i P_i|\le|\xi_i|P_i$ gives
+\[
+ \int q\,d|\xi_{i+1}|+e_{i+1}\le
+ \int q\,d|\xi_i|+C\Delta_i\|\xi_i\|_{\va}.
+\]
+Summing through each index $m$ and using \eqref{eq:diff} yields
+\[
+ E_m\le Ca+C\sum_{i<m}\Delta_i(D(t_i)+E_i),\qquad
+ E_n\le C'\left(a+\sum_{i<n}\Delta_i D(t_i)\right)
+\]
+by iteration, since $\prod_i(1+C\Delta_i)\le e^C$.
+
+Apply \eqref{eq:step} first to the initial interval $[0,a]$, then
+telescope the pairings of $u(t_i)$ with $\xi_i$. The starting gap
+is at most
+\[
+ Ca+E_n+C\sum_{i<n}\Delta_i\|\xi_i\|_{\va}+\|\xi_n\|_{\va}
+ \le C'\left(a+\sum_{i<n}\Delta_i D(t_i)+D(1)\right).
+\]
+
+The common rule makes $D$ nonincreasing. Hence $D(1)$ is bounded by
+the average over $[a,1]$, and the left sums converge to the integral.
+This proves $\omega(b)\le C M(Kb)$ by Lemma~\ref{lem:dense}.
+Subdivision of a line segment in the convex core gives
+$\omega(Lb)\le\lceil L\rceil\omega(b)$ for $L\ge1$. Apply this to
+both bounds (use the last estimate at $b/K$) to obtain the asserted
+two-sided comparison at identical arguments.
+
+The logarithmic formula and endpoint test now follow by the definition
+of liminf, remembering that $\log b<0$. For the upper ceiling use
+$a=0$, $w=0$ and $y=be_1$. Up to time $t$ each position stays
+within $b/3$ of its start except with probability at most
+$Ct^{1+\sigma}b^{-\sigma}$ by \eqref{eq:tail}. Thus $D(t)\ge1$
+for $t\le c b^{\sigma/p}$ with small fixed $c$, proving
+$M(b)\ge c b^{\sigma/p}$.
+
+\section{From regularity to the two tests}\label{sec:positive}
+
+\para{A common neighborhood}
+Suppose the tuple is good. For any smooth rule and $|g|\le1$ smooth
+compactly supported, take $q=0$ and $T=2$ in \eqref{eq:dual}.
+The values at time $1$ differ by at most $1$ for any two phase
+points in $B_\delta^2$ with some fixed small $\delta>0$. Indeed
+$f(t,x,v)=u(2-t,-x,v)$ has data norm at most one on the original
+cylinder, and one may pass to its top time by continuity. Thus the two
+terminal phase laws from any such pair have overlap at least $1/2$.
+
+From either original start, the time-one phase law charges $B_\delta^2$
+with probability at least some $m>0$ uniform in the rule. From $e_1$
+prescribe two background marks close to $-2e_1,2e_1$ at times close to
+$1/4,3/4$, respectively. The exact choices end at rest at the origin.
+From zero prescribe no such marks. For each run exclude all other
+background marks larger than $\eps$ and all proposals of size above
+$\eps$ up to time one. For sufficiently small fixed mark and time
+neighborhoods and then sufficiently small fixed $\eps$, these events
+have probabilities bounded below by positive structural constants by the Poisson law.
+
+Conditional on the large drivers, the small marks still form a
+martingale contribution with second moment $\le C\eps^{2-\sigma}$,
+by independence of the small drivers and evenness at every pre-state.
+Its supremum is sufficiently small with conditional probability at
+least $1/2$ by the maximal inequality. Its effect on position is
+bounded by that supremum as well. This proves the claim.
+
+In fact the same terminal comparison works for any end time
+$T\in[3/2,2]$, uniformly after decreasing $\delta$ above. Use
+$r=(T-1)^{1/\sigma}$ and $f(t,x,v)=u(T-r^\sigma t,-r^p x,rv)$.
+All these dilations are bounded away from zero. Couple the time-one
+states independently. Averaging the terminal variation bounds over
+pairs, allowing the full distance two outside the neighborhood, gives
+terminal overlap at least $m^2/2$ for each such $T$. Hence
+$P\ge m^2/2$ and $A\ge m^2/4$ by projection and time averaging.
+The passage from smooth to binary rules follows from
+Lemma~\ref{lem:dense}.
+
+\para{Discarding the velocity observation}
+For any tuple and a fixed smooth rule let $b_0$ be the terminal overlap
+at time two. For each $\eps>0$ there is a smooth compact test
+$0\le g\le1$ such that
+\[
+ \E_0 g(Z_2)+\E_1(1-g(Z_2))\le b_0+\eps .
+\]
+Indeed the infimum on the left for measurable tests is the integral
+of the minimum density and smooth tests suffice. Write
+$u_0(t,z)=\E_{t,z}g(Z_2)$ and $u_1=1-u_0$. Apply \eqref{eq:dyn}
+to each $u_i^2$. Since $(\TT+L_k)u_i=0$,
+\[
+ \E_i u_i(t,Z_t)^2+
+ \E_i\int_t^2\int |u_i(l,X_l,V_{l-}+w)-u_i(l,Z_{l-})|^2
+                 k(l,Z_{l-},w)J(dw)\,dl
+ \le b_0+\eps .
+\]
+The bound uses $0\le u_i\le1$ at the terminal time. The square
+identity follows by expanding the paired increments.
+
+Let $H\ge1$, and define
+$F_i(t,x)=|B_H|^{-1}\int_{B_H}u_i(t,x,v')^2\,dv'$.
+When $|V|\le H$, the jump density to $v'\in B_H$ is at least
+$\lambda(2H)^{-d-\sigma}$. By $(a+b)^2\le2a^2+2b^2$ and the
+previous display, integrating the first term in time and taking
+$t=1$ for the energy term, we get
+\[
+ \E_i F_i(U,X_U)\le C H^\sigma(b_0+\eps)+ C H^{-\sigma}.
+\]
+The last term uses \eqref{eq:tail} for $|V|>H$. Since
+$F_0+F_1\ge1/2$, integrating against the common part of the
+time-position laws bounds its mass by twice the sum of these
+expectations. Let $\eps\downarrow0$ and optimize in $H$, obtaining
+an upper bound $C\sqrt{b_0}$ (send $H\to\infty$ if $b_0=0$).
+Taking infima proves $A^2\le CP$. The same argument works for
+zero-velocity starts at any two positions, terminal time $T>0$
+and uniform observation on $[l,T]$, with constants depending also
+on $l,T$.
+
+\section{From one fixed pair to a quantitative exponent}\label{sec:blow}
+
+We prove that if the Euclidean estimate fails at $\gamma/p$ for
+$0<\gamma<\gamma_0=\min(1,\sigma)/4$, then
+\begin{equation}\label{eq:main}
+ P\le C\gamma
+\end{equation}
+with $C$ independent of $\gamma$. We first extract a large gap for
+a simultaneous pair with \emph{identical velocities}. The time at which
+this happens can be random in the construction. Once the pair is
+chosen, its future rule is deterministic.
+
+\subsection{Normalization and stopped observations}
+
+Take a sequence of solutions with data norm at most one violating
+every uniform bound at this exponent. Use the symmetric distance
+\[
+ d_\sigma(z,z')=\max\left\{|t-t'|^{1/\sigma},\,|v-v'|,
+ |x-x'-(t-t')(v+v')/2|^{1/p}\right\},
+ \qquad z=(t,x,v).
+\]
+
+It scales by $r$ under \eqref{eq:zoom} and satisfies a quasi-triangle
+inequality with constant $C_0\ge1$. In concatenating increments
+the extra spatial terms are bounded by sums of products of time and
+velocity differences, each at most the sum of the two distances raised
+to $p$. The time powers also satisfy a quasi-triangle inequality.
+On the bounded core for nearby points
+$d_\sigma(z,z')\le C |z-z'|^{1/p}$.
+
+Set $E=(1/4,\infty)\times B_{3/4}^2$ and
+$b(z)=\min(1,\inf_{z'\notin E}d_\sigma(z,z'))$. This is bounded
+below on the core. At distance below $b(z)/(2C_0)$ the weight is
+at least $b(z)/(2C_0)$ by the quasi-triangle inequality. For each
+solution cap $E$ at a time strictly below one high enough to contain
+a violating core pair. Then the suprema $S_j$ over distinct pairs in
+the capped sets of
+\[
+ \min(b(z),b(z'))^\gamma
+ \frac{|f_j(z)-f_j(z')|}{d_\sigma(z,z')^\gamma}
+\]
+tend to infinity. Each is finite by individual local first derivative
+bounds, since at small distances the differences are
+$O_j(d_\sigma^{\min(1,\sigma)})$. Choose pairs attaining at least
+$(1-o(1))S_j$. Denote the distance by $r_j$, the lesser weight by
+$b_j$, and the absolute gap by $D_j$. Then
+\[
+ L_j=b_j/r_j\to\infty,\qquad
+ D_j\ge (1-o(1)) S_j L_j^{-\gamma}.
+\]
+Apply \eqref{eq:zoom} about the later point at scale $r_j$, subtract
+its value and divide by $D_j$, choosing the sign so the two new
+values in order are zero and one. Denote the transformed function
+by $u_j$. The starts are $(0,0,0)$ and $(a_j,y_j,w_j)$ with
+$0\le a_j\le1$, $|y_j|\le3/2$ and $|w_j|\le1$.
+For nonnegative times with both points of distance $\le cL_j$
+from the origin, a small fixed $c>0$ suffices for
+\begin{equation}\label{eq:growth}
+ |u_j(z)-u_j(z')|\le (1+o(1))(2C_0d_\sigma(z,z'))^\gamma .
+\end{equation}
+Indeed their weights are at least $b_j/(2C_0)$, and the time cap
+is respected.
+
+Fix any finite horizon $T_0>3$, to be specified independently of $j$
+and $\gamma$. Use \eqref{eq:res} to extend with $|u_j|\le 2/D_j$
+and choose an annular rule so that
+\begin{equation}\label{eq:harm}
+ |(\TT+L_{k_j})u_j|\le
+ C(r_j^\sigma+L_j^{-\sigma})/D_j+1/j=o(1)
+ \qquad\text{on }[0,T_0]\times B_{c' L_j}^2 .
+\end{equation}
+Here $c'>0$ is sufficiently small. Indeed the box with four times
+these phase radii lies in \eqref{eq:growth} for large $j$ by the
+distance formula. Use a cutoff equal to one on twice the phase radii,
+and receiver buffer $c'L_j$. The constants do not depend on the
+proposal rate.
+
+From any bounded start in this strip, and for any stopping time
+$\tau$ by $T_0$ after launch, we have
+\begin{equation}\label{eq:optional}
+ \E u_j(\tau,Z_\tau)=u_j(\text{start})+o(1).
+\end{equation}
+Stop first also at exit from the smaller box in \eqref{eq:harm}
+and apply \eqref{eq:dyn}. Removing that exit costs at most
+$C L_j^{-\sigma}/D_j=o(1)$ by \eqref{eq:tail}.
+For any coupling of any two such stopped observations $Y,Y'$,
+including time,
+\begin{equation}\label{eq:excess}
+ \E\big(|u_j(Y)-u_j(Y')|-1\big)_+\le C\gamma+o(1).
+\end{equation}
+Indeed outside the box the same tail bound suffices. Inside, use
+\eqref{eq:growth} and $W=2C_0\max(1,d_\sigma(Y,Y'))$.
+The moment $\E W^{2\gamma_0}$ is bounded using only the marginal
+tails and the bounded horizon. For $W\ge1$,
+$W^\gamma-1\le\gamma W^{\gamma_0}\log W\le C\gamma W^{2\gamma_0}$.
+Constants may depend on the horizon and start bounds but are
+uniform in $\gamma$. Here $j\to\infty$ for each fixed $\gamma$.
+External randomization independent of the drivers is allowed.
+
+\subsection{Matching the time and velocity}
+
+Run from the two normalized starts. During $[2,3]$ flag background
+jumps by independent uniform marks. For pre-velocity $v$ and jump $w$,
+flag with probability
+\[
+ \ind_{\{v+w\in B_1\}}\,\frac{|w|^{d+\sigma}}{(1+|v|)^{d+\sigma}}.
+\]
+This is at most one. The flagged intensity in the post-velocity $u$
+is $\lambda(1+|v|)^{-d-\sigma}\ind_{B_1}(u)\,du\,dt$, with bounded
+total rate. Stop at the first flag, otherwise at time three.
+For either start the joint law on successful stops of time, position
+and post-velocity is
+\[
+ \lambda\,dt\,\E\left[
+ \ind_{\{\text{no earlier flag}\}}
+ (1+|V_{t-}|)^{-d-\sigma}\delta_{X_t}(dx)\right]
+ \ind_{B_1}(u)\,du .
+\]
+This follows by compensation against the background Poisson measure,
+since position is continuous and the survival indicator is predictable.
+The construction is well defined even with infinitely many background
+jumps, as the expected number flagged is finite.
+
+Choose $H>2$ so that $|X_t|,|V_{t-}|\le H$ with probability at
+least $3/4$ at each such time for both runs by \eqref{eq:tail}.
+Choose $0<h_0<1$ with $\lambda |B_1|h_0\le1/4$.
+On $[2,2+h_0]$ the successful $(t,u)$ laws restricted to
+$|X_t|\le H$ therefore dominate
+\[
+ \tfrac12\lambda(1+H)^{-d-\sigma}\,dt\,\ind_{B_1}(u)\,du .
+\]
+Couple this fixed positive mass $m_0$ with equal times and
+post-velocities, sampling the two bounded positions by their
+conditional laws. Couple the remainders arbitrarily. All disintegrations
+here are on Euclidean spaces with finite Borel measures.
+
+By \eqref{eq:optional} the expected signed difference in the order
+one minus zero is $1+o(1)$. By \eqref{eq:excess} its integral over
+the remainder is at most $1-m_0+C\gamma+o(1)$. Hence for some
+deterministic $t_*,x_0,x_1,v_*$ in these bounds,
+\begin{equation}\label{eq:pure}
+ u_j(t_*,x_1,v_*)-u_j(t_*,x_0,v_*)\ge1-C'\gamma-o(1).
+\end{equation}
+
+These constants use only horizon three. For all sufficiently small
+$\gamma$ and large $j$, $0<D=|x_1-x_0|\le2H$.
+
+\subsection{Returning to the prescribed pair}
+
+More generally prescribe starts at rest at $0$ and $b e_1$, $b>0$,
+and terminal time $T>0$. Let $P_{b,T}$ be the corresponding infimum
+of terminal overlap. Put $r=(D/b)^{1/p}$ and let $O$ be an orthogonal
+map taking $e_1$ to $(x_1-x_0)/D$. Map the prescribed experiment to
+the frame of \eqref{eq:pure} by
+\[
+ (t,x,v)\longmapsto
+ (t_*+r^\sigma t,\ x_0+r^\sigma t v_*+r^p Ox,\ v_*+rOv).
+\]
+The horizon $T_0$ in the construction may thus be fixed in advance
+larger than $3+T(2H/b)^{\sigma/p}$. Pulling back the rule in
+\eqref{eq:harm} gives one annular rule for the prescribed experiment.
+Indeed $dt\,J(dw)$ is invariant under the simultaneous time and
+rotated velocity scaling, evenness is preserved, and the position
+equation transforms exactly. The annulus may vary with $j$ but is
+finite and separated from zero at each stage.
+
+By Lemma~\ref{lem:dense} the two terminal states can be coupled to
+coincide with probability at least $P_{b,T}$. Return their laws to
+the normalized frame. The expected signed gap is at least
+$1-C'\gamma-o(1)$ by \eqref{eq:pure} and \eqref{eq:optional};
+it is at most $1-P_{b,T}+C_{b,T}\gamma+o(1)$ by \eqref{eq:excess}
+and equality on the matched part. Sending $j\to\infty$ proves
+\[
+ P_{b,T}\le C_{b,T}'\gamma .
+\]
+For $\gamma$ outside the small range where \eqref{eq:pure} was
+positive, increase the constant using $P_{b,T}\le1$.
+Taking $b=1,T=2$ proves \eqref{eq:main}. Thus every sufficiently
+small $\gamma<cP$ gives the estimate at $\gamma/p$, establishing
+$\beta_*\ge c' P$. Together with Section~\ref{sec:positive} this
+proves \eqref{eq:two}.
+
+At a bad tuple let $\gamma\downarrow0$ after taking the sequence
+limits. Then $P_{b,T}=0$ for every fixed $b,T>0$. The argument for
+$A^2\le CP$ gives zero infimal position-time overlap on every stated
+interval. Translations and rotations preserve the annular class,
+so Lemma~\ref{lem:dense} gives the conclusion for every prescribed
+distinct pair of starting positions. Finally with $T=1$ choose rules
+with terminal variation tending to two. Since variation is
+nonincreasing in time, the same rules have integrated variation
+tending to two on $[0,1]$, proving $M(b)=2$. This completes the
+proof of Theorem~\ref{th:main}.\hfill$\square$
+
+\section*{Consequences for the threshold}
+
+For fixed $d$ and lower multiplier one, denote the test by $A(s,R)$
+with upper multiplier $R$. The annular formulation shows directly
+that it is nonincreasing in $R$. Therefore the critical ratio is
+\[
+ R_c(d,s)=\inf\{R\ge1:A(s,R)=0\},\qquad \inf\varnothing=+\infty.
+\]
+The companion order-threshold theorem gives openness of goodness,
+so a finite critical ratio belongs to the failure set. The present
+argument supplies an observation criterion and an exponent formula
+independently of that theorem. Deciding whether the zero set in $s$
+is always an interval requires an additional argument.
+\end{document}
